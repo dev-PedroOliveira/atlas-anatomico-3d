@@ -158,6 +158,15 @@ export const translations = {
     aiTutorLoading: 'Analisando...',
     aiTutorRequestError: 'Não foi possível enviar a pergunta.',
     aiTutorUnavailable: 'O tutor IA ainda não está disponível neste endereço.',
+    installApp: 'Instalar app',
+    installHelp: {
+      ios: 'No iPhone ou iPad: toque em Compartilhar e depois em “Adicionar à Tela de Início”.',
+      android: 'Abra o menu ⋮ do navegador e toque em “Instalar app” ou “Adicionar à tela inicial”.',
+      macSafari: 'No menu Arquivo do Safari, escolha “Adicionar ao Dock”.',
+      firefox: 'O Firefox não instala este app. Abra este endereço no Chrome ou no Edge.',
+      desktop: 'Clique no ícone de instalar na barra de endereço. Se ele não aparecer, o app pode já estar instalado. Se não estiver, use o Chrome ou o Edge.',
+    },
+    aiTutorOffline: 'Sem internet: o Tutor IA precisa de conexão.',
     aiTutorDisclaimer:
       'Uso educacional. Não substitui avaliação ou conduta médica para pacientes reais.',
     studyButton: 'Estudar',
@@ -345,6 +354,15 @@ export const translations = {
     aiTutorLoading: 'Thinking...',
     aiTutorRequestError: 'Could not send your question.',
     aiTutorUnavailable: 'AI Tutor is not available at this address yet.',
+    installApp: 'Install app',
+    installHelp: {
+      ios: 'On iPhone or iPad: tap Share, then “Add to Home Screen”.',
+      android: 'Open the browser ⋮ menu and tap “Install app” or “Add to Home screen”.',
+      macSafari: 'In the Safari File menu, choose “Add to Dock”.',
+      firefox: 'Firefox cannot install this app. Open this address in Chrome or Edge.',
+      desktop: 'Click the install icon in the address bar. If it is missing, the app may already be installed. If not, use Chrome or Edge.',
+    },
+    aiTutorOffline: 'You are offline: the AI Tutor needs a connection.',
     aiTutorDisclaimer:
       'Educational use only. Does not replace medical evaluation or clinical judgment for real patients.',
   },
@@ -366,6 +384,14 @@ export const translations = {
     controlsHintDesktop: 'Trahe ad rotandum · Rota ad amplificandum',
     controlsHintMobile: '1 digitus rotat · 2 digiti amplificant · Tange ad inspiciendum',
     infoModalTitle: 'De Atlante & Moderatione',
+    installApp: 'Applicationem instituere',
+    installHelp: {
+      ios: 'In iPhone vel iPad: preme “Share”, deinde “Add to Home Screen”.',
+      android: 'Aperi indicem ⋮ navigatri et elige “Install app”.',
+      macSafari: 'In indice “File” navigatri Safari elige “Add to Dock”.',
+      firefox: 'Firefox hanc applicationem instituere non potest. Utere Chrome vel Edge.',
+      desktop: 'Preme signum instituendi in linea inscriptionis, vel utere Chrome aut Edge.',
+    },
     controlsSectionTitle: 'Navigatio 3D',
     creditsSectionTitle: 'Auctores et Licentiae',
     languageNames: {

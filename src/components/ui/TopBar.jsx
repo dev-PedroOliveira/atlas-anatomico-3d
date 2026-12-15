@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { translations } from '../../i18n/translations';
+import { InstallButton } from './InstallButton';
 
 const SYSTEM_DOT_COLOR = {
   skeletal: 'bg-stone-300',
@@ -183,7 +184,7 @@ export function TopBar({
             : 'border-transparent text-zinc-400 hover:bg-white/6 hover:text-zinc-200'
         }`}
       >
-        <User className="h-3.5 w-3.5 shrink-0" />
+        <User className="h-3.5 w-3.5 shrink-0 max-[420px]:hidden" />
         <span>Corpo Inteiro</span>
       </button>
       <button
@@ -197,7 +198,7 @@ export function TopBar({
             : 'border-transparent text-zinc-400 hover:bg-white/6 hover:text-zinc-200'
         }`}
       >
-        <Microscope className="h-3.5 w-3.5 shrink-0" />
+        <Microscope className="h-3.5 w-3.5 shrink-0 max-[420px]:hidden" />
         <span>Laboratório</span>
       </button>
     </div>
@@ -314,7 +315,7 @@ export function TopBar({
         <div className="hidden md:block">{searchBox}</div>
 
         {/* Direita: seletor minimalista de idioma (somente texto) + info */}
-        <div className="pointer-events-auto relative flex shrink-0 items-center justify-end gap-1.5">
+        <div className="pointer-events-auto relative flex shrink-0 items-center justify-end gap-1 sm:gap-1.5">
           <div ref={langMenuRef} className="relative">
             <button
               type="button"
@@ -322,7 +323,7 @@ export function TopBar({
               aria-expanded={langMenuOpen}
               aria-haspopup="menu"
               aria-label={t.languageNames[language]}
-              className={`flex h-9 items-center gap-1 rounded-full border px-3 text-xs font-semibold uppercase tracking-wide shadow-lg transition ${
+              className={`flex h-9 items-center gap-1 rounded-full border px-2.5 sm:px-3 text-xs font-semibold uppercase tracking-wide shadow-lg transition ${
                 langMenuOpen
                   ? 'border-white/20 bg-white/12 text-white'
                   : 'border-white/12 bg-zinc-900/95 text-zinc-200 hover:border-white/25 hover:text-white'
@@ -405,6 +406,8 @@ export function TopBar({
               )}
             </div>
           </div>
+
+          <InstallButton language={language} />
 
           <button
             type="button"

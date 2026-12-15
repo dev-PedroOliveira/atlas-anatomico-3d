@@ -10,6 +10,8 @@ Visualizador web interativo de anatomia humana em 3D voltado para estudantes de 
 - **Quiz 3D:** modos *Encontre no 3D* e *Identifique a estrutura* com filtros por sistema e região, dicas progressivas e revisão pós-quiz.
 - **Tutor IA Anatômico:** chat em streaming (SSE) via Gemini com contexto 3D, Modo Consulta Geral, histórico salvo localmente e **Entity Linking (IA → 3D)** que transforma estruturas e acidentes citados nas respostas em links clicáveis para focar direto no modelo 3D.
 
+- **App instalável (PWA):** instala no computador e no celular. Depois de instalado, baixa os modelos e funciona sem internet (exceto o Tutor IA). Atualizações entram sozinhas quando o app é reaberto.
+
 ## Stack Técnica
 - **Frontend:** React 19 (JavaScript puro), Vite 8, Tailwind CSS v4, Lucide Icons
 - **3D / WebGL:** Three.js, React Three Fiber, Drei, compressão Draco, AgX Tone Mapping e iluminação procedural de estúdio clínico

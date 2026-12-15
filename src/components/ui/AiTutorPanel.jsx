@@ -586,6 +586,10 @@ export function AiTutorPanel({
             context: requestContext,
             history: historySnapshot,
           }),
+        }).catch((networkError) => {
+          // fetch só rejeita assim quando não há conexão
+          if (networkError.name === 'TypeError') throw new Error(t.aiTutorOffline);
+          throw networkError;
         });
 
         if (response.status === 404) {
@@ -699,6 +703,7 @@ export function AiTutorPanel({
       loading,
       persistChat,
       requestContext,
+      t.aiTutorOffline,
       t.aiTutorRequestError,
       t.aiTutorUnavailable,
     ],

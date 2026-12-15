@@ -33,7 +33,8 @@ export function useAvailableGlbSystems() {
           const exists = res.ok && !contentType.includes('text/html');
           return [system, exists];
         } catch {
-          return [system, false];
+          // Sem internet: vale o que já está guardado no aparelho
+          return [system, Boolean(await window.caches?.match(url))];
         }
       }),
     ).then((results) => {
