@@ -336,10 +336,13 @@ export function buildAnatomyLinkIndex({
   selectedStructure = null,
   landmarks = [],
   labSpecimen = null,
+  labGuideItems = null,
   labExamMode = false,
   revealedLabPinIds = null,
+  anatomyLanguage,
   language = 'pt',
 } = {}) {
+  const displayLanguage = anatomyLanguage ?? language;
   const termMap = new Map();
   let maxWords = 1;
 
@@ -382,7 +385,7 @@ export function buildAnatomyLinkIndex({
   if (Array.isArray(landmarks)) {
     for (const landmark of landmarks) {
       if (!landmark?.id || !landmark.names) continue;
-      const label = getDisplayLabel(landmark.names, language);
+      const label = getDisplayLabel(landmark.names, displayLanguage);
       const entry = {
         kind: 'landmark',
         id: landmark.id,
@@ -403,14 +406,19 @@ export function buildAnatomyLinkIndex({
     }
   }
 
-  // 2. Modo Laboratório: pins da peça atual (exceto ocultos no Modo Prova)
+  // 2. Modo Laboratório: itens do roteiro canônico (ou fallback para specimen.pins)
   if (labSpecimen) {
-    const pins = Array.isArray(labSpecimen.pins) ? labSpecimen.pins : [];
+    const pins =
+      Array.isArray(labGuideItems) && labGuideItems.length > 0
+        ? labGuideItems
+        : Array.isArray(labSpecimen.pins)
+          ? labSpecimen.pins
+          : [];
     for (const pin of pins) {
       if (!pin?.id || pin.id === selectedId) continue;
       if (labExamMode && !revealedLabPinIds?.has(pin.id)) continue;
 
-      const label = getDisplayLabel(pin.names, language);
+      const label = getDisplayLabel(pin.names, displayLanguage);
       const entry = {
         kind: 'labPin',
         id: pin.id,
@@ -435,7 +443,7 @@ export function buildAnatomyLinkIndex({
 
       const itemSide = detectStructureSide(structure);
       const sideMatchesSelected = Boolean(selectedSide && itemSide && itemSide === selectedSide);
-      const label = getDisplayLabel(structure.names, language);
+      const label = getDisplayLabel(structure.names, displayLanguage);
 
       const exactEntry = {
         kind: 'structure',

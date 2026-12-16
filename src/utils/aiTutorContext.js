@@ -1,14 +1,17 @@
+import {
+  getAnatomyName,
+  getLocalizedText,
+  normalizeAnatomyLanguage,
+  normalizeUiLanguage,
+} from '../i18n/localeHelpers.js';
+
 function cleanText(value) {
   return typeof value === 'string' ? value.replace(/\s+/g, ' ').trim() : '';
 }
 
-function getLocalizedName(names, language) {
-  if (!names) return '';
-  return cleanText(names[language] ?? names.pt ?? names.en ?? names.la);
-}
-
-export function buildAiTutorContext(structure, language, extras = {}) {
-  const proseLang = language === 'en' ? 'en' : 'pt';
+export function buildAiTutorContext(structure, uiLanguage = 'pt', extras = {}) {
+  const proseLang = normalizeUiLanguage(uiLanguage);
+  const anatomyLang = normalizeAnatomyLanguage(extras?.anatomyLanguage ?? uiLanguage);
   const {
     catalogById = null,
     landmarks = [],
@@ -22,7 +25,7 @@ export function buildAiTutorContext(structure, language, extras = {}) {
   const selectedStructureNames = Array.isArray(selectedStructures)
     ? selectedStructures
         .map((item) =>
-          typeof item === 'string' ? cleanText(item) : getLocalizedName(item?.names, language),
+          typeof item === 'string' ? cleanText(item) : cleanText(getAnatomyName(item, anatomyLang)),
         )
         .filter(Boolean)
         .slice(0, 16)
@@ -43,6 +46,8 @@ export function buildAiTutorContext(structure, language, extras = {}) {
   if (!structure) {
     return {
       language: proseLang,
+      uiLanguage: proseLang,
+      anatomyLanguage: anatomyLang,
       mode: mode === 'lab' ? 'lab' : 'atlas',
       name: '',
       latinName: '',
@@ -63,7 +68,7 @@ export function buildAiTutorContext(structure, language, extras = {}) {
     ? structure.connections
         .map((id) => {
           const item = catalogById?.[id];
-          return item ? getLocalizedName(item.names, language) : '';
+          return item ? cleanText(getAnatomyName(item, anatomyLang)) : '';
         })
         .filter(Boolean)
         .slice(0, 12)
@@ -71,7 +76,7 @@ export function buildAiTutorContext(structure, language, extras = {}) {
 
   const safeLandmarks = Array.isArray(landmarks) ? landmarks : [];
   const landmarkNames = safeLandmarks
-    .map((lm) => getLocalizedName(lm.names, language))
+    .map((lm) => cleanText(getAnatomyName(lm, anatomyLang)))
     .filter(Boolean)
     .slice(0, 16);
 
@@ -80,23 +85,32 @@ export function buildAiTutorContext(structure, language, extras = {}) {
     : null;
   const activeLandmark = focusedLandmarkObj
     ? {
-        name: getLocalizedName(focusedLandmarkObj.names, language),
+        name: cleanText(getAnatomyName(focusedLandmarkObj, anatomyLang)),
         latinName: cleanText(focusedLandmarkObj.names?.la),
-        description: cleanText(
-          focusedLandmarkObj.description?.[proseLang] ?? focusedLandmarkObj.description?.pt,
-        ),
+        description: cleanText(getLocalizedText(focusedLandmarkObj.description, proseLang)),
       }
     : null;
 
   return {
     language: proseLang,
+    uiLanguage: proseLang,
+    anatomyLanguage: anatomyLang,
     mode: mode === 'lab' ? 'lab' : 'atlas',
-    name: getLocalizedName(structure.names, language),
+    name: cleanText(getAnatomyName(structure, anatomyLang)),
     latinName: cleanText(structure.names?.la),
     system: cleanText(structure.system),
     region: cleanText(structure.region),
-    summary: cleanText(structure.summary?.[proseLang] ?? structure.summary?.pt),
-    functionText: cleanText(structure.functionText?.[proseLang] ?? structure.functionText?.pt),
+    summary: cleanText(getLocalizedText(structure.summary, proseLang)),
+    functionText: cleanText(getLocalizedText(structure.functionText, proseLang)),
+    proximalInsertion: cleanText(getLocalizedText(structure.proximalInsertion, proseLang)),
+    distalInsertion: cleanText(getLocalizedText(structure.distalInsertion, proseLang)),
+    innervation: cleanText(getLocalizedText(structure.innervation, proseLang)),
+    bloodSupply: cleanText(
+      getLocalizedText(structure.bloodSupply ?? structure.vascularization, proseLang),
+    ),
+    actions: cleanText(getLocalizedText(structure.actions, proseLang)),
+    relations: cleanText(getLocalizedText(structure.relations, proseLang)),
+    clinical: cleanText(getLocalizedText(structure.clinical, proseLang)),
     connections,
     landmarks: landmarkNames,
     activeLandmark,

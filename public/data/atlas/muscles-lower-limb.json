@@ -1,0 +1,2444 @@
+{
+  "Gluteus maximus muscle": {
+    "pt": "Músculo glúteo máximo",
+    "en": "Gluteus maximus muscle",
+    "la": "Musculus gluteus maximus",
+    "group": {
+      "pt": "Região glútea",
+      "en": "Gluteal region"
+    },
+    "proximalInsertion": {
+      "pt": "Face externa do ílio posterior à linha glútea posterior, face dorsal do sacro e cóccix e ligamento sacrotuberal",
+      "en": "External surface of the ilium posterior to the posterior gluteal line, dorsal surface of the sacrum and coccyx, and sacrotuberous ligament"
+    },
+    "distalInsertion": {
+      "pt": "Maior parte no trato iliotibial (que se insere no côndilo lateral da tíbia) e fibras inferiores na tuberosidade glútea do fêmur",
+      "en": "Most fibers insert into the iliotibial tract (attaching to the lateral tibial condyle) and inferior fibers into the gluteal tuberosity of the femur"
+    },
+    "innervation": {
+      "pt": "Nervo glúteo inferior (L5–S2)",
+      "en": "Inferior gluteal nerve (L5–S2)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias glúteas inferior e superior",
+      "en": "Inferior and superior gluteal arteries"
+    },
+    "actions": {
+      "pt": "Principal extensor da coxa (especialmente a partir da flexão, ao subir escadas ou levantar-se) e rotador lateral do quadril; estabiliza o joelho em extensão via trato iliotibial",
+      "en": "Chief extensor of the thigh (especially from a flexed position, as in climbing stairs or rising from sitting) and lateral rotator of the hip; stabilizes the extended knee via the iliotibial tract"
+    },
+    "relations": {
+      "pt": "Recobre o nervo isquiático e os rotadores laterais profundos do quadril; situa-se sobre a bolsa trocantérica e a bolsa isquiática",
+      "en": "Overlies the sciatic nerve and deep lateral rotators of the hip; lies superficial to the trochanteric and ischial bursae"
+    },
+    "clinical": {
+      "pt": "Lesão do nervo glúteo inferior dificulta subir escadas ou levantar-se de uma cadeira sem apoio; injeções glúteas devem evitar o quadrante inferomedial pelo risco ao nervo isquiático.",
+      "en": "Injury to the inferior gluteal nerve impairs stair climbing or rising from a chair without support; gluteal injections must avoid the inferomedial quadrant to protect the sciatic nerve."
+    }
+  },
+  "Gluteus medius muscle": {
+    "pt": "Músculo glúteo médio",
+    "en": "Gluteus medius muscle",
+    "la": "Musculus gluteus medius",
+    "group": {
+      "pt": "Região glútea",
+      "en": "Gluteal region"
+    },
+    "proximalInsertion": {
+      "pt": "Face externa do ílio entre as linhas glúteas anterior e posterior",
+      "en": "External surface of the ilium between the anterior and posterior gluteal lines"
+    },
+    "distalInsertion": {
+      "pt": "Face lateral do trocanter maior do fêmur",
+      "en": "Lateral surface of the greater trochanter of the femur"
+    },
+    "innervation": {
+      "pt": "Nervo glúteo superior (L4–S1)",
+      "en": "Superior gluteal nerve (L4–S1)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria glútea superior",
+      "en": "Superior gluteal artery"
+    },
+    "actions": {
+      "pt": "Abduz e roda medialmente (fibras anteriores) a coxa; estabiliza a pelve no plano frontal durante o apoio unipodal da marcha",
+      "en": "Abducts and medially rotates (anterior fibers) the thigh; stabilizes the pelvis in the coronal plane during single-leg stance of gait"
+    },
+    "relations": {
+      "pt": "Situa-se parcialmente profundo ao glúteo máximo e superficial ao glúteo mínimo",
+      "en": "Lies partly deep to the gluteus maximus and superficial to the gluteus minimus"
+    },
+    "clinical": {
+      "pt": "Fraqueza ou lesão do nervo glúteo superior provoca queda da pelve para o lado contralateral durante o apoio no membro afetado (sinal e marcha de Trendelenburg).",
+      "en": "Weakness or superior gluteal nerve injury causes pelvic drop to the contralateral side during stance on the affected limb (Trendelenburg sign and gait)."
+    }
+  },
+  "Gluteus minimus muscle": {
+    "pt": "Músculo glúteo mínimo",
+    "en": "Gluteus minimus muscle",
+    "la": "Musculus gluteus minimus",
+    "group": {
+      "pt": "Região glútea",
+      "en": "Gluteal region"
+    },
+    "proximalInsertion": {
+      "pt": "Face externa do ílio entre as linhas glúteas anterior e inferior",
+      "en": "External surface of the ilium between the anterior and inferior gluteal lines"
+    },
+    "distalInsertion": {
+      "pt": "Face anterior do trocanter maior do fêmur",
+      "en": "Anterior surface of the greater trochanter of the femur"
+    },
+    "innervation": {
+      "pt": "Nervo glúteo superior (L4–S1)",
+      "en": "Superior gluteal nerve (L4–S1)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria glútea superior e artéria circunflexa femoral lateral",
+      "en": "Superior gluteal artery and lateral circumflex femoral artery"
+    },
+    "actions": {
+      "pt": "Abduz e roda medialmente a coxa; atua em conjunto com o glúteo médio para manter a pelve nivelada durante a marcha",
+      "en": "Abducts and medially rotates the thigh; acts together with the gluteus medius to keep the pelvis level during gait"
+    },
+    "relations": {
+      "pt": "Camada mais profunda dos abdutores glúteos, diretamente sobre a cápsula articular do quadril",
+      "en": "Deepest layer of the gluteal abductors, lying directly over the hip joint capsule"
+    },
+    "clinical": {
+      "pt": "Tendinopatia do glúteo médio e mínimo é a causa mais frequente da síndrome da dor trocantérica maior (frequentemente confundida com bursite isolada).",
+      "en": "Gluteus medius and minimus tendinopathy is the most common cause of greater trochanteric pain syndrome (frequently misdiagnosed as isolated bursitis)."
+    }
+  },
+  "Tensor fasciae latae": {
+    "pt": "Músculo tensor da fáscia lata",
+    "en": "Tensor fasciae latae",
+    "la": "Musculus tensor fasciae latae",
+    "group": {
+      "pt": "Região glútea e lateral da coxa",
+      "en": "Gluteal region and lateral thigh"
+    },
+    "proximalInsertion": {
+      "pt": "Espinha ilíaca anterossuperior e porção anterior do lábio externo da crista ilíaca",
+      "en": "Anterior superior iliac spine and anterior part of the outer lip of the iliac crest"
+    },
+    "distalInsertion": {
+      "pt": "Trato iliotibial, que se fixa no tubérculo anterolateral da tíbia (tubérculo de Gerdy)",
+      "en": "Iliotibial tract, which attaches to the anterolateral tubercle of the tibia (Gerdy's tubercle)"
+    },
+    "innervation": {
+      "pt": "Nervo glúteo superior (L4–S1)",
+      "en": "Superior gluteal nerve (L4–S1)"
+    },
+    "bloodSupply": {
+      "pt": "Ramo ascendente da artéria circunflexa femoral lateral e artéria glútea superior",
+      "en": "Ascending branch of the lateral circumflex femoral artery and superior gluteal artery"
+    },
+    "actions": {
+      "pt": "Tensiona a fáscia lata e o trato iliotibial, auxilia na flexão, abdução e rotação medial do quadril e estabiliza o joelho estendido",
+      "en": "Tenses the fascia lata and iliotibial tract, assists in hip flexion, abduction, and medial rotation, and stabilizes the extended knee"
+    },
+    "relations": {
+      "pt": "Envolvido pelo desdobramento da fáscia lata na face anterolateral do quadril",
+      "en": "Enclosed between two layers of the fascia lata on the anterolateral aspect of the hip"
+    },
+    "clinical": {
+      "pt": "Encurtamento ou sobrecarga contribui para o atrito distal do trato iliotibial sobre o epicôndilo lateral do fêmur em corredores.",
+      "en": "Tightness or overuse contributes to distal friction of the iliotibial tract over the lateral femoral epicondyle in runners."
+    }
+  },
+  "Piriformis muscle": {
+    "pt": "Músculo piriforme",
+    "en": "Piriformis muscle",
+    "la": "Musculus piriformis",
+    "group": {
+      "pt": "Região glútea (rotadores laterais profundos)",
+      "en": "Gluteal region (deep lateral rotators)"
+    },
+    "proximalInsertion": {
+      "pt": "Face anterior (pélvica) dos segmentos sacrais S2–S4 e margem da incisura isquiática maior",
+      "en": "Anterior (pelvic) surface of sacral segments S2–S4 and margin of the greater sciatic notch"
+    },
+    "distalInsertion": {
+      "pt": "Margem superior do trocanter maior do fêmur",
+      "en": "Superior border of the greater trochanter of the femur"
+    },
+    "innervation": {
+      "pt": "Ramos anteriores de L5, S1 e S2 (nervo para o m. piriforme)",
+      "en": "Anterior rami of L5, S1, and S2 (nerve to piriformis)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias glúteas superior e inferior e artéria pudenda interna",
+      "en": "Superior and inferior gluteal arteries and internal pudendal artery"
+    },
+    "actions": {
+      "pt": "Roda lateralmente a coxa estendida, abduz a coxa fletida e estabiliza a cabeça femoral no acetábulo",
+      "en": "Laterally rotates the extended thigh, abducts the flexed thigh, and stabilizes the femoral head in the acetabulum"
+    },
+    "relations": {
+      "pt": "Marco anatômico central da região glútea ao atravessar o forame isquiático maior: vasos/nervo glúteos superiores emergem acima dele; nervo isquiático, pudendo e vasos glúteos inferiores emergem abaixo",
+      "en": "Central landmark of the gluteal region traversing the greater sciatic foramen: superior gluteal vessels/nerve emerge above it; the sciatic nerve, pudendal nerve, and inferior gluteal vessels emerge below it"
+    },
+    "clinical": {
+      "pt": "Hipertrofia, espasmo ou variações anatômicas (como o nervo fibular comum perfurando o ventre) podem comprimir o nervo isquiático (síndrome do piriforme).",
+      "en": "Hypertrophy, spasm, or anatomical variants (such as the common fibular nerve piercing the belly) can compress the sciatic nerve (piriformis syndrome)."
+    }
+  },
+  "Obturator internus": {
+    "pt": "Músculo obturador interno",
+    "en": "Obturator internus muscle",
+    "la": "Musculus obturatorius internus",
+    "group": {
+      "pt": "Região glútea e parede lateral da pelve",
+      "en": "Gluteal region and lateral pelvic wall"
+    },
+    "proximalInsertion": {
+      "pt": "Face pélvica da membrana obturatória e osso circundante do forame obturado",
+      "en": "Pelvic surface of the obturator membrane and surrounding bone of the obturator foramen"
+    },
+    "distalInsertion": {
+      "pt": "Face medial do trocanter maior (fossa trocantérica) do fêmur",
+      "en": "Medial surface of the greater trochanter (trochanteric fossa) of the femur"
+    },
+    "innervation": {
+      "pt": "Nervo para o músculo obturador interno (L5–S2)",
+      "en": "Nerve to obturator internus (L5–S2)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias pudenda interna e obturatória",
+      "en": "Internal pudendal and obturator arteries"
+    },
+    "actions": {
+      "pt": "Roda lateralmente a coxa estendida e abduz a coxa fletida; estabiliza a cabeça do fêmur",
+      "en": "Laterally rotates the extended thigh and abducts the flexed thigh; stabilizes the femoral head"
+    },
+    "relations": {
+      "pt": "Seu tendão sai da pelve pelo forame isquiático menor formando um ângulo de 90° e funde-se aos gêmeos superior e inferior; sua fáscia origina o arco tendíneo do levantador do ânus",
+      "en": "Its tendon exits the pelvis through the lesser sciatic foramen at a 90° angle and fuses with the superior and inferior gemelli; its fascia gives rise to the tendinous arch of the levator ani"
+    },
+    "clinical": {
+      "pt": "A fáscia do obturador interno forma o canal do pudendo (de Alcock), referência no bloqueio do nervo pudendo.",
+      "en": "The obturator internus fascia forms the pudendal (Alcock's) canal, a key landmark for pudendal nerve block."
+    }
+  },
+  "Obturator externus": {
+    "pt": "Músculo obturador externo",
+    "en": "Obturator externus muscle",
+    "la": "Musculus obturatorius externus",
+    "group": {
+      "pt": "Compartimento medial da coxa / rotadores laterais",
+      "en": "Medial compartment of the thigh / lateral rotators"
+    },
+    "proximalInsertion": {
+      "pt": "Margens externas do forame obturado e face externa da membrana obturatória",
+      "en": "External margins of the obturator foramen and external surface of the obturator membrane"
+    },
+    "distalInsertion": {
+      "pt": "Fossa trocantérica do fêmur",
+      "en": "Trochanteric fossa of the femur"
+    },
+    "innervation": {
+      "pt": "Nervo obturatório (ramo posterior, L3–L4)",
+      "en": "Obturator nerve (posterior division, L3–L4)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria circunflexa femoral medial e artéria obturatória",
+      "en": "Medial circumflex femoral artery and obturator artery"
+    },
+    "actions": {
+      "pt": "Roda lateralmente a coxa e estabiliza inferiormente a cabeça femoral no acetábulo",
+      "en": "Laterally rotates the thigh and inferiorly stabilizes the femoral head in the acetabulum"
+    },
+    "relations": {
+      "pt": "Passa posteriormente ao colo do fêmur junto à cápsula articular do quadril",
+      "en": "Passes posterior to the femoral neck alongside the hip joint capsule"
+    },
+    "clinical": {
+      "pt": "Único rotador lateral profundo do quadril inervado pelo nervo obturatório (e não pelo plexo sacral).",
+      "en": "The only deep lateral rotator of the hip innervated by the obturator nerve (rather than the sacral plexus)."
+    }
+  },
+  "Superior gemellus muscle": {
+    "pt": "Músculo gêmeo superior",
+    "en": "Superior gemellus muscle",
+    "la": "Musculus gemellus superior",
+    "group": {
+      "pt": "Região glútea (rotadores laterais profundos)",
+      "en": "Gluteal region (deep lateral rotators)"
+    },
+    "proximalInsertion": {
+      "pt": "Espinha isquiática",
+      "en": "Ischial spine"
+    },
+    "distalInsertion": {
+      "pt": "Face medial do trocanter maior (fossa trocantérica), unido ao tendão do obturador interno",
+      "en": "Medial surface of the greater trochanter (trochanteric fossa), blended with the obturator internus tendon"
+    },
+    "innervation": {
+      "pt": "Nervo para o músculo obturador interno (L5–S2)",
+      "en": "Nerve to obturator internus (L5–S2)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria glútea inferior e artéria pudenda interna",
+      "en": "Inferior gluteal artery and internal pudendal artery"
+    },
+    "actions": {
+      "pt": "Roda lateralmente a coxa estendida e abduz a coxa fletida",
+      "en": "Laterally rotates the extended thigh and abducts the flexed thigh"
+    },
+    "relations": {
+      "pt": "Forma o tríceps da coxa (tríceps coxae) junto ao obturador interno e gêmeo inferior, imediatamente abaixo do piriforme",
+      "en": "Forms the triceps coxae together with the obturator internus and inferior gemellus, immediately inferior to the piriformis"
+    },
+    "clinical": {
+      "pt": "Compartilha a mesma inervação do obturador interno e atua como estabilizador profundo do quadril.",
+      "en": "Shares innervation with the obturator internus and functions as a deep hip stabilizer."
+    }
+  },
+  "Inferior gemellus muscle": {
+    "pt": "Músculo gêmeo inferior",
+    "en": "Inferior gemellus muscle",
+    "la": "Musculus gemellus inferior",
+    "group": {
+      "pt": "Região glútea (rotadores laterais profundos)",
+      "en": "Gluteal region (deep lateral rotators)"
+    },
+    "proximalInsertion": {
+      "pt": "Túber isquiático",
+      "en": "Ischial tuberosity"
+    },
+    "distalInsertion": {
+      "pt": "Face medial do trocanter maior (fossa trocantérica), unido ao tendão do obturador interno",
+      "en": "Medial surface of the greater trochanter (trochanteric fossa), blended with the obturator internus tendon"
+    },
+    "innervation": {
+      "pt": "Nervo para o músculo quadrado femoral (L4–S1)",
+      "en": "Nerve to quadratus femoris (L4–S1)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria circunflexa femoral medial e artéria glútea inferior",
+      "en": "Medial circumflex femoral artery and inferior gluteal artery"
+    },
+    "actions": {
+      "pt": "Roda lateralmente a coxa estendida e abduz a coxa fletida",
+      "en": "Laterally rotates the extended thigh and abducts the flexed thigh"
+    },
+    "relations": {
+      "pt": "Situa-se entre o tendão do obturador interno (acima) e o músculo quadrado femoral (abaixo)",
+      "en": "Lies between the obturator internus tendon (superiorly) and the quadratus femoris muscle (inferiorly)"
+    },
+    "clinical": {
+      "pt": "Diferente do gêmeo superior, compartilha inervação com o músculo quadrado femoral.",
+      "en": "Unlike the superior gemellus, it shares innervation with the quadratus femoris muscle."
+    }
+  },
+  "Quadratus femoris muscle": {
+    "pt": "Músculo quadrado femoral",
+    "en": "Quadratus femoris muscle",
+    "la": "Musculus quadratus femoris",
+    "group": {
+      "pt": "Região glútea (rotadores laterais profundos)",
+      "en": "Gluteal region (deep lateral rotators)"
+    },
+    "proximalInsertion": {
+      "pt": "Margem lateral do túber isquiático",
+      "en": "Lateral border of the ischial tuberosity"
+    },
+    "distalInsertion": {
+      "pt": "Tubérculo quadrado na crista intertrocantérica do fêmur",
+      "en": "Quadrate tubercle on the intertrochanteric crest of the femur"
+    },
+    "innervation": {
+      "pt": "Nervo para o músculo quadrado femoral (L4–S1)",
+      "en": "Nerve to quadratus femoris (L4–S1)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria circunflexa femoral medial e artéria glútea inferior",
+      "en": "Medial circumflex femoral artery and inferior gluteal artery"
+    },
+    "actions": {
+      "pt": "Potente rotador lateral da coxa e estabilizador da articulação do quadril",
+      "en": "Powerful lateral rotator of the thigh and stabilizer of the hip joint"
+    },
+    "relations": {
+      "pt": "O nervo isquiático cruza diretamente sobre sua face posterior; a artéria circunflexa femoral medial passa junto à sua margem superior",
+      "en": "The sciatic nerve crosses directly over its posterior surface; the medial circumflex femoral artery runs along its superior border"
+    },
+    "clinical": {
+      "pt": "O estreitamento do espaço isquiofemoral com edema do quadrado femoral caracteriza a síndrome do impacto isquiofemoral.",
+      "en": "Narrowing of the ischiofemoral space with quadratus femoris edema characterizes ischiofemoral impingement syndrome."
+    }
+  },
+  "Iliacus muscle": {
+    "pt": "Músculo ilíaco",
+    "en": "Iliacus muscle",
+    "la": "Musculus iliacus",
+    "group": {
+      "pt": "Compartimento anterior da coxa e parede posterior do abdome (iliopsoas)",
+      "en": "Anterior compartment of the thigh and posterior abdominal wall (iliopsoas)"
+    },
+    "proximalInsertion": {
+      "pt": "Dois terços superiores da fossa ilíaca, crista ilíaca, asa do sacro e ligamentos sacroilíacos anteriores",
+      "en": "Superior two-thirds of the iliac fossa, iliac crest, ala of the sacrum, and anterior sacroiliac ligaments"
+    },
+    "distalInsertion": {
+      "pt": "Trocanter menor do fêmur e diáfise adjacente (unido ao tendão do psoas maior como m. iliopsoas)",
+      "en": "Lesser trochanter of the femur and adjacent shaft (joining the psoas major tendon as the iliopsoas)"
+    },
+    "innervation": {
+      "pt": "Nervo femoral (L2–L3)",
+      "en": "Femoral nerve (L2–L3)"
+    },
+    "bloodSupply": {
+      "pt": "Ramo ilíaco da artéria iliolombar",
+      "en": "Iliac branch of the iliolumbar artery"
+    },
+    "actions": {
+      "pt": "Principal flexor da coxa no quadril (junto ao psoas maior) e flexor do tronco sobre o membro inferior fixo",
+      "en": "Chief flexor of the thigh at the hip (with psoas major) and flexor of the trunk when the lower limb is fixed"
+    },
+    "relations": {
+      "pt": "Atravessa a lacuna muscular sob o ligamento inguinal, acompanhado pelo nervo femoral em sua face anterior",
+      "en": "Traverses the muscular lacuna deep to the inguinal ligament, accompanied by the femoral nerve on its anterior surface"
+    },
+    "clinical": {
+      "pt": "Hematomas na bainha do iliopsoas (ex.: anticoagulação) podem comprimir o nervo femoral, causando dor em flexão do quadril e fraqueza do quadríceps.",
+      "en": "Hematomas within the iliopsoas sheath (e.g., during anticoagulation) can compress the femoral nerve, causing painful hip flexion and quadriceps weakness."
+    }
+  },
+  "Sartorius muscle": {
+    "pt": "Músculo sartório",
+    "en": "Sartorius muscle",
+    "la": "Musculus sartorius",
+    "group": {
+      "pt": "Compartimento anterior da coxa",
+      "en": "Anterior compartment of the thigh"
+    },
+    "proximalInsertion": {
+      "pt": "Espinha ilíaca anterossuperior e porção superior da incisura subjacente",
+      "en": "Anterior superior iliac spine and superior part of the notch inferior to it"
+    },
+    "distalInsertion": {
+      "pt": "Parte superior da face medial da tíbia (integrando a pata de ganso)",
+      "en": "Superior part of the medial surface of the tibia (part of the pes anserinus)"
+    },
+    "innervation": {
+      "pt": "Nervo femoral (L2–L3)",
+      "en": "Femoral nerve (L2–L3)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria femoral",
+      "en": "Femoral artery"
+    },
+    "actions": {
+      "pt": "Flexiona, abduz e roda lateralmente a coxa no quadril; flexiona e roda medialmente a perna no joelho (movimento de cruzar as pernas)",
+      "en": "Flexes, abducts, and laterally rotates the thigh at the hip; flexes and medially rotates the leg at the knee (tailor's cross-legged posture)"
+    },
+    "relations": {
+      "pt": "Músculo mais longo do corpo; forma a margem lateral do trígono femoral e o teto do canal dos adutores (canal de Hunter)",
+      "en": "Longest muscle in the human body; forms the lateral border of the femoral triangle and the roof of the adductor (Hunter's) canal"
+    },
+    "clinical": {
+      "pt": "Tendão mais anterior da pata de ganso (sartório, grácil e semitendíneo), região propensa à tendinobursite anserina em dor medial do joelho.",
+      "en": "Most anterior tendon of the pes anserinus (sartorius, gracilis, semitendinosus), a common site of pes anserine tendinobursitis causing medial knee pain."
+    }
+  },
+  "Rectus femoris muscle": {
+    "pt": "Músculo reto femoral",
+    "en": "Rectus femoris muscle",
+    "la": "Musculus rectus femoris",
+    "group": {
+      "pt": "Compartimento anterior da coxa (quadríceps femoral)",
+      "en": "Anterior compartment of the thigh (quadriceps femoris)"
+    },
+    "proximalInsertion": {
+      "pt": "Cabeça reta: espinha ilíaca anteroinferior; Cabeça reflexa: sulco acima da margem superior do acetábulo",
+      "en": "Straight head: anterior inferior iliac spine; Reflected head: groove superior to the acetabular rim"
+    },
+    "distalInsertion": {
+      "pt": "Base da patela via tendão do quadríceps e tuberosidade da tíbia via ligamento da patela",
+      "en": "Base of the patella via the quadriceps tendon and tibial tuberosity via the patellar ligament"
+    },
+    "innervation": {
+      "pt": "Nervo femoral (L2–L4)",
+      "en": "Femoral nerve (L2–L4)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria circunflexa femoral lateral e artéria femoral profunda",
+      "en": "Lateral circumflex femoral artery and profunda femoris (deep femoral) artery"
+    },
+    "actions": {
+      "pt": "Estende a perna no joelho e flexiona a coxa no quadril (único componente biarticular do quadríceps)",
+      "en": "Extends the leg at the knee and flexes the thigh at the hip (only biarticular component of the quadriceps)"
+    },
+    "relations": {
+      "pt": "Situa-se superficialmente ao vasto intermédio e entre os vastos lateral e medial",
+      "en": "Lies superficial to the vastus intermedius and between the vastus lateralis and vastus medialis"
+    },
+    "clinical": {
+      "pt": "Músculo do quadríceps mais suscetível a estiramentos/rupturas musculotendíneas em esportes de chute e arrancada; o reflexo patelar avalia o arco L3–L4 via nervo femoral.",
+      "en": "Most commonly strained or ruptured quadriceps muscle in kicking and sprinting sports; the patellar tendon reflex tests the L3–L4 reflex arc via the femoral nerve."
+    }
+  },
+  "Vastus lateralis muscle": {
+    "pt": "Músculo vasto lateral",
+    "en": "Vastus lateralis muscle",
+    "la": "Musculus vastus lateralis",
+    "group": {
+      "pt": "Compartimento anterior da coxa (quadríceps femoral)",
+      "en": "Anterior compartment of the thigh (quadriceps femoris)"
+    },
+    "proximalInsertion": {
+      "pt": "Trocanter maior e lábio lateral da linha áspera do fêmur",
+      "en": "Greater trochanter and lateral lip of the linea aspera of the femur"
+    },
+    "distalInsertion": {
+      "pt": "Base e margem lateral da patela (tendão do quadríceps e retináculo lateral) e tuberosidade da tíbia",
+      "en": "Base and lateral border of the patella (quadriceps tendon and lateral retinaculum) and tibial tuberosity"
+    },
+    "innervation": {
+      "pt": "Nervo femoral (L2–L4)",
+      "en": "Femoral nerve (L2–L4)"
+    },
+    "bloodSupply": {
+      "pt": "Ramo descendente da artéria circunflexa femoral lateral e ramos perfurantes da femoral profunda",
+      "en": "Descending branch of the lateral circumflex femoral artery and perforating branches of the profunda femoris artery"
+    },
+    "actions": {
+      "pt": "Estende a perna na articulação do joelho",
+      "en": "Extends the leg at the knee joint"
+    },
+    "relations": {
+      "pt": "Maior componente do quadríceps, recoberto lateralmente pelo trato iliotibial",
+      "en": "Largest component of the quadriceps, covered laterally by the iliotibial tract"
+    },
+    "clinical": {
+      "pt": "Sítio preferencial para injeção intramuscular na face anterolateral da coxa (especialmente em lactentes e autoadministração) por ser distante de grandes vasos e nervos.",
+      "en": "Preferred site for intramuscular injection in the anterolateral thigh (especially in infants and for self-administration) because it is distant from major vessels and nerves."
+    }
+  },
+  "Vastus medialis muscle": {
+    "pt": "Músculo vasto medial",
+    "en": "Vastus medialis muscle",
+    "la": "Musculus vastus medialis",
+    "group": {
+      "pt": "Compartimento anterior da coxa (quadríceps femoral)",
+      "en": "Anterior compartment of the thigh (quadriceps femoris)"
+    },
+    "proximalInsertion": {
+      "pt": "Linha intertrocantérica e lábio medial da linha áspera do fêmur",
+      "en": "Intertrochanteric line and medial lip of the linea aspera of the femur"
+    },
+    "distalInsertion": {
+      "pt": "Base e margem medial da patela (tendão do quadríceps e retináculo medial) e tuberosidade da tíbia",
+      "en": "Base and medial border of the patella (quadriceps tendon and medial retinaculum) and tibial tuberosity"
+    },
+    "innervation": {
+      "pt": "Nervo femoral (L2–L4)",
+      "en": "Femoral nerve (L2–L4)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria femoral, artéria femoral profunda e artéria descendente do joelho",
+      "en": "Femoral artery, profunda femoris artery, and descending genicular artery"
+    },
+    "actions": {
+      "pt": "Estende a perna no joelho; suas fibras oblíquas distais (VMO) estabilizam medialmente a patela evitando subluxação lateral",
+      "en": "Extends the leg at the knee; its distal oblique fibers (VMO) medially stabilize the patella to prevent lateral subluxation"
+    },
+    "relations": {
+      "pt": "Forma a parede anterolateral do canal dos adutores",
+      "en": "Forms the anterolateral wall of the adductor canal"
+    },
+    "clinical": {
+      "pt": "Sofre atrofia rápida após derrame articular ou cirurgia do joelho, predispondo a síndrome da dor femoropatelar.",
+      "en": "Undergoes rapid atrophy after knee effusion or surgery, predisposing to patellofemoral pain syndrome."
+    }
+  },
+  "Vastus intermedius muscle": {
+    "pt": "Músculo vasto intermédio",
+    "en": "Vastus intermedius muscle",
+    "la": "Musculus vastus intermedius",
+    "group": {
+      "pt": "Compartimento anterior da coxa (quadríceps femoral)",
+      "en": "Anterior compartment of the thigh (quadriceps femoris)"
+    },
+    "proximalInsertion": {
+      "pt": "Faces anterior e lateral dos dois terços proximais do corpo do fêmur",
+      "en": "Anterior and lateral surfaces of the proximal two-thirds of the femoral shaft"
+    },
+    "distalInsertion": {
+      "pt": "Base da patela (tendão profundo do quadríceps) e tuberosidade da tíbia via ligamento da patela",
+      "en": "Base of the patella (deep quadriceps tendon) and tibial tuberosity via the patellar ligament"
+    },
+    "innervation": {
+      "pt": "Nervo femoral (L2–L4)",
+      "en": "Femoral nerve (L2–L4)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria circunflexa femoral lateral e ramos perfurantes da femoral profunda",
+      "en": "Lateral circumflex femoral artery and perforating branches of the profunda femoris artery"
+    },
+    "actions": {
+      "pt": "Estende a perna na articulação do joelho",
+      "en": "Extends the leg at the knee joint"
+    },
+    "relations": {
+      "pt": "Situa-se profundamente ao reto femoral; suas fibras mais profundas dão origem ao músculo articular do joelho (que traciona a bolsa suprapatelar)",
+      "en": "Lies deep to the rectus femoris; its deepest fibers give rise to the articularis genus muscle (which retracts the suprapatellar bursa)"
+    },
+    "clinical": {
+      "pt": "Adere-se à diáfise femoral e pode sofrer fibrose após fraturas do fêmur, limitando a flexão do joelho.",
+      "en": "Adheres to the femoral shaft and may fibrose after femoral shaft fractures, restricting knee flexion."
+    }
+  },
+  "Pectineus muscle": {
+    "pt": "Músculo pectíneo",
+    "en": "Pectineus muscle",
+    "la": "Musculus pectineus",
+    "group": {
+      "pt": "Transição anterior/medial da coxa",
+      "en": "Anterior/medial transition of the thigh"
+    },
+    "proximalInsertion": {
+      "pt": "Ramo superior do púbis (linha pectínea do púbis)",
+      "en": "Superior pubic ramus (pectineal line / pecten pubis)"
+    },
+    "distalInsertion": {
+      "pt": "Linha pectínea do fêmur, logo abaixo do trocanter menor",
+      "en": "Pectineal line of the femur, just inferior to the lesser trochanter"
+    },
+    "innervation": {
+      "pt": "Nervo femoral (principal, L2–L3) e frequentemente contribuição do nervo obturatório",
+      "en": "Femoral nerve (primarily, L2–L3) and frequently a contribution from the obturator nerve"
+    },
+    "bloodSupply": {
+      "pt": "Artéria circunflexa femoral medial e artéria obturatória",
+      "en": "Medial circumflex femoral artery and obturator artery"
+    },
+    "actions": {
+      "pt": "Aduz e flexiona a coxa na articulação do quadril; auxilia na rotação medial",
+      "en": "Adducts and flexes the thigh at the hip joint; assists in medial rotation"
+    },
+    "relations": {
+      "pt": "Forma parte do assoalho do trígono femoral, medialmente ao iliopsoas e lateralmente ao adutor longo",
+      "en": "Forms part of the floor of the femoral triangle, medial to the iliopsoas and lateral to the adductor longus"
+    },
+    "clinical": {
+      "pt": "Músculo de transição entre os compartimentos anterior e medial, classicamente citado em provas por sua dupla inervação frequente.",
+      "en": "Transitional muscle between the anterior and medial compartments, classically tested on exams for its frequent dual innervation."
+    }
+  },
+  "Gracilis muscle": {
+    "pt": "Músculo grácil",
+    "en": "Gracilis muscle",
+    "la": "Musculus gracilis",
+    "group": {
+      "pt": "Compartimento medial da coxa",
+      "en": "Medial compartment of the thigh"
+    },
+    "proximalInsertion": {
+      "pt": "Corpo e ramo inferior do púbis",
+      "en": "Body and inferior ramus of the pubis"
+    },
+    "distalInsertion": {
+      "pt": "Parte superior da face medial da tíbia (pata de ganso)",
+      "en": "Superior part of the medial surface of the tibia (pes anserinus)"
+    },
+    "innervation": {
+      "pt": "Nervo obturatório (L2–L3)",
+      "en": "Obturator nerve (L2–L3)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria femoral profunda e artéria circunflexa femoral medial",
+      "en": "Profunda femoris artery and medial circumflex femoral artery"
+    },
+    "actions": {
+      "pt": "Aduz a coxa, flexiona e roda medialmente a perna no joelho",
+      "en": "Adducts the thigh, flexes and medially rotates the leg at the knee"
+    },
+    "relations": {
+      "pt": "Único músculo do compartimento medial que cruza duas articulações (quadril e joelho), ocupando a posição intermediária na pata de ganso",
+      "en": "Only muscle of the medial compartment that crosses two joints (hip and knee), occupying the middle position in the pes anserinus"
+    },
+    "clinical": {
+      "pt": "Seu tendão é amplamente utilizado como autoenxerto (junto ao semitendíneo) na reconstrução do ligamento cruzado anterior (LCA).",
+      "en": "Its tendon is widely harvested as an autograft (together with the semitendinosus) for anterior cruciate ligament (ACL) reconstruction."
+    }
+  },
+  "Adductor longus": {
+    "pt": "Músculo adutor longo",
+    "en": "Adductor longus muscle",
+    "la": "Musculus adductor longus",
+    "group": {
+      "pt": "Compartimento medial da coxa",
+      "en": "Medial compartment of the thigh"
+    },
+    "proximalInsertion": {
+      "pt": "Corpo anterior do púbis, inferiormente à crista púbica",
+      "en": "Anterior body of the pubis, inferior to the pubic crest"
+    },
+    "distalInsertion": {
+      "pt": "Terço médio do lábio medial da linha áspera do fêmur",
+      "en": "Middle third of the medial lip of the linea aspera of the femur"
+    },
+    "innervation": {
+      "pt": "Ramo anterior do nervo obturatório (L2–L4)",
+      "en": "Anterior division of the obturator nerve (L2–L4)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria femoral profunda e artéria circunflexa femoral medial",
+      "en": "Profunda femoris artery and medial circumflex femoral artery"
+    },
+    "actions": {
+      "pt": "Aduz e auxilia na flexão da coxa no quadril",
+      "en": "Adducts and assists in flexing the thigh at the hip"
+    },
+    "relations": {
+      "pt": "Forma o limite medial do trígono femoral; o ramo anterior do nervo obturatório passa entre ele e o adutor curto",
+      "en": "Forms the medial border of the femoral triangle; the anterior division of the obturator nerve passes between it and the adductor brevis"
+    },
+    "clinical": {
+      "pt": "Músculo mais frequentemente lesionado na pubalgia e nas distensões da virilha em atletas de futebol e corrida.",
+      "en": "Most frequently injured muscle in athletic pubalgia and groin strains among soccer players and runners."
+    }
+  },
+  "Adductor brevis": {
+    "pt": "Músculo adutor curto",
+    "en": "Adductor brevis muscle",
+    "la": "Musculus adductor brevis",
+    "group": {
+      "pt": "Compartimento medial da coxa",
+      "en": "Medial compartment of the thigh"
+    },
+    "proximalInsertion": {
+      "pt": "Corpo e ramo inferior do púbis",
+      "en": "Body and inferior ramus of the pubis"
+    },
+    "distalInsertion": {
+      "pt": "Linha pectínea e parte proximal da linha áspera do fêmur",
+      "en": "Pectineal line and proximal part of the linea aspera of the femur"
+    },
+    "innervation": {
+      "pt": "Nervo obturatório (L2–L4)",
+      "en": "Obturator nerve (L2–L4)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias femoral profunda, circunflexa femoral medial e obturatória",
+      "en": "Profunda femoris, medial circumflex femoral, and obturator arteries"
+    },
+    "actions": {
+      "pt": "Aduz e flexiona fracamente a coxa no quadril",
+      "en": "Adducts and weakly flexes the thigh at the hip"
+    },
+    "relations": {
+      "pt": "Marco anatômico clássico: os ramos anterior e posterior do nervo obturatório 'abraçam' sua face anterior e posterior, respectivamente",
+      "en": "Classic anatomical landmark: the anterior and posterior divisions of the obturator nerve straddle its anterior and posterior surfaces, respectively"
+    },
+    "clinical": {
+      "pt": "Usado como referência anatômica na identificação dos ramos do nervo obturatório.",
+      "en": "Used as an anatomical landmark for identifying the divisions of the obturator nerve."
+    }
+  },
+  "Adductor magnus": {
+    "pt": "Músculo adutor magno",
+    "en": "Adductor magnus muscle",
+    "la": "Musculus adductor magnus",
+    "group": {
+      "pt": "Compartimento medial da coxa",
+      "en": "Medial compartment of the thigh"
+    },
+    "proximalInsertion": {
+      "pt": "Parte adutora: ramo inferior do púbis e ramo do ísquio; Parte isquiotibial (do jarrete): túber isquiático",
+      "en": "Adductor part: inferior pubic ramus and ischial ramus; Hamstring part: ischial tuberosity"
+    },
+    "distalInsertion": {
+      "pt": "Parte adutora: tuberosidade glútea, linha áspera e linha supracondilar medial; Parte isquiotibial: tubérculo do adutor do fêmur",
+      "en": "Adductor part: gluteal tuberosity, linea aspera, and medial supracondylar line; Hamstring part: adductor tubercle of the femur"
+    },
+    "innervation": {
+      "pt": "Parte adutora: nervo obturatório (L2–L4); Parte isquiotibial: divisão tibial do nervo isquiático (L4)",
+      "en": "Adductor part: obturator nerve (L2–L4); Hamstring part: tibial division of the sciatic nerve (L4)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias femoral, femoral profunda (perfurantes) e obturatória",
+      "en": "Femoral artery, profunda femoris artery (perforating branches), and obturator artery"
+    },
+    "actions": {
+      "pt": "Parte adutora: aduz e flexiona a coxa; Parte isquiotibial: estende a coxa no quadril",
+      "en": "Adductor part: adducts and flexes the thigh; Hamstring part: extends the thigh at the hip"
+    },
+    "relations": {
+      "pt": "Entre suas duas inserções distais forma-se o hiato dos adutores, por onde os vasos femorais passam para a fossa poplítea tornando-se vasos poplíteos",
+      "en": "Between its two distal insertions lies the adductor hiatus, through which the femoral vessels pass into the popliteal fossa to become the popliteal vessels"
+    },
+    "clinical": {
+      "pt": "Clássico de prova por sua dupla inervação (obturatório + isquiático) e pelo hiato dos adutores, ponto vulnerável a lesão da artéria femoral em fraturas do fêmur distal.",
+      "en": "Classic exam topic for its dual innervation (obturator + sciatic) and the adductor hiatus, where the femoral artery is vulnerable to injury in distal femoral fractures."
+    }
+  },
+  "(Adductor minimus)": {
+    "pt": "Músculo adutor mínimo",
+    "en": "Adductor minimus muscle",
+    "la": "Musculus adductor minimus",
+    "group": {
+      "pt": "Compartimento medial da coxa",
+      "en": "Medial compartment of the thigh"
+    },
+    "proximalInsertion": {
+      "pt": "Ramo inferior do púbis e porção adjacente do ramo do ísquio",
+      "en": "Inferior pubic ramus and adjacent part of the ischial ramus"
+    },
+    "distalInsertion": {
+      "pt": "Tuberosidade glútea e porção proximal da linha áspera do fêmur",
+      "en": "Gluteal tuberosity and proximal part of the linea aspera of the femur"
+    },
+    "innervation": {
+      "pt": "Ramo posterior do nervo obturatório (L2–L4)",
+      "en": "Posterior division of the obturator nerve (L2–L4)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria circunflexa femoral medial e 1ª artéria perfurante",
+      "en": "Medial circumflex femoral artery and 1st perforating artery"
+    },
+    "actions": {
+      "pt": "Aduz e auxilia a rotação lateral da coxa",
+      "en": "Adducts and assists in lateral rotation of the thigh"
+    },
+    "relations": {
+      "pt": "Corresponde à porção mais superior e parcialmente separada do músculo adutor magno",
+      "en": "Corresponds to the most superior, partially distinct portion of the adductor magnus"
+    },
+    "clinical": {
+      "pt": "Pode sobrepor-se posteriormente à artéria circunflexa femoral medial junto ao quadrado femoral.",
+      "en": "May overlap the medial circumflex femoral artery posteriorly adjacent to the quadratus femoris."
+    }
+  },
+  "Long head of biceps femoris": {
+    "pt": "Músculo bíceps femoral (cabeça longa)",
+    "en": "Biceps femoris muscle (long head)",
+    "la": "Musculus biceps femoris (caput longum)",
+    "group": {
+      "pt": "Compartimento posterior da coxa (isquiotibiais)",
+      "en": "Posterior compartment of the thigh (hamstrings)"
+    },
+    "proximalInsertion": {
+      "pt": "Túber isquiático (em tendão conjunto com o semitendíneo)",
+      "en": "Ischial tuberosity (via a conjoint tendon with the semitendinosus)"
+    },
+    "distalInsertion": {
+      "pt": "Face lateral da cabeça da fíbula (tendão dividido pelo ligamento colateral fibular)",
+      "en": "Lateral side of the head of the fibula (tendon split by the fibular collateral ligament)"
+    },
+    "innervation": {
+      "pt": "Divisão tibial do nervo isquiático (L5–S2)",
+      "en": "Tibial division of the sciatic nerve (L5–S2)"
+    },
+    "bloodSupply": {
+      "pt": "Ramos perfurantes da artéria femoral profunda, artéria glútea inferior e circunflexa femoral medial",
+      "en": "Perforating branches of the profunda femoris artery, inferior gluteal artery, and medial circumflex femoral artery"
+    },
+    "actions": {
+      "pt": "Estende a coxa no quadril, flexiona a perna no joelho e roda lateralmente a perna fletida",
+      "en": "Extends the thigh at the hip, flexes the leg at the knee, and laterally rotates the flexed leg"
+    },
+    "relations": {
+      "pt": "Forma a margem superolateral da fossa poplítea; o nervo fibular comum desce ao longo de sua borda medial até o colo da fíbula",
+      "en": "Forms the superolateral border of the popliteal fossa; the common fibular nerve descends along its medial border to the fibular neck"
+    },
+    "clinical": {
+      "pt": "É o músculo dos isquiotibiais mais frequentemente lesionado em arrancadas de alta velocidade e sprints.",
+      "en": "The hamstring muscle most frequently injured during high-speed sprinting and acceleration."
+    }
+  },
+  "Short head of biceps femoris": {
+    "pt": "Músculo bíceps femoral (cabeça curta)",
+    "en": "Biceps femoris muscle (short head)",
+    "la": "Musculus biceps femoris (caput breve)",
+    "group": {
+      "pt": "Compartimento posterior da coxa",
+      "en": "Posterior compartment of the thigh"
+    },
+    "proximalInsertion": {
+      "pt": "Lábio lateral da linha áspera e linha supracondilar lateral do fêmur",
+      "en": "Lateral lip of the linea aspera and lateral supracondylar line of the femur"
+    },
+    "distalInsertion": {
+      "pt": "Face lateral da cabeça da fíbula (unida ao tendão da cabeça longa)",
+      "en": "Lateral side of the head of the fibula (joined to the tendon of the long head)"
+    },
+    "innervation": {
+      "pt": "Divisão fibular comum do nervo isquiático (L5–S2)",
+      "en": "Common fibular division of the sciatic nerve (L5–S2)"
+    },
+    "bloodSupply": {
+      "pt": "Ramos perfurantes da artéria femoral profunda e artérias geniculares",
+      "en": "Perforating branches of the profunda femoris artery and genicular arteries"
+    },
+    "actions": {
+      "pt": "Flexiona e roda lateralmente a perna no joelho (não cruza o quadril)",
+      "en": "Flexes and laterally rotates the leg at the knee (does not cross the hip joint)"
+    },
+    "relations": {
+      "pt": "Situa-se profundamente à cabeça longa na metade distal da coxa",
+      "en": "Lies deep to the long head in the distal half of the thigh"
+    },
+    "clinical": {
+      "pt": "Exceção clássica de prova: único músculo do compartimento posterior da coxa inervado pela divisão fibular comum (e não pela divisão tibial).",
+      "en": "Classic exam exception: the only muscle in the posterior thigh innervated by the common fibular division (rather than the tibial division)."
+    }
+  },
+  "Semitendinosus muscle": {
+    "pt": "Músculo semitendíneo",
+    "en": "Semitendinosus muscle",
+    "la": "Musculus semitendinosus",
+    "group": {
+      "pt": "Compartimento posterior da coxa (isquiotibiais)",
+      "en": "Posterior compartment of the thigh (hamstrings)"
+    },
+    "proximalInsertion": {
+      "pt": "Túber isquiático",
+      "en": "Ischial tuberosity"
+    },
+    "distalInsertion": {
+      "pt": "Parte superior da face medial da tíbia (tendão mais posterior da pata de ganso)",
+      "en": "Superior part of the medial surface of the tibia (most posterior tendon of the pes anserinus)"
+    },
+    "innervation": {
+      "pt": "Divisão tibial do nervo isquiático (L5–S2)",
+      "en": "Tibial division of the sciatic nerve (L5–S2)"
+    },
+    "bloodSupply": {
+      "pt": "Ramos perfurantes da artéria femoral profunda e artéria glútea inferior",
+      "en": "Perforating branches of the profunda femoris artery and inferior gluteal artery"
+    },
+    "actions": {
+      "pt": "Estende a coxa no quadril, flexiona a perna e roda medialmente a perna fletida no joelho",
+      "en": "Extends the thigh at the hip, flexes the leg, and medially rotates the flexed leg at the knee"
+    },
+    "relations": {
+      "pt": "Seu longo tendão cilíndrico repousa sobre o semimembranáceo e ajuda a formar o limite superomedial da fossa poplítea",
+      "en": "Its long cord-like tendon rests on the semimembranosus and helps form the superomedial border of the popliteal fossa"
+    },
+    "clinical": {
+      "pt": "Principal tendão colhido como enxerto autólogo na cirurgia de reconstrução do ligamento cruzado anterior (LCA).",
+      "en": "Primary tendon harvested as an autograft for anterior cruciate ligament (ACL) reconstruction."
+    }
+  },
+  "Semimembranosus muscle": {
+    "pt": "Músculo semimembranáceo",
+    "en": "Semimembranosus muscle",
+    "la": "Musculus semimembranosus",
+    "group": {
+      "pt": "Compartimento posterior da coxa (isquiotibiais)",
+      "en": "Posterior compartment of the thigh (hamstrings)"
+    },
+    "proximalInsertion": {
+      "pt": "Impressão superolateral do túber isquiático",
+      "en": "Superolateral impression of the ischial tuberosity"
+    },
+    "distalInsertion": {
+      "pt": "Face posterior do côndilo medial da tíbia (além de expansões como o ligamento poplíteo oblíquo)",
+      "en": "Posterior aspect of the medial tibial condyle (plus expansions such as the oblique popliteal ligament)"
+    },
+    "innervation": {
+      "pt": "Divisão tibial do nervo isquiático (L5–S2)",
+      "en": "Tibial division of the sciatic nerve (L5–S2)"
+    },
+    "bloodSupply": {
+      "pt": "Ramos perfurantes da artéria femoral profunda e artéria circunflexa femoral medial",
+      "en": "Perforating branches of the profunda femoris artery and medial circumflex femoral artery"
+    },
+    "actions": {
+      "pt": "Estende a coxa, flexiona a perna e roda medialmente a perna fletida; tensiona a cápsula posterior do joelho",
+      "en": "Extends the thigh, flexes the leg, and medially rotates the flexed leg; tenses the posterior knee capsule"
+    },
+    "relations": {
+      "pt": "Situa-se profundamente ao semitendíneo; entre seu tendão e a cabeça medial do gastrocnêmio localiza-se a bolsa envolvida no cisto de Baker",
+      "en": "Lies deep to the semitendinosus; between its tendon and the medial head of the gastrocnemius lies the bursa involved in Baker's cyst"
+    },
+    "clinical": {
+      "pt": "Distensão da bolsa gastrocnêmio-semimembranácea por líquido sinovial do joelho origina o cisto poplíteo (cisto de Baker).",
+      "en": "Distension of the gastrocnemius-semimembranosus bursa with knee synovial fluid produces a popliteal cyst (Baker's cyst)."
+    }
+  },
+  "Tibialis anterior muscle": {
+    "pt": "Músculo tibial anterior",
+    "en": "Tibialis anterior muscle",
+    "la": "Musculus tibialis anterior",
+    "group": {
+      "pt": "Compartimento anterior da perna",
+      "en": "Anterior compartment of the leg"
+    },
+    "proximalInsertion": {
+      "pt": "Côndilo lateral e metade proximal da face lateral da tíbia e membrana interóssea",
+      "en": "Lateral condyle and proximal half of the lateral surface of the tibia and interosseous membrane"
+    },
+    "distalInsertion": {
+      "pt": "Faces medial e plantar do osso cuneiforme medial e base do 1º osso metatarsal",
+      "en": "Medial and plantar surfaces of the medial cuneiform and base of the 1st metatarsal"
+    },
+    "innervation": {
+      "pt": "Nervo fibular profundo (L4–L5)",
+      "en": "Deep fibular (peroneal) nerve (L4–L5)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria tibial anterior",
+      "en": "Anterior tibial artery"
+    },
+    "actions": {
+      "pt": "Principal dorsiflexor do tornozelo e inversor do pé; sustenta dinamicamente o arco longitudinal medial",
+      "en": "Chief dorsiflexor of the ankle and inverter of the foot; dynamically supports the medial longitudinal arch"
+    },
+    "relations": {
+      "pt": "Músculo mais medial do compartimento anterior; a artéria tibial anterior e o nervo fibular profundo correm ao longo de sua borda lateral",
+      "en": "Most medial muscle of the anterior compartment; the anterior tibial artery and deep fibular nerve run along its lateral border"
+    },
+    "clinical": {
+      "pt": "Lesão do nervo fibular comum (no colo da fíbula) ou fibular profundo causa paralisia da dorsiflexão, resultando em 'pé caído' e marcha escarvante; sujeito à síndrome compartimental anterior (canelite/esforço).",
+      "en": "Common fibular (at the fibular neck) or deep fibular nerve injury paralyzes dorsiflexion, causing 'foot drop' and a high-stepping (steppage) gait; prone to anterior compartment syndrome."
+    }
+  },
+  "Extensor hallucis longus": {
+    "pt": "Músculo extensor longo do hálux",
+    "en": "Extensor hallucis longus",
+    "la": "Musculus extensor hallucis longus",
+    "group": {
+      "pt": "Compartimento anterior da perna",
+      "en": "Anterior compartment of the leg"
+    },
+    "proximalInsertion": {
+      "pt": "Terço médio da face anterior da fíbula e membrana interóssea",
+      "en": "Middle third of the anterior surface of the fibula and interosseous membrane"
+    },
+    "distalInsertion": {
+      "pt": "Face dorsal da base da falange distal do 1º dedo (hálux)",
+      "en": "Dorsal aspect of the base of the distal phalanx of the great toe (hallux)"
+    },
+    "innervation": {
+      "pt": "Nervo fibular profundo (L5–S1)",
+      "en": "Deep fibular (peroneal) nerve (L5–S1)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria tibial anterior",
+      "en": "Anterior tibial artery"
+    },
+    "actions": {
+      "pt": "Estende o hálux e auxilia na dorsiflexão do pé no tornozelo",
+      "en": "Extends the great toe and assists in dorsiflexion of the foot at the ankle"
+    },
+    "relations": {
+      "pt": "No dorso do pé, a artéria dorsal do pé é palpada imediatamente lateral ao tendão do extensor longo do hálux",
+      "en": "On the dorsum of the foot, the dorsalis pedis artery is palpated immediately lateral to the extensor hallucis longus tendon"
+    },
+    "clinical": {
+      "pt": "A força de extensão do hálux contra resistência é o teste motor padrão para avaliar a raiz nervosa L5 (miótomo L5).",
+      "en": "Resisted great toe extension is the standard motor test for the L5 nerve root (L5 myotome)."
+    }
+  },
+  "Extensor digitorum longus": {
+    "pt": "Músculo extensor longo dos dedos",
+    "en": "Extensor digitorum longus",
+    "la": "Musculus extensor digitorum longus",
+    "group": {
+      "pt": "Compartimento anterior da perna",
+      "en": "Anterior compartment of the leg"
+    },
+    "proximalInsertion": {
+      "pt": "Côndilo lateral da tíbia, três quartos proximais da face anterior da fíbula e membrana interóssea",
+      "en": "Lateral condyle of the tibia, proximal three-quarters of the anterior surface of the fibula, and interosseous membrane"
+    },
+    "distalInsertion": {
+      "pt": "Falanges médias e distais dos 2º ao 5º dedos via expansões extensoras",
+      "en": "Middle and distal phalanges of the lateral four toes (2nd–5th) via extensor expansions"
+    },
+    "innervation": {
+      "pt": "Nervo fibular profundo (L5–S1)",
+      "en": "Deep fibular (peroneal) nerve (L5–S1)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria tibial anterior",
+      "en": "Anterior tibial artery"
+    },
+    "actions": {
+      "pt": "Estende os quatro dedos laterais e realiza dorsiflexão do tornozelo",
+      "en": "Extends the lateral four toes and dorsiflexes the ankle"
+    },
+    "relations": {
+      "pt": "Passa sob os retináculos dos extensores em quatro tendões divergentes para o dorso do pé",
+      "en": "Passes beneath the extensor retinacula as four diverging tendons onto the dorsum of the foot"
+    },
+    "clinical": {
+      "pt": "Fraqueza em conjunto com o tibial anterior sugere comprometimento do nervo fibular profundo ou comum.",
+      "en": "Weakness alongside the tibialis anterior indicates deep or common fibular nerve involvement."
+    }
+  },
+  "Fibularis tertius muscle": {
+    "pt": "Músculo fibular terceiro",
+    "en": "Fibularis tertius muscle",
+    "la": "Musculus fibularis tertius",
+    "group": {
+      "pt": "Compartimento anterior da perna",
+      "en": "Anterior compartment of the leg"
+    },
+    "proximalInsertion": {
+      "pt": "Terço distal da face anterior da fíbula e membrana interóssea",
+      "en": "Distal third of the anterior surface of the fibula and interosseous membrane"
+    },
+    "distalInsertion": {
+      "pt": "Face dorsal da base do 5º osso metatarsal",
+      "en": "Dorsum of the base of the 5th metatarsal"
+    },
+    "innervation": {
+      "pt": "Nervo fibular profundo (L5–S1)",
+      "en": "Deep fibular (peroneal) nerve (L5–S1)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria tibial anterior",
+      "en": "Anterior tibial artery"
+    },
+    "actions": {
+      "pt": "Auxilia na dorsiflexão e na eversão do pé",
+      "en": "Assists in dorsiflexion and eversion of the foot"
+    },
+    "relations": {
+      "pt": "Contínuo com a porção inferolateral do extensor longo dos dedos; diferente dos fibulares longo e curto, pertence ao compartimento anterior e passa anteriormente ao maléolo lateral",
+      "en": "Continuous with the inferolateral part of the extensor digitorum longus; unlike fibularis longus and brevis, it belongs to the anterior compartment and passes anterior to the lateral malleolus"
+    },
+    "clinical": {
+      "pt": "Pode estar ausente em ~5–10% das pessoas; frequentemente cobrado em prova por ser o único músculo 'fibular' inervado pelo nervo fibular profundo.",
+      "en": "Absent in ~5–10% of people; frequently tested on exams as the only 'fibularis' muscle innervated by the deep fibular nerve."
+    }
+  },
+  "Fibularis longus muscle": {
+    "pt": "Músculo fibular longo",
+    "en": "Fibularis longus muscle",
+    "la": "Musculus fibularis longus",
+    "group": {
+      "pt": "Compartimento lateral da perna",
+      "en": "Lateral compartment of the leg"
+    },
+    "proximalInsertion": {
+      "pt": "Cabeça e dois terços proximais da face lateral da fíbula",
+      "en": "Head and proximal two-thirds of the lateral surface of the fibula"
+    },
+    "distalInsertion": {
+      "pt": "Base do 1º metatarsal e face plantar do cuneiforme medial (cruzando obliquamente a planta do pé)",
+      "en": "Base of the 1st metatarsal and plantar surface of the medial cuneiform (crossing obliquely across the sole)"
+    },
+    "innervation": {
+      "pt": "Nervo fibular superficial (L5–S2)",
+      "en": "Superficial fibular (peroneal) nerve (L5–S2)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias tibial anterior e fibular",
+      "en": "Anterior tibial and fibular (peroneal) arteries"
+    },
+    "actions": {
+      "pt": "Principal eversor do pé e fraco flexor plantar do tornozelo; sustenta os arcos transverso e longitudinal lateral",
+      "en": "Chief everter of the foot and weak plantarflexor of the ankle; supports the transverse and lateral longitudinal arches"
+    },
+    "relations": {
+      "pt": "O nervo fibular comum contorna o colo da fíbula profundamente à sua origem proximal; seu tendão passa posteriormente ao maléolo lateral",
+      "en": "The common fibular nerve winds around the fibular neck deep to its proximal origin; its tendon passes posterior to the lateral malleolus"
+    },
+    "clinical": {
+      "pt": "Forma um 'estribo' anatômico na planta do pé junto ao tibial anterior; fraqueza da eversão aponta lesão do nervo fibular superficial ou comum.",
+      "en": "Forms an anatomical 'stirrup' across the sole with the tibialis anterior; eversion weakness indicates superficial or common fibular nerve injury."
+    }
+  },
+  "Fibularis brevis muscle": {
+    "pt": "Músculo fibular curto",
+    "en": "Fibularis brevis muscle",
+    "la": "Musculus fibularis brevis",
+    "group": {
+      "pt": "Compartimento lateral da perna",
+      "en": "Lateral compartment of the leg"
+    },
+    "proximalInsertion": {
+      "pt": "Dois terços distais da face lateral da fíbula",
+      "en": "Distal two-thirds of the lateral surface of the fibula"
+    },
+    "distalInsertion": {
+      "pt": "Face dorsal da tuberosidade na base do 5º osso metatarsal",
+      "en": "Dorsal surface of the tuberosity on the base of the 5th metatarsal"
+    },
+    "innervation": {
+      "pt": "Nervo fibular superficial (L5–S2)",
+      "en": "Superficial fibular (peroneal) nerve (L5–S2)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria fibular",
+      "en": "Fibular (peroneal) artery"
+    },
+    "actions": {
+      "pt": "Everte o pé e auxilia na flexão plantar do tornozelo",
+      "en": "Everts the foot and assists in plantarflexion of the ankle"
+    },
+    "relations": {
+      "pt": "Situa-se profundamente ao fibular longo e desce imediatamente posterior ao maléolo lateral sob os retináculos fibulares",
+      "en": "Lies deep to the fibularis longus and descends immediately posterior to the lateral malleolus beneath the fibular retinacula"
+    },
+    "clinical": {
+      "pt": "Entorses graves em inversão do tornozelo podem gerar tração brusca de seu tendão, provocando fratura por avulsão da base do 5º metatarsal (fratura de pseudo-Jones).",
+      "en": "Severe ankle inversion sprains can cause sudden tendon traction, resulting in an avulsion fracture of the base of the 5th metatarsal (pseudo-Jones fracture)."
+    }
+  },
+  "Medial head of gastrocnemius": {
+    "pt": "Músculo gastrocnêmio (cabeça medial)",
+    "en": "Gastrocnemius muscle (medial head)",
+    "la": "Musculus gastrocnemius (caput mediale)",
+    "group": {
+      "pt": "Compartimento posterior da perna (camada superficial — tríceps sural)",
+      "en": "Posterior compartment of the leg (superficial layer — triceps surae)"
+    },
+    "proximalInsertion": {
+      "pt": "Face poplítea do fêmur, superiormente ao côndilo medial",
+      "en": "Popliteal surface of the femur, superior to the medial condyle"
+    },
+    "distalInsertion": {
+      "pt": "Face posterior do calcâneo via tendão do calcâneo (de Aquiles)",
+      "en": "Posterior surface of the calcaneus via the calcaneal (Achilles) tendon"
+    },
+    "innervation": {
+      "pt": "Nervo tibial (S1–S2)",
+      "en": "Tibial nerve (S1–S2)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias surais (ramos da artéria poplítea)",
+      "en": "Sural arteries (branches of the popliteal artery)"
+    },
+    "actions": {
+      "pt": "Flexão plantar do tornozelo com o joelho estendido e auxílio na flexão do joelho",
+      "en": "Plantarflexes the ankle with the knee extended and assists in knee flexion"
+    },
+    "relations": {
+      "pt": "Forma o limite inferomedial da fossa poplítea; relaciona-se com a bolsa do semimembranáceo",
+      "en": "Forms the inferomedial border of the popliteal fossa; related to the semimembranosus bursa"
+    },
+    "clinical": {
+      "pt": "Estiramento da junção miotendínea da cabeça medial é a lesão típica da 'perna de tenista'; participa do reflexo aquileu (S1–S2).",
+      "en": "Strain of the medial head myotendinous junction is the classic 'tennis leg' injury; participates in the Achilles tendon reflex (S1–S2)."
+    }
+  },
+  "Lateral head of gastrocnemius": {
+    "pt": "Músculo gastrocnêmio (cabeça lateral)",
+    "en": "Gastrocnemius muscle (lateral head)",
+    "la": "Musculus gastrocnemius (caput laterale)",
+    "group": {
+      "pt": "Compartimento posterior da perna (camada superficial — tríceps sural)",
+      "en": "Posterior compartment of the leg (superficial layer — triceps surae)"
+    },
+    "proximalInsertion": {
+      "pt": "Face lateral do côndilo lateral do fêmur",
+      "en": "Lateral aspect of the lateral condyle of the femur"
+    },
+    "distalInsertion": {
+      "pt": "Face posterior do calcâneo via tendão do calcâneo (de Aquiles)",
+      "en": "Posterior surface of the calcaneus via the calcaneal (Achilles) tendon"
+    },
+    "innervation": {
+      "pt": "Nervo tibial (S1–S2)",
+      "en": "Tibial nerve (S1–S2)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias surais (ramos da artéria poplítea)",
+      "en": "Sural arteries (branches of the popliteal artery)"
+    },
+    "actions": {
+      "pt": "Flexão plantar do tornozelo (impulsão na marcha e salto) e auxílio na flexão do joelho",
+      "en": "Plantarflexes the ankle (propulsion in walking and jumping) and assists in knee flexion"
+    },
+    "relations": {
+      "pt": "Forma o limite inferolateral da fossa poplítea; pode conter um osso sesamoide (fabela) em seu tendão proximal",
+      "en": "Forms the inferolateral border of the popliteal fossa; may contain a sesamoid bone (fabella) in its proximal tendon"
+    },
+    "clinical": {
+      "pt": "Junto à cabeça medial e ao sóleo constitui o tríceps sural, responsável pela bomba muscular venosa da panturrilha.",
+      "en": "Together with the medial head and soleus, forms the triceps surae, which drives the calf venous muscle pump."
+    }
+  },
+  "Soleus muscle": {
+    "pt": "Músculo sóleo",
+    "en": "Soleus muscle",
+    "la": "Musculus soleus",
+    "group": {
+      "pt": "Compartimento posterior da perna (camada superficial — tríceps sural)",
+      "en": "Posterior compartment of the leg (superficial layer — triceps surae)"
+    },
+    "proximalInsertion": {
+      "pt": "Face posterior da cabeça e quarto proximal da fíbula, linha do m. sóleo na tíbia e arco tendíneo entre ambos",
+      "en": "Posterior aspect of the head and proximal quarter of the fibula, soleal line of the tibia, and tendinous arch between them"
+    },
+    "distalInsertion": {
+      "pt": "Face posterior do calcâneo via tendão do calcâneo (de Aquiles)",
+      "en": "Posterior surface of the calcaneus via the calcaneal (Achilles) tendon"
+    },
+    "innervation": {
+      "pt": "Nervo tibial (S1–S2)",
+      "en": "Tibial nerve (S1–S2)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias poplítea, tibial posterior e fibular",
+      "en": "Popliteal, posterior tibial, and fibular arteries"
+    },
+    "actions": {
+      "pt": "Flexão plantar do pé independente da posição do joelho; estabiliza a perna sobre o pé na postura ortostática",
+      "en": "Plantarflexes the foot independent of knee position; steadies the leg on the foot during quiet standing"
+    },
+    "relations": {
+      "pt": "O feixe neurovascular tibial posterior e o nervo tibial passam profundamente ao arco tendíneo do sóleo",
+      "en": "The posterior tibial neurovascular bundle and tibial nerve pass deep to the tendinous arch of the soleus"
+    },
+    "clinical": {
+      "pt": "Rico em plexos venosos intramusculares (veias soleares), sendo local clássico de origem de trombose venosa profunda (TVP) na estase prolongada.",
+      "en": "Rich in intramuscular venous sinuses (soleal veins), a classic site of origin for deep vein thrombosis (DVT) during prolonged stasis."
+    }
+  },
+  "Plantaris muscle": {
+    "pt": "Músculo plantar",
+    "en": "Plantaris muscle",
+    "la": "Musculus plantaris",
+    "group": {
+      "pt": "Compartimento posterior da perna (camada superficial)",
+      "en": "Posterior compartment of the leg (superficial layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Extremidade inferior da linha supracondilar lateral do fêmur e ligamento poplíteo oblíquo",
+      "en": "Inferior end of the lateral supracondylar line of the femur and oblique popliteal ligament"
+    },
+    "distalInsertion": {
+      "pt": "Face posterior do calcâneo (medialmente ao tendão do calcâneo)",
+      "en": "Posterior surface of the calcaneus (medial to the calcaneal tendon)"
+    },
+    "innervation": {
+      "pt": "Nervo tibial (S1–S2)",
+      "en": "Tibial nerve (S1–S2)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria poplítea e artéria sural lateral",
+      "en": "Popliteal artery and lateral sural artery"
+    },
+    "actions": {
+      "pt": "Auxilia fracamente o gastrocnêmio na flexão plantar do tornozelo e na flexão do joelho (rico em proprioceptores)",
+      "en": "Weakly assists the gastrocnemius in ankle plantarflexion and knee flexion (rich in proprioceptors)"
+    },
+    "relations": {
+      "pt": "Ventre muscular curto seguido por um tendão extremamente longo e fino que desce entre o gastrocnêmio e o sóleo",
+      "en": "Short muscle belly followed by an extremely long, slender tendon descending between the gastrocnemius and soleus"
+    },
+    "clinical": {
+      "pt": "Ausente em ~5–10% da população; seu tendão longo pode ser usado como enxerto em cirurgias reconstrutivas e sua ruptura simula ruptura do tendão do calcâneo.",
+      "en": "Absent in ~5–10% of the population; its long tendon can be harvested as a graft in reconstructive surgery, and its rupture can mimic an Achilles tendon tear."
+    }
+  },
+  "Popliteus muscle": {
+    "pt": "Músculo poplíteo",
+    "en": "Popliteus muscle",
+    "la": "Musculus popliteus",
+    "group": {
+      "pt": "Compartimento posterior da perna (camada profunda)",
+      "en": "Posterior compartment of the leg (deep layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Face lateral do côndilo lateral do fêmur e menisco lateral (tendão intracapsular)",
+      "en": "Lateral surface of the lateral femoral condyle and lateral meniscus (intracapsular tendon)"
+    },
+    "distalInsertion": {
+      "pt": "Face posterior proximal da tíbia, superiormente à linha do m. sóleo",
+      "en": "Proximal posterior surface of the tibia, superior to the soleal line"
+    },
+    "innervation": {
+      "pt": "Nervo tibial (L4–S1)",
+      "en": "Tibial nerve (L4–S1)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias geniculares inferiores medial e lateral",
+      "en": "Medial and lateral inferior genicular arteries"
+    },
+    "actions": {
+      "pt": "'Destrava' o joelho totalmente estendido rodando lateralmente o fêmur sobre a tíbia fixa (ou medialmente a tíbia sem carga) e retrai o menisco lateral",
+      "en": "'Unlocks' the fully extended knee by laterally rotating the femur on a fixed tibia (or medially rotating the unloaded tibia) and retracts the lateral meniscus"
+    },
+    "relations": {
+      "pt": "Forma o assoalho inferior da fossa poplítea; seu tendão passa profundamente ao ligamento colateral fibular",
+      "en": "Forms the inferior floor of the popliteal fossa; its tendon passes deep to the fibular collateral ligament"
+    },
+    "clinical": {
+      "pt": "Componente fundamental do canto posterolateral do joelho; sua lesão contribui para instabilidade rotacional posterolateral.",
+      "en": "Key component of the posterolateral corner of the knee; injury contributes to posterolateral rotatory instability."
+    }
+  },
+  "Tibialis posterior muscle": {
+    "pt": "Músculo tibial posterior",
+    "en": "Tibialis posterior muscle",
+    "la": "Musculus tibialis posterior",
+    "group": {
+      "pt": "Compartimento posterior da perna (camada profunda)",
+      "en": "Posterior compartment of the leg (deep layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Membrana interóssea e faces posteriores adjacentes da tíbia e da fíbula",
+      "en": "Interosseous membrane and adjacent posterior surfaces of the tibia and fibula"
+    },
+    "distalInsertion": {
+      "pt": "Tuberosidade do navicular, todos os cuneiformes, cuboide e bases do 2º ao 4º metatarsais",
+      "en": "Tuberosity of the navicular, all cuneiforms, cuboid, and bases of the 2nd–4th metatarsals"
+    },
+    "innervation": {
+      "pt": "Nervo tibial (L4–L5)",
+      "en": "Tibial nerve (L4–L5)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria fibular e artéria tibial posterior",
+      "en": "Fibular and posterior tibial arteries"
+    },
+    "actions": {
+      "pt": "Principal inversor do pé, auxilia a flexão plantar e é o principal sustentador dinâmico do arco longitudinal medial",
+      "en": "Chief inverter of the foot, assists in plantarflexion, and is the primary dynamic supporter of the medial longitudinal arch"
+    },
+    "relations": {
+      "pt": "Músculo mais profundo da perna; seu tendão é a estrutura mais anterior no túnel do tarso logo atrás do maléolo medial",
+      "en": "Deepest muscle of the leg; its tendon is the most anterior structure in the tarsal tunnel just behind the medial malleolus"
+    },
+    "clinical": {
+      "pt": "A disfunção/insuficiência do tendão tibial posterior é a causa mais comum de pé plano adquirido no adulto.",
+      "en": "Posterior tibial tendon dysfunction/insufficiency is the most common cause of adult-acquired flatfoot deformity."
+    }
+  },
+  "Flexor digitorum longus": {
+    "pt": "Músculo flexor longo dos dedos",
+    "en": "Flexor digitorum longus",
+    "la": "Musculus flexor digitorum longus",
+    "group": {
+      "pt": "Compartimento posterior da perna (camada profunda)",
+      "en": "Posterior compartment of the leg (deep layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Parte medial da face posterior da tíbia, inferiormente à linha do m. sóleo",
+      "en": "Medial part of the posterior surface of the tibia, inferior to the soleal line"
+    },
+    "distalInsertion": {
+      "pt": "Bases das falanges distais dos 2º ao 5º dedos",
+      "en": "Bases of the distal phalanges of the lateral four toes (2nd–5th)"
+    },
+    "innervation": {
+      "pt": "Nervo tibial (S2–S3)",
+      "en": "Tibial nerve (S2–S3)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria tibial posterior",
+      "en": "Posterior tibial artery"
+    },
+    "actions": {
+      "pt": "Flexiona os quatro dedos laterais, auxilia na flexão plantar e sustenta o arco longitudinal do pé",
+      "en": "Flexes the lateral four toes, assists in plantarflexion, and supports the longitudinal arch of the foot"
+    },
+    "relations": {
+      "pt": "Atravessa o túnel do tarso logo atrás do tendão tibial posterior e cruza superficialmente o tendão do flexor longo do hálux na planta (nó de Henry)",
+      "en": "Traverses the tarsal tunnel immediately posterior to the tibialis posterior tendon and crosses superficial to the flexor hallucis longus tendon in the sole (master knot of Henry)"
+    },
+    "clinical": {
+      "pt": "Seu tendão recebe a inserção do quadrado plantar na planta do pé para corrigir sua linha de tração oblíqua.",
+      "en": "Its tendon receives the insertion of the quadratus plantae in the sole to correct its oblique line of pull."
+    }
+  },
+  "Flexor hallucis longus": {
+    "pt": "Músculo flexor longo do hálux",
+    "en": "Flexor hallucis longus",
+    "la": "Musculus flexor hallucis longus",
+    "group": {
+      "pt": "Compartimento posterior da perna (camada profunda)",
+      "en": "Posterior compartment of the leg (deep layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Dois terços distais da face posterior da fíbula e parte inferior da membrana interóssea",
+      "en": "Distal two-thirds of the posterior surface of the fibula and inferior part of the interosseous membrane"
+    },
+    "distalInsertion": {
+      "pt": "Face plantar da base da falange distal do hálux",
+      "en": "Plantar aspect of the base of the distal phalanx of the great toe (hallux)"
+    },
+    "innervation": {
+      "pt": "Nervo tibial (S2–S3)",
+      "en": "Tibial nerve (S2–S3)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria fibular",
+      "en": "Fibular (peroneal) artery"
+    },
+    "actions": {
+      "pt": "Flexiona o hálux (essencial na fase final de impulsão da marcha), auxilia na flexão plantar e sustenta o arco longitudinal medial",
+      "en": "Flexes the great toe (essential during the final push-off phase of gait), assists in plantarflexion, and supports the medial longitudinal arch"
+    },
+    "relations": {
+      "pt": "Estrutura mais posterior do túnel do tarso; passa em sulco próprio sob o sustentáculo do tálus do calcâneo",
+      "en": "Most posterior structure in the tarsal tunnel; runs in its own groove beneath the sustentaculum tali of the calcaneus"
+    },
+    "clinical": {
+      "pt": "Propenso a tenossinovite estenosante ('hálux em gatilho') no túnel osteofibroso posterior do tálus, especialmente em bailarinos.",
+      "en": "Prone to stenosing tenosynovitis ('trigger hallux') in the fibro-osseous tunnel posterior to the talus, especially in ballet dancers."
+    }
+  },
+  "Extensor digitorum brevis": {
+    "pt": "Músculo extensor curto dos dedos",
+    "en": "Extensor digitorum brevis",
+    "la": "Musculus extensor digitorum brevis",
+    "group": {
+      "pt": "Dorso do pé (músculos intrínsecos)",
+      "en": "Dorsum of the foot (intrinsic muscles)"
+    },
+    "proximalInsertion": {
+      "pt": "Face superolateral do calcâneo e retináculo inferior dos extensores",
+      "en": "Superolateral surface of the calcaneus and inferior extensor retinaculum"
+    },
+    "distalInsertion": {
+      "pt": "Tendões do extensor longo dos dedos para o 2º, 3º e 4º dedos",
+      "en": "Extensor digitorum longus tendons of the 2nd, 3rd, and 4th toes"
+    },
+    "innervation": {
+      "pt": "Nervo fibular profundo (L5–S1)",
+      "en": "Deep fibular (peroneal) nerve (L5–S1)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria dorsal do pé e artérias tarsais laterais",
+      "en": "Dorsalis pedis artery and lateral tarsal arteries"
+    },
+    "actions": {
+      "pt": "Auxilia o extensor longo dos dedos na extensão do 2º ao 4º dedos",
+      "en": "Assists the extensor digitorum longus in extending the 2nd–4th toes"
+    },
+    "relations": {
+      "pt": "Único músculo intrínseco visível na face dorsolateral do pé (junto ao extensor curto do hálux)",
+      "en": "Only intrinsic muscle visible on the dorsolateral aspect of the foot (alongside extensor hallucis brevis)"
+    },
+    "clinical": {
+      "pt": "Sua atrofia é avaliada clinicamente e na eletroneuromiografia para diagnosticar lesões do nervo fibular profundo ou polineuropatias periféricas.",
+      "en": "Atrophy is assessed clinically and by electromyography (EMG) to diagnose deep fibular nerve lesions or peripheral polyneuropathies."
+    }
+  },
+  "Extensor hallucis brevis": {
+    "pt": "Músculo extensor curto do hálux",
+    "en": "Extensor hallucis brevis",
+    "la": "Musculus extensor hallucis brevis",
+    "group": {
+      "pt": "Dorso do pé (músculos intrínsecos)",
+      "en": "Dorsum of the foot (intrinsic muscles)"
+    },
+    "proximalInsertion": {
+      "pt": "Face superolateral do calcâneo e ligamento talocalcâneo interósseo",
+      "en": "Superolateral surface of the calcaneus and interosseous talocalcaneal ligament"
+    },
+    "distalInsertion": {
+      "pt": "Face dorsal da base da falange proximal do hálux",
+      "en": "Dorsal surface of the base of the proximal phalanx of the great toe (hallux)"
+    },
+    "innervation": {
+      "pt": "Nervo fibular profundo (L5–S1)",
+      "en": "Deep fibular (peroneal) nerve (L5–S1)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria dorsal do pé",
+      "en": "Dorsalis pedis artery"
+    },
+    "actions": {
+      "pt": "Estende o hálux na articulação metatarsofalângica",
+      "en": "Extends the great toe at the metatarsophalangeal joint"
+    },
+    "relations": {
+      "pt": "Corresponde à porção mais medial do ventre do extensor curto dos dedos; cruza sobre a artéria dorsal do pé",
+      "en": "Represents the most medial belly of the extensor digitorum brevis; crosses superficial to the dorsalis pedis artery"
+    },
+    "clinical": {
+      "pt": "Serve de referência cirúrgica na abordagem dorsal do mediopé e da artéria dorsal do pé.",
+      "en": "Serves as a surgical landmark during dorsal approaches to the midfoot and dorsalis pedis artery."
+    }
+  },
+  "Abductor hallucis": {
+    "pt": "Músculo abdutor do hálux",
+    "en": "Abductor hallucis",
+    "la": "Musculus abductor hallucis",
+    "group": {
+      "pt": "Planta do pé (1ª camada)",
+      "en": "Sole of the foot (1st layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Processo medial da tuberosidade do calcâneo, retináculo dos flexores e aponeurose plantar",
+      "en": "Medial process of the calcaneal tuberosity, flexor retinaculum, and plantar aponeurosis"
+    },
+    "distalInsertion": {
+      "pt": "Face medial da base da falange proximal do hálux",
+      "en": "Medial side of the base of the proximal phalanx of the great toe (hallux)"
+    },
+    "innervation": {
+      "pt": "Nervo plantar medial (S2–S3)",
+      "en": "Medial plantar nerve (S2–S3)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria plantar medial e 1ª artéria metatarsal plantar",
+      "en": "Medial plantar artery and 1st plantar metatarsal artery"
+    },
+    "actions": {
+      "pt": "Abduz e flexiona o hálux e sustenta o arco longitudinal medial do pé",
+      "en": "Abducts and flexes the great toe and supports the medial longitudinal arch of the foot"
+    },
+    "relations": {
+      "pt": "Forma a borda medial da planta do pé; os vasos e nervos plantares passam profundamente à sua margem proximal ao saírem do túnel do tarso",
+      "en": "Forms the medial border of the sole; the plantar vessels and nerves pass deep to its proximal edge upon exiting the tarsal tunnel"
+    },
+    "clinical": {
+      "pt": "Pode comprimir os ramos do nervo tibial no túnel do tarso distal; perde eficácia mecânica no hálux valgo (joanete).",
+      "en": "Can compress tibial nerve branches in the distal tarsal tunnel; loses mechanical leverage in hallux valgus (bunion)."
+    }
+  },
+  "Flexor digitorum brevis": {
+    "pt": "Músculo flexor curto dos dedos",
+    "en": "Flexor digitorum brevis",
+    "la": "Musculus flexor digitorum brevis",
+    "group": {
+      "pt": "Planta do pé (1ª camada)",
+      "en": "Sole of the foot (1st layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Processo medial da tuberosidade do calcâneo e aponeurose plantar",
+      "en": "Medial process of the calcaneal tuberosity and plantar aponeurosis"
+    },
+    "distalInsertion": {
+      "pt": "Ambos os lados das falanges médias dos 2º ao 5º dedos (tendões perfurados pelo flexor longo)",
+      "en": "Both sides of the middle phalanges of the lateral four toes (2nd–5th) via tendons split by the flexor digitorum longus"
+    },
+    "innervation": {
+      "pt": "Nervo plantar medial (S2–S3)",
+      "en": "Medial plantar nerve (S2–S3)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias plantares medial e lateral e arco plantar",
+      "en": "Medial and lateral plantar arteries and plantar arch"
+    },
+    "actions": {
+      "pt": "Flexiona os quatro dedos laterais nas articulações interfalângicas proximais e sustenta o arco longitudinal",
+      "en": "Flexes the lateral four toes at the proximal interphalangeal joints and supports the longitudinal arch"
+    },
+    "relations": {
+      "pt": "Análogo plantar do flexor superficial dos dedos da mão; situa-se imediatamente profundo à aponeurose plantar",
+      "en": "Plantar analog of the flexor digitorum superficialis of the hand; lies immediately deep to the plantar aponeurosis"
+    },
+    "clinical": {
+      "pt": "Participa da absorção de carga no arco plantar durante a marcha.",
+      "en": "Contributes to shock absorption and load distribution across the plantar arch during gait."
+    }
+  },
+  "Abductor digiti minimi of foot": {
+    "pt": "Músculo abdutor do dedo mínimo do pé",
+    "en": "Abductor digiti minimi of foot",
+    "la": "Musculus abductor digiti minimi pedis",
+    "group": {
+      "pt": "Planta do pé (1ª camada)",
+      "en": "Sole of the foot (1st layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Processos medial e lateral da tuberosidade do calcâneo e aponeurose plantar",
+      "en": "Medial and lateral processes of the calcaneal tuberosity and plantar aponeurosis"
+    },
+    "distalInsertion": {
+      "pt": "Face lateral da base da falange proximal do 5º dedo",
+      "en": "Lateral side of the base of the proximal phalanx of the 5th toe"
+    },
+    "innervation": {
+      "pt": "Nervo plantar lateral (S2–S3)",
+      "en": "Lateral plantar nerve (S2–S3)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria plantar lateral",
+      "en": "Lateral plantar artery"
+    },
+    "actions": {
+      "pt": "Abduz e flexiona o 5º dedo e sustenta o arco longitudinal lateral",
+      "en": "Abducts and flexes the 5th toe and supports the lateral longitudinal arch"
+    },
+    "relations": {
+      "pt": "Forma a margem lateral da planta do pé",
+      "en": "Forms the lateral margin of the sole of the foot"
+    },
+    "clinical": {
+      "pt": "A compressão do seu primeiro ramo motor (nervo de Baxter, ramo do plantar lateral) causa dor crônica no calcanhar confundida com fasciite plantar.",
+      "en": "Entrapment of its first motor branch (Baxter's nerve, from the lateral plantar nerve) causes chronic heel pain often misdiagnosed as plantar fasciitis."
+    }
+  },
+  "Quadratus plantae muscle": {
+    "pt": "Músculo quadrado plantar",
+    "en": "Quadratus plantae muscle",
+    "la": "Musculus quadratus plantae",
+    "group": {
+      "pt": "Planta do pé (2ª camada)",
+      "en": "Sole of the foot (2nd layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Faces medial e lateral da superfície plantar do calcâneo",
+      "en": "Medial and lateral sides of the plantar surface of the calcaneus"
+    },
+    "distalInsertion": {
+      "pt": "Margem posterolateral do tendão do músculo flexor longo dos dedos",
+      "en": "Posterolateral margin of the flexor digitorum longus tendon"
+    },
+    "innervation": {
+      "pt": "Nervo plantar lateral (S2–S3)",
+      "en": "Lateral plantar nerve (S2–S3)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias plantares medial e lateral e arco plantar",
+      "en": "Medial and lateral plantar arteries and plantar arch"
+    },
+    "actions": {
+      "pt": "Auxilia o flexor longo dos dedos na flexão dos 2º ao 5º dedos, realinhando sua tração obliquamente medial para o eixo longitudinal do pé",
+      "en": "Assists the flexor digitorum longus in flexing the 2nd–5th toes, redirecting its obliquely medial pull along the longitudinal axis of the foot"
+    },
+    "relations": {
+      "pt": "Exclusivo do pé humano (sem análogo direto na mão), recobrindo o ligamento plantar longo",
+      "en": "Unique to the human foot (no direct analog in the hand), overlying the long plantar ligament"
+    },
+    "clinical": {
+      "pt": "Sua integridade evita que os dedos desviem medialmente ao fletirem durante o impulso da marcha.",
+      "en": "Its integrity prevents the toes from deviating medially when flexing during the push-off phase of gait."
+    }
+  },
+  "Lumbrical muscles of foot": {
+    "pt": "Músculos lumbricais do pé (1º ao 4º)",
+    "en": "Lumbrical muscles of foot",
+    "la": "Musculi lumbricales pedis",
+    "group": {
+      "pt": "Planta do pé (2ª camada)",
+      "en": "Sole of the foot (2nd layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Tendões do músculo flexor longo dos dedos",
+      "en": "Tendons of the flexor digitorum longus"
+    },
+    "distalInsertion": {
+      "pt": "Faces mediais das expansões extensoras dos 2º ao 5º dedos",
+      "en": "Medial aspects of the extensor expansions of the 2nd–5th toes"
+    },
+    "innervation": {
+      "pt": "1º lumbrical (medial): nervo plantar medial; 2º ao 4º lumbricais (laterais): nervo plantar lateral",
+      "en": "1st lumbrical (medial): medial plantar nerve; 2nd–4th lumbricals (lateral): lateral plantar nerve"
+    },
+    "bloodSupply": {
+      "pt": "Artéria plantar lateral e artérias metatarsais plantares",
+      "en": "Lateral plantar artery and plantar metatarsal arteries"
+    },
+    "actions": {
+      "pt": "Flexionam as falanges proximais (metatarsofalângicas) e estendem as falanges médias e distais (interfalângicas) dos 2º ao 5º dedos",
+      "en": "Flex the proximal phalanges (metatarsophalangeal joints) and extend the middle and distal phalanges (interphalangeal joints) of the 2nd–5th toes"
+    },
+    "relations": {
+      "pt": "Análogos aos da mão, porém com divisão nervosa 1:3 (1 plantar medial e 3 plantar lateral), diferente do padrão 2:2 da mão",
+      "en": "Analogous to those of the hand, but with a 1:3 nerve split (1 medial plantar, 3 lateral plantar), unlike the 2:2 pattern in the hand"
+    },
+    "clinical": {
+      "pt": "Fraqueza intrínseca dos lumbricais e interósseos (ex.: neuropatia diabética) favorece deformidades em dedos em garra ou martelo.",
+      "en": "Intrinsic weakness of the lumbricals and interossei (e.g., in diabetic neuropathy) predisposes to claw toe and hammertoe deformities."
+    }
+  },
+  "Medial head of flexor hallucis brevis": {
+    "pt": "Músculo flexor curto do hálux (cabeça medial)",
+    "en": "Flexor hallucis brevis (medial head)",
+    "la": "Musculus flexor hallucis brevis (caput mediale)",
+    "group": {
+      "pt": "Planta do pé (3ª camada)",
+      "en": "Sole of the foot (3rd layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Faces plantares do cuboide e cuneiforme lateral e expansões do tendão tibial posterior",
+      "en": "Plantar surfaces of the cuboid and lateral cuneiform and slips from the tibialis posterior tendon"
+    },
+    "distalInsertion": {
+      "pt": "Face medial da base da falange proximal do hálux (contendo o osso sesamoide medial)",
+      "en": "Medial side of the base of the proximal phalanx of the great toe (containing the medial sesamoid bone)"
+    },
+    "innervation": {
+      "pt": "Nervo plantar medial (S2–S3)",
+      "en": "Medial plantar nerve (S2–S3)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria plantar medial e 1ª artéria metatarsal plantar",
+      "en": "Medial plantar artery and 1st plantar metatarsal artery"
+    },
+    "actions": {
+      "pt": "Flexiona a falange proximal do hálux na articulação metatarsofalângica",
+      "en": "Flexes the proximal phalanx of the great toe at the metatarsophalangeal joint"
+    },
+    "relations": {
+      "pt": "O tendão do flexor longo do hálux corre entre as cabeças medial e lateral",
+      "en": "The flexor hallucis longus tendon courses between the medial and lateral heads"
+    },
+    "clinical": {
+      "pt": "Os ossos sesamoides embutidos em seus tendões suportam o peso sob a cabeça do 1º metatarsal e podem sofrer sesamoidite ou fratura por estresse.",
+      "en": "The sesamoid bones embedded in its tendons bear weight beneath the 1st metatarsal head and are prone to sesamoiditis or stress fractures."
+    }
+  },
+  "Lateral head of flexor hallucis brevis": {
+    "pt": "Músculo flexor curto do hálux (cabeça lateral)",
+    "en": "Flexor hallucis brevis (lateral head)",
+    "la": "Musculus flexor hallucis brevis (caput laterale)",
+    "group": {
+      "pt": "Planta do pé (3ª camada)",
+      "en": "Sole of the foot (3rd layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Faces plantares do cuboide e cuneiforme lateral",
+      "en": "Plantar surfaces of the cuboid and lateral cuneiform"
+    },
+    "distalInsertion": {
+      "pt": "Face lateral da base da falange proximal do hálux (contendo o osso sesamoide lateral, unido ao adutor do hálux)",
+      "en": "Lateral side of the base of the proximal phalanx of the great toe (containing the lateral sesamoid bone, blended with the adductor hallucis)"
+    },
+    "innervation": {
+      "pt": "Nervo plantar medial (frequentemente contribuição do plantar lateral)",
+      "en": "Medial plantar nerve (frequently with a contribution from the lateral plantar nerve)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria plantar medial e arco plantar profundo",
+      "en": "Medial plantar artery and deep plantar arch"
+    },
+    "actions": {
+      "pt": "Flexiona a falange proximal do hálux e estabiliza a 1ª articulação metatarsofalângica",
+      "en": "Flexes the proximal phalanx of the great toe and stabilizes the 1st metatarsophalangeal joint"
+    },
+    "relations": {
+      "pt": "Fundida distalmente ao tendão do músculo adutor do hálux",
+      "en": "Fuses distally with the tendon of the adductor hallucis"
+    },
+    "clinical": {
+      "pt": "No hálux valgo, a retração lateral desse complexo tende a subluxar os sesamoides lateralmente.",
+      "en": "In hallux valgus, lateral contracture of this complex tends to subluxate the sesamoids laterally."
+    }
+  },
+  "Oblique head of adductor hallucis": {
+    "pt": "Músculo adutor do hálux (cabeça oblíqua)",
+    "en": "Adductor hallucis (oblique head)",
+    "la": "Musculus adductor hallucis (caput obliquum)",
+    "group": {
+      "pt": "Planta do pé (3ª camada)",
+      "en": "Sole of the foot (3rd layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Bases do 2º ao 4º metatarsais e bainha do tendão fibular longo",
+      "en": "Bases of the 2nd–4th metatarsals and sheath of the fibularis longus tendon"
+    },
+    "distalInsertion": {
+      "pt": "Face lateral da base da falange proximal do hálux",
+      "en": "Lateral side of the base of the proximal phalanx of the great toe"
+    },
+    "innervation": {
+      "pt": "Ramo profundo do nervo plantar lateral (S2–S3)",
+      "en": "Deep branch of the lateral plantar nerve (S2–S3)"
+    },
+    "bloodSupply": {
+      "pt": "Arco plantar profundo e artérias metatarsais plantares",
+      "en": "Deep plantar arch and plantar metatarsal arteries"
+    },
+    "actions": {
+      "pt": "Aduz o hálux em direção ao 2º dedo e sustenta o arco transverso do antepé",
+      "en": "Adducts the great toe toward the 2nd toe and supports the transverse arch of the forefoot"
+    },
+    "relations": {
+      "pt": "Cruza obliquamente sobre os interósseos e o arco plantar profundo",
+      "en": "Crosses obliquely superficial to the interossei and deep plantar arch"
+    },
+    "clinical": {
+      "pt": "Sua tração sem oposição contribui para a progressão do desvio lateral do hálux no hálux valgo (joanete).",
+      "en": "Its unopposed traction contributes to progressive lateral deviation of the hallux in hallux valgus (bunion)."
+    }
+  },
+  "Transverse head of adductor hallucis": {
+    "pt": "Músculo adutor do hálux (cabeça transversa)",
+    "en": "Adductor hallucis (transverse head)",
+    "la": "Musculus adductor hallucis (caput transversum)",
+    "group": {
+      "pt": "Planta do pé (3ª camada)",
+      "en": "Sole of the foot (3rd layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Ligamentos plantares das 3ª a 5ª articulações metatarsofalângicas e ligamento metatarsal transverso profundo",
+      "en": "Plantar ligaments of the 3rd–5th metatarsophalangeal joints and deep transverse metatarsal ligament"
+    },
+    "distalInsertion": {
+      "pt": "Face lateral da base da falange proximal do hálux",
+      "en": "Lateral side of the base of the proximal phalanx of the great toe"
+    },
+    "innervation": {
+      "pt": "Ramo profundo do nervo plantar lateral (S2–S3)",
+      "en": "Deep branch of the lateral plantar nerve (S2–S3)"
+    },
+    "bloodSupply": {
+      "pt": "Arco plantar profundo e artérias metatarsais plantares",
+      "en": "Deep plantar arch and plantar metatarsal arteries"
+    },
+    "actions": {
+      "pt": "Aduz o hálux e mantém a concavidade do arco transverso do pé",
+      "en": "Adducts the great toe and maintains the concavity of the transverse arch of the foot"
+    },
+    "relations": {
+      "pt": "Disposta transversalmente sob as cabeças dos metatarsais",
+      "en": "Oriented transversely beneath the metatarsal heads"
+    },
+    "clinical": {
+      "pt": "Atua como tensor dinâmico transversal das cabeças metatarsais durante o desprendimento do antepé.",
+      "en": "Acts as a dynamic transverse tie-beam across the metatarsal heads during forefoot push-off."
+    }
+  },
+  "Flexor digiti minimi of foot": {
+    "pt": "Músculo flexor curto do dedo mínimo do pé",
+    "en": "Flexor digiti minimi brevis of foot",
+    "la": "Musculus flexor digiti minimi brevis pedis",
+    "group": {
+      "pt": "Planta do pé (3ª camada)",
+      "en": "Sole of the foot (3rd layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Base do 5º osso metatarsal e bainha do fibular longo",
+      "en": "Base of the 5th metatarsal and sheath of the fibularis longus tendon"
+    },
+    "distalInsertion": {
+      "pt": "Face lateral da base da falange proximal do 5º dedo",
+      "en": "Lateral side of the base of the proximal phalanx of the 5th toe"
+    },
+    "innervation": {
+      "pt": "Ramo superficial do nervo plantar lateral (S2–S3)",
+      "en": "Superficial branch of the lateral plantar nerve (S2–S3)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria plantar lateral",
+      "en": "Lateral plantar artery"
+    },
+    "actions": {
+      "pt": "Flexiona a falange proximal do 5º dedo na articulação metatarsofalângica",
+      "en": "Flexes the proximal phalanx of the 5th toe at the metatarsophalangeal joint"
+    },
+    "relations": {
+      "pt": "Situa-se diretamente sob o corpo do 5º metatarsal",
+      "en": "Lies directly beneath the shaft of the 5th metatarsal"
+    },
+    "clinical": {
+      "pt": "Auxilia na estabilização da borda lateral do antepé durante a marcha.",
+      "en": "Assists in stabilizing the lateral border of the forefoot during gait."
+    }
+  },
+  "(Opponens digiti minimi muscle of foot)": {
+    "pt": "Músculo oponente do dedo mínimo do pé",
+    "en": "Opponens digiti minimi of foot",
+    "la": "Musculus opponens digiti minimi pedis",
+    "group": {
+      "pt": "Planta do pé (3ª camada)",
+      "en": "Sole of the foot (3rd layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Ligamento plantar longo e bainha do tendão fibular longo",
+      "en": "Long plantar ligament and sheath of the fibularis longus tendon"
+    },
+    "distalInsertion": {
+      "pt": "Margem lateral da metade distal do 5º osso metatarsal",
+      "en": "Lateral margin of the distal half of the 5th metatarsal"
+    },
+    "innervation": {
+      "pt": "Ramo superficial do nervo plantar lateral (S2–S3)",
+      "en": "Superficial branch of the lateral plantar nerve (S2–S3)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria plantar lateral",
+      "en": "Lateral plantar artery"
+    },
+    "actions": {
+      "pt": "Traciona medial e plantarmente o 5º metatarsal, auxiliando na adaptação da borda lateral do pé ao solo",
+      "en": "Draws the 5th metatarsal medially and plantarward, helping adapt the lateral border of the foot to the ground"
+    },
+    "relations": {
+      "pt": "Fibras laterais e profundas frequentemente fundidas ao flexor curto do 5º dedo",
+      "en": "Deep lateral fibers frequently fused with the flexor digiti minimi brevis"
+    },
+    "clinical": {
+      "pt": "Músculo variável que contribui para a estabilização da coluna lateral do pé.",
+      "en": "Variable muscle that contributes to stabilization of the lateral column of the foot."
+    }
+  },
+  "Dorsal interossei muscles of foot": {
+    "pt": "Músculos interósseos dorsais do pé (1º ao 4º)",
+    "en": "Dorsal interossei muscles of foot",
+    "la": "Musculi interossei dorsales pedis",
+    "group": {
+      "pt": "Planta do pé (4ª camada)",
+      "en": "Sole of the foot (4th layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Faces adjacentes do 1º ao 5º ossos metatarsais (músculos bipenados)",
+      "en": "Adjacent sides of the 1st–5th metatarsals (bipennate muscles)"
+    },
+    "distalInsertion": {
+      "pt": "1º na face medial da falange proximal do 2º dedo; 2º ao 4º nas faces laterais das falanges proximais do 2º ao 4º dedos",
+      "en": "1st onto the medial side of the proximal phalanx of the 2nd toe; 2nd–4th onto the lateral sides of the proximal phalanges of the 2nd–4th toes"
+    },
+    "innervation": {
+      "pt": "Nervo plantar lateral (S2–S3)",
+      "en": "Lateral plantar nerve (S2–S3)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria arqueada e artérias metatarsais dorsais e plantares",
+      "en": "Arcuate artery and dorsal and plantar metatarsal arteries"
+    },
+    "actions": {
+      "pt": "Abduzem os 2º ao 4º dedos em relação ao eixo do 2º dedo (mnemônico DAB); flexionam as metatarsofalângicas e estendem as interfalângicas",
+      "en": "Abduct the 2nd–4th toes relative to the axis of the 2nd toe (mnemonic DAB); flex the metatarsophalangeal joints and extend the interphalangeal joints"
+    },
+    "relations": {
+      "pt": "Atenção à diferença em relação à mão: no pé o eixo de referência para abdução/adução é o 2º dedo (e não o 3º)",
+      "en": "Note the difference from the hand: in the foot, the reference axis for abduction/adduction is the 2nd toe (not the 3rd)"
+    },
+    "clinical": {
+      "pt": "O 1º espaço intermetatarsal dá passagem ao ramo plantar profundo da artéria dorsal do pé para formar o arco plantar.",
+      "en": "The 1st intermetatarsal space transmits the deep plantar branch of the dorsalis pedis artery to form the deep plantar arch."
+    }
+  },
+  "Plantar interossei muscles": {
+    "pt": "Músculos interósseos plantares (1º ao 3º)",
+    "en": "Plantar interossei muscles",
+    "la": "Musculi interossei plantares",
+    "group": {
+      "pt": "Planta do pé (4ª camada)",
+      "en": "Sole of the foot (4th layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Bases e faces mediais dos corpos do 3º ao 5º ossos metatarsais (unipenados)",
+      "en": "Bases and medial sides of the shafts of the 3rd–5th metatarsals (unipennate)"
+    },
+    "distalInsertion": {
+      "pt": "Faces mediais das bases das falanges proximais dos 3º ao 5º dedos",
+      "en": "Medial sides of the bases of the proximal phalanges of the 3rd–5th toes"
+    },
+    "innervation": {
+      "pt": "Nervo plantar lateral (S2–S3)",
+      "en": "Lateral plantar nerve (S2–S3)"
+    },
+    "bloodSupply": {
+      "pt": "Arco plantar profundo e artérias metatarsais plantares",
+      "en": "Deep plantar arch and plantar metatarsal arteries"
+    },
+    "actions": {
+      "pt": "Aduzem os 3º ao 5º dedos em direção ao eixo do 2º dedo (mnemônico PAD) e flexionam as articulações metatarsofalângicas",
+      "en": "Adduct the 3rd–5th toes toward the axis of the 2nd toe (mnemonic PAD) and flex the metatarsophalangeal joints"
+    },
+    "relations": {
+      "pt": "Camada mais profunda do antepé junto aos interósseos dorsais",
+      "en": "Deepest layer of the forefoot alongside the dorsal interossei"
+    },
+    "clinical": {
+      "pt": "Atuam na estabilização dos dedos contra o solo durante a fase de impulso da marcha.",
+      "en": "Stabilize the toes against the ground during the push-off phase of gait."
+    }
+  },
+  "Iliotibial tract": {
+    "pt": "Trato iliotibial",
+    "en": "Iliotibial tract",
+    "la": "Tractus iliotibialis",
+    "group": {
+      "pt": "Fáscias da coxa",
+      "en": "Fasciae of the thigh"
+    },
+    "proximalInsertion": {
+      "pt": "Espessamento lateral da fáscia lata a partir da crista ilíaca, recebendo fibras do tensor da fáscia lata e do glúteo máximo",
+      "en": "Lateral thickening of the fascia lata from the iliac crest, receiving fibers from the tensor fasciae latae and gluteus maximus"
+    },
+    "distalInsertion": {
+      "pt": "Tubérculo anterolateral da tíbia (tubérculo de Gerdy)",
+      "en": "Anterolateral tubercle of the tibia (Gerdy's tubercle)"
+    },
+    "innervation": {
+      "pt": "Ramos sensitivos cutâneos laterais da coxa e do joelho",
+      "en": "Lateral cutaneous sensory branches of the thigh and knee"
+    },
+    "bloodSupply": {
+      "pt": "Ramos perfurantes da artéria circunflexa femoral lateral e genicular superior lateral",
+      "en": "Perforating branches of the lateral circumflex femoral and superior lateral genicular arteries"
+    },
+    "actions": {
+      "pt": "Transmite a tensão do glúteo máximo e tensor da fáscia lata para estabilizar lateralmente o quadril e o joelho estendido",
+      "en": "Transmits tension from the gluteus maximus and tensor fasciae latae to laterally stabilize the hip and extended knee"
+    },
+    "relations": {
+      "pt": "Recobre o trocanter maior, o vasto lateral e cruza diretamente sobre o epicôndilo lateral do fêmur",
+      "en": "Overlies the greater trochanter and vastus lateralis and crosses directly over the lateral femoral epicondyle"
+    },
+    "clinical": {
+      "pt": "O atrito repetitivo sobre o epicôndilo lateral do fêmur em corredores e ciclistas causa a síndrome da banda iliotibial (dor lateral no joelho).",
+      "en": "Repetitive friction over the lateral femoral epicondyle in runners and cyclists causes iliotibial band syndrome (lateral knee pain)."
+    }
+  },
+  "Fascia lata": {
+    "pt": "Fáscia lata",
+    "en": "Fascia lata",
+    "la": "Fascia lata",
+    "group": {
+      "pt": "Fáscias da coxa",
+      "en": "Fasciae of the thigh"
+    },
+    "proximalInsertion": {
+      "pt": "Ligamento inguinal, crista ilíaca, sacro, cóccix, túber isquiático e ramo isquiopúbico",
+      "en": "Inguinal ligament, iliac crest, sacrum, coccyx, ischial tuberosity, and ischiopubic ramus"
+    },
+    "distalInsertion": {
+      "pt": "Côndilos da tíbia, cabeça da fíbula, patela e continuidade com a fáscia crural",
+      "en": "Tibial condyles, head of the fibula, patella, and continuity with the crural fascia"
+    },
+    "innervation": {
+      "pt": "Nervos cutâneos da coxa",
+      "en": "Cutaneous nerves of the thigh"
+    },
+    "bloodSupply": {
+      "pt": "Rede vascular subcutânea e perfurante da coxa",
+      "en": "Subcutaneous and perforating vascular network of the thigh"
+    },
+    "actions": {
+      "pt": "Envolve os compartimentos musculares da coxa, otimiza o retorno venoso e envia os septos intermusculares até o fêmur",
+      "en": "Invests the muscular compartments of the thigh, enhances venous return, and sends intermuscular septa to the femur"
+    },
+    "relations": {
+      "pt": "Apresenta o hiato safeno na região anterossuperior (passagem da veia safena magna até a veia femoral) e espessa-se lateralmente no trato iliotibial",
+      "en": "Features the saphenous opening anterosuperiorly (for the great saphenous vein joining the femoral vein) and thickens laterally as the iliotibial tract"
+    },
+    "clinical": {
+      "pt": "A fáscia lata é utilizada cirurgicamente como enxerto autólogo resistente em reconstruções tendíneas e de dura-máter.",
+      "en": "Fascia lata is harvested surgically as a strong autograft for tendon and dural reconstructions."
+    }
+  },
+  "Calcaneal tendon": {
+    "pt": "Tendão do calcâneo (de Aquiles)",
+    "en": "Calcaneal tendon (Achilles tendon)",
+    "la": "Tendo calcaneus",
+    "group": {
+      "pt": "Compartimento posterior da perna",
+      "en": "Posterior compartment of the leg"
+    },
+    "proximalInsertion": {
+      "pt": "Convergência das aponeuroses dos músculos gastrocnêmio (cabeças medial e lateral) e sóleo",
+      "en": "Convergence of the aponeuroses of the gastrocnemius (medial and lateral heads) and soleus"
+    },
+    "distalInsertion": {
+      "pt": "Terço médio da face posterior da tuberosidade do calcâneo",
+      "en": "Middle third of the posterior surface of the calcaneal tuberosity"
+    },
+    "innervation": {
+      "pt": "Ramos sensitivos dos nervos sural e tibial (reflexo mediado por S1–S2)",
+      "en": "Sensory branches of the sural and tibial nerves (reflex mediated by S1–S2)"
+    },
+    "bloodSupply": {
+      "pt": "Ramos recorrentes da artéria tibial posterior e artéria fibular (zona hipovascular 2–6 cm acima da inserção)",
+      "en": "Recurrent branches of the posterior tibial and fibular arteries (watershed hypovascular zone 2–6 cm above the insertion)"
+    },
+    "actions": {
+      "pt": "Transmite a força do tríceps sural para a flexão plantar potente do pé na marcha, corrida e salto",
+      "en": "Transmits the force of the triceps surae for powerful plantarflexion of the foot during walking, running, and jumping"
+    },
+    "relations": {
+      "pt": "Tendão mais espesso e resistente do corpo humano; separado do calcâneo superior pela bolsa subtendínea do calcâneo",
+      "en": "Thickest and strongest tendon in the human body; separated from the superior calcaneus by the retrocalcaneal (subtendinous) bursa"
+    },
+    "clinical": {
+      "pt": "A zona relativamente hipovascular 2–6 cm acima do calcâneo é o local clássico de tendinopatia e ruptura aguda (avaliada pelo teste de Thompson); sua percussão testa o reflexo aquileu (S1–S2).",
+      "en": "The relatively hypovascular zone 2–6 cm above the calcaneus is the classic site of tendinopathy and acute rupture (assessed by the Thompson squeeze test); percussion tests the Achilles reflex (S1–S2)."
+    }
+  },
+  "Plantar aponeurosis": {
+    "pt": "Aponeurose plantar (fáscia plantar)",
+    "en": "Plantar aponeurosis",
+    "la": "Aponeurosis plantaris",
+    "group": {
+      "pt": "Fáscias do pé",
+      "en": "Fasciae of the foot"
+    },
+    "proximalInsertion": {
+      "pt": "Processo medial da tuberosidade do calcâneo",
+      "en": "Medial process of the calcaneal tuberosity"
+    },
+    "distalInsertion": {
+      "pt": "Cinco faixas longitudinais fixadas às bainhas fibrosas dos flexores e placas plantares dos dedos",
+      "en": "Five longitudinal slips attaching to the fibrous flexor sheaths and plantar plates of the toes"
+    },
+    "innervation": {
+      "pt": "Ramos calcâneos mediais do nervo tibial e ramos dos nervos plantares",
+      "en": "Medial calcaneal branches of the tibial nerve and branches of the plantar nerves"
+    },
+    "bloodSupply": {
+      "pt": "Ramos calcâneos e plantares das artérias tibial posterior e plantares",
+      "en": "Calcaneal and plantar branches of the posterior tibial and plantar arteries"
+    },
+    "actions": {
+      "pt": "Sustenta passivamente o arco longitudinal do pé (mecanismo de molinete na dorsiflexão dos dedos) e protege estruturas plantares profundas",
+      "en": "Passively supports the longitudinal arch of the foot (windlass mechanism during toe dorsiflexion) and protects deep plantar structures"
+    },
+    "relations": {
+      "pt": "Espessamento central espesso da fáscia plantar superficial ao flexor curto dos dedos",
+      "en": "Thick central thickening of the plantar fascia superficial to the flexor digitorum brevis"
+    },
+    "clinical": {
+      "pt": "Sobrecarga mecânica repetitiva na origem calcânea produz fasciite plantar (dor plantar matinal ao primeiro passo), frequentemente associada a osteófito calcâneo ('esporão').",
+      "en": "Repetitive mechanical overload at its calcaneal origin causes plantar fasciitis (first-step morning heel pain), often accompanied by a calcaneal osteophyte ('heel spur')."
+    }
+  },
+  "Flexor retinaculum of ankle": {
+    "pt": "Retináculo dos músculos flexores do tornozelo",
+    "en": "Flexor retinaculum of ankle",
+    "la": "Retinaculum musculorum flexorum pedis",
+    "group": {
+      "pt": "Retináculos do tornozelo",
+      "en": "Retinacula of the ankle"
+    },
+    "proximalInsertion": {
+      "pt": "Maléolo medial da tíbia",
+      "en": "Medial malleolus of the tibia"
+    },
+    "distalInsertion": {
+      "pt": "Face medial do calcâneo",
+      "en": "Medial surface of the calcaneus"
+    },
+    "innervation": {
+      "pt": "Ramos sensitivos do nervo tibial",
+      "en": "Sensory branches of the tibial nerve"
+    },
+    "bloodSupply": {
+      "pt": "Ramos maleolares mediais da artéria tibial posterior",
+      "en": "Medial malleolar branches of the posterior tibial artery"
+    },
+    "actions": {
+      "pt": "Mantém os tendões flexores profundos aplicados ao tornozelo medial e forma o teto do túnel do tarso",
+      "en": "Holds the deep flexor tendons against the medial ankle and forms the roof of the tarsal tunnel"
+    },
+    "relations": {
+      "pt": "Sob ele passam (de anterior para posterior): tendão tibial posterior, tendão flexor longo dos dedos, artéria/veias tibiais posteriores, nervo tibial e tendão flexor longo do hálux",
+      "en": "Deep to it pass (anterior to posterior): tibialis posterior tendon, flexor digitorum longus tendon, posterior tibial artery/veins, tibial nerve, and flexor hallucis longus tendon"
+    },
+    "clinical": {
+      "pt": "Compressão do nervo tibial sob este retináculo origina a síndrome do túnel do tarso (dor em queimação e parestesia plantar); o pulso tibial posterior é palpado logo atrás do maléolo medial.",
+      "en": "Compression of the tibial nerve beneath this retinaculum causes tarsal tunnel syndrome (burning pain and plantar paresthesia); the posterior tibial pulse is palpated just posterior to the medial malleolus."
+    }
+  },
+  "Superior extensor retinaculum of ankle": {
+    "pt": "Retináculo superior dos músculos extensores",
+    "en": "Superior extensor retinaculum of ankle",
+    "la": "Retinaculum musculorum extensorum superius",
+    "group": {
+      "pt": "Retináculos do tornozelo",
+      "en": "Retinacula of the ankle"
+    },
+    "proximalInsertion": {
+      "pt": "Margem anterior distal da fíbula",
+      "en": "Distal anterior border of the fibula"
+    },
+    "distalInsertion": {
+      "pt": "Margem anterior distal da tíbia",
+      "en": "Distal anterior border of the tibia"
+    },
+    "innervation": {
+      "pt": "Ramos dos nervos fibular superficial e safeno",
+      "en": "Branches of the superficial fibular and saphenous nerves"
+    },
+    "bloodSupply": {
+      "pt": "Rede maleolar anterior (ramos da artéria tibial anterior)",
+      "en": "Anterior malleolar network (branches of the anterior tibial artery)"
+    },
+    "actions": {
+      "pt": "Contém os tendões do compartimento anterior da perna acima da articulação talocrural, evitando deslocamento anterior na dorsiflexão",
+      "en": "Retains the anterior leg compartment tendons above the talocrural joint, preventing bowstringing during dorsiflexion"
+    },
+    "relations": {
+      "pt": "Cruza sobre os tendões tibial anterior, extensor longo do hálux, extensor longo dos dedos, fibular terceiro e vasos tibiais anteriores",
+      "en": "Crosses over the tibialis anterior, extensor hallucis longus, extensor digitorum longus, and fibularis tertius tendons and the anterior tibial vessels"
+    },
+    "clinical": {
+      "pt": "A artéria tibial anterior cruza sob os retináculos extensores tornando-se artéria dorsal do pé.",
+      "en": "The anterior tibial artery passes beneath the extensor retinacula to become the dorsalis pedis artery."
+    }
+  },
+  "Inferior extensor retinaculum of ankle": {
+    "pt": "Retináculo inferior dos músculos extensores",
+    "en": "Inferior extensor retinaculum of ankle",
+    "la": "Retinaculum musculorum extensorum inferius",
+    "group": {
+      "pt": "Retináculos do tornozelo",
+      "en": "Retinacula of the ankle"
+    },
+    "proximalInsertion": {
+      "pt": "Face lateral superior do calcâneo (seio do tarso)",
+      "en": "Superior lateral surface of the calcaneus (sinus tarsi)"
+    },
+    "distalInsertion": {
+      "pt": "Faixa em 'Y' (ou 'X') fixada ao maléolo medial e à aponeurose plantar / osso navicular",
+      "en": "Y-shaped (or X-shaped) band attaching to the medial malleolus and plantar aponeurosis / navicular bone"
+    },
+    "innervation": {
+      "pt": "Ramos dos nervos fibular superficial, profundo e safeno",
+      "en": "Branches of the superficial fibular, deep fibular, and saphenous nerves"
+    },
+    "bloodSupply": {
+      "pt": "Artéria dorsal do pé e rede maleolar anterior",
+      "en": "Dorsalis pedis artery and anterior malleolar network"
+    },
+    "actions": {
+      "pt": "Estabiliza os tendões extensores no dorso do tornozelo e mediopé durante a dorsiflexão",
+      "en": "Stabilizes the extensor tendons across the anterior ankle and midfoot during dorsiflexion"
+    },
+    "relations": {
+      "pt": "A artéria dorsal do pé e o nervo fibular profundo passam profundamente à sua banda medial",
+      "en": "The dorsalis pedis artery and deep fibular nerve pass deep to its medial band"
+    },
+    "clinical": {
+      "pt": "Compressão do nervo fibular profundo sob este retináculo pode gerar a síndrome do túnel do tarso anterior (dor dorsal e hipoestesia no 1º espaço interdigital).",
+      "en": "Compression of the deep fibular nerve beneath this retinaculum can cause anterior tarsal tunnel syndrome (dorsal foot pain and sensory loss in the 1st web space)."
+    }
+  },
+  "Superior fibular retinaculum": {
+    "pt": "Retináculo superior dos músculos fibulares",
+    "en": "Superior fibular retinaculum",
+    "la": "Retinaculum musculorum fibularium superius",
+    "group": {
+      "pt": "Retináculos do tornozelo",
+      "en": "Retinacula of the ankle"
+    },
+    "proximalInsertion": {
+      "pt": "Face posterior distal do maléolo lateral da fíbula",
+      "en": "Distal posterior aspect of the lateral malleolus of the fibula"
+    },
+    "distalInsertion": {
+      "pt": "Face lateral do calcâneo",
+      "en": "Lateral surface of the calcaneus"
+    },
+    "innervation": {
+      "pt": "Ramos do nervo sural",
+      "en": "Branches of the sural nerve"
+    },
+    "bloodSupply": {
+      "pt": "Ramos maleolares laterais da artéria fibular",
+      "en": "Lateral malleolar branches of the fibular artery"
+    },
+    "actions": {
+      "pt": "Principal contensor que mantém os tendões fibulares longo e curto no sulco retromaleolar lateral",
+      "en": "Primary restraint keeping the fibularis longus and brevis tendons within the lateral retromalleolar groove"
+    },
+    "relations": {
+      "pt": "Forma o teto do túnel osteofibroso retromaleolar lateral",
+      "en": "Forms the roof of the lateral retromalleolar fibro-osseous tunnel"
+    },
+    "clinical": {
+      "pt": "Sua ruptura em dorsiflexão forçada com eversão (ex.: esqui ou futebol) provoca subluxação ou luxação anterior dos tendões fibulares sobre o maléolo lateral.",
+      "en": "Rupture during forceful dorsiflexion with eversion (e.g., skiing or soccer) causes anterior subluxation or dislocation of the fibular tendons over the lateral malleolus."
+    }
+  },
+  "Inferior fibular retinaculum": {
+    "pt": "Retináculo inferior dos músculos fibulares",
+    "en": "Inferior fibular retinaculum",
+    "la": "Retinaculum musculorum fibularium inferius",
+    "group": {
+      "pt": "Retináculos do tornozelo",
+      "en": "Retinacula of the ankle"
+    },
+    "proximalInsertion": {
+      "pt": "Face lateral do calcâneo (contínuo anteriormente com o retináculo inferior dos extensores)",
+      "en": "Lateral surface of the calcaneus (continuous anteriorly with the inferior extensor retinaculum)"
+    },
+    "distalInsertion": {
+      "pt": "Tróclea fibular e face lateral do calcâneo",
+      "en": "Fibular trochlea and lateral surface of the calcaneus"
+    },
+    "innervation": {
+      "pt": "Ramos do nervo sural",
+      "en": "Branches of the sural nerve"
+    },
+    "bloodSupply": {
+      "pt": "Ramos calcâneos laterais da artéria fibular",
+      "en": "Lateral calcaneal branches of the fibular artery"
+    },
+    "actions": {
+      "pt": "Fixa os tendões dos músculos fibulares longo e curto em túneis separados junto à tróclea fibular do calcâneo",
+      "en": "Secures the fibularis longus and brevis tendons in separate tunnels at the fibular trochlea of the calcaneus"
+    },
+    "relations": {
+      "pt": "O tendão do fibular curto passa acima da tróclea fibular e o do fibular longo passa abaixo",
+      "en": "The fibularis brevis tendon passes superior to the fibular trochlea, whereas the fibularis longus tendon passes inferior to it"
+    },
+    "clinical": {
+      "pt": "Hipertrofia da tróclea fibular pode causar tenossinovite estenosante dos fibulares sob este retináculo.",
+      "en": "Hypertrophy of the fibular trochlea can cause stenosing tenosynovitis of the fibular tendons beneath this retinaculum."
+    }
+  },
+  "Medial patellar retinaculum": {
+    "pt": "Retináculo medial da patela",
+    "en": "Medial patellar retinaculum",
+    "la": "Retinaculum patellae mediale",
+    "group": {
+      "pt": "Estabilizadores do joelho",
+      "en": "Stabilizers of the knee"
+    },
+    "proximalInsertion": {
+      "pt": "Expansão aponeurótica das fibras distais do músculo vasto medial e margem medial da patela",
+      "en": "Aponeurotic expansion of the distal vastus medialis fibers and medial border of the patella"
+    },
+    "distalInsertion": {
+      "pt": "Côndilo medial da tíbia e face medial do ligamento da patela",
+      "en": "Medial tibial condyle and medial border of the patellar ligament"
+    },
+    "innervation": {
+      "pt": "Ramos articulares do nervo femoral e safeno",
+      "en": "Articular branches of the femoral and saphenous nerves"
+    },
+    "bloodSupply": {
+      "pt": "Rede arterial genicular medial",
+      "en": "Medial genicular arterial network"
+    },
+    "actions": {
+      "pt": "Auxilia na estabilização medial da patela contra deslocamento lateral (junto ao ligamento patelofemoral medial)",
+      "en": "Assists in medial stabilization of the patella against lateral displacement (together with the medial patellofemoral ligament)"
+    },
+    "relations": {
+      "pt": "Reforça a porção anteromedial da cápsula articular do joelho",
+      "en": "Reinforces the anteromedial aspect of the knee joint capsule"
+    },
+    "clinical": {
+      "pt": "Lesionado frequentemente em episódios de luxação lateral aguda da patela.",
+      "en": "Frequently torn during episodes of acute lateral patellar dislocation."
+    }
+  },
+  "Lateral patellar retinaculum": {
+    "pt": "Retináculo lateral da patela",
+    "en": "Lateral patellar retinaculum",
+    "la": "Retinaculum patellae laterale",
+    "group": {
+      "pt": "Estabilizadores do joelho",
+      "en": "Stabilizers of the knee"
+    },
+    "proximalInsertion": {
+      "pt": "Expansão fibrosa do músculo vasto lateral, trato iliotibial e margem lateral da patela",
+      "en": "Fibrous expansion of the vastus lateralis, iliotibial tract, and lateral border of the patella"
+    },
+    "distalInsertion": {
+      "pt": "Côndilo lateral da tíbia",
+      "en": "Lateral tibial condyle"
+    },
+    "innervation": {
+      "pt": "Ramos articulares dos nervos femoral e fibular comum",
+      "en": "Articular branches of the femoral and common fibular nerves"
+    },
+    "bloodSupply": {
+      "pt": "Rede arterial genicular lateral",
+      "en": "Lateral genicular arterial network"
+    },
+    "actions": {
+      "pt": "Estabiliza lateralmente a patela e reforça a cápsula anterolateral do joelho",
+      "en": "Laterally stabilizes the patella and reinforces the anterolateral knee capsule"
+    },
+    "relations": {
+      "pt": "Recebe importante contribuição de fibras do trato iliotibial",
+      "en": "Receives substantial fiber contributions from the iliotibial tract"
+    },
+    "clinical": {
+      "pt": "Retração excessiva do retináculo lateral aumenta a inclinação lateral e a pressão femoropatelar, contribuindo para condromalácia e dor anterior no joelho.",
+      "en": "Excessive tightness of the lateral retinaculum increases lateral patellar tilt and patellofemoral contact pressure, contributing to chondromalacia and anterior knee pain."
+    }
+  }
+}

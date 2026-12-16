@@ -2,6 +2,7 @@ import { Html } from '@react-three/drei';
 import { useFrame } from '@react-three/fiber';
 import { useRef } from 'react';
 import * as THREE from 'three';
+import { getAnatomyName } from '../../i18n/localeHelpers';
 import { useExplodeFollow } from './useExplodeFollow';
 
 const PIN_GEOMETRY = new THREE.SphereGeometry(0.006, 12, 12);
@@ -19,7 +20,7 @@ const PIN_ACTIVE_MATERIAL = new THREE.MeshBasicMaterial({
 const BACK_FACING_LIMIT = -0.25;
 const toCamera = new THREE.Vector3();
 
-function LandmarkPin({ landmark, isActive, language, onSelectLandmark }) {
+function LandmarkPin({ landmark, isActive, anatomyLanguage, onSelectLandmark }) {
   const meshRef = useRef(null);
   const buttonRef = useRef(null);
 
@@ -54,7 +55,7 @@ function LandmarkPin({ landmark, isActive, language, onSelectLandmark }) {
             e.stopPropagation();
             onSelectLandmark(landmark);
           }}
-          title={landmark.names[language]}
+          title={getAnatomyName(landmark, anatomyLanguage)}
           className={`flex h-5 min-w-5 items-center justify-center rounded-full border px-1 text-[10px] font-semibold shadow-lg transition ${
             isActive
               ? 'scale-115 border-amber-200 bg-amber-400 text-zinc-950 ring-2 ring-amber-400/40'
@@ -71,7 +72,7 @@ function LandmarkPin({ landmark, isActive, language, onSelectLandmark }) {
 export function LandmarkPins({
   landmarks,
   activeLandmarkId,
-  language,
+  anatomyLanguage = 'pt',
   onSelectLandmark,
   partId,
 }) {
@@ -86,7 +87,7 @@ export function LandmarkPins({
           key={lm.id}
           landmark={lm}
           isActive={activeLandmarkId === lm.id}
-          language={language}
+          anatomyLanguage={anatomyLanguage}
           onSelectLandmark={onSelectLandmark}
         />
       ))}

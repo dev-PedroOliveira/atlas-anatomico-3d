@@ -12,6 +12,7 @@ import {
   X,
 } from 'lucide-react';
 import { useState } from 'react';
+import { getAnatomyName, getLocalizedList, getLocalizedText } from '../../i18n/localeHelpers';
 import { translations } from '../../i18n/translations';
 
 const SYSTEM_DOT_CLASS = {
@@ -23,7 +24,8 @@ const SYSTEM_DOT_CLASS = {
 };
 
 export function StructureDetailsPanel({
-  language,
+  uiLanguage = 'pt',
+  anatomyLanguage = 'pt',
   showLatinSubtitle,
   structure,
   selectedStructures = [],
@@ -33,6 +35,7 @@ export function StructureDetailsPanel({
   showLandmarks,
   isIsolated,
   isDetached = false,
+  detailLoading = false,
   blocked,
   reviewMode,
   hiddenStructures,
@@ -52,16 +55,40 @@ export function StructureDetailsPanel({
   onShowWholeModel,
   embedded = false,
 }) {
-  const t = translations.pt;
+  const t = translations[uiLanguage] ?? translations.pt;
   const [mobileExpanded, setMobileExpanded] = useState(true);
 
   if (blocked || !structure) return null;
 
-  const proseLang = 'pt';
   const relatedItems = (structure.connections ?? []).map((id) => catalogById[id]).filter(Boolean);
-  const primaryName = structure.names[language];
-  const showLatin = showLatinSubtitle && language !== 'la' && structure.names.la !== primaryName;
+  const primaryName = getAnatomyName(structure, anatomyLanguage);
+  const showLatin =
+    showLatinSubtitle && anatomyLanguage !== 'la' && structure.names.la !== primaryName;
   const hasMultipleSelected = selectedStructures.length >= 2;
+  const groupText = getLocalizedText(structure.group, uiLanguage);
+  const summaryText = getLocalizedText(structure.summary, uiLanguage);
+  const functionDescText = getLocalizedText(structure.functionText, uiLanguage);
+  const proximalInsertionText = getLocalizedText(structure.proximalInsertion, uiLanguage);
+  const distalInsertionText = getLocalizedText(structure.distalInsertion, uiLanguage);
+  const actionsText = getLocalizedText(structure.actions, uiLanguage);
+  const innervationText = getLocalizedText(structure.innervation, uiLanguage);
+  const bloodSupplyText = getLocalizedText(
+    structure.bloodSupply ?? structure.vascularization,
+    uiLanguage,
+  );
+  const relationsText = getLocalizedText(structure.relations, uiLanguage);
+  const clinicalText = getLocalizedText(structure.clinical, uiLanguage);
+  const substructuresList = getLocalizedList(structure.substructures, uiLanguage);
+  const hasInsertions = Boolean(proximalInsertionText || distalInsertionText);
+  const hasRichDetails = Boolean(
+    hasInsertions ||
+      actionsText ||
+      innervationText ||
+      bloodSupplyText ||
+      relationsText ||
+      clinicalText ||
+      substructuresList.length > 0,
+  );
 
   const panel = (
     <div
@@ -76,6 +103,7 @@ export function StructureDetailsPanel({
           <div className="min-w-0 flex-1">
             <p className="text-[10px] font-medium uppercase tracking-wider text-zinc-500">
               {t.systems[structure.system]} · {t.regions[structure.region]}
+              {groupText ? ` · ${groupText}` : ''}
             </p>
             <h2 className="mt-0.5 text-base font-medium leading-snug text-white">
               {primaryName}
@@ -91,7 +119,7 @@ export function StructureDetailsPanel({
                 type="button"
                 onClick={() => setMobileExpanded((prev) => !prev)}
                 className="rounded-lg p-1.5 text-zinc-400 hover:bg-white/8 hover:text-white lg:hidden"
-                aria-label="Alternar detalhes"
+                aria-label={t.toggleDetailsAria}
               >
                 {mobileExpanded ? (
                   <ChevronDown className="h-4 w-4" />
@@ -137,20 +165,20 @@ export function StructureDetailsPanel({
             <div className="mb-3 rounded-xl border border-white/10 bg-zinc-950/60 p-2.5">
               <div className="flex items-center justify-between gap-2">
                 <p className="text-[10px] font-semibold uppercase tracking-wider text-zinc-400">
-                  Selecionados ({selectedStructures.length})
+                  {t.selectedCountTitle(selectedStructures.length)}
                 </p>
                 <button
                   type="button"
                   onClick={onClearSelection}
                   className="rounded-md px-1.5 py-0.5 text-[10px] font-medium text-zinc-400 transition hover:bg-white/8 hover:text-zinc-100"
                 >
-                  Limpar
+                  {t.clearLabel}
                 </button>
               </div>
               <div className="custom-scrollbar mt-1.5 max-h-40 space-y-1 overflow-y-auto pr-0.5">
                 {selectedStructures.map((item) => {
                   const isActive = item.id === structure.id;
-                  const itemLabel = item.names?.[language] ?? item.names?.pt ?? item.id;
+                  const itemLabel = getAnatomyName(item, anatomyLanguage) || item.id;
                   const dotClass = SYSTEM_DOT_CLASS[item.system] ?? 'bg-zinc-400';
                   return (
                     <div
@@ -177,8 +205,8 @@ export function StructureDetailsPanel({
                       <button
                         type="button"
                         onClick={() => onRemoveSelectedStructure?.(item.id)}
-                        aria-label={`Remover ${itemLabel} da seleção`}
-                        title="Remover da seleção"
+                        aria-label={t.removeFromSelectionAria(itemLabel)}
+                        title={t.removeFromSelectionTooltip}
                         className="mr-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-md text-zinc-400 transition hover:bg-white/10 hover:text-white"
                       >
                         <X className="h-3 w-3" />
@@ -199,11 +227,11 @@ export function StructureDetailsPanel({
                 title={
                   hasMultipleSelected
                     ? isIsolated
-                      ? 'Mostrar contexto'
-                      : `Isolar ${selectedStructures.length} estruturas`
+                      ? t.exitIsolateButton
+                      : t.isolateMultipleTooltip(selectedStructures.length)
                     : isIsolated
-                      ? 'Mostrar contexto'
-                      : 'Isolar estrutura'
+                      ? t.exitIsolateButton
+                      : t.isolateButton
                 }
                 className={`flex min-h-[34px] items-center justify-center gap-1.5 rounded-xl border px-2.5 py-1.5 text-xs font-medium transition ${
                   isIsolated
@@ -212,7 +240,7 @@ export function StructureDetailsPanel({
                 }`}
               >
                 <Focus className="h-3.5 w-3.5 shrink-0" />
-                <span className="truncate">{isIsolated ? 'Contexto' : 'Isolar'}</span>
+                <span className="truncate">{isIsolated ? t.contextShort : t.isolateShort}</span>
               </button>
 
               {!reviewMode && (
@@ -221,7 +249,7 @@ export function StructureDetailsPanel({
                   onClick={onHideSelected}
                   title={
                     hasMultipleSelected
-                      ? `Ocultar ${selectedStructures.length} estruturas`
+                      ? t.hideMultipleTooltip(selectedStructures.length)
                       : t.hideSelectedLabel
                   }
                   className="flex min-h-[34px] items-center justify-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.04] px-2.5 py-1.5 text-xs font-medium text-zinc-300 transition hover:border-white/20 hover:bg-white/[0.08] hover:text-white"
@@ -237,10 +265,10 @@ export function StructureDetailsPanel({
                   onClick={isDetached ? onRestoreExploded : onExplodeSelected}
                   title={
                     isDetached
-                      ? 'Devolver ao corpo'
+                      ? t.returnToBodyTooltip
                       : hasMultipleSelected
-                        ? `Destacar ${selectedStructures.length} estruturas juntas`
-                        : 'Destacar peça para fora do corpo'
+                        ? t.detachMultipleTooltip(selectedStructures.length)
+                        : t.detachTooltip
                   }
                   className={`flex min-h-[34px] items-center justify-center gap-1.5 rounded-xl border px-2.5 py-1.5 text-xs font-medium transition ${
                     isDetached
@@ -253,7 +281,7 @@ export function StructureDetailsPanel({
                   ) : (
                     <Expand className="h-3.5 w-3.5 shrink-0" />
                   )}
-                  <span className="truncate">{isDetached ? 'Devolver' : 'Destacar'}</span>
+                  <span className="truncate">{isDetached ? t.returnShort : t.detachShort}</span>
                 </button>
               )}
             </div>
@@ -268,7 +296,7 @@ export function StructureDetailsPanel({
               >
                 <Focus className="h-3.5 w-3.5 shrink-0" />
                 <span className="truncate">
-                  {hasMultipleSelected ? 'Focar peças' : t.focusExplodedLabel}
+                  {hasMultipleSelected ? t.focusMultipleExplodedLabel : t.focusExplodedLabel}
                 </span>
               </button>
               <button
@@ -296,7 +324,7 @@ export function StructureDetailsPanel({
                     title={t.hiddenRestoreLabel}
                     className="flex min-h-[32px] items-center justify-between gap-2 rounded-lg px-2 py-1 text-left text-xs text-zinc-300 transition hover:bg-white/8 hover:text-white"
                   >
-                    <span className="truncate">{hidden.names[language]}</span>
+                    <span className="truncate">{getAnatomyName(hidden, anatomyLanguage)}</span>
                     <Eye className="h-3.5 w-3.5 shrink-0 text-zinc-400" />
                   </button>
                 ))}
@@ -307,11 +335,112 @@ export function StructureDetailsPanel({
           <div className="space-y-3.5">
             {/* Descrição + função em bloco único compacto */}
             <div className="space-y-1.5 text-xs leading-relaxed">
-              <p className="text-zinc-200">{structure.summary[proseLang]}</p>
-              {structure.functionText?.[proseLang] && (
-                <p className="text-neutral-400">{structure.functionText[proseLang]}</p>
+              {summaryText && <p className="text-zinc-200">{summaryText}</p>}
+              {functionDescText && !actionsText && (
+                <p className="text-neutral-400">{functionDescText}</p>
               )}
             </div>
+
+            {/* Skeleton discreto apenas para blocos sob demanda ainda carregando */}
+            {detailLoading && !hasRichDetails && (
+              <div className="space-y-2 border-t border-white/8 pt-3" aria-busy="true">
+                <div className="h-3 w-28 animate-pulse rounded bg-white/8" />
+                <div className="h-10 w-full animate-pulse rounded-xl bg-white/[0.04]" />
+              </div>
+            )}
+
+            {/* Ficha enriquecida sob demanda (apenas campos presentes) */}
+            {hasRichDetails && (
+              <div className="space-y-2.5 border-t border-white/8 pt-3 text-xs leading-relaxed">
+                {hasInsertions && (
+                  <div className="grid gap-1.5">
+                    {proximalInsertionText && (
+                      <div className="rounded-xl border border-white/8 bg-zinc-950/55 px-3 py-2">
+                        <p className="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">
+                          {t.detailProximalInsertion}
+                        </p>
+                        <p className="mt-0.5 text-zinc-200">{proximalInsertionText}</p>
+                      </div>
+                    )}
+                    {distalInsertionText && (
+                      <div className="rounded-xl border border-white/8 bg-zinc-950/55 px-3 py-2">
+                        <p className="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">
+                          {t.detailDistalInsertion}
+                        </p>
+                        <p className="mt-0.5 text-zinc-200">{distalInsertionText}</p>
+                      </div>
+                    )}
+                  </div>
+                )}
+
+                {actionsText && (
+                  <div>
+                    <p className="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">
+                      {t.detailActions}
+                    </p>
+                    <p className="mt-0.5 text-zinc-200">{actionsText}</p>
+                  </div>
+                )}
+
+                {innervationText && (
+                  <div>
+                    <p className="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">
+                      {t.detailInnervation}
+                    </p>
+                    <p className="mt-0.5 text-zinc-200">{innervationText}</p>
+                  </div>
+                )}
+
+                {bloodSupplyText && (
+                  <div>
+                    <p className="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">
+                      {t.detailBloodSupply}
+                    </p>
+                    <p className="mt-0.5 text-zinc-200">{bloodSupplyText}</p>
+                  </div>
+                )}
+
+                {relationsText && (
+                  <div>
+                    <p className="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">
+                      {t.detailRelations}
+                    </p>
+                    <p className="mt-0.5 text-zinc-300">{relationsText}</p>
+                  </div>
+                )}
+
+                {clinicalText && (
+                  <div className="rounded-r-xl border-l-2 border-zinc-400/60 bg-white/[0.03] py-2 pl-3 pr-2.5">
+                    <p className="text-[10px] font-semibold uppercase tracking-wider text-zinc-400">
+                      {t.detailClinical}
+                    </p>
+                    <p className="mt-0.5 text-zinc-200">{clinicalText}</p>
+                  </div>
+                )}
+
+                {substructuresList.length > 0 && (
+                  <div>
+                    <p className="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">
+                      {t.detailSubstructures(substructuresList.length)}
+                    </p>
+                    <ul className="mt-1 space-y-1">
+                      {substructuresList.map((sub) => (
+                        <li
+                          key={sub}
+                          className="flex items-start gap-2 text-[11px] text-zinc-300"
+                        >
+                          <span
+                            aria-hidden="true"
+                            className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-zinc-500"
+                          />
+                          <span>{sub}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+              </div>
+            )}
 
             {/* Lista limpa de Acidentes Anatômicos */}
             {landmarks && landmarks.length > 0 && (
@@ -375,14 +504,18 @@ export function StructureDetailsPanel({
                               isActive ? 'font-medium text-white' : 'text-zinc-200'
                             }`}
                           >
-                            {lm.names[language]}
+                            {getAnatomyName(lm, anatomyLanguage)}
                           </p>
-                          {language !== 'la' && (
-                            <p className="mt-0.5 text-xs italic text-neutral-400">{lm.names.la}</p>
-                          )}
+                          {showLatinSubtitle &&
+                            anatomyLanguage !== 'la' &&
+                            lm.names.la !== getAnatomyName(lm, anatomyLanguage) && (
+                              <p className="mt-0.5 text-xs italic text-neutral-400">
+                                {lm.names.la}
+                              </p>
+                            )}
                           {isActive && (
                             <p className="mt-1.5 text-[11px] leading-relaxed text-zinc-300">
-                              {lm.description[proseLang]}
+                              {getLocalizedText(lm.description, uiLanguage)}
                             </p>
                           )}
                         </div>
@@ -406,7 +539,7 @@ export function StructureDetailsPanel({
                       onClick={() => onSelectRelated(rel)}
                       className="inline-flex items-center gap-1 rounded-lg border border-white/10 bg-white/5 px-2.5 py-1 text-[11px] font-medium text-zinc-200 transition hover:border-white/25 hover:text-white"
                     >
-                      <span>{rel.names[language]}</span>
+                      <span>{getAnatomyName(rel, anatomyLanguage)}</span>
                       <ArrowUpRight className="h-3 w-3 text-zinc-400" />
                     </button>
                   ))}

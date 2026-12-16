@@ -11,6 +11,8 @@ import { isPosteriorStructure } from '../../utils/camera';
 import { isPointClipped } from '../../utils/cutPlane';
 import { computeSystemExplodeOffsets } from '../../utils/explode';
 import { isFasciaOrBursa, resolveDynamicAnatomyEntry } from '../../utils/zAnatomyCatalog';
+import { disposeMaterialPool } from '../../utils/webglLifecycle';
+import { sharedGltfCache } from './gltfCache';
 import { EXPLODE_FRAME_PRIORITY, explodeWrapperName } from './useExplodeFollow';
 
 const NOOP_RAYCAST = () => {};
@@ -85,6 +87,7 @@ function applyMaterialClip(mat, planes, hasClipPlane) {
 function GlbScene({
   system,
   url,
+  active = true,
   layer,
   showFascia,
   selectedId,
@@ -244,6 +247,19 @@ function GlbScene({
   }, [gltf.scene, system]);
 
   useEffect(() => {
+    sharedGltfCache.acquire(url, gltf.scene, { disposeOnEvict: true });
+    return () => {
+      sharedGltfCache.release(url);
+    };
+  }, [gltf.scene, url]);
+
+  useEffect(() => {
+    return () => {
+      disposeMaterialPool(materialPool);
+    };
+  }, [materialPool]);
+
+  useEffect(() => {
     onCatalogDiscovered?.(system, discoveredStructures);
   }, [discoveredStructures, onCatalogDiscovered, system]);
 
@@ -344,6 +360,7 @@ function GlbScene({
   ]);
 
   useFrame((_, delta) => {
+    if (!active) return;
     const dt = Math.min(delta, 0.05);
     let needsNextFrame = false;
     const group = systemGroupRef.current;
@@ -603,7 +620,7 @@ function GlbScene({
       <primitive
         object={clonedScene}
         onClick={(e) => {
-          if (!layer.visible || fadeRef.current.target === 0) return;
+          if (!active || !layer.visible || fadeRef.current.target === 0) return;
           if (e.delta > 6) return;
           if (clipPlane && isPointClipped(e.point, clipPlane)) return;
           e.stopPropagation();

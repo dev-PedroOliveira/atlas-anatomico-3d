@@ -4,13 +4,13 @@ import { translations } from '../../i18n/translations';
 
 export function StudyDock({
   open = true,
-  language = 'pt',
+  uiLanguage = 'pt',
   selectedTitle,
   cameraBar,
   onClose,
   structureContent,
 }) {
-  const t = language === 'en' ? translations.en : translations.pt;
+  const t = translations[uiLanguage] ?? translations.pt;
   // Estados de altura no celular e tablet: 'peek' (mínimo), 'half' (padrão), 'full' (expandido)
   const [sheetSize, setSheetSize] = useState('half');
 
@@ -52,7 +52,7 @@ export function StudyDock({
         <button
           type="button"
           onClick={cycleSize}
-          aria-label="Ajustar altura do painel"
+          aria-label={t.studyResizeAria}
           className="flex w-full items-center justify-center pt-2.5 pb-1 xl:hidden"
         >
           <span className="h-1 w-10 rounded-full bg-white/25" />
@@ -63,7 +63,7 @@ export function StudyDock({
           <div className="flex min-w-0 items-center gap-2">
             <BookOpen className="h-3.5 w-3.5 shrink-0 text-zinc-300" />
             <h2 className="shrink-0 text-xs font-semibold text-zinc-100">
-              {t.studyStructureTab ?? 'Estrutura'}
+              {t.studyStructureTab}
             </h2>
             {sheetSize === 'peek' && selectedTitle && (
               <span className="truncate text-xs text-zinc-400 xl:hidden">
@@ -76,8 +76,8 @@ export function StudyDock({
             <button
               type="button"
               onClick={sheetSize === 'peek' ? togglePeek : toggleExpand}
-              aria-label={sheetSize === 'full' ? 'Reduzir painel' : 'Expandir painel'}
-              title={sheetSize === 'full' ? 'Reduzir painel' : 'Expandir painel'}
+              aria-label={sheetSize === 'full' ? t.studyCollapseAria : t.studyExpandAria}
+              title={sheetSize === 'full' ? t.studyCollapseAria : t.studyExpandAria}
               className="flex h-8 w-8 items-center justify-center rounded-xl text-zinc-400 transition hover:bg-white/10 hover:text-white xl:hidden"
             >
               {sheetSize === 'full' ? (
@@ -91,18 +91,18 @@ export function StudyDock({
               <button
                 type="button"
                 onClick={togglePeek}
-                aria-label="Minimizar painel"
-                title="Minimizar para ver o modelo 3D"
+                aria-label={t.studyMinimizeAria}
+                title={t.studyMinimizeTooltip}
                 className="flex h-8 items-center justify-center rounded-xl px-2 text-[11px] font-medium text-zinc-400 transition hover:bg-white/10 hover:text-white xl:hidden"
               >
-                Ver 3D
+                {t.studyView3dShort}
               </button>
             )}
 
             <button
               type="button"
               onClick={onClose}
-              aria-label={t.studyClose ?? 'Fechar painel'}
+              aria-label={t.studyClose}
               className="flex h-8 w-8 items-center justify-center rounded-xl text-zinc-400 transition hover:bg-white/10 hover:text-white"
             >
               <X className="h-4 w-4" />

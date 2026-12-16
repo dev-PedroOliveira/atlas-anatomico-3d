@@ -1,0 +1,483 @@
+{
+  "External abdominal oblique muscle": {
+    "pt": "Músculo oblíquo externo do abdome",
+    "en": "External abdominal oblique muscle",
+    "la": "Musculus obliquus externus abdominis",
+    "group": {
+      "pt": "Parede anterolateral do abdome (camada superficial)",
+      "en": "Anterolateral abdominal wall (superficial layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Faces externas das 5ª a 12ª costelas (interdigitando-se com o serrátil anterior e o latíssimo do dorso)",
+      "en": "External surfaces of the 5th–12th ribs (interdigitating with the serratus anterior and latissimus dorsi)"
+    },
+    "distalInsertion": {
+      "pt": "Linha alba (via folheto anterior da bainha do reto), tubérculo púbico e metade anterior do lábio externo da crista ilíaca; margem inferior forma o ligamento inguinal",
+      "en": "Linea alba (via the anterior layer of the rectus sheath), pubic tubercle, and anterior half of the external lip of the iliac crest; its inferior border forms the inguinal ligament"
+    },
+    "innervation": {
+      "pt": "Ramos anteriores dos seis últimos nervos torácicos (T7–T11 toracoabdominais e T12 subcostal)",
+      "en": "Anterior rami of the inferior six thoracic nerves (T7–T11 thoracoabdominal nerves and T12 subcostal nerve)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias intercostais posteriores inferiores, subcostal, epigástrica superior e circunflexa ilíaca profunda",
+      "en": "Lower posterior intercostal, subcostal, superior epigastric, and deep circumflex iliac arteries"
+    },
+    "actions": {
+      "pt": "Comprime e sustenta as vísceras abdominais, flexiona o tronco (bilateralmente) e roda o tronco para o lado OPOSTO (unilateralmente)",
+      "en": "Compresses and supports the abdominal viscera, flexes the trunk (bilaterally), and rotates the trunk to the OPPOSITE side (unilaterally)"
+    },
+    "relations": {
+      "pt": "Fibras seguem direção inferomedial ('mãos nos bolsos'); sua aponeurose forma a parede anterior do canal inguinal e o anel inguinal superficial",
+      "en": "Fibers run inferomedially ('hands in pockets'); its aponeurosis forms the anterior wall of the inguinal canal and the superficial inguinal ring"
+    },
+    "clinical": {
+      "pt": "A abertura triangular em sua aponeurose acima do tubérculo púbico (anel inguinal superficial) é o ponto de saída das hérnias inguinais para o escroto ou grande lábio.",
+      "en": "The triangular opening in its aponeurosis superior to the pubic tubercle (superficial inguinal ring) is the exit point for inguinal hernias into the scrotum or labium majus."
+    }
+  },
+  "Internal abdominal oblique muscle": {
+    "pt": "Músculo oblíquo interno do abdome",
+    "en": "Internal abdominal oblique muscle",
+    "la": "Musculus obliquus internus abdominis",
+    "group": {
+      "pt": "Parede anterolateral do abdome (camada intermédia)",
+      "en": "Anterolateral abdominal wall (intermediate layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Fáscia toracolombar, dois terços anteriores da crista ilíaca e metade/dois terços laterais do ligamento inguinal",
+      "en": "Thoracolumbar fascia, anterior two-thirds of the iliac crest, and lateral half to two-thirds of the inguinal ligament"
+    },
+    "distalInsertion": {
+      "pt": "Margens inferiores das 10ª a 12ª costelas, linha alba (via bainha do reto) e crista/linha pectínea do púbis pela foice inguinal (tendão conjunto)",
+      "en": "Inferior borders of the 10th–12th ribs, linea alba (via the rectus sheath), and pubic crest/pecten pubis via the conjoint tendon (inguinal falx)"
+    },
+    "innervation": {
+      "pt": "Nervos toracoabdominais (T7–T11), subcostal (T12) e primeiros nervos lombares (ílio-hipogástrico e ilioinguinal, L1)",
+      "en": "Thoracoabdominal nerves (T7–T11), subcostal nerve (T12), and first lumbar nerves (iliohypogastric and ilioinguinal nerves, L1)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias epigástricas superior e inferior, subcostal e circunflexa ilíaca profunda",
+      "en": "Superior and inferior epigastric, subcostal, and deep circumflex iliac arteries"
+    },
+    "actions": {
+      "pt": "Comprime e sustenta as vísceras abdominais, flexiona o tronco e roda o tronco para o MESMO lado (sinergista do oblíquo externo contralateral)",
+      "en": "Compresses and supports the abdominal viscera, flexes the trunk, and rotates the trunk to the SAME side (synergist with the contralateral external oblique)"
+    },
+    "relations": {
+      "pt": "Fibras em leque superomedial; forma parte do teto do canal inguinal e dá origem às fibras do músculo cremáster",
+      "en": "Fibers fan out superomedially; forms part of the roof of the inguinal canal and gives rise to the fibers of the cremaster muscle"
+    },
+    "clinical": {
+      "pt": "Entre o oblíquo interno e o transverso do abdome situa-se o plano neurovascular abdominal — alvo do bloqueio do plano transverso abdominal (TAP block) para analgesia cirúrgica.",
+      "en": "Between the internal oblique and transversus abdominis lies the abdominal neurovascular plane — the target of the transversus abdominis plane (TAP) block for surgical analgesia."
+    }
+  },
+  "Transversus abdominis muscle": {
+    "pt": "Músculo transverso do abdome",
+    "en": "Transversus abdominis muscle",
+    "la": "Musculus transversus abdominis",
+    "group": {
+      "pt": "Parede anterolateral do abdome (camada profunda)",
+      "en": "Anterolateral abdominal wall (deep layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Faces internas das 7ª a 12ª cartilagens costais, fáscia toracolombar, crista ilíaca e terço lateral do ligamento inguinal",
+      "en": "Internal surfaces of the 7th–12th costal cartilages, thoracolumbar fascia, iliac crest, and lateral third of the inguinal ligament"
+    },
+    "distalInsertion": {
+      "pt": "Linha alba (aponeurose abdominal), crista púbica e linha pectínea do púbis via foice inguinal (tendão conjunto)",
+      "en": "Linea alba (abdominal aponeurosis), pubic crest, and pecten pubis via the conjoint tendon (inguinal falx)"
+    },
+    "innervation": {
+      "pt": "Nervos toracoabdominais (T7–T11), subcostal (T12) e nervos ílio-hipogástrico e ilioinguinal (L1)",
+      "en": "Thoracoabdominal nerves (T7–T11), subcostal nerve (T12), and iliohypogastric and ilioinguinal nerves (L1)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias circunflexa ilíaca profunda, epigástrica inferior e intercostais inferiores",
+      "en": "Deep circumflex iliac, inferior epigastric, and lower intercostal arteries"
+    },
+    "actions": {
+      "pt": "Principal compressor das vísceras abdominais (aumenta a pressão intra-abdominal na tosse, defecação e parto) e estabilizador profundo do tronco/coluna lombar",
+      "en": "Primary compressor of the abdominal viscera (increases intra-abdominal pressure during coughing, defecation, and parturition) and deep stabilizer of the trunk and lumbar spine"
+    },
+    "relations": {
+      "pt": "Fibras horizontais profundas ao oblíquo interno e imediatamente superficiais à fáscia transversalis",
+      "en": "Horizontal fibers deep to the internal oblique and immediately superficial to the transversalis fascia"
+    },
+    "clinical": {
+      "pt": "Ativado antecipadamente antes dos movimentos dos membros para estabilizar a coluna lombar; compõe com o oblíquo interno a foice inguinal (tendão conjunto) que reforça a parede posterior medial do canal inguinal.",
+      "en": "Activated anticipatorily before limb movements to stabilize the lumbar spine; joins with the internal oblique to form the conjoint tendon (inguinal falx), reinforcing the medial posterior wall of the inguinal canal."
+    }
+  },
+  "Rectus abdominis muscle": {
+    "pt": "Músculo reto do abdome",
+    "en": "Rectus abdominis muscle",
+    "la": "Musculus rectus abdominis",
+    "group": {
+      "pt": "Parede anterior do abdome",
+      "en": "Anterior abdominal wall"
+    },
+    "proximalInsertion": {
+      "pt": "Sínfise púbica e crista púbica",
+      "en": "Pubic symphysis and pubic crest"
+    },
+    "distalInsertion": {
+      "pt": "Processo xifoide e 5ª a 7ª cartilagens costais",
+      "en": "Xiphoid process and 5th–7th costal cartilages"
+    },
+    "innervation": {
+      "pt": "Nervos toracoabdominais (ramos anteriores de T7–T11) e nervo subcostal (T12)",
+      "en": "Thoracoabdominal nerves (anterior rami of T7–T11) and subcostal nerve (T12)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias epigástrica superior (da torácica interna) e epigástrica inferior (da ilíaca externa), que se anastomosam em sua face posterior",
+      "en": "Superior epigastric artery (from the internal thoracic) and inferior epigastric artery (from the external iliac), which anastomose on its posterior surface"
+    },
+    "actions": {
+      "pt": "Principal flexor do tronco (coluna lombar), comprime as vísceras abdominais e estabiliza a inclinação pélvica",
+      "en": "Primary flexor of the trunk (lumbar spine), compresses the abdominal viscera, and stabilizes pelvic tilt"
+    },
+    "relations": {
+      "pt": "Envolto pela bainha do reto e dividido por 3 a 4 intersecções tendíneas; abaixo da linha arqueada, toda a aponeurose passa à sua frente e ele repousa diretamente sobre a fáscia transversalis",
+      "en": "Enclosed by the rectus sheath and divided by 3–4 tendinous intersections; inferior to the arcuate line, all aponeuroses pass anterior to it and it rests directly on the transversalis fascia"
+    },
+    "clinical": {
+      "pt": "Afastamento dos retos na linha média gera diástase abdominal; a anastomose entre artérias epigástricas superior e inferior na sua face posterior forma uma via colateral importante na coarctação da aorta.",
+      "en": "Separation of the recti at the midline causes diastasis recti; the anastomosis between the superior and inferior epigastric arteries on its posterior surface forms an important collateral pathway in coarctation of the aorta."
+    }
+  },
+  "Pyramidalis muscle": {
+    "pt": "Músculo piramidal",
+    "en": "Pyramidalis muscle",
+    "la": "Musculus pyramidalis",
+    "group": {
+      "pt": "Parede anterior do abdome",
+      "en": "Anterior abdominal wall"
+    },
+    "proximalInsertion": {
+      "pt": "Face anterior do corpo do púbis e ligamento púbico anterior",
+      "en": "Anterior surface of the body of the pubis and anterior pubic ligament"
+    },
+    "distalInsertion": {
+      "pt": "Linha alba (porção inferior)",
+      "en": "Linea alba (inferior portion)"
+    },
+    "innervation": {
+      "pt": "Nervo subcostal (T12) / nervo ílio-hipogástrico (L1)",
+      "en": "Subcostal nerve (T12) / iliohypogastric nerve (L1)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria epigástrica inferior",
+      "en": "Inferior epigastric artery"
+    },
+    "actions": {
+      "pt": "Tensiona a porção inferior da linha alba",
+      "en": "Tenses the inferior portion of the linea alba"
+    },
+    "relations": {
+      "pt": "Pequeno músculo triangular situado dentro da bainha do reto, anteriormente à extremidade inferior do reto do abdome",
+      "en": "Small triangular muscle located within the rectus sheath, anterior to the inferior end of the rectus abdominis"
+    },
+    "clinical": {
+      "pt": "Ausente em cerca de 20% da população; usado por cirurgiões como ponto de referência exato para localizar a linha média na incisão suprapúbica (Pfannenstiel).",
+      "en": "Absent in approximately 20% of the population; used by surgeons as an exact landmark to locate the midline during a suprapubic (Pfannenstiel) incision."
+    }
+  },
+  "Psoas major": {
+    "pt": "Músculo psoas maior",
+    "en": "Psoas major muscle",
+    "la": "Musculus psoas major",
+    "group": {
+      "pt": "Parede posterior do abdome (compartimento iliopsoas)",
+      "en": "Posterior abdominal wall (iliopsoas compartment)"
+    },
+    "proximalInsertion": {
+      "pt": "Faces laterais dos corpos vertebrais de T12–L5, discos intervertebrais correspondentes e processos transversos (costiformes) de L1–L5",
+      "en": "Lateral surfaces of the T12–L5 vertebral bodies, corresponding intervertebral discs, and transverse processes of L1–L5"
+    },
+    "distalInsertion": {
+      "pt": "Trocanter menor do fêmur (unido ao músculo ilíaco como tendão do iliopsoas)",
+      "en": "Lesser trochanter of the femur (uniting with the iliacus as the iliopsoas tendon)"
+    },
+    "innervation": {
+      "pt": "Ramos anteriores dos nervos espinais lombares L1–L3",
+      "en": "Anterior rami of lumbar spinal nerves L1–L3"
+    },
+    "bloodSupply": {
+      "pt": "Ramos lombares da artéria iliolombar e artérias lombares",
+      "en": "Lumbar branches of the iliolumbar artery and lumbar arteries"
+    },
+    "actions": {
+      "pt": "Flexiona vigorosamente a coxa no quadril (com o ilíaco), flexiona o tronco sobre a coxa fixa e inclina lateralmente a coluna lombar",
+      "en": "Powerfully flexes the thigh at the hip joint (with the iliacus), flexes the trunk on a fixed thigh, and laterally flexes the lumbar spine"
+    },
+    "relations": {
+      "pt": "O plexo lombar forma-se em seu interior; o nervo genitofemoral perfura sua face anterior; os ureteres e vasos gonadais cruzam anteriormente sobre ele",
+      "en": "The lumbar plexus forms within its substance; the genitofemoral nerve pierces its anterior surface; the ureters and gonadal vessels cross anteriorly over it"
+    },
+    "clinical": {
+      "pt": "Sinal do psoas positivo (dor à extensão passiva do quadril direito) sugere apendicite retrocecal irritando a fáscia do psoas; abscessos vertebrais (mal de Pott) podem dissecar ao longo de sua bainha até a região inguinal.",
+      "en": "A positive psoas sign (pain on passive right hip extension) suggests retrocecal appendicitis irritating the psoas fascia; vertebral abscesses (Pott disease) can track along its sheath to the inguinal region."
+    }
+  },
+  "Quadratus lumborum muscle": {
+    "pt": "Músculo quadrado do lombo",
+    "en": "Quadratus lumborum muscle",
+    "la": "Musculus quadratus lumborum",
+    "group": {
+      "pt": "Parede posterior do abdome",
+      "en": "Posterior abdominal wall"
+    },
+    "proximalInsertion": {
+      "pt": "Lábio interno da crista ilíaca e ligamento iliolombar",
+      "en": "Internal lip of the iliac crest and iliolumbar ligament"
+    },
+    "distalInsertion": {
+      "pt": "Metade medial da margem inferior da 12ª costela e extremidades dos processos transversos (costiformes) de L1–L4",
+      "en": "Medial half of the inferior border of the 12th rib and tips of the transverse processes of L1–L4"
+    },
+    "innervation": {
+      "pt": "Ramos anteriores do nervo subcostal (T12) e dos nervos lombares L1–L4",
+      "en": "Anterior rami of the subcostal nerve (T12) and lumbar spinal nerves L1–L4"
+    },
+    "bloodSupply": {
+      "pt": "Artéria iliolombar e artérias lombares",
+      "en": "Iliolumbar artery and lumbar arteries"
+    },
+    "actions": {
+      "pt": "Fixa e abaixa a 12ª costela durante a inspiração (ancoragem para o diafragma), inclina lateralmente a coluna lombar (unilateral) e estende a coluna lombar (bilateral)",
+      "en": "Fixes and depresses the 12th rib during inspiration (anchoring the diaphragm), laterally flexes the lumbar spine (unilaterally), and extends the lumbar spine (bilaterally)"
+    },
+    "relations": {
+      "pt": "Situa-se lateralmente ao psoas maior; os rins e os nervos subcostal, ílio-hipogástrico e ilioinguinal cruzam diretamente sobre sua face anterior",
+      "en": "Lies lateral to the psoas major; the kidneys and the subcostal, iliohypogastric, and ilioinguinal nerves cross directly over its anterior surface"
+    },
+    "clinical": {
+      "pt": "Acessos cirúrgicos lombares aos rins (nefrectomia) através desta região colocam em risco o nervo ílio-hipogástrico, podendo causar hipoestesia suprapúbica.",
+      "en": "Lumbar surgical approaches to the kidneys (nephrectomy) through this region place the iliohypogastric nerve at risk, potentially causing suprapubic hypoesthesia."
+    }
+  },
+  "Linea alba": {
+    "pt": "Linha alba",
+    "en": "Linea alba",
+    "la": "Linea alba",
+    "group": {
+      "pt": "Aponeuroses da parede anterior do abdome",
+      "en": "Aponeuroses of the anterior abdominal wall"
+    },
+    "proximalInsertion": {
+      "pt": "Processo xifoide do esterno",
+      "en": "Xiphoid process of the sternum"
+    },
+    "distalInsertion": {
+      "pt": "Sínfise púbica (entrelaçamento mediano das aponeuroses dos oblíquos externo/interno e transverso do abdome)",
+      "en": "Pubic symphysis (midline interlacing of the aponeuroses of the external oblique, internal oblique, and transversus abdominis)"
+    },
+    "innervation": {
+      "pt": "Ramos cutâneos anteriores dos nervos toracoabdominais",
+      "en": "Anterior cutaneous branches of the thoracoabdominal nerves"
+    },
+    "bloodSupply": {
+      "pt": "Ramos terminais mínimos das artérias epigástricas (estrutura praticamente avascular)",
+      "en": "Minimal terminal branches of the epigastric arteries (virtually avascular structure)"
+    },
+    "actions": {
+      "pt": "Rafe fibrosa mediana que ancora os músculos anterolaterais do abdome e separa os dois músculos retos do abdome",
+      "en": "Median fibrous raphe that anchors the anterolateral abdominal muscles and separates the two rectus abdominis muscles"
+    },
+    "relations": {
+      "pt": "Atravessada pelo anel umbilical no nível do dermátomo T10; mais larga acima do umbigo e mais estreita abaixo",
+      "en": "Traversed by the umbilical ring at the T10 dermatome level; wider superior to the umbilicus and narrower inferior to it"
+    },
+    "clinical": {
+      "pt": "Via preferencial para laparotomias medianas por ser avascular e não seccionar grandes nervos motores; local de hérnias epigástricas, umbilicais e incisionais.",
+      "en": "Preferred route for midline laparotomies because it is avascular and avoids transecting major motor nerves; common site of epigastric, umbilical, and incisional hernias."
+    }
+  },
+  "Inguinal ligament": {
+    "pt": "Ligamento inguinal (de Poupart)",
+    "en": "Inguinal ligament",
+    "la": "Ligamentum inguinale",
+    "group": {
+      "pt": "Região inguinal e parede abdominal",
+      "en": "Inguinal region and abdominal wall"
+    },
+    "proximalInsertion": {
+      "pt": "Espinha ilíaca anterossuperior (EIAS)",
+      "en": "Anterior superior iliac spine (ASIS)"
+    },
+    "distalInsertion": {
+      "pt": "Tubérculo púbico (borda inferior dobrada e espessada da aponeurose do oblíquo externo)",
+      "en": "Pubic tubercle (folded, thickened inferior border of the external oblique aponeurosis)"
+    },
+    "innervation": {
+      "pt": "Ramos dos nervos ilioinguinal e genitofemoral",
+      "en": "Branches of the ilioinguinal and genitofemoral nerves"
+    },
+    "bloodSupply": {
+      "pt": "Artérias circunflexa ilíaca superficial e epigástrica superficial",
+      "en": "Superficial circumflex iliac and superficial epigastric arteries"
+    },
+    "actions": {
+      "pt": "Forma o assoalho do canal inguinal e atua como retináculo que delimita a passagem dos vasos femorais e do músculo iliopsoas para a coxa",
+      "en": "Forms the floor of the inguinal canal and acts as a retinaculum bounding the passage of the femoral vessels and iliopsoas muscle into the thigh"
+    },
+    "relations": {
+      "pt": "Marca anatômica de superfície entre o abdome e o membro inferior; forma a base superior do trígono femoral e origina medialmente o ligamento lacunar (de Gimbernat)",
+      "en": "Surface anatomical landmark between the abdomen and lower limb; forms the superior base of the femoral triangle and gives rise medially to the lacunar ligament (of Gimbernat)"
+    },
+    "clinical": {
+      "pt": "Marco clínico fundamental na diferenciação de hérnias: hérnias inguinais emergem ACIMA do ligamento inguinal (e medialmente ao tubérculo púbico), enquanto hérnias femorais emergem ABAIXO dele.",
+      "en": "Key clinical landmark for differentiating hernias: inguinal hernias emerge SUPERIOR to the inguinal ligament (and medial to the pubic tubercle), whereas femoral hernias emerge INFERIOR to it."
+    }
+  },
+  "Transversalis fascia": {
+    "pt": "Fáscia transversal (fáscia transversalis)",
+    "en": "Transversalis fascia",
+    "la": "Fascia transversalis",
+    "group": {
+      "pt": "Fáscias da parede abdominal",
+      "en": "Fasciae of the abdominal wall"
+    },
+    "proximalInsertion": {
+      "pt": "Reveste internamente o músculo transverso do abdome e continua-se superiormente com a fáscia diafragmática",
+      "en": "Lines the internal surface of the transversus abdominis muscle and is continuous superiorly with the diaphragmatic fascia"
+    },
+    "distalInsertion": {
+      "pt": "Continua-se inferiormente com a fáscia ilíaca e a fáscia endopélvica e prolonga-se ao redor dos vasos femorais (bainha femoral) e do funículo espermático (fáscia espermática interna)",
+      "en": "Continuous inferiorly with the iliac fascia and endopelvic fascia, extending around the femoral vessels (femoral sheath) and spermatic cord (internal spermatic fascia)"
+    },
+    "innervation": {
+      "pt": "Ramos sensitivos parietais dos nervos intercostais inferiores e L1",
+      "en": "Parietal sensory branches of the lower intercostal nerves and L1"
+    },
+    "bloodSupply": {
+      "pt": "Vasos epigástricos inferiores e circunflexos ilíacos profundos",
+      "en": "Inferior epigastric and deep circumflex iliac vessels"
+    },
+    "actions": {
+      "pt": "Forma a principal camada contínua da fáscia endoabdominal e compõe a parede posterior do canal inguinal",
+      "en": "Forms the main continuous layer of the endoabdominal fascia and constitutes the posterior wall of the inguinal canal"
+    },
+    "relations": {
+      "pt": "Apresenta o anel inguinal profundo (lateral aos vasos epigástricos inferiores) e constitui o assoalho do trígono inguinal (de Hesselbach)",
+      "en": "Contains the deep inguinal ring (lateral to the inferior epigastric vessels) and forms the floor of the inguinal (Hesselbach) triangle"
+    },
+    "clinical": {
+      "pt": "Fraqueza da fáscia transversalis no trígono de Hesselbach (medial aos vasos epigástricos inferiores) gera hérnia inguinal DIRETA; passagem pelo anel inguinal profundo (lateral aos vasos) gera hérnia inguinal INDIRETA.",
+      "en": "Weakness of the transversalis fascia in Hesselbach triangle (medial to the inferior epigastric vessels) produces a DIRECT inguinal hernia; herniation through the deep inguinal ring (lateral to the vessels) produces an INDIRECT inguinal hernia."
+    }
+  },
+  "Investing abdominal fascia": {
+    "pt": "Fáscia de revestimento do abdome",
+    "en": "Investing abdominal fascia",
+    "la": "Fascia abdominis superficialis (de revestimento)",
+    "group": {
+      "pt": "Fáscias da parede abdominal",
+      "en": "Fasciae of the abdominal wall"
+    },
+    "proximalInsertion": {
+      "pt": "Fina lâmina de fáscia profunda aderida diretamente à face externa do músculo oblíquo externo e sua aponeurose",
+      "en": "Thin sheet of deep fascia adherent directly to the external surface of the external abdominal oblique muscle and its aponeurosis"
+    },
+    "distalInsertion": {
+      "pt": "Continua-se inferiormente sobre o funículo espermático como fáscia espermática externa e com a fáscia lata da coxa",
+      "en": "Continuous inferiorly over the spermatic cord as the external spermatic fascia and with the fascia lata of the thigh"
+    },
+    "innervation": {
+      "pt": "Ramos cutâneos dos nervos toracoabdominais e subcostal",
+      "en": "Cutaneous branches of the thoracoabdominal and subcostal nerves"
+    },
+    "bloodSupply": {
+      "pt": "Rede vascular superficial da parede abdominal",
+      "en": "Superficial vascular network of the abdominal wall"
+    },
+    "actions": {
+      "pt": "Envolve a camada muscular superficial da parede anterolateral do abdome",
+      "en": "Invests the superficial muscular layer of the anterolateral abdominal wall"
+    },
+    "relations": {
+      "pt": "Situa-se imediatamente abaixo da fáscia membranácea subcutânea (fáscia de Scarpa)",
+      "en": "Lies immediately deep to the subcutaneous membranous layer (Scarpa fascia)"
+    },
+    "clinical": {
+      "pt": "Identificada como plano anatômico imediatamente anterior à aponeurose do oblíquo externo em cirurgias da parede abdominal.",
+      "en": "Identified as the anatomical plane immediately anterior to the external oblique aponeurosis during abdominal wall surgeries."
+    }
+  },
+  "Iliopsoas fascia": {
+    "pt": "Fáscia do iliopsoas (fáscia ilíaca)",
+    "en": "Iliopsoas fascia (iliac fascia)",
+    "la": "Fascia iliopsoas / Fascia iliaca",
+    "group": {
+      "pt": "Fáscias da parede posterior do abdome",
+      "en": "Fasciae of the posterior abdominal wall"
+    },
+    "proximalInsertion": {
+      "pt": "Espessa-se superiormente no ligamento arqueado medial do diafragma e cobre o psoas maior e o músculo ilíaco na fossa ilíaca",
+      "en": "Thickens superiorly as the medial arcuate ligament of the diaphragm and covers the psoas major and iliacus muscles in the iliac fossa"
+    },
+    "distalInsertion": {
+      "pt": "Passa profundamente ao ligamento inguinal (formando o arco iliopectíneo) e continua-se na coxa até o trocanter menor",
+      "en": "Passes deep to the inguinal ligament (forming the iliopectineal arch) and continues into the thigh to the lesser trochanter"
+    },
+    "innervation": {
+      "pt": "Ramos sensitivos do plexo lombar",
+      "en": "Sensory branches of the lumbar plexus"
+    },
+    "bloodSupply": {
+      "pt": "Artéria iliolombar e circunflexa ilíaca profunda",
+      "en": "Iliolumbar and deep circumflex iliac arteries"
+    },
+    "actions": {
+      "pt": "Envolve e conduz o músculo iliopsoas e protege os nervos do plexo lombar que emergem sobre ele",
+      "en": "Encloses and guides the iliopsoas muscle and protects the nerves of the lumbar plexus emerging over it"
+    },
+    "relations": {
+      "pt": "Os nervos femoral, cutâneo femoral lateral e genitofemoral correm profundamente ou em íntima relação com esta fáscia",
+      "en": "The femoral, lateral femoral cutaneous, and genitofemoral nerves run deep to or in close relation with this fascia"
+    },
+    "clinical": {
+      "pt": "O bloqueio do compartimento da fáscia ilíaca é técnica amplamente usada para analgesia de fraturas do colo do fêmur; abscessos do psoas seguem o trajeto desta fáscia até a virilha.",
+      "en": "The fascia iliaca compartment block is widely used for analgesia in femoral neck fractures; psoas abscesses track along this fascia into the groin."
+    }
+  },
+  "Iliopectineal arch": {
+    "pt": "Arco iliopectíneo",
+    "en": "Iliopectineal arch",
+    "la": "Arcus iliopectineus",
+    "group": {
+      "pt": "Região inguinal e transição abdominofemoral",
+      "en": "Inguinal region and abdominofemoral transition"
+    },
+    "proximalInsertion": {
+      "pt": "Face profunda do ligamento inguinal (espessamento da fáscia do iliopsoas)",
+      "en": "Deep surface of the inguinal ligament (thickening of the iliopsoas fascia)"
+    },
+    "distalInsertion": {
+      "pt": "Eminência iliopúbica do osso do quadril",
+      "en": "Iliopubic eminence of the hip bone"
+    },
+    "innervation": {
+      "pt": "Ramos sensitivos adjacentes do plexo lombar",
+      "en": "Adjacent sensory branches of the lumbar plexus"
+    },
+    "bloodSupply": {
+      "pt": "Ramos da artéria circunflexa ilíaca profunda",
+      "en": "Branches of the deep circumflex iliac artery"
+    },
+    "actions": {
+      "pt": "Divide o espaço retroinguinal (abaixo do ligamento inguinal) em dois compartimentos: lacuna muscular (lateral) e lacuna vascular (medial)",
+      "en": "Divides the retroinguinal space (deep to the inguinal ligament) into two compartments: the muscular lacuna (lateral) and vascular lacuna (medial)"
+    },
+    "relations": {
+      "pt": "Lateralmente a ele passam o músculo iliopsoas, o nervo femoral e o nervo cutâneo femoral lateral; medialmente passam a artéria femoral, veia femoral e o canal femoral",
+      "en": "Lateral to it pass the iliopsoas muscle, femoral nerve, and lateral femoral cutaneous nerve; medial to it pass the femoral artery, femoral vein, and femoral canal"
+    },
+    "clinical": {
+      "pt": "Serve de septo fibroso que separa o compartimento nervoso (nervo femoral) da bainha vascular femoral em acessos vasculares e reparos de hérnia femoral.",
+      "en": "Serves as a fibrous septum separating the neural compartment (femoral nerve) from the femoral vascular sheath during vascular access and femoral hernia repairs."
+    }
+  }
+}

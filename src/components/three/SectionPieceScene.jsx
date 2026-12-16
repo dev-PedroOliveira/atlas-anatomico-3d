@@ -2,6 +2,8 @@ import { Html, OrthographicCamera, useGLTF } from '@react-three/drei';
 import { useFrame, useThree } from '@react-three/fiber';
 import { Component, Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import * as THREE from 'three';
+import { getAnatomyName } from '../../i18n/localeHelpers';
+import { sharedGltfCache } from './gltfCache';
 
 const CUT_FACE_NORMAL = new THREE.Vector3(0, 0, 1);
 
@@ -31,6 +33,12 @@ function OrthoCoordGrid() {
     geo.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
     return { linesGeo: geo, xTicks: xList, yTicks: yList };
   }, []);
+
+  useEffect(() => {
+    return () => {
+      linesGeo.dispose();
+    };
+  }, [linesGeo]);
 
   return (
     <group>
@@ -118,24 +126,38 @@ function projectPinsOnSurface(structures, rootGroup) {
 
 function SectionPieceInner({
   piece,
-  language,
+  guideItems = null,
+  anatomyLanguage = 'pt',
   activeStructureId,
+  activeGroupId = null,
+  pinVisibilityMode = 'group',
   hidePinNames,
   revealedPinIds,
   showGrid = false,
   onSelectStructure,
 }) {
   const modelUrl = piece.modelPath ?? piece.url;
-  const piecePins = useMemo(() => piece.pins ?? piece.structures ?? [], [piece.pins, piece.structures]);
+  const piecePins = useMemo(
+    () => (Array.isArray(guideItems) && guideItems.length > 0 ? guideItems : (piece.pins ?? piece.structures ?? [])),
+    [guideItems, piece.pins, piece.structures],
+  );
   const usePinOcclusion =
     piece.pinOcclusion !== undefined
       ? piece.pinOcclusion
       : piecePins.some((item) => Array.isArray(item.pin2d));
   const gltf = useGLTF(modelUrl, '/draco/');
   const invalidate = useThree((state) => state.invalidate);
+  const camera = useThree((state) => state.camera);
   const [pinsVisible, setPinsVisible] = useState(true);
   const pinsVisibleRef = useRef(true);
   const viewVecRef = useRef(new THREE.Vector3());
+
+  useEffect(() => {
+    sharedGltfCache.acquire(modelUrl, gltf.scene, { disposeOnEvict: true });
+    return () => {
+      sharedGltfCache.release(modelUrl);
+    };
+  }, [gltf.scene, modelUrl]);
 
   const { normalizedGroup, projectedPins } = useMemo(() => {
     const clone = gltf.scene.clone(true);
@@ -201,9 +223,52 @@ function SectionPieceInner({
     }
   });
 
+  const visibleProjectedPins = useMemo(() => {
+    if (pinVisibilityMode === 'hidden') return [];
+    if (pinVisibilityMode === 'all' || !activeGroupId) return projectedPins;
+    return projectedPins.filter(
+      (item) => item.groupId === activeGroupId || item.id === activeStructureId,
+    );
+  }, [activeGroupId, activeStructureId, pinVisibilityMode, projectedPins]);
+
+  const handleMeshClick = (event) => {
+    if (!import.meta.env.DEV || !event.altKey) return;
+    event.stopPropagation();
+    const localPoint = normalizedGroup.worldToLocal(event.point.clone());
+    const round4 = (v) => Number(v.toFixed(4));
+    const pinCoord = [round4(localPoint.x), round4(localPoint.y), round4(localPoint.z)];
+    const camPos = [
+      round4(camera.position.x),
+      round4(camera.position.y),
+      round4(camera.position.z),
+    ];
+    const snippet = JSON.stringify(
+      {
+        pin: pinCoord,
+        camera: {
+          position: camPos,
+          target: pinCoord,
+        },
+      },
+      null,
+      2,
+    );
+    console.info('[Morfos 3D · Pin Calibration]\n' + snippet);
+    navigator.clipboard?.writeText?.(snippet).catch(() => {});
+  };
+
   useEffect(() => {
     invalidate();
-  }, [invalidate, normalizedGroup, activeStructureId, hidePinNames, revealedPinIds, showGrid]);
+  }, [
+    invalidate,
+    normalizedGroup,
+    activeStructureId,
+    activeGroupId,
+    pinVisibilityMode,
+    hidePinNames,
+    revealedPinIds,
+    showGrid,
+  ]);
 
   return (
     <group>
@@ -217,16 +282,16 @@ function SectionPieceInner({
         />
       )}
 
-      <primitive object={normalizedGroup} />
+      <primitive object={normalizedGroup} onClick={handleMeshClick} />
 
       {showGrid && <OrthoCoordGrid />}
 
       {!showGrid &&
         (pinsVisible || !usePinOcclusion) &&
-        projectedPins.map((item) => {
+        visibleProjectedPins.map((item) => {
           const isSelected = activeStructureId === item.id;
           const isNameHidden = Boolean(hidePinNames && !revealedPinIds?.has(item.id));
-          const label = item.names[language] ?? item.names.pt;
+          const label = getAnatomyName(item, anatomyLanguage);
           return (
             <Html
               key={item.id}
@@ -241,20 +306,19 @@ function SectionPieceInner({
                   onSelectStructure?.(item);
                 }}
                 title={isNameHidden ? `#${item.number}` : label}
-                className={`group relative flex items-center gap-1.5 whitespace-nowrap rounded-full border shadow-xl transition ${
+                className={`group relative flex items-center gap-1.5 whitespace-nowrap rounded-full border shadow-lg transition-all duration-150 ${
                   isSelected
-                    ? 'scale-110 border-amber-200 bg-amber-300 px-2.5 py-1 text-xs font-bold text-zinc-950'
-                    : 'h-6 min-w-6 justify-center border-white/60 bg-zinc-950/90 px-1.5 text-[11px] font-bold text-zinc-100 hover:border-amber-300 hover:bg-amber-300 hover:text-zinc-950'
+                    ? 'scale-105 border-amber-200 bg-amber-300 px-2.5 py-0.5 text-[11px] font-bold text-zinc-950'
+                    : 'h-6 min-w-6 justify-center border-white/50 bg-zinc-950/88 px-1.5 text-[10px] font-bold tabular-nums text-zinc-100 hover:border-amber-300 hover:bg-amber-300 hover:text-zinc-950'
                 }`}
               >
                 {isSelected && (
-                  <span className="pointer-events-none absolute -inset-1.5 animate-ping rounded-full border-2 border-amber-300/70" />
+                  <span className="pointer-events-none absolute -inset-1 rounded-full border border-amber-300/60" />
                 )}
-                <span>{item.number}</span>
-                {isSelected && !isNameHidden && <span className="font-semibold">{label}</span>}
-                {isSelected && isNameHidden && <span className="font-semibold">?</span>}
+                <span className="tabular-nums">{item.number}</span>
+                {isSelected && !isNameHidden && <span className="max-w-44 truncate font-semibold">{label}</span>}
                 {!isSelected && !isNameHidden && (
-                  <span className="hidden max-w-28 truncate text-[10px] font-medium group-hover:inline">
+                  <span className="hidden max-w-32 truncate text-[10px] font-medium group-hover:inline">
                     {label}
                   </span>
                 )}
@@ -281,7 +345,9 @@ class SectionErrorBoundary extends Component {
       return (
         <Html position={[0, 0.9, 0]} center>
           <div className="rounded-xl border border-rose-400/30 bg-zinc-900/95 px-4 py-2 text-xs text-rose-200 shadow-2xl">
-            Não foi possível carregar esta peça 3D.
+            {this.props.uiLanguage === 'en'
+              ? 'Could not load this 3D specimen.'
+              : 'Não foi possível carregar esta peça 3D.'}
           </div>
         </Html>
       );
@@ -290,12 +356,16 @@ class SectionErrorBoundary extends Component {
   }
 }
 
-function SectionLoadingIndicator() {
+function SectionLoadingIndicator({ uiLanguage = 'pt' }) {
   return (
     <Html position={[0, 0.9, 0]} center>
       <div className="flex items-center gap-2 whitespace-nowrap rounded-full border border-white/10 bg-zinc-900 px-4 py-2 text-xs font-medium text-zinc-200 shadow-2xl">
         <span className="h-2 w-2 animate-ping rounded-full bg-amber-400" />
-        <span>Carregando peça 3D de laboratório...</span>
+        <span>
+          {uiLanguage === 'en'
+            ? 'Loading 3D laboratory specimen...'
+            : 'Carregando peça 3D de laboratório...'}
+        </span>
       </div>
     </Html>
   );
@@ -303,8 +373,8 @@ function SectionLoadingIndicator() {
 
 export function SectionPieceScene(props) {
   return (
-    <SectionErrorBoundary key={props.piece?.id}>
-      <Suspense fallback={<SectionLoadingIndicator />}>
+    <SectionErrorBoundary key={props.piece?.id} uiLanguage={props.uiLanguage}>
+      <Suspense fallback={<SectionLoadingIndicator uiLanguage={props.uiLanguage} />}>
         <SectionPieceInner {...props} />
       </Suspense>
     </SectionErrorBoundary>

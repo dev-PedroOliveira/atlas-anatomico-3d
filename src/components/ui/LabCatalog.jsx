@@ -9,55 +9,12 @@ import {
   LAB_SPECIMENS,
   searchLabSpecimens,
 } from '../../data/labSpecimens';
+import { getAnatomyName } from '../../i18n/localeHelpers';
+import { translations } from '../../i18n/translations';
 
-const LAB_COPY = {
-  pt: {
-    ariaCatalog: 'Catálogo do Laboratório Anatômico',
-    heading: 'Laboratório',
-    count: (n) => `${n} ${n === 1 ? 'peça' : 'peças'}`,
-    searchAria: 'Buscar peças ou estruturas do laboratório',
-    searchPlaceholder: 'Buscar peça, região ou estrutura...',
-    clearSearch: 'Limpar busca',
-    filterAria: 'Filtrar peças por região anatômica',
-    emptyTitle: 'Nenhuma peça encontrada.',
-    emptyHint: 'Tente outro termo anatômico ou limpe o filtro ativo.',
-    clearFilters: 'Limpar filtros',
-    matchedStructures: 'Estruturas encontradas',
-    structuresCount: (n) => `${n} ${n === 1 ? 'estrutura' : 'estruturas'}`,
-  },
-  en: {
-    ariaCatalog: 'Anatomical Laboratory Catalog',
-    heading: 'Laboratory',
-    count: (n) => `${n} ${n === 1 ? 'specimen' : 'specimens'}`,
-    searchAria: 'Search laboratory specimens or structures',
-    searchPlaceholder: 'Search specimen, region, or structure...',
-    clearSearch: 'Clear search',
-    filterAria: 'Filter specimens by anatomical region',
-    emptyTitle: 'No specimens found.',
-    emptyHint: 'Try another anatomical term or clear the active filter.',
-    clearFilters: 'Clear filters',
-    matchedStructures: 'Matching structures',
-    structuresCount: (n) => `${n} ${n === 1 ? 'structure' : 'structures'}`,
-  },
-  la: {
-    ariaCatalog: 'Catalogus Laboratorii Anatomici',
-    heading: 'Laboratorium',
-    count: (n) => `${n} ${n === 1 ? 'specimen' : 'specimina'}`,
-    searchAria: 'Quaere specimina vel structuras',
-    searchPlaceholder: 'Quaere specimen, regionem vel structuram...',
-    clearSearch: 'Purgare',
-    filterAria: 'Filtrare specimina per regionem',
-    emptyTitle: 'Nullum specimen inventum est.',
-    emptyHint: 'Tempta alium terminum anatomicum.',
-    clearFilters: 'Purgare filtra',
-    matchedStructures: 'Structurae inventae',
-    structuresCount: (n) => `${n} ${n === 1 ? 'structura' : 'structurae'}`,
-  },
-};
-
-function SpecimenPreview({ specimen, language }) {
+function SpecimenPreview({ specimen, uiLanguage }) {
   const [imgFailed, setImgFailed] = useState(false);
-  const title = getSpecimenTitle(specimen, language);
+  const title = getSpecimenTitle(specimen, uiLanguage);
 
   return (
     <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-white/8 bg-[#111317]">
@@ -72,7 +29,7 @@ function SpecimenPreview({ specimen, language }) {
       ) : (
         <div className="flex h-full w-full items-center justify-center px-6 text-center">
           <span className="text-[11px] font-medium uppercase tracking-widest text-zinc-600">
-            {getLabRegionLabel(specimen.region, language)}
+            {getLabRegionLabel(specimen.region, uiLanguage)}
           </span>
         </div>
       )}
@@ -80,8 +37,13 @@ function SpecimenPreview({ specimen, language }) {
   );
 }
 
-export function LabCatalog({ specimens = LAB_SPECIMENS, language = 'pt', onOpenSpecimen }) {
-  const copy = LAB_COPY[language] ?? LAB_COPY.pt;
+export function LabCatalog({
+  specimens = LAB_SPECIMENS,
+  uiLanguage = 'pt',
+  anatomyLanguage = 'pt',
+  onOpenSpecimen,
+}) {
+  const t = translations[uiLanguage] ?? translations.pt;
   const [query, setQuery] = useState('');
   const [selectedRegion, setSelectedRegion] = useState('all');
 
@@ -114,7 +76,7 @@ export function LabCatalog({ specimens = LAB_SPECIMENS, language = 'pt', onOpenS
 
   return (
     <section
-      aria-label={copy.ariaCatalog}
+      aria-label={t.labCatalogAria}
       className="custom-scrollbar fixed inset-0 z-20 overflow-y-auto bg-[#0d0f13] px-4 pb-16 pt-[max(4.75rem,calc(env(safe-area-inset-top)+4rem))] sm:px-6 lg:px-8"
     >
       <div className="mx-auto max-w-6xl">
@@ -122,9 +84,11 @@ export function LabCatalog({ specimens = LAB_SPECIMENS, language = 'pt', onOpenS
         <div className="mb-5 flex flex-col gap-3 border-b border-white/8 pb-4 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex items-baseline gap-3">
             <h1 className="text-xl font-medium tracking-tight text-zinc-100 sm:text-2xl">
-              {copy.heading}
+              {t.labHeading}
             </h1>
-            <span className="text-xs text-zinc-500">{copy.count(filteredResults.length)}</span>
+            <span className="text-xs text-zinc-500">
+              {t.labSpecimensCount(filteredResults.length)}
+            </span>
           </div>
 
           <div className="flex h-9 w-full items-center gap-2 rounded-full border border-white/10 bg-zinc-900/90 px-3.5 transition focus-within:border-white/25 focus-within:bg-zinc-900 sm:w-80">
@@ -133,15 +97,15 @@ export function LabCatalog({ specimens = LAB_SPECIMENS, language = 'pt', onOpenS
               type="text"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              aria-label={copy.searchAria}
-              placeholder={copy.searchPlaceholder}
+              aria-label={t.labSearchAria}
+              placeholder={t.labSearchPlaceholder}
               className="w-full bg-transparent text-xs text-zinc-100 placeholder:text-zinc-500 focus:outline-none"
             />
             {query && (
               <button
                 type="button"
                 onClick={() => setQuery('')}
-                aria-label={copy.clearSearch}
+                aria-label={t.labClearSearch}
                 className="flex h-5 w-5 items-center justify-center rounded-full text-zinc-400 transition hover:bg-white/10 hover:text-zinc-100"
               >
                 <X className="h-3.5 w-3.5" />
@@ -153,7 +117,7 @@ export function LabCatalog({ specimens = LAB_SPECIMENS, language = 'pt', onOpenS
         {/* Filtros de região (somente regiões populadas) */}
         <div
           role="tablist"
-          aria-label={copy.filterAria}
+          aria-label={t.labFilterAria}
           className="no-scrollbar mb-6 flex items-center gap-1.5 overflow-x-auto pb-0.5"
         >
           {populatedRegions.map((region) => {
@@ -172,7 +136,7 @@ export function LabCatalog({ specimens = LAB_SPECIMENS, language = 'pt', onOpenS
                     : 'border-white/10 bg-zinc-900/70 text-zinc-400 hover:border-white/20 hover:text-zinc-100'
                 }`}
               >
-                <span>{getLabRegionLabel(region.id, language)}</span>
+                <span>{getLabRegionLabel(region.id, uiLanguage)}</span>
                 <span className={`text-[11px] ${active ? 'text-zinc-600' : 'text-zinc-500'}`}>
                   {count}
                 </span>
@@ -184,8 +148,8 @@ export function LabCatalog({ specimens = LAB_SPECIMENS, language = 'pt', onOpenS
         {/* Grid de cards */}
         {filteredResults.length === 0 ? (
           <div className="flex flex-col items-center justify-center rounded-2xl border border-white/10 bg-zinc-900/50 px-6 py-16 text-center">
-            <p className="text-sm font-medium text-zinc-200">{copy.emptyTitle}</p>
-            <p className="mt-1 text-xs text-zinc-500">{copy.emptyHint}</p>
+            <p className="text-sm font-medium text-zinc-200">{t.labEmptyTitle}</p>
+            <p className="mt-1 text-xs text-zinc-500">{t.labEmptyHint}</p>
             {hasActiveFilters && (
               <button
                 type="button"
@@ -195,17 +159,17 @@ export function LabCatalog({ specimens = LAB_SPECIMENS, language = 'pt', onOpenS
                 }}
                 className="mt-4 rounded-full border border-white/15 bg-white/8 px-3.5 py-1.5 text-xs font-medium text-zinc-200 transition hover:bg-white/15 hover:text-white"
               >
-                {copy.clearFilters}
+                {t.labClearFilters}
               </button>
             )}
           </div>
         ) : (
           <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {filteredResults.map(({ specimen, matchedPins }) => {
-              const title = getSpecimenTitle(specimen, language);
-              const subtitle = getSpecimenSubtitle(specimen, language);
-              const regionLabel = getLabRegionLabel(specimen.region, language);
-              const typeLabel = getSpecimenType(specimen, language);
+              const title = getSpecimenTitle(specimen, uiLanguage);
+              const subtitle = getSpecimenSubtitle(specimen, uiLanguage);
+              const regionLabel = getLabRegionLabel(specimen.region, uiLanguage);
+              const typeLabel = getSpecimenType(specimen, uiLanguage);
               const metaLine = [regionLabel, typeLabel].filter(Boolean).join(' · ');
               const pinCount = specimen.pins?.length ?? 0;
 
@@ -223,7 +187,7 @@ export function LabCatalog({ specimens = LAB_SPECIMENS, language = 'pt', onOpenS
                   tabIndex={0}
                   className="group flex cursor-pointer flex-col overflow-hidden rounded-2xl border border-white/10 bg-[#13161b] text-left transition hover:border-white/25 focus:outline-none focus:ring-1 focus:ring-white/30"
                 >
-                  <SpecimenPreview specimen={specimen} language={language} />
+                  <SpecimenPreview specimen={specimen} uiLanguage={uiLanguage} />
 
                   <div className="flex flex-1 flex-col p-4">
                     {metaLine && (
@@ -245,7 +209,7 @@ export function LabCatalog({ specimens = LAB_SPECIMENS, language = 'pt', onOpenS
                     {matchedPins.length > 0 && (
                       <div className="mt-3 rounded-xl border border-white/8 bg-white/[0.03] p-2">
                         <p className="mb-1 text-[10px] font-medium uppercase tracking-wider text-zinc-400">
-                          {copy.matchedStructures}
+                          {t.labMatchedStructures}
                         </p>
                         <div className="flex flex-wrap gap-1">
                           {matchedPins.slice(0, 4).map((pin) => (
@@ -253,7 +217,8 @@ export function LabCatalog({ specimens = LAB_SPECIMENS, language = 'pt', onOpenS
                               key={pin.id}
                               className="rounded-md border border-white/8 bg-zinc-950/70 px-1.5 py-0.5 text-[11px] text-zinc-200"
                             >
-                              #{pin.number} {pin.names[language] ?? pin.names.pt}
+                              {pin.number != null ? `#${pin.number} ` : ''}
+                              {getAnatomyName(pin, anatomyLanguage)}
                             </span>
                           ))}
                           {matchedPins.length > 4 && (
@@ -268,7 +233,7 @@ export function LabCatalog({ specimens = LAB_SPECIMENS, language = 'pt', onOpenS
                     {/* Rodapé discreto */}
                     <div className="mt-auto pt-4">
                       <div className="flex items-center justify-between border-t border-white/5 pt-3 text-[11px] text-zinc-400">
-                        <span>{copy.structuresCount(pinCount)}</span>
+                        <span>{t.labStructuresCount(pinCount)}</span>
                         <div className="flex items-center gap-2 text-zinc-500">
                           {specimen.credits?.license && (
                             <span className="text-[10px]">{specimen.credits.license}</span>

@@ -1,6 +1,7 @@
 import { MUSCLE_NAMES_PT } from '../data/muscleNamesPt.js';
 import { NERVOUS_ENTRIES } from '../data/nervousNamesPt.js';
 import { ORGAN_ENTRIES } from '../data/organNamesPt.js';
+import { VESSEL_ENTRIES } from '../data/vesselNamesPt.js';
 
 const ORDINALS_PT = {
   First: 'Primeiro(a)',
@@ -357,6 +358,36 @@ const GROUP_DESCRIPTIONS = {
     functionText: {
       pt: 'Retorna o sangue dos tecidos periféricos e órgãos de volta ao coração.',
       en: 'Returns blood from peripheral tissues and organs back toward the heart.',
+    },
+  },
+  heart_chamber: {
+    summary: {
+      pt: 'Câmara cardíaca responsável por receber ou ejetar sangue na circulação pulmonar e sistêmica.',
+      en: 'Cardiac chamber responsible for receiving or ejecting blood in the pulmonary and systemic circulations.',
+    },
+    functionText: {
+      pt: 'Os átrios recebem o retorno venoso e os ventrículos bombeiam o sangue sob pressão para as artérias.',
+      en: 'Atria receive venous return and ventricles pump blood under pressure into the great arteries.',
+    },
+  },
+  heart_valve: {
+    summary: {
+      pt: 'Cúspide ou válvula cardíaca que integra o aparelho valvar atrioventricular ou semilunar.',
+      en: 'Cardiac valve cusp or semilunar leaflet forming part of the atrioventricular or semilunar valve apparatus.',
+    },
+    functionText: {
+      pt: 'Garante o fluxo unidirecional do sangue através das câmaras cardíacas e impede o refluxo.',
+      en: 'Ensures unidirectional blood flow across the cardiac chambers and prevents regurgitation.',
+    },
+  },
+  papillary_muscle: {
+    summary: {
+      pt: 'Projeção muscular cônica do miocárdio ventricular conectada às cúspides valvares pelas cordas tendíneas.',
+      en: 'Conical muscular projection of the ventricular myocardium anchored to valve cusps via chordae tendineae.',
+    },
+    functionText: {
+      pt: 'Contrai-se durante a sístole ventricular para tensionar as cordas tendíneas e impedir o prolapso valvar.',
+      en: 'Contracts during ventricular systole to tense the chordae tendineae and prevent valve prolapse.',
     },
   },
   heart_vessel: {
@@ -787,6 +818,17 @@ function translateNonSkeletalStructure(baseName, system) {
   }
 
   if (system === 'vascular') {
+    const vesselEntry = VESSEL_ENTRIES[cleanBase];
+    if (vesselEntry) {
+      return {
+        pt: vesselEntry.pt,
+        en: vesselEntry.en ?? cleanBase,
+        la: vesselEntry.la,
+        region: vesselEntry.region,
+        group: vesselEntry.group,
+      };
+    }
+
     const isVein = /vein|vena|venous|sinus/i.test(cleanBase);
     const isArtery = /artery|arteria|aorta|trunk|branch/i.test(cleanBase);
     const group = isVein ? 'vein' : isArtery ? 'artery' : 'heart_vessel';
@@ -1005,7 +1047,7 @@ function formatPortugueseSide(ptBase, side) {
     return side === 'l' ? ' Esquerdos' : ' Direitos';
   }
   const isFeminine =
-    /^(Artéria|Veia|Clavícula|Escápula|Patela|Tíbia|Fíbula|Ulna|Costela|Cartilagem|Falange|Maxila|Concha|Bigorna|Fáscia|Bolsa|Aponeurose|Bainha|Linha|Lâmina|Tróclea|Cabeça|Porção|Parte|Glândula|Cúspide|Valva|Pelve|Oliva|Pirâmide|Ponte|Base|Fossa|Ínsula|Estria|Substância|Asa|Tonsila|Raiz|Membrana|Cóclea|Tuba|Ampola|Foice|Dura-Máter|Divisão|Câmara|Córnea|Íris|Retina|Esclera|Corda|Comissura|Cauda|Língula|Úvula|Lente|Formação|Primeira|Segunda|Terceira|Quarta|Quinta|Sexta|Sétima|Oitava|Nona|Décima)\b/i.test(
+    /^(Artéria|Veia|Clavícula|Escápula|Patela|Tíbia|Fíbula|Ulna|Costela|Cartilagem|Falange|Maxila|Concha|Bigorna|Fáscia|Bolsa|Aponeurose|Bainha|Linha|Lâmina|Tróclea|Cabeça|Porção|Parte|Glândula|Cúspide|Valva|Válvula|Pelve|Oliva|Pirâmide|Ponte|Base|Fossa|Ínsula|Estria|Substância|Asa|Tonsila|Raiz|Membrana|Cóclea|Tuba|Ampola|Foice|Dura-Máter|Divisão|Câmara|Córnea|Íris|Retina|Esclera|Corda|Comissura|Cauda|Língula|Úvula|Lente|Formação|Rede|Anastomose|Bifurcação|Primeira|Segunda|Terceira|Quarta|Quinta|Sexta|Sétima|Oitava|Nona|Décima)\b/i.test(
       ptBase,
     );
   if (isFeminine) {
@@ -1019,20 +1061,20 @@ function formatLatinSide(laBase, side) {
   if (/^(Nodi|Nervi|Rami|Nuclei|Gyri|Sulci)\b/i.test(laBase)) {
     return side === 'l' ? ' sinistri' : ' dextri';
   }
-  if (/^(Radices|Fibrae|Divisiones)\b/i.test(laBase)) {
+  if (/^(Arteriae|Venae|Valvulae|Cuspides|Radices|Fibrae|Divisiones)\b/i.test(laBase)) {
     return side === 'l' ? ' sinistrae' : ' dextrae';
   }
   if (/^Ganglia\b/i.test(laBase)) {
     return side === 'l' ? ' sinistra' : ' dextra';
   }
   if (
-    /^(Arteria|Vena|Clavicula|Scapula|Patella|Tibia|Fibula|Ulna|Costa|Maxilla|Cartilago|Phalanx|Glandula|Fascia|Bursa|Concha|Aponeurosis|Oliva|Pyramis|Pons|Basis|Fossa|Insula|Stria|Substantia|Ala|Tonsilla|Radix|Membrana|Cochlea|Tuba|Ampulla|Pars|Pelvis|Divisio|Camera|Cornea|Iris|Retina|Sclera|Chorda|Commissura|Cauda|Lingula|Uvula|Medulla|Lens|Formatio)\b/i.test(
+    /^(Arteria|Vena|Valva|Valvula|Cuspis|Bifurcatio|Anastomosis|Clavicula|Scapula|Patella|Tibia|Fibula|Ulna|Costa|Maxilla|Cartilago|Phalanx|Glandula|Fascia|Bursa|Concha|Aponeurosis|Oliva|Pyramis|Pons|Basis|Fossa|Insula|Stria|Substantia|Ala|Tonsilla|Radix|Membrana|Cochlea|Tuba|Ampulla|Pars|Pelvis|Divisio|Camera|Cornea|Iris|Retina|Sclera|Chorda|Commissura|Cauda|Lingula|Uvula|Medulla|Lens|Formatio)\b/i.test(
       laBase,
     )
   ) {
     return side === 'l' ? ' sinistra' : ' dextra';
   }
-  if (/^(Femur|Os\b|Ligamentum|Retinaculum|Septum|Corpus|Tentorium|Chiasma|Putamen|Vestibulum|Ganglion|Cornu|Segmentum|Folium|Tuber|Planum)\b/i.test(laBase)) {
+  if (/^(Femur|Os\b|Rete|Atrium|Ligamentum|Retinaculum|Septum|Corpus|Tentorium|Chiasma|Putamen|Vestibulum|Ganglion|Cornu|Segmentum|Folium|Tuber|Planum)\b/i.test(laBase)) {
     return side === 'l' ? ' sinistrum' : ' dextrum';
   }
   return side === 'l' ? ' sinister' : ' dexter';

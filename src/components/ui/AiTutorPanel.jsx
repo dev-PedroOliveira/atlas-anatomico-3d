@@ -12,6 +12,7 @@ import {
   X,
 } from 'lucide-react';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { getAnatomyName, getLocalizedText } from '../../i18n/localeHelpers';
 import { translations } from '../../i18n/translations';
 import { buildAiTutorContext } from '../../utils/aiTutorContext';
 import { buildAnatomyLinkIndex } from '../../utils/anatomyLinker';
@@ -26,18 +27,17 @@ function createChatId() {
   return `chat-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`;
 }
 
-function getStructureLabel(structure, language) {
-  if (!structure?.names) return '';
-  return structure.names[language] ?? structure.names.pt ?? structure.names.en ?? '';
+function getStructureLabel(structure, anatomyLanguage) {
+  return getAnatomyName(structure, anatomyLanguage);
 }
 
-function deriveChatTitle(messages, structure, language, fallback) {
+function deriveChatTitle(messages, structure, anatomyLanguage, fallback) {
   const firstUser = messages.find((m) => m.role === 'user' && m.text.trim());
   if (firstUser) {
     const clean = firstUser.text.replace(/\s+/g, ' ').trim();
     return clean.length > 48 ? `${clean.slice(0, 48)}…` : clean;
   }
-  const label = getStructureLabel(structure, language);
+  const label = getStructureLabel(structure, anatomyLanguage);
   return label || fallback;
 }
 
@@ -110,6 +110,65 @@ function getGeneralSuggestions(isEn) {
     {
       label: 'Principais ramos do arco da aorta',
       prompt: 'Quais são os principais ramos do arco da aorta e o que cada um irriga?',
+    },
+  ];
+}
+
+function getLabGuidingQuestion(labSpecimen, structure, uiLanguage, anatomyLanguage) {
+  if (!labSpecimen) return null;
+  const localizedGuiding = getLocalizedText(structure?.guidingQuestion, uiLanguage);
+  if (localizedGuiding) return localizedGuiding;
+
+  const isEn = uiLanguage === 'en';
+  const specimenTitle = getLocalizedText(labSpecimen.title, uiLanguage);
+  const isSpecificPin = Boolean(structure && !structure.id?.startsWith('lab-specimen:'));
+  const structureName = isSpecificPin ? getStructureLabel(structure, anatomyLanguage) : '';
+
+  if (isSpecificPin && structureName) {
+    return isEn
+      ? `Inspect "${structureName}" in ${specimenTitle}: what function changes if this point is injured, and what neighbors help you spot it in this section?`
+      : `Observe "${structureName}" em ${specimenTitle}: o que muda na função se este ponto for lesado e quais estruturas vizinhas ajudam a reconhecê-lo no corte?`;
+  }
+
+  return isEn
+    ? `Looking at ${specimenTitle}: which central landmark in this section would you use first to orient yourself before exploring the rest?`
+    : `Observando ${specimenTitle}: qual marco central deste corte você usaria primeiro para se orientar antes de explorar as demais estruturas?`;
+}
+
+function getLabSuggestions(guidingQuestion, isEn) {
+  if (isEn) {
+    return [
+      {
+        label: 'Walk me through this question',
+        prompt: guidingQuestion
+          ? `Help me reason step-by-step about this question on the specimen (give me a hint first before the full answer): "${guidingQuestion}"`
+          : 'Give me a short guided walkthrough of what to observe first in this specimen.',
+      },
+      {
+        label: 'What to notice around it in this cut?',
+        prompt: 'What neighboring landmarks should I look for right around this point in the section?',
+      },
+      {
+        label: 'Key clinical correlation',
+        prompt: 'What is the single most important clinical correlation to remember about this point?',
+      },
+    ];
+  }
+
+  return [
+    {
+      label: 'Me dê uma pista para responder',
+      prompt: guidingQuestion
+        ? `Me ajude a raciocinar passo a passo sobre esta pergunta observando a peça (comece com uma pista curta antes de dar a resposta completa): "${guidingQuestion}"`
+        : 'Me guie passo a passo sobre o que observar primeiro neste corte.',
+    },
+    {
+      label: 'O que observar ao redor no corte?',
+      prompt: 'Quais estruturas vizinhas devo procurar imediatamente ao redor deste ponto no corte?',
+    },
+    {
+      label: 'Correlação clínica essencial',
+      prompt: 'Qual é a correlação clínica mais importante para fixar sobre este ponto da peça?',
     },
   ];
 }
@@ -226,13 +285,15 @@ function getContextualSuggestions(structure, landmarks, isEn) {
 }
 
 export function AiTutorPanel({
-  language,
+  uiLanguage = 'pt',
+  anatomyLanguage = 'pt',
   structure,
   selectionSource = 'user',
   selectionSeq = 0,
   contextExtras,
   catalog = [],
   labSpecimen = null,
+  labGuideItems = null,
   labExamMode = false,
   revealedLabPinIds = null,
   onFocusLandmark,
@@ -243,8 +304,8 @@ export function AiTutorPanel({
   open = false,
   onClose,
 }) {
-  const isEn = language === 'en';
-  const t = isEn ? translations.en : translations.pt;
+  const isEn = uiLanguage === 'en';
+  const t = translations[uiLanguage] ?? translations.pt;
   const storageKey = `${STORAGE_KEY_PREFIX}${labSpecimen ? `lab:${labSpecimen.id}` : 'atlas'}`;
 
   const [savedChats, setSavedChats] = useState(() => loadSavedSessions(storageKey));
@@ -288,8 +349,8 @@ export function AiTutorPanel({
 
   const chatStructure = chatContext?.structure ?? null;
   const chatLandmarks = chatContext?.landmarks ?? EMPTY_LIST;
-  const chatStructureName = getStructureLabel(chatStructure, language);
-  const selected3dName = getStructureLabel(structure, language);
+  const chatStructureName = getStructureLabel(chatStructure, anatomyLanguage);
+  const selected3dName = getStructureLabel(structure, anatomyLanguage);
   const showAttachShortcut = Boolean(structure && structure.id !== chatStructure?.id);
 
   const persistChat = useCallback(
@@ -300,13 +361,18 @@ export function AiTutorPanel({
       if (validMessages.length === 0) return;
 
       const ctxStructure = nextChatContext?.structure ?? null;
-      const title = deriveChatTitle(validMessages, ctxStructure, language, t.aiTutorGeneralChat);
+      const title = deriveChatTitle(
+        validMessages,
+        ctxStructure,
+        anatomyLanguage,
+        t.aiTutorGeneralChat,
+      );
       const snapshot = {
         id: chatId,
         title,
         updatedAt: Date.now(),
         structureId: ctxStructure?.id ?? null,
-        structureLabel: getStructureLabel(ctxStructure, language),
+        structureLabel: getStructureLabel(ctxStructure, anatomyLanguage),
         chatContext: nextChatContext,
         messages: validMessages,
       };
@@ -324,22 +390,39 @@ export function AiTutorPanel({
         return next;
       });
     },
-    [language, storageKey, t.aiTutorGeneralChat],
+    [anatomyLanguage, storageKey, t.aiTutorGeneralChat],
   );
 
   const requestContext = useMemo(() => {
     if (blocked) return null;
     const isSyncedWith3d = Boolean(chatStructure && structure?.id === chatStructure.id);
-    return buildAiTutorContext(chatStructure, language, {
+    return buildAiTutorContext(chatStructure, uiLanguage, {
       ...contextExtras,
+      anatomyLanguage,
       landmarks: chatLandmarks,
       activeLandmarkId: isSyncedWith3d ? contextExtras?.activeLandmarkId : null,
     });
-  }, [blocked, chatLandmarks, chatStructure, contextExtras, language, structure?.id]);
+  }, [
+    anatomyLanguage,
+    blocked,
+    chatLandmarks,
+    chatStructure,
+    contextExtras,
+    structure?.id,
+    uiLanguage,
+  ]);
+
+  const labGuidingQuestion = useMemo(
+    () => getLabGuidingQuestion(labSpecimen, chatStructure, uiLanguage, anatomyLanguage),
+    [anatomyLanguage, chatStructure, labSpecimen, uiLanguage],
+  );
 
   const suggestions = useMemo(
-    () => getContextualSuggestions(chatStructure, chatLandmarks, isEn),
-    [chatLandmarks, chatStructure, isEn],
+    () =>
+      labSpecimen
+        ? getLabSuggestions(labGuidingQuestion, isEn)
+        : getContextualSuggestions(chatStructure, chatLandmarks, isEn),
+    [chatLandmarks, chatStructure, isEn, labGuidingQuestion, labSpecimen],
   );
 
   const linkIndexBySourceId = useMemo(() => {
@@ -355,9 +438,10 @@ export function AiTutorPanel({
           selectedStructure: srcStructure,
           landmarks: srcLandmarks,
           labSpecimen,
+          labGuideItems,
           labExamMode,
           revealedLabPinIds,
-          language,
+          anatomyLanguage,
         }),
       );
     };
@@ -377,14 +461,15 @@ export function AiTutorPanel({
 
     return map;
   }, [
+    anatomyLanguage,
     blocked,
     catalog,
     catalogById,
     chatLandmarks,
     chatStructure,
     labExamMode,
+    labGuideItems,
     labSpecimen,
-    language,
     messages,
     revealedLabPinIds,
   ]);
@@ -525,6 +610,13 @@ export function AiTutorPanel({
         .filter((m) => (m.role === 'user' || m.role === 'assistant') && m.text.trim().length > 0)
         .map((m) => ({ role: m.role, text: m.text }));
 
+      // No Laboratório, se for a primeira mensagem do usuário respondendo à pergunta orientadora,
+      // injeta a pergunta como contexto inicial para o Tutor avaliar a resposta naturalmente.
+      const effectiveHistory =
+        historySnapshot.length === 0 && labSpecimen && labGuidingQuestion
+          ? [{ role: 'assistant', text: labGuidingQuestion }]
+          : historySnapshot;
+
       const targetChatId = activeChatId;
       const targetChatContext = chatContext;
       const sourceStructureSnapshot = chatStructure;
@@ -584,7 +676,7 @@ export function AiTutorPanel({
           body: JSON.stringify({
             message,
             context: requestContext,
-            history: historySnapshot,
+            history: effectiveHistory,
           }),
         }).catch((networkError) => {
           // fetch só rejeita assim quando não há conexão
@@ -700,6 +792,8 @@ export function AiTutorPanel({
       chatContext,
       chatLandmarks,
       chatStructure,
+      labGuidingQuestion,
+      labSpecimen,
       loading,
       persistChat,
       requestContext,
@@ -817,10 +911,11 @@ export function AiTutorPanel({
                 {savedChats.map((saved) => {
                   const isCurrent = saved.id === activeChatId;
                   const subLabel =
-                    saved.structureLabel ||
                     (saved.structureId && catalogById[saved.structureId]
-                      ? getStructureLabel(catalogById[saved.structureId], language)
-                      : t.aiTutorGeneralChat);
+                      ? getStructureLabel(catalogById[saved.structureId], anatomyLanguage)
+                      : '') ||
+                    saved.structureLabel ||
+                    t.aiTutorGeneralChat;
                   const count = saved.messages?.length ?? 0;
 
                   return (
@@ -875,11 +970,27 @@ export function AiTutorPanel({
               <>
                 {messages.length === 0 && (
                   <div>
-                    <p className="text-xs leading-relaxed text-zinc-400">
-                      {chatStructure
-                        ? t.aiTutorWelcome(chatStructureName)
-                        : t.aiTutorGeneralWelcome}
-                    </p>
+                    {labSpecimen && labGuidingQuestion ? (
+                      <div className="rounded-xl border border-amber-300/20 bg-amber-300/[0.06] p-3">
+                        <p className="text-[10px] font-semibold uppercase tracking-wider text-amber-200/90">
+                          {isEn ? 'Observe on the specimen' : 'Observe na peça'}
+                        </p>
+                        <p className="mt-1.5 text-xs font-medium leading-relaxed text-zinc-100">
+                          {labGuidingQuestion}
+                        </p>
+                        <p className="mt-2 text-[11px] text-zinc-400">
+                          {isEn
+                            ? 'Type your answer below or pick a prompt to explore.'
+                            : 'Responda abaixo observando o corte 3D ou escolha uma opção:'}
+                        </p>
+                      </div>
+                    ) : (
+                      <p className="text-xs leading-relaxed text-zinc-400">
+                        {chatStructure
+                          ? t.aiTutorWelcome(chatStructureName)
+                          : t.aiTutorGeneralWelcome}
+                      </p>
+                    )}
                     <div className="mt-3 grid grid-cols-1 gap-1.5">
                       {suggestions.map((item) => (
                         <button
@@ -981,7 +1092,7 @@ export function AiTutorPanel({
                           : null;
                       const multiTooltip = multiList
                         ? multiList
-                            .map((item) => getStructureLabel(item, language))
+                            .map((item) => getStructureLabel(item, anatomyLanguage))
                             .filter(Boolean)
                             .join(', ')
                         : undefined;

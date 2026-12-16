@@ -1,0 +1,960 @@
+{
+  "specimenId": "head_sagittal",
+  "version": 2,
+  "groups": [
+    {
+      "id": "cavidade-nasal",
+      "title": {
+        "pt": "Cavidade Nasal",
+        "en": "Nasal Cavity",
+        "la": "Cavitas nasi"
+      },
+      "items": [
+        {
+          "id": "vestibulo-nasal",
+          "system": "organs",
+          "names": {
+            "pt": "Vestíbulo nasal",
+            "en": "Nasal vestibule",
+            "la": "Vestibulum nasi"
+          },
+          "pin": null,
+          "camera": null,
+          "summary": {
+            "pt": "Porção dilatada inicial logo após as narinas, revestida por pele com pelos protetores (vibrissas).",
+            "en": "Initial dilated portion immediately internal to the nares, lined by skin bearing protective hairs (vibrissae)."
+          },
+          "relations": {
+            "pt": "Limitado posteriormente pelo limiar do nariz (limen nasi), onde a pele transita para mucosa respiratória.",
+            "en": "Bounded posteriorly by the limen nasi, where skin transitions to respiratory mucosa."
+          },
+          "vascularization": {
+            "pt": "Ramos das artérias facial (labial superior e nasal lateral) e oftálmica.",
+            "en": "Branches of the facial artery (superior labial and lateral nasal) and ophthalmic artery."
+          },
+          "innervation": {
+            "pt": "Ramos dos nervos oftálmico (V1) e maxilar (V2).",
+            "en": "Branches of the ophthalmic (V1) and maxillary (V2) nerves."
+          },
+          "clinical": {
+            "pt": "A porção anterior do septo adjacente abriga o plexo de Kiesselbach, sítio mais frequente de epistaxe.",
+            "en": "The adjacent anterior nasal septum houses Kiesselbach's plexus, the most common site of epistaxis."
+          }
+        },
+        {
+          "id": "concha-nasal-superior",
+          "system": "skeletal",
+          "names": {
+            "pt": "Concha nasal superior",
+            "en": "Superior nasal concha",
+            "la": "Concha nasalis superior"
+          },
+          "pin2d": [
+            -0.14,
+            1.09
+          ],
+          "pin": null,
+          "camera": null,
+          "summary": {
+            "pt": "Menor das três conchas, projeção posterossuperior do osso etmoide revestida parcialmente por epitélio olfatório.",
+            "en": "Smallest of the three conchae; a posterosuperior projection of the ethmoid bone partially lined by olfactory epithelium."
+          },
+          "relations": {
+            "pt": "Situa-se abaixo do recesso esfenoetmoidal e acima do meato nasal superior.",
+            "en": "Lies inferior to the sphenoethmoidal recess and superior to the superior nasal meatus."
+          },
+          "vascularization": {
+            "pt": "Artérias etmoidais posterior e anterior; ramos da artéria esfenopalatina.",
+            "en": "Posterior and anterior ethmoidal arteries; branches of the sphenopalatine artery."
+          },
+          "innervation": {
+            "pt": "Filamentos do nervo olfatório (NC I) e ramos nasais do trigêmeo.",
+            "en": "Olfactory nerve filaments (CN I) and nasal branches of the trigeminal nerve."
+          },
+          "clinical": {
+            "pt": "A mucosa olfatória local torna essa região relevante na avaliação de anosmia pós-traumática ou pós-viral.",
+            "en": "The local olfactory mucosa makes this region clinically relevant in evaluating post-traumatic or post-viral anosmia."
+          }
+        },
+        {
+          "id": "concha-nasal-media",
+          "system": "skeletal",
+          "names": {
+            "pt": "Concha nasal média",
+            "en": "Middle nasal concha",
+            "la": "Concha nasalis media"
+          },
+          "pin2d": [
+            -0.14,
+            1.05
+          ],
+          "pin": null,
+          "camera": null,
+          "summary": {
+            "pt": "Projeção curva pertencente ao osso etmoide que recobre o meato nasal médio.",
+            "en": "Curved projection of the ethmoid bone overhanging the middle nasal meatus."
+          },
+          "relations": {
+            "pt": "Oculta o processo uncinado, a bolha etmoidal e o hiato semilunar na parede lateral.",
+            "en": "Overlies the uncinate process, ethmoidal bulla, and semilunar hiatus on the lateral nasal wall."
+          },
+          "vascularization": {
+            "pt": "Ramos laterais posteriores da artéria esfenopalatina e artéria etmoidal anterior.",
+            "en": "Posterior lateral nasal branches of the sphenopalatine artery and anterior ethmoidal artery."
+          },
+          "innervation": {
+            "pt": "Ramos nasais posteriores do nervo maxilar (V2).",
+            "en": "Posterior nasal branches of the maxillary nerve (V2)."
+          },
+          "clinical": {
+            "pt": "Principal referência anatômica na cirurgia endoscópica nasossinusal; pode apresentar pneumatização (concha bolhosa).",
+            "en": "Key anatomical landmark in functional endoscopic sinus surgery (FESS); may be pneumatized (concha bullosa)."
+          }
+        },
+        {
+          "id": "concha-nasal-inferior",
+          "system": "skeletal",
+          "names": {
+            "pt": "Concha nasal inferior",
+            "en": "Inferior nasal concha",
+            "la": "Concha nasalis inferior"
+          },
+          "pin2d": [
+            -0.15,
+            1.01
+          ],
+          "pin": null,
+          "camera": null,
+          "summary": {
+            "pt": "Maior das conchas nasais, formada por um osso independente articulado à parede lateral nasal.",
+            "en": "Largest of the nasal conchae, formed by an independent bone articulating with the lateral nasal wall."
+          },
+          "relations": {
+            "pt": "Recobre o meato nasal inferior e se estende ao longo do assoalho da cavidade nasal.",
+            "en": "Overhangs the inferior nasal meatus and extends along the floor of the nasal cavity."
+          },
+          "vascularization": {
+            "pt": "Ramos da artéria esfenopalatina e da artéria facial (plexo venoso erétil abundante).",
+            "en": "Branches of the sphenopalatine and facial arteries (with an abundant erectile venous plexus)."
+          },
+          "innervation": {
+            "pt": "Ramos nasais do nervo maxilar (V2) via gânglio pterigopalatino.",
+            "en": "Nasal branches of the maxillary nerve (V2) via the pterygopalatine ganglion."
+          },
+          "clinical": {
+            "pt": "Sua hipertrofia mucosa na rinite é uma das causas mais comuns de obstrução nasal.",
+            "en": "Mucosal hypertrophy in rhinitis is one of the most common causes of nasal obstruction."
+          }
+        },
+        {
+          "id": "recesso-esfenoetmoidal",
+          "system": "organs",
+          "names": {
+            "pt": "Recesso esfenoetmoidal",
+            "en": "Sphenoethmoidal recess",
+            "la": "Recessus sphenoethmoidalis"
+          },
+          "pin": null,
+          "camera": null,
+          "summary": {
+            "pt": "Depressão estreita situada acima e posteriormente à concha nasal superior.",
+            "en": "Narrow recess located superior and posterior to the superior nasal concha."
+          },
+          "relations": {
+            "pt": "Recebe diretamente a abertura (óstio) do seio esfenoidal.",
+            "en": "Directly receives the opening (ostium) of the sphenoid sinus."
+          },
+          "vascularization": {
+            "pt": "Ramos da artéria esfenopalatina e artéria etmoidal posterior.",
+            "en": "Branches of the sphenopalatine artery and posterior ethmoidal artery."
+          },
+          "innervation": {
+            "pt": "Ramos nasais posteriores superiores (V2).",
+            "en": "Posterior superior nasal branches (V2)."
+          },
+          "clinical": {
+            "pt": "Via natural de drenagem do seio esfenoidal e ponto de acesso em abordagens transesfenoidais.",
+            "en": "Natural drainage pathway of the sphenoid sinus and an access landmark in transsphenoidal approaches."
+          }
+        },
+        {
+          "id": "meato-nasal-superior",
+          "system": "organs",
+          "names": {
+            "pt": "Meato nasal superior",
+            "en": "Superior nasal meatus",
+            "la": "Meatus nasi superior"
+          },
+          "pin": null,
+          "camera": null,
+          "summary": {
+            "pt": "Passagem estreita localizada inferolateralmente à concha nasal superior.",
+            "en": "Narrow passage located inferolateral to the superior nasal concha."
+          },
+          "relations": {
+            "pt": "Recebe as aberturas das células etmoidais posteriores (e relaciona-se superiormente com o óstio esfenoidal).",
+            "en": "Receives the openings of the posterior ethmoidal cells (and lies just inferior to the sphenoid ostium)."
+          },
+          "vascularization": {
+            "pt": "Artéria etmoidal posterior e ramos da artéria esfenopalatina.",
+            "en": "Posterior ethmoidal artery and branches of the sphenopalatine artery."
+          },
+          "innervation": {
+            "pt": "Ramos nasais posteriores (V2).",
+            "en": "Posterior nasal branches (V2)."
+          },
+          "clinical": {
+            "pt": "Drenagem purulenta nessa região sugere acometimento etmoidal posterior ou esfenoidal.",
+            "en": "Purulent drainage in this region suggests posterior ethmoidal or sphenoid sinusitis."
+          }
+        },
+        {
+          "id": "meato-nasal-medio",
+          "system": "organs",
+          "names": {
+            "pt": "Meato nasal médio e Hiato semilunar",
+            "en": "Middle nasal meatus & Semilunar hiatus",
+            "la": "Meatus nasi medius / Hiatus semilunaris"
+          },
+          "pin": null,
+          "camera": null,
+          "summary": {
+            "pt": "Espaço sob a concha nasal média que concentra a principal unidade de drenagem dos seios paranasais.",
+            "en": "Space beneath the middle nasal concha housing the primary drainage unit of the paranasal sinuses."
+          },
+          "relations": {
+            "pt": "O hiato semilunar (fenda entre o processo uncinado e a bolha etmoidal) recebe a drenagem dos seios frontal, maxilar e células etmoidais anteriores; as médias drenam na bolha etmoidal.",
+            "en": "The semilunar hiatus (cleft between the uncinate process and ethmoidal bulla) receives drainage from the frontal, maxillary, and anterior ethmoidal sinuses; middle ethmoidal cells open onto the ethmoidal bulla."
+          },
+          "vascularization": {
+            "pt": "Ramos da artéria esfenopalatina e artéria etmoidal anterior.",
+            "en": "Branches of the sphenopalatine artery and anterior ethmoidal artery."
+          },
+          "innervation": {
+            "pt": "Ramos nasais do nervo maxilar (V2).",
+            "en": "Nasal branches of the maxillary nerve (V2)."
+          },
+          "clinical": {
+            "pt": "A obstrução do complexo ostiomeatal predispõe a rinossinusites recorrentes de múltiplos seios.",
+            "en": "Obstruction of the ostiomeatal complex predisposes to recurrent multi-sinus rhinosinusitis."
+          }
+        },
+        {
+          "id": "meato-nasal-inferior",
+          "system": "organs",
+          "names": {
+            "pt": "Meato nasal inferior",
+            "en": "Inferior nasal meatus",
+            "la": "Meatus nasi inferior"
+          },
+          "pin": null,
+          "camera": null,
+          "summary": {
+            "pt": "Passagem horizontal entre a concha nasal inferior e o assoalho da cavidade nasal.",
+            "en": "Horizontal passage between the inferior nasal concha and the floor of the nasal cavity."
+          },
+          "relations": {
+            "pt": "Contém na porção anterior a abertura do ducto lacrimonasal.",
+            "en": "Contains the opening of the nasolacrimal duct in its anterior portion."
+          },
+          "vascularization": {
+            "pt": "Ramos da artéria esfenopalatina e da artéria palatina maior.",
+            "en": "Branches of the sphenopalatine and greater palatine arteries."
+          },
+          "innervation": {
+            "pt": "Ramos nasais anteriores e posteriores (V2).",
+            "en": "Anterior and posterior nasal branches (V2)."
+          },
+          "clinical": {
+            "pt": "Explica o gotejamento nasal durante o choro; usado como acesso em dacriocistorrinostomia e sondagens.",
+            "en": "Explains rhinorrhea during crying; serves as an access route in dacryocystorhinostomy and nasolacrimal probing."
+          }
+        },
+        {
+          "id": "septo-nasal",
+          "system": "skeletal",
+          "names": {
+            "pt": "Septo nasal (ósseo e cartilagíneo)",
+            "en": "Nasal septum",
+            "la": "Septum nasi"
+          },
+          "pin": null,
+          "camera": null,
+          "summary": {
+            "pt": "Parede medial que divide a cavidade nasal em duas fossas direita e esquerda.",
+            "en": "Medial wall dividing the nasal cavity into right and left nasal fossae."
+          },
+          "relations": {
+            "pt": "Formado pela lâmina perpendicular do etmoide (posterossuperior), vômer (posteroinferior) e cartilagem do septo nasal (anterior).",
+            "en": "Formed by the perpendicular plate of the ethmoid (posterosuperiorly), the vomer (posteroinferiorly), and the septal nasal cartilage (anteriorly)."
+          },
+          "vascularization": {
+            "pt": "Artérias etmoidais anterior/posterior, esfenopalatina, palatina maior e labial superior.",
+            "en": "Anterior and posterior ethmoidal, sphenopalatine, greater palatine, and superior labial arteries."
+          },
+          "innervation": {
+            "pt": "Nervo nasopalatino (V2) e nervo etmoidal anterior (V1).",
+            "en": "Nasopalatine nerve (V2) and anterior ethmoidal nerve (V1)."
+          },
+          "clinical": {
+            "pt": "Desvios septais causam obstrução ventilatória; hematomas septais exigem drenagem urgente para evitar necrose da cartilagem.",
+            "en": "Septal deviations cause airflow obstruction; septal hematomas require urgent drainage to prevent cartilage necrosis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "seios-paranasais",
+      "title": {
+        "pt": "Seios Paranasais",
+        "en": "Paranasal Sinuses",
+        "la": "Sinus paranasales"
+      },
+      "items": [
+        {
+          "id": "seio-frontal",
+          "system": "organs",
+          "names": {
+            "pt": "Seio frontal",
+            "en": "Frontal sinus",
+            "la": "Sinus frontalis"
+          },
+          "pin2d": [
+            -0.21,
+            1.19
+          ],
+          "pin": null,
+          "camera": null,
+          "summary": {
+            "pt": "Cavidade pneumática localizada no osso frontal entre as lâminas externa e interna, acima dos arcos superciliares.",
+            "en": "Pneumatic cavity within the frontal bone between the outer and inner tables, superior to the superciliary arches."
+          },
+          "relations": {
+            "pt": "Drena no meato nasal médio (via recesso/ducto frontonasal até o hiato semilunar); relaciona-se posteriormente com a fossa craniana anterior.",
+            "en": "Drains into the middle nasal meatus (via the frontonasal duct/recess to the semilunar hiatus); borders the anterior cranial fossa posteriorly."
+          },
+          "vascularization": {
+            "pt": "Artéria supraorbital e artéria etmoidal anterior.",
+            "en": "Supraorbital artery and anterior ethmoidal artery."
+          },
+          "innervation": {
+            "pt": "Nervo supraorbital (ramo de V1).",
+            "en": "Supraorbital nerve (branch of V1)."
+          },
+          "clinical": {
+            "pt": "Infecções graves podem se estender à órbita ou ao espaço intracraniano através da parede posterior fina.",
+            "en": "Severe infections can spread into the orbit or intracranial space across its thin posterior wall."
+          }
+        },
+        {
+          "id": "seio-esfenoidal",
+          "system": "organs",
+          "names": {
+            "pt": "Seio esfenoidal",
+            "en": "Sphenoid sinus",
+            "la": "Sinus sphenoidalis"
+          },
+          "pin2d": [
+            -0.06,
+            1.09
+          ],
+          "pin": null,
+          "camera": null,
+          "summary": {
+            "pt": "Cavidade pneumática no corpo do osso esfenoide, geralmente dividida por um septo ósseo assimétrico.",
+            "en": "Pneumatic cavity within the body of the sphenoid bone, typically divided by an asymmetric bony septum."
+          },
+          "relations": {
+            "pt": "Drena no recesso esfenoetmoidal; relaciona-se superiormente com a sela turca/hipófise e lateralmente com o seio cavernoso, artéria carótida interna e nervo óptico.",
+            "en": "Drains into the sphenoethmoidal recess; lies inferior to the sella turcica and pituitary gland, and medial to the cavernous sinus, internal carotid artery, and optic nerve."
+          },
+          "vascularization": {
+            "pt": "Artéria etmoidal posterior e ramos da artéria esfenopalatina.",
+            "en": "Posterior ethmoidal artery and branches of the sphenopalatine artery."
+          },
+          "innervation": {
+            "pt": "Nervo etmoidal posterior (V1) e ramos orbitais de V2.",
+            "en": "Posterior ethmoidal nerve (V1) and orbital branches of V2."
+          },
+          "clinical": {
+            "pt": "Serve de corredor cirúrgico no acesso endoscópico endonasal transesfenoidal para tumores de hipófise.",
+            "en": "Serves as the surgical corridor for endoscopic endonasal transsphenoidal resection of pituitary tumors."
+          }
+        },
+        {
+          "id": "celulas-etmoidais",
+          "system": "organs",
+          "names": {
+            "pt": "Células etmoidais",
+            "en": "Ethmoidal cells",
+            "la": "Cellulae ethmoidales"
+          },
+          "pin": null,
+          "camera": null,
+          "summary": {
+            "pt": "Conjunto de pequenas cavidades aéreas no labirinto etmoidal entre a cavidade nasal e a órbita.",
+            "en": "Cluster of small air cells within the ethmoidal labyrinth between the nasal cavity and the orbit."
+          },
+          "relations": {
+            "pt": "As anteriores e médias drenam no meato nasal médio; as posteriores drenam no meato nasal superior. Separadas da órbita pela fina lâmina orbital.",
+            "en": "Anterior and middle cells drain into the middle nasal meatus; posterior cells drain into the superior nasal meatus. Separated from the orbit by the paper-thin orbital plate (lamina papyracea)."
+          },
+          "vascularization": {
+            "pt": "Artérias etmoidais anterior e posterior.",
+            "en": "Anterior and posterior ethmoidal arteries."
+          },
+          "innervation": {
+            "pt": "Nervos etmoidais anterior e posterior (V1) e ramos de V2.",
+            "en": "Anterior and posterior ethmoidal nerves (V1) and branches of V2."
+          },
+          "clinical": {
+            "pt": "A etmoidite em crianças pode romper a fina lâmina papirácea e causar celulite ou abscesso orbitário.",
+            "en": "Ethmoiditis in children can breach the thin lamina papyracea and cause orbital cellulitis or orbital abscess."
+          }
+        },
+        {
+          "id": "seio-maxilar",
+          "system": "organs",
+          "names": {
+            "pt": "Seio maxilar",
+            "en": "Maxillary sinus",
+            "la": "Sinus maxillaris"
+          },
+          "pin": null,
+          "camera": null,
+          "summary": {
+            "pt": "Maior dos seios paranasais, ocupando o corpo da maxila lateralmente à cavidade nasal.",
+            "en": "Largest of the paranasal sinuses, occupying the body of the maxilla lateral to the nasal cavity."
+          },
+          "relations": {
+            "pt": "Drena no meato nasal médio pelo hiato semilunar (óstio em posição alta); o assoalho relaciona-se com as raízes dos molares superiores.",
+            "en": "Drains into the middle nasal meatus via the semilunar hiatus (high-placed ostium); its floor lies closely related to the roots of the maxillary molar teeth."
+          },
+          "vascularization": {
+            "pt": "Ramos alveolares superiores e infraorbital da artéria maxilar.",
+            "en": "Superior alveolar and infraorbital branches of the maxillary artery."
+          },
+          "innervation": {
+            "pt": "Nervos alveolares superiores e infraorbital (V2).",
+            "en": "Superior alveolar and infraorbital nerves (V2)."
+          },
+          "clinical": {
+            "pt": "A posição alta do óstio desfavorece a drenagem gravitacional e explica a alta frequência de sinusite maxilar, inclusive de origem odontogênica.",
+            "en": "The high position of its ostium impedes gravity-dependent drainage and accounts for the high incidence of maxillary sinusitis, including odontogenic sinusitis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "cavidade-oral-lingua",
+      "title": {
+        "pt": "Cavidade Oral, Palato e Língua",
+        "en": "Oral Cavity, Palate & Tongue",
+        "la": "Cavitas oris, Palatum et Lingua"
+      },
+      "items": [
+        {
+          "id": "palato-duro",
+          "system": "organs",
+          "names": {
+            "pt": "Palato duro",
+            "en": "Hard palate",
+            "la": "Palatum durum"
+          },
+          "pin2d": [
+            -0.15,
+            0.93
+          ],
+          "pin": null,
+          "camera": null,
+          "summary": {
+            "pt": "Teto ósseo anterior da cavidade oral e assoalho da cavidade nasal.",
+            "en": "Anterior bony roof of the oral cavity and floor of the nasal cavity."
+          },
+          "relations": {
+            "pt": "Formado pelos processos palatinos das maxilas (2/3 anteriores) e lâminas horizontais dos ossos palatinos (1/3 posterior); abriga a fossa incisiva e forames palatinos.",
+            "en": "Formed by the palatine processes of the maxillae (anterior two-thirds) and horizontal plates of the palatine bones (posterior one-third); contains the incisive fossa and palatine foramina."
+          },
+          "vascularization": {
+            "pt": "Artéria palatina maior e ramo terminal da artéria esfenopalatina.",
+            "en": "Greater palatine artery and terminal branch of the sphenopalatine artery."
+          },
+          "innervation": {
+            "pt": "Nervos palatino maior e nasopalatino (V2).",
+            "en": "Greater palatine and nasopalatine nerves (V2)."
+          },
+          "clinical": {
+            "pt": "Ponto de referência para bloqueios anestésicos palatinos em procedimentos odontológicos e maxilofaciais.",
+            "en": "Key landmark for palatine nerve blocks in dental and maxillofacial procedures."
+          }
+        },
+        {
+          "id": "palato-mole-uvula",
+          "system": "organs",
+          "names": {
+            "pt": "Palato mole e Úvula palatina",
+            "en": "Soft palate & Uvula",
+            "la": "Palatum molle et Uvula palatina"
+          },
+          "pin": null,
+          "camera": null,
+          "summary": {
+            "pt": "Prega fibromuscular móvel posterior ao palato duro que termina na úvula na linha mediana.",
+            "en": "Mobile fibromuscular fold posterior to the hard palate, terminating in the midline uvula."
+          },
+          "relations": {
+            "pt": "Eleva-se durante a deglutição para fechar o istmo faríngeo; origina os arcos palatoglosso e palatofaríngeo.",
+            "en": "Elevates during swallowing to close the pharyngeal isthmus; gives rise laterally to the palatoglossal and palatopharyngeal arches."
+          },
+          "vascularization": {
+            "pt": "Artéria palatina ascendente (facial) e palatina menor (maxilar).",
+            "en": "Ascending palatine artery (facial) and lesser palatine artery (maxillary)."
+          },
+          "innervation": {
+            "pt": "Nervo vago (NC X) via plexo faríngeo para todos os músculos, exceto tensor do véu palatino (V3).",
+            "en": "Vagus nerve (CN X) via the pharyngeal plexus for all muscles except tensor veli palatini (V3)."
+          },
+          "clinical": {
+            "pt": "Na lesão unilateral do nervo vago, a úvula desvia para o lado saudável ao pedir ao paciente que diga 'ah'.",
+            "en": "In unilateral vagus nerve injury, the uvula deviates toward the intact (healthy) side when the patient says 'ah'."
+          }
+        },
+        {
+          "id": "lingua-corpo-base",
+          "system": "organs",
+          "names": {
+            "pt": "Língua (Ápice, Corpo, Base e Sulco terminal)",
+            "en": "Tongue (Apex, Body, Root & Terminal sulcus)",
+            "la": "Lingua (Apex, Corpus, Radix et Sulcus terminalis)"
+          },
+          "pin2d": [
+            -0.14,
+            0.85
+          ],
+          "pin": null,
+          "camera": null,
+          "summary": {
+            "pt": "Órgão muscular revestido por mucosa especializada em deglutição, fonação e gustação.",
+            "en": "Muscular organ covered by specialized mucosa involved in swallowing, phonation, and taste."
+          },
+          "relations": {
+            "pt": "O sulco terminal em 'V' (com o forame cego no vértice) separa os 2/3 anteriores (orais) do 1/3 posterior (faríngeo, com a tonsila lingual).",
+            "en": "The V-shaped terminal sulcus (with the foramen cecum at its apex) separates the anterior two-thirds (oral part) from the posterior one-third (pharyngeal part, containing the lingual tonsil)."
+          },
+          "vascularization": {
+            "pt": "Artéria e veia linguais (ramos da carótida externa e jugular interna).",
+            "en": "Lingual artery and veins (branches of the external carotid artery and tributaries of the internal jugular vein)."
+          },
+          "innervation": {
+            "pt": "Sensibilidade geral: n. lingual (V3) nos 2/3 anteriores e NC IX no 1/3 posterior. Gustação: corda do tímpano (NC VII) nos 2/3 anteriores e NC IX no 1/3 posterior. Motricidade: NC XII (exceto palatoglosso, NC X).",
+            "en": "General sensation: lingual nerve (V3) to anterior two-thirds and CN IX to posterior one-third. Taste: chorda tympani (CN VII) to anterior two-thirds and CN IX to posterior one-third. Motor: CN XII (except palatoglossus, CN X)."
+          },
+          "clinical": {
+            "pt": "O forame cego marca o ponto embrionário de descida do ducto tireoglosso (origem de cistos cervicais medianos).",
+            "en": "The foramen cecum marks the embryological site of descent of the thyroglossal duct (origin of midline cervical cysts)."
+          }
+        },
+        {
+          "id": "musculo-genioglosso",
+          "system": "muscular",
+          "names": {
+            "pt": "Músculo genioglosso",
+            "en": "Genioglossus muscle",
+            "la": "Musculus genioglossus"
+          },
+          "pin": null,
+          "camera": null,
+          "summary": {
+            "pt": "Principal músculo extrínseco em leque que forma a maior parte do volume sagital da língua.",
+            "en": "Major fan-shaped extrinsic muscle forming the bulk of the tongue in sagittal section."
+          },
+          "relations": {
+            "pt": "Origina-se na espinha geniana superior da mandíbula e irradia-se para o dorso da língua e osso hioide, acima do m. genio-hióideo e m. milo-hióideo.",
+            "en": "Arises from the superior mental spine (genial tubercle) of the mandible and fans into the dorsum of the tongue and hyoid bone, superior to the geniohyoid and mylohyoid muscles."
+          },
+          "vascularization": {
+            "pt": "Artérias sublingual e submentual.",
+            "en": "Sublingual and submental arteries."
+          },
+          "innervation": {
+            "pt": "Nervo hipoglosso (NC XII).",
+            "en": "Hypoglossal nerve (CN XII)."
+          },
+          "clinical": {
+            "pt": "Protrai e abaixa a língua; na lesão unilateral do NC XII, a língua protrusa desvia para o lado da lesão. Mantém a via aérea pérvia na anestesia.",
+            "en": "Protrudes and depresses the tongue; in unilateral CN XII palsy, the protruded tongue deviates toward the affected side. Prevents posterior airway obstruction during anesthesia."
+          }
+        },
+        {
+          "id": "tonsila-palatina-fossa",
+          "system": "organs",
+          "names": {
+            "pt": "Tonsila palatina e Fossa tonsilar",
+            "en": "Palatine tonsil & Tonsillar fossa",
+            "la": "Tonsilla palatina et Fossa tonsillaris"
+          },
+          "pin": null,
+          "camera": null,
+          "summary": {
+            "pt": "Massa de tecido linfoide situada na parede lateral da orofaringe, integrando o anel linfático de Waldeyer.",
+            "en": "Mass of lymphoid tissue on the lateral wall of the oropharynx, forming part of Waldeyer's tonsillar ring."
+          },
+          "relations": {
+            "pt": "Alojada na fossa tonsilar entre o arco palatoglosso (anterior) e o arco palatofaríngeo (posterior), logo atrás do istmo das fauces.",
+            "en": "Lodged in the tonsillar fossa between the palatoglossal arch (anteriorly) and palatopharyngeal arch (posteriorly), just posterior to the isthmus of the fauces."
+          },
+          "vascularization": {
+            "pt": "Ramo tonsilar da artéria facial, além de ramos das artérias faríngea ascendente, lingual e palatina descendente.",
+            "en": "Tonsillar branch of the facial artery, supplemented by branches of the ascending pharyngeal, lingual, and descending palatine arteries."
+          },
+          "innervation": {
+            "pt": "Plexo tonsilar formado pelos nervos glossofaríngeo (NC IX) e vago (NC X).",
+            "en": "Tonsillar plexus formed by the glossopharyngeal (CN IX) and vagus (CN X) nerves."
+          },
+          "clinical": {
+            "pt": "Sítio de tonsilites e abscessos peritonsilares; a veia palatina externa no leito tonsilar é causa importante de sangramento pós-tonsilectomia.",
+            "en": "Common site of tonsillitis and peritonsillar abscess; the external palatine vein in the tonsillar bed is a major source of post-tonsillectomy hemorrhage."
+          }
+        }
+      ]
+    },
+    {
+      "id": "faringe",
+      "title": {
+        "pt": "Faringe (Naso, Oro e Laringofaringe)",
+        "en": "Pharynx (Naso-, Oro- & Laryngopharynx)",
+        "la": "Pharynx"
+      },
+      "items": [
+        {
+          "id": "nasofaringe-tonsila-faringea",
+          "system": "organs",
+          "names": {
+            "pt": "Nasofaringe e Tonsila faríngea",
+            "en": "Nasopharynx & Pharyngeal tonsil",
+            "la": "Pars nasalis pharyngis / Tonsilla pharyngealis"
+          },
+          "pin2d": [
+            -0.04,
+            0.99
+          ],
+          "pin": null,
+          "camera": null,
+          "summary": {
+            "pt": "Porção superior exclusivamente respiratória da faringe, posterior aos cóanos e acima do palato mole.",
+            "en": "Exclusively respiratory superior portion of the pharynx, posterior to the choanae and superior to the soft palate."
+          },
+          "relations": {
+            "pt": "A tonsila faríngea (adenoide) localiza-se no teto e parede posterior, sob o corpo do esfenoide e parte basilar do occipital.",
+            "en": "The pharyngeal tonsil (adenoid) lies in the roof and posterior wall, beneath the body of the sphenoid and basilar part of the occipital bone."
+          },
+          "vascularization": {
+            "pt": "Artéria faríngea ascendente e ramos da artéria maxilar.",
+            "en": "Ascending pharyngeal artery and branches of the maxillary artery."
+          },
+          "innervation": {
+            "pt": "Ramo faríngeo do nervo maxilar (V2) e nervo glossofaríngeo (NC IX).",
+            "en": "Pharyngeal branch of the maxillary nerve (V2) and glossopharyngeal nerve (CN IX)."
+          },
+          "clinical": {
+            "pt": "Hipertrofia da tonsila faríngea em crianças provoca respiração oral, roncos e obstrução da tuba auditiva.",
+            "en": "Adenoid hypertrophy in children causes mouth breathing, snoring, and auditory (Eustachian) tube obstruction."
+          }
+        },
+        {
+          "id": "ostio-tuba-auditiva-toro",
+          "system": "organs",
+          "names": {
+            "pt": "Óstio faríngeo da tuba auditiva e Toro tubário",
+            "en": "Pharyngeal opening of auditory tube & Torus tubarius",
+            "la": "Ostium pharyngeum tubae auditivae / Torus tubarius"
+          },
+          "pin2d": [
+            -0.05,
+            1.02
+          ],
+          "pin": null,
+          "camera": null,
+          "summary": {
+            "pt": "Abertura na parede lateral da nasofaringe que comunica a faringe à orelha média para equalizar pressões.",
+            "en": "Opening on the lateral wall of the nasopharynx connecting the pharynx to the middle ear to equalize pressure."
+          },
+          "relations": {
+            "pt": "Contornado superior e posteriormente pela elevação cartilagínea do toro tubário, do qual desce a prega salpingofaríngea; posteriormente situa-se o recesso faríngeo (de Rosenmüller).",
+            "en": "Bordered superiorly and posteriorly by the cartilaginous elevation of the torus tubarius, from which the salpingopharyngeal fold descends; posterior to it lies the pharyngeal recess (fossa of Rosenmüller)."
+          },
+          "vascularization": {
+            "pt": "Artéria faríngea ascendente e ramos da artéria meníngea média.",
+            "en": "Ascending pharyngeal artery and branches of the middle meningeal artery."
+          },
+          "innervation": {
+            "pt": "Plexo faríngeo (NC IX e NC X).",
+            "en": "Pharyngeal plexus (CN IX and CN X)."
+          },
+          "clinical": {
+            "pt": "Disfunção tubária favorece otite média com efusão; o recesso faríngeo adjacente é local clássico de carcinoma nasofaríngeo.",
+            "en": "Eustachian tube dysfunction predisposes to otitis media with effusion; the adjacent pharyngeal recess is the classic site of nasopharyngeal carcinoma."
+          }
+        },
+        {
+          "id": "orofaringe",
+          "system": "organs",
+          "names": {
+            "pt": "Orofaringe",
+            "en": "Oropharynx",
+            "la": "Pars oralis pharyngis"
+          },
+          "pin": null,
+          "camera": null,
+          "summary": {
+            "pt": "Segmento intermediário com função digestória e respiratória, posterior à cavidade oral.",
+            "en": "Middle segment with both digestive and respiratory functions, located posterior to the oral cavity."
+          },
+          "relations": {
+            "pt": "Estende-se do palato mole até a margem superior da epiglote; relaciona-se anteriormente com o terço posterior da língua e as valéculas epiglóticas.",
+            "en": "Extends from the soft palate to the superior border of the epiglottis; related anteriorly to the posterior one-third of the tongue and the epiglottic valleculae."
+          },
+          "vascularization": {
+            "pt": "Artéria faríngea ascendente, facial e lingual.",
+            "en": "Ascending pharyngeal, facial, and lingual arteries."
+          },
+          "innervation": {
+            "pt": "Sensibilidade pelo nervo glossofaríngeo (NC IX); musculatura constritora pelo nervo vago (NC X).",
+            "en": "Sensory via the glossopharyngeal nerve (CN IX); constrictor musculature via the vagus nerve (CN X)."
+          },
+          "clinical": {
+            "pt": "O nervo glossofaríngeo é a via aferente do reflexo nauseoso (vômito) e o vago é a via eferente.",
+            "en": "The glossopharyngeal nerve forms the afferent limb of the gag reflex, and the vagus nerve forms the efferent limb."
+          }
+        },
+        {
+          "id": "laringofaringe-recesso-piriforme",
+          "system": "organs",
+          "names": {
+            "pt": "Laringofaringe e Recesso piriforme",
+            "en": "Laryngopharynx & Piriform recess",
+            "la": "Pars laryngea pharyngis / Recessus piriformis"
+          },
+          "pin": null,
+          "camera": null,
+          "summary": {
+            "pt": "Segmento inferior da faringe situado posteriormente à laringe, contínuo inferiormente com o esôfago ao nível de C6.",
+            "en": "Inferior segment of the pharynx located posterior to the larynx, continuous inferiorly with the esophagus at the level of C6."
+          },
+          "relations": {
+            "pt": "Estende-se da margem superior da epiglote até a margem inferior da cartilagem cricóidea; apresenta lateralmente ao ádito laríngeo os recessos piriformes.",
+            "en": "Extends from the superior border of the epiglottis to the inferior border of the cricoid cartilage; features the piriform recesses lateral to the laryngeal inlet."
+          },
+          "vascularization": {
+            "pt": "Artérias faríngea ascendente, tireóidea superior e tireóidea inferior.",
+            "en": "Ascending pharyngeal, superior thyroid, and inferior thyroid arteries."
+          },
+          "innervation": {
+            "pt": "Nervo vago (NC X) via plexo faríngeo e ramo interno do nervo laríngeo superior sob a mucosa do recesso.",
+            "en": "Vagus nerve (CN X) via the pharyngeal plexus and the internal branch of the superior laryngeal nerve deep to the recess mucosa."
+          },
+          "clinical": {
+            "pt": "Corpos estranhos (como espinhas de peixe) frequentemente ficam retidos no recesso piriforme; o ramo interno do laríngeo superior corre risco durante a remoção.",
+            "en": "Foreign bodies (such as fish bones) frequently lodge in the piriform recess; the internal laryngeal nerve is at risk during extraction."
+          }
+        }
+      ]
+    },
+    {
+      "id": "laringe-traqueia",
+      "title": {
+        "pt": "Laringe e Traqueia Superior",
+        "en": "Larynx & Upper Trachea",
+        "la": "Larynx et Trachea"
+      },
+      "items": [
+        {
+          "id": "osso-hioide",
+          "system": "skeletal",
+          "names": {
+            "pt": "Osso hioide",
+            "en": "Hyoid bone",
+            "la": "Os hyoideum"
+          },
+          "pin": null,
+          "camera": null,
+          "summary": {
+            "pt": "Osso ímpar em forma de 'U' no pescoço anterior que não se articula diretamente com nenhum outro osso.",
+            "en": "Unpaired U-shaped bone in the anterior neck that does not articulate directly with any other bone."
+          },
+          "relations": {
+            "pt": "Suspenso por músculos e ligamentos supra-hióideos e conectado inferiormente à cartilagem tireóidea pela membrana tireo-hióidea (nível de C3).",
+            "en": "Suspended by suprahyoid muscles and ligaments and connected inferiorly to the thyroid cartilage by the thyrohyoid membrane (at the level of C3)."
+          },
+          "vascularization": {
+            "pt": "Ramos hióideos das artérias lingual e tireóidea superior.",
+            "en": "Hyoid branches of the lingual and superior thyroid arteries."
+          },
+          "innervation": {
+            "pt": "Músculos inseridos inervados por NC V3, NC VII, C1 (via NC XII) e alça cervical.",
+            "en": "Attached muscles are innervated by CN V3, CN VII, C1 (via CN XII), and the ansa cervicalis."
+          },
+          "clinical": {
+            "pt": "Ponto de ancoragem essencial na elevação laríngea durante a deglutição; sua fratura tem relevância médico-legal em traumas cervicais.",
+            "en": "Essential anchor for laryngeal elevation during swallowing; hyoid fracture carries forensic significance in neck trauma and strangulation."
+          }
+        },
+        {
+          "id": "cartilagem-epiglote-valecula",
+          "system": "skeletal",
+          "names": {
+            "pt": "Cartilagem epiglótica e Valécula epiglótica",
+            "en": "Epiglottis & Epiglottic vallecula",
+            "la": "Cartilago epiglottica / Vallecula epiglottica"
+          },
+          "pin": null,
+          "camera": null,
+          "summary": {
+            "pt": "Lâmina de cartilagem elástica em forma de folha situada atrás da raiz da língua que protege a via aérea na deglutição.",
+            "en": "Leaf-shaped plate of elastic cartilage posterior to the root of the tongue that protects the airway during swallowing."
+          },
+          "relations": {
+            "pt": "A valécula epiglótica é a depressão entre a base da língua e a epiglote, dividida pelas pregas glossoepiglóticas mediana e laterais.",
+            "en": "The epiglottic vallecula is the depression between the base of the tongue and the epiglottis, separated by the median and lateral glossoepiglottic folds."
+          },
+          "vascularization": {
+            "pt": "Artéria laríngea superior (ramo da tireóidea superior).",
+            "en": "Superior laryngeal artery (branch of the superior thyroid artery)."
+          },
+          "innervation": {
+            "pt": "Ramo interno do nervo laríngeo superior (NC X) e nervo glossofaríngeo (valécula).",
+            "en": "Internal branch of the superior laryngeal nerve (CN X) and glossopharyngeal nerve (vallecula)."
+          },
+          "clinical": {
+            "pt": "A ponta da lâmina curva (Macintosh) do laringoscópio é posicionada na valécula epiglótica durante a intubação orotraqueal.",
+            "en": "The tip of a curved (Macintosh) laryngoscope blade is placed in the epiglottic vallecula during endotracheal intubation."
+          }
+        },
+        {
+          "id": "cartilagem-tireoidea",
+          "system": "skeletal",
+          "names": {
+            "pt": "Cartilagem tireóidea",
+            "en": "Thyroid cartilage",
+            "la": "Cartilago thyroidea"
+          },
+          "pin": null,
+          "camera": null,
+          "summary": {
+            "pt": "Maior cartilagem hialina da laringe, formada por duas lâminas que se unem anteriormente na proeminência laríngea.",
+            "en": "Largest hyaline cartilage of the larynx, formed by two laminae uniting anteriorly at the laryngeal prominence."
+          },
+          "relations": {
+            "pt": "Situa-se ao nível de C4–C5, conectada ao hioide pela membrana tireo-hióidea e à cricóidea pelo ligamento/membrana cricotireóidea.",
+            "en": "Lies at the level of C4–C5, connected to the hyoid by the thyrohyoid membrane and to the cricoid cartilage by the cricothyroid ligament/membrane."
+          },
+          "vascularization": {
+            "pt": "Artérias laríngeas superior e inferior.",
+            "en": "Superior and inferior laryngeal arteries."
+          },
+          "innervation": {
+            "pt": "Músculos associados inervados pelo ramo externo do laríngeo superior (cricotireóideo) e laríngeo recorrente.",
+            "en": "Associated muscles are innervated by the external branch of the superior laryngeal nerve (cricothyroid) and the recurrent laryngeal nerve."
+          },
+          "clinical": {
+            "pt": "Principal referência cervical palpável para localizar a membrana cricotireóidea imediatamente abaixo.",
+            "en": "Primary palpable cervical landmark for locating the cricothyroid membrane immediately inferior to it."
+          }
+        },
+        {
+          "id": "cartilagem-cricoidea",
+          "system": "skeletal",
+          "names": {
+            "pt": "Cartilagem cricóidea",
+            "en": "Cricoid cartilage",
+            "la": "Cartilago cricoidea"
+          },
+          "pin": null,
+          "camera": null,
+          "summary": {
+            "pt": "Único anel cartilagíneo completo de toda a via aérea, com arco estreito anterior e lâmina larga posterior.",
+            "en": "Only complete cartilaginous ring in the entire airway, with a narrow anterior arch and a broad posterior lamina."
+          },
+          "relations": {
+            "pt": "Localiza-se ao nível de C6, marca o início da traqueia e do esôfago e articula-se superiormente com as cartilagens aritenóideas.",
+            "en": "Lies at the level of C6, marks the beginning of the trachea and esophagus, and articulates superiorly with the arytenoid cartilages."
+          },
+          "vascularization": {
+            "pt": "Artérias laríngea inferior e cricotireóidea.",
+            "en": "Inferior laryngeal and cricothyroid arteries."
+          },
+          "innervation": {
+            "pt": "Nervo laríngeo recorrente e ramo externo do laríngeo superior.",
+            "en": "Recurrent laryngeal nerve and external branch of the superior laryngeal nerve."
+          },
+          "clinical": {
+            "pt": "Marco anatômico da cricotireoidostomia de emergência (na membrana cricotireóidea, logo acima do arco cricóideo).",
+            "en": "Key landmark for emergency cricothyroidotomy (through the cricothyroid membrane just superior to the cricoid arch)."
+          }
+        },
+        {
+          "id": "pregas-vestibulares-ventriculo",
+          "system": "organs",
+          "names": {
+            "pt": "Vestíbulo, Pregas vestibulares e Ventrículo da laringe",
+            "en": "Laryngeal vestibule, Vestibular folds & Ventricle",
+            "la": "Vestibulum laryngis, Plicae vestibulares et Ventriculus laryngis"
+          },
+          "pin": null,
+          "camera": null,
+          "summary": {
+            "pt": "Compartimento supraglótico da cavidade laríngea, com as pregas vestibulares (falsas) e o recesso lateral do ventrículo.",
+            "en": "Supraglottic compartment of the laryngeal cavity, comprising the vestibular (false vocal) folds and the lateral recess of the laryngeal ventricle."
+          },
+          "relations": {
+            "pt": "O vestíbulo vai do ádito laríngeo até as pregas vestibulares; o ventrículo da laringe é o espaço lateral entre as pregas vestibulares (superiores) e vocais (inferiores).",
+            "en": "The vestibule extends from the laryngeal inlet to the vestibular folds; the laryngeal ventricle is the lateral recess between the vestibular folds (superiorly) and vocal folds (inferiorly)."
+          },
+          "vascularization": {
+            "pt": "Artéria laríngea superior.",
+            "en": "Superior laryngeal artery."
+          },
+          "innervation": {
+            "pt": "Sensibilidade supraglótica pelo ramo interno do nervo laríngeo superior (NC X).",
+            "en": "Supraglottic sensation via the internal branch of the superior laryngeal nerve (CN X)."
+          },
+          "clinical": {
+            "pt": "O edema supraglótico nessa região pode causar obstrução respiratória rápida.",
+            "en": "Supraglottic edema in this region can rapidly lead to upper airway obstruction."
+          }
+        },
+        {
+          "id": "pregas-vocais",
+          "system": "organs",
+          "names": {
+            "pt": "Pregas vocais e Glote",
+            "en": "Vocal folds & Glottis",
+            "la": "Plicae vocales et Glottis"
+          },
+          "pin": null,
+          "camera": null,
+          "summary": {
+            "pt": "Estruturas mucoligamentares e musculares responsáveis pela produção da voz e proteção esfincteriana da via aérea.",
+            "en": "Mucoligamentous and muscular structures responsible for phonation and sphincteric protection of the airway."
+          },
+          "relations": {
+            "pt": "Estendem-se do processo vocal da cartilagem aritenóidea ao ângulo interno da cartilagem tireóidea, delimitando a rima da glote.",
+            "en": "Extend from the vocal process of the arytenoid cartilage to the internal angle of the thyroid cartilage, bounding the rima glottidis."
+          },
+          "vascularization": {
+            "pt": "Artérias laríngeas superior e inferior.",
+            "en": "Superior and inferior laryngeal arteries."
+          },
+          "innervation": {
+            "pt": "Motricidade dos músculos intrínsecos pelo nervo laríngeo recorrente (exceto m. cricotireóideo, pelo ramo externo do laríngeo superior); sensibilidade infraglótica pelo laríngeo recorrente.",
+            "en": "Motor innervation of intrinsic muscles via the recurrent laryngeal nerve (except cricothyroid, via the external branch of the superior laryngeal nerve); infraglottic sensation via the recurrent laryngeal nerve."
+          },
+          "clinical": {
+            "pt": "Lesão unilateral do nervo laríngeo recorrente (ex.: pós-tireoidectomia) causa rouquidão; lesão bilateral pode levar à obstrução grave da rima da glote.",
+            "en": "Unilateral recurrent laryngeal nerve injury (e.g., post-thyroidectomy) causes hoarseness; bilateral injury can cause severe obstruction of the rima glottidis."
+          }
+        }
+      ]
+    }
+  ]
+}

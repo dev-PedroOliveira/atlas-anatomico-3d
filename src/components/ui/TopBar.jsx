@@ -10,6 +10,7 @@ import {
   X,
 } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { getAnatomyName } from '../../i18n/localeHelpers';
 import { translations } from '../../i18n/translations';
 import { InstallButton } from './InstallButton';
 
@@ -39,7 +40,8 @@ function normalizeSearchText(text) {
 export function TopBar({
   appMode = 'whole_body',
   quizActive = false,
-  language,
+  uiLanguage = 'pt',
+  anatomyLanguage = 'pt',
   showLatinSubtitle,
   catalog,
   layers,
@@ -55,12 +57,13 @@ export function TopBar({
   onChangeLayerOpacity,
   onResetLayers,
   onToggleFascia,
-  onChangeLanguage,
+  onChangeUiLanguage,
+  onChangeAnatomyLanguage,
   onToggleLatinSubtitle,
   onSelectStructure,
   onOpenInfo,
 }) {
-  const t = translations.pt;
+  const t = translations[uiLanguage] ?? translations.pt;
   const [query, setQuery] = useState('');
   const [focused, setFocused] = useState(false);
   const [langMenuOpen, setLangMenuOpen] = useState(false);
@@ -170,7 +173,7 @@ export function TopBar({
   const modeSwitcher = onChangeAppMode ? (
     <div
       role="tablist"
-      aria-label="Modo de visualização"
+      aria-label={t.appModeAria}
       className="pointer-events-auto inline-flex h-9 shrink-0 items-center gap-0.5 rounded-full border border-white/12 bg-zinc-900/95 p-0.5 shadow-lg"
     >
       <button
@@ -185,7 +188,7 @@ export function TopBar({
         }`}
       >
         <User className="h-3.5 w-3.5 shrink-0 max-[420px]:hidden" />
-        <span>Corpo Inteiro</span>
+        <span>{t.modeWholeBody}</span>
       </button>
       <button
         type="button"
@@ -199,7 +202,7 @@ export function TopBar({
         }`}
       >
         <Microscope className="h-3.5 w-3.5 shrink-0 max-[420px]:hidden" />
-        <span>Laboratório</span>
+        <span>{t.modeLab}</span>
       </button>
     </div>
   ) : (
@@ -261,42 +264,52 @@ export function TopBar({
           results.length === 0 ? (
             <p className="px-3 py-3 text-center text-xs text-zinc-400">{t.noResults}</p>
           ) : (
-            results.map((item, index) => (
-              <button
-                key={item.id}
-                id={`search-option-${index}`}
-                ref={index === highlightedIndex ? activeOptionRef : null}
-                type="button"
-                role="option"
-                aria-selected={index === highlightedIndex}
-                tabIndex={-1}
-                onMouseMove={() => setActiveIndex(index)}
-                onMouseDown={(e) => {
-                  e.preventDefault();
-                  handlePick(item);
-                }}
-                className={`flex min-h-[44px] w-full items-center justify-between gap-2 rounded-xl px-3 py-2 text-left transition ${
-                  index === highlightedIndex ? 'bg-white/10' : ''
-                }`}
-              >
-                <div className="flex min-w-0 items-center gap-2.5">
-                  <span
-                    className={`h-2 w-2 shrink-0 rounded-full ${SYSTEM_DOT_COLOR[item.system]}`}
-                  />
-                  <div className="min-w-0">
-                    <p className="truncate text-sm font-medium text-zinc-100">
-                      {item.names[language]}
-                    </p>
-                    <p className="truncate text-[11px] italic text-zinc-400">
-                      {item.names.la}
-                    </p>
+            results.map((item, index) => {
+              const primaryName = getAnatomyName(item, anatomyLanguage);
+              const showSubLatin =
+                showLatinSubtitle &&
+                anatomyLanguage !== 'la' &&
+                item.names?.la &&
+                item.names.la !== primaryName;
+              return (
+                <button
+                  key={item.id}
+                  id={`search-option-${index}`}
+                  ref={index === highlightedIndex ? activeOptionRef : null}
+                  type="button"
+                  role="option"
+                  aria-selected={index === highlightedIndex}
+                  tabIndex={-1}
+                  onMouseMove={() => setActiveIndex(index)}
+                  onMouseDown={(e) => {
+                    e.preventDefault();
+                    handlePick(item);
+                  }}
+                  className={`flex min-h-[44px] w-full items-center justify-between gap-2 rounded-xl px-3 py-2 text-left transition ${
+                    index === highlightedIndex ? 'bg-white/10' : ''
+                  }`}
+                >
+                  <div className="flex min-w-0 items-center gap-2.5">
+                    <span
+                      className={`h-2 w-2 shrink-0 rounded-full ${SYSTEM_DOT_COLOR[item.system]}`}
+                    />
+                    <div className="min-w-0">
+                      <p className="truncate text-sm font-medium text-zinc-100">
+                        {primaryName}
+                      </p>
+                      {showSubLatin && (
+                        <p className="truncate text-[11px] italic text-zinc-400">
+                          {item.names.la}
+                        </p>
+                      )}
+                    </div>
                   </div>
-                </div>
-                <span className="shrink-0 rounded-md bg-white/6 px-2 py-0.5 text-[10px] text-zinc-300">
-                  {t.systems[item.system]}
-                </span>
-              </button>
-            ))
+                  <span className="shrink-0 rounded-md bg-white/6 px-2 py-0.5 text-[10px] text-zinc-300">
+                    {t.systems[item.system]}
+                  </span>
+                </button>
+              );
+            })
           )
         )}
       </div>
@@ -322,14 +335,22 @@ export function TopBar({
               onClick={() => setLangMenuOpen((prev) => !prev)}
               aria-expanded={langMenuOpen}
               aria-haspopup="menu"
-              aria-label={t.languageNames[language]}
+              aria-label={t.languageMenuAria}
               className={`flex h-9 items-center gap-1 rounded-full border px-2.5 sm:px-3 text-xs font-semibold uppercase tracking-wide shadow-lg transition ${
                 langMenuOpen
                   ? 'border-white/20 bg-white/12 text-white'
                   : 'border-white/12 bg-zinc-900/95 text-zinc-200 hover:border-white/25 hover:text-white'
               }`}
             >
-              <span>{language}</span>
+              <span>{uiLanguage}</span>
+              {anatomyLanguage !== uiLanguage && (
+                <>
+                  <span aria-hidden="true" className="text-zinc-500">
+                    ·
+                  </span>
+                  <span className="text-amber-300/90">{anatomyLanguage}</span>
+                </>
+              )}
               <span aria-hidden="true" className="text-[10px] leading-none text-zinc-400">
                 ▾
               </span>
@@ -338,19 +359,22 @@ export function TopBar({
             <div
               role="menu"
               aria-hidden={!langMenuOpen}
-              className={`absolute right-0 top-full z-40 mt-2 w-56 origin-top-right rounded-2xl border border-white/12 bg-zinc-900/98 p-1.5 shadow-2xl transition-all duration-150 ease-out ${
+              className={`absolute right-0 top-full z-40 mt-2 w-64 origin-top-right rounded-2xl border border-white/12 bg-zinc-900/98 p-2 shadow-2xl transition-all duration-150 ease-out ${
                 langMenuOpen
                   ? 'pointer-events-auto translate-y-0 scale-100 opacity-100'
                   : 'pointer-events-none -translate-y-1.5 scale-95 opacity-0'
               }`}
             >
-              <div className="flex flex-col gap-0.5">
+              {/* Seletor 1: Idioma da Plataforma (UI) */}
+              <div className="mb-1 px-2 pt-0.5 text-[10px] font-semibold uppercase tracking-wider text-zinc-500">
+                {t.platformLanguageLabel}
+              </div>
+              <div className="grid grid-cols-2 gap-1">
                 {[
-                  { code: 'pt', label: 'Português (PT)' },
-                  { code: 'en', label: 'English (EN)' },
-                  { code: 'la', label: 'Latim (LA)' },
+                  { code: 'pt', label: 'Português' },
+                  { code: 'en', label: 'English' },
                 ].map(({ code, label }) => {
-                  const isSelected = language === code;
+                  const isSelected = uiLanguage === code;
                   return (
                     <button
                       key={code}
@@ -358,13 +382,10 @@ export function TopBar({
                       role="menuitemradio"
                       aria-checked={isSelected}
                       tabIndex={langMenuOpen ? 0 : -1}
-                      onClick={() => {
-                        onChangeLanguage(code);
-                        setLangMenuOpen(false);
-                      }}
-                      className={`flex min-h-[34px] w-full items-center justify-between rounded-xl border px-2.5 py-1.5 text-left text-xs font-medium transition ${
+                      onClick={() => onChangeUiLanguage?.(code)}
+                      className={`flex min-h-[34px] items-center justify-between rounded-xl border px-2.5 py-1.5 text-left text-xs font-medium transition ${
                         isSelected
-                          ? 'border-white/15 bg-white/12 text-white'
+                          ? 'border-white/20 bg-white/12 text-white'
                           : 'border-transparent text-zinc-300 hover:bg-white/6 hover:text-white'
                       }`}
                     >
@@ -375,9 +396,43 @@ export function TopBar({
                 })}
               </div>
 
-              {language !== 'la' && (
+              <div className="my-2 border-t border-white/10" />
+
+              {/* Seletor 2: Nomenclatura Anatômica */}
+              <div className="mb-1 px-2 text-[10px] font-semibold uppercase tracking-wider text-zinc-500">
+                {t.anatomyLanguageLabel}
+              </div>
+              <div className="flex flex-col gap-0.5">
+                {[
+                  { code: 'pt', label: `${t.languageNames.pt} (PT)` },
+                  { code: 'en', label: `${t.languageNames.en} (EN)` },
+                  { code: 'la', label: `${t.languageNames.la} (LA)` },
+                ].map(({ code, label }) => {
+                  const isSelected = anatomyLanguage === code;
+                  return (
+                    <button
+                      key={code}
+                      type="button"
+                      role="menuitemradio"
+                      aria-checked={isSelected}
+                      tabIndex={langMenuOpen ? 0 : -1}
+                      onClick={() => onChangeAnatomyLanguage?.(code)}
+                      className={`flex min-h-[34px] w-full items-center justify-between rounded-xl border px-2.5 py-1.5 text-left text-xs font-medium transition ${
+                        isSelected
+                          ? 'border-white/20 bg-white/12 text-white'
+                          : 'border-transparent text-zinc-300 hover:bg-white/6 hover:text-white'
+                      }`}
+                    >
+                      <span>{label}</span>
+                      {isSelected && <Check className="h-3.5 w-3.5 shrink-0 text-amber-300" />}
+                    </button>
+                  );
+                })}
+              </div>
+
+              {anatomyLanguage !== 'la' && (
                 <>
-                  <div className="my-1.5 border-t border-white/10" />
+                  <div className="my-2 border-t border-white/10" />
                   <button
                     type="button"
                     role="switch"
@@ -407,7 +462,7 @@ export function TopBar({
             </div>
           </div>
 
-          <InstallButton language={language} />
+          <InstallButton language={uiLanguage} />
 
           <button
             type="button"
@@ -439,8 +494,8 @@ export function TopBar({
                     aria-pressed={isActive}
                     title={
                       isMissing
-                        ? `${t.viewSections[id]} (modelo não carregado)`
-                        : 'Clique: alternar · Duplo clique: isolar'
+                        ? `${t.viewSections[id]} (${t.systemNotLoadedSuffix})`
+                        : t.systemToggleTooltip
                     }
                     onClick={() => onToggleSystem?.(requiredGlb)}
                     onDoubleClick={() => onIsolateSystem?.(requiredGlb)}
@@ -470,7 +525,7 @@ export function TopBar({
                     onClick={onToggleOpacityMenu}
                     aria-expanded={opacityMenuOpen}
                     aria-haspopup="dialog"
-                    title="Opacidade e camadas"
+                    title={t.opacityAndLayersTitle}
                     className={`flex min-h-[30px] shrink-0 items-center gap-1.5 rounded-full border px-2.5 py-1 text-xs font-medium transition sm:px-3 ${
                       opacityMenuOpen || hasNonDefaultOpacity
                         ? 'border-white/25 bg-white/15 text-white'
@@ -478,7 +533,7 @@ export function TopBar({
                     }`}
                   >
                     <SlidersHorizontal className="h-3.5 w-3.5 shrink-0" />
-                    <span className="hidden sm:inline">Opacidade</span>
+                    <span className="hidden sm:inline">{t.opacityLabel}</span>
                   </button>
                 </>
               )}
@@ -488,7 +543,7 @@ export function TopBar({
             {onToggleOpacityMenu && (
               <div
                 role="dialog"
-                aria-label="Opacidade e camadas"
+                aria-label={t.opacityAndLayersTitle}
                 aria-hidden={!opacityMenuOpen}
                 className={`fixed left-3 top-36 z-40 w-[276px] max-w-[calc(100vw-1.5rem)] origin-top-left rounded-2xl border border-white/12 bg-zinc-900/98 p-3 shadow-2xl transition-all duration-150 ease-out sm:left-4 md:top-14 ${
                   opacityMenuOpen
@@ -498,7 +553,7 @@ export function TopBar({
               >
                 <div className="mb-2.5 flex items-center justify-between">
                   <span className="text-xs font-semibold tracking-wide text-zinc-100">
-                    Opacidade
+                    {t.opacityLabel}
                   </span>
                   <button
                     type="button"
@@ -506,7 +561,7 @@ export function TopBar({
                     onClick={onResetLayers}
                     className="rounded-lg px-2 py-0.5 text-[11px] font-medium text-zinc-400 transition hover:bg-white/8 hover:text-zinc-100"
                   >
-                    Resetar
+                    {t.resetLabel}
                   </button>
                 </div>
 
@@ -541,15 +596,15 @@ export function TopBar({
                           onClick={() => onToggleSystem?.(requiredGlb)}
                           aria-label={
                             isVisible
-                              ? `Ocultar ${t.viewSections[id]}`
-                              : `Exibir ${t.viewSections[id]}`
+                              ? t.hideSystemAria(t.viewSections[id])
+                              : t.showSystemAria(t.viewSections[id])
                           }
                           title={
                             isLastVisible
-                              ? 'Mantenha ao menos 1 sistema visível'
+                              ? t.keepOneSystemVisibleTooltip
                               : isVisible
-                                ? `Ocultar ${t.viewSections[id]}`
-                                : `Exibir ${t.viewSections[id]}`
+                                ? t.hideSystemAria(t.viewSections[id])
+                                : t.showSystemAria(t.viewSections[id])
                           }
                           className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-md transition ${
                             isLastVisible
@@ -573,7 +628,7 @@ export function TopBar({
                           value={state.opacity}
                           disabled={isMissing || !isVisible}
                           tabIndex={opacityMenuOpen && isVisible ? 0 : -1}
-                          aria-label={`Opacidade de ${t.viewSections[id]}`}
+                          aria-label={t.systemOpacityAria(t.viewSections[id])}
                           onChange={(e) =>
                             onChangeLayerOpacity?.(requiredGlb, parseFloat(e.target.value))
                           }

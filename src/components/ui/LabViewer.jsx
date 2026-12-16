@@ -1,246 +1,612 @@
 import {
   ArrowLeft,
   Bot,
+  ChevronDown,
+  ChevronRight,
   ExternalLink,
-  Eye,
-  EyeOff,
-  GraduationCap,
+  FileText,
+  ListTree,
+  MapPin,
   Microscope,
+  PanelLeftClose,
   RotateCcw,
+  Search,
+  Sparkles,
+  Stethoscope,
+  X,
 } from 'lucide-react';
-import { getLabRegionLabel, getSpecimenTitle } from '../../data/labSpecimens';
+import { useMemo, useState } from 'react';
+import { getLabRegionLabel, getSpecimenTitle, getSpecimenType } from '../../data/labSpecimens';
+import { getAnatomyName, getLocalizedList, getLocalizedText } from '../../i18n/localeHelpers';
+import { translations } from '../../i18n/translations';
+
+function normalizeFilter(value) {
+  return (value ?? '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .trim();
+}
+
+const PIN_VISIBILITY_IDS = ['group', 'all', 'hidden'];
+
+function extractClinicalBullets(item, uiLanguage) {
+  const bullets = getLocalizedList(item?.clinicalBullets, uiLanguage);
+  if (bullets.length > 0) return bullets;
+  const clinicalText = getLocalizedText(item?.clinical, uiLanguage);
+  if (clinicalText.trim()) {
+    return clinicalText
+      .split(/(?:\s*;\s*|\.\s+(?=[A-ZÁÉÍÓÚÂÊÔÃÕÇ]))/)
+      .map((part) => part.trim().replace(/\.$/, ''))
+      .filter(Boolean)
+      .slice(0, 3)
+      .map((part) => `${part}.`);
+  }
+  return [];
+}
+
+function getSecondaryNames(names, primaryLang) {
+  if (!names) return [];
+  const order = ['pt', 'en', 'la'].filter((lang) => lang !== primaryLang);
+  const labels = { pt: 'PT', en: 'EN', la: 'LA' };
+  const primaryVal = (names[primaryLang] ?? names.pt ?? '').trim().toLowerCase();
+  const seen = new Set([primaryVal]);
+  const result = [];
+  for (const lang of order) {
+    const val = (names[lang] ?? '').trim();
+    if (!val || seen.has(val.toLowerCase())) continue;
+    seen.add(val.toLowerCase());
+    result.push({ code: labels[lang], text: val, isLatin: lang === 'la' });
+  }
+  return result;
+}
 
 export function LabViewer({
   specimen,
-  language,
+  guide,
+  uiLanguage = 'pt',
+  anatomyLanguage = 'pt',
   selectedId,
-  examMode,
-  revealedPinIds,
-  studyDockOpen,
+  tutorOpen = false,
+  activeGroupId,
+  pinVisibilityMode = 'group',
+  onChangeActiveGroup,
+  onChangePinVisibilityMode,
   onBackToCatalog,
   onSelectPin,
-  onToggleExamMode,
-  onRevealPin,
-  onRevealAllPins,
-  onHideAllPins,
+  onCloseSelection,
   onOpenTutor,
   onResetCamera,
 }) {
-  const pins = specimen.pins ?? [];
-  const title = getSpecimenTitle(specimen, language);
-  const selectedPin = pins.find((p) => p.id === selectedId) ?? null;
-  const isSelectedUnrevealed = Boolean(
-    examMode && selectedPin && !revealedPinIds.has(selectedPin.id),
+  const t = translations[uiLanguage] ?? translations.pt;
+  const [filterQuery, setFilterQuery] = useState('');
+  const [expandedGroups, setExpandedGroups] = useState(() => new Set());
+  const [drawerCollapsed, setDrawerCollapsed] = useState(false);
+
+  const groups = useMemo(() => {
+    if (guide?.groups?.length > 0) return guide.groups;
+    const legacyPins = specimen.pins ?? [];
+    return [
+      {
+        id: 'mapped-structures',
+        title: { pt: 'Estruturas mapeadas', en: 'Mapped structures', la: 'Structurae notatae' },
+        items: legacyPins.map((p) => ({
+          ...p,
+          groupId: 'mapped-structures',
+          hasPin: Boolean(p.pin || p.pin2d || p.position),
+        })),
+      },
+    ];
+  }, [guide, specimen.pins]);
+
+  const allItems = useMemo(() => groups.flatMap((g) => g.items ?? []), [groups]);
+  const title = getSpecimenTitle(specimen, uiLanguage);
+  const typeLabel = getSpecimenType(specimen, uiLanguage);
+  const selectedItem = allItems.find((item) => item.id === selectedId) ?? null;
+  const hasMultipleGroups = groups.length > 1;
+
+  const normalizedQuery = normalizeFilter(filterQuery);
+  const filteredGroups = useMemo(() => {
+    if (!normalizedQuery) return groups;
+    return groups
+      .map((group) => {
+        const groupTitle = getLocalizedText(group.title, uiLanguage) || group.id;
+        const groupMatches = normalizeFilter(groupTitle).includes(normalizedQuery);
+        const matchingItems = groupMatches
+          ? group.items
+          : (group.items ?? []).filter((item) => {
+              const hay = normalizeFilter(
+                [
+                  item.names?.pt,
+                  item.names?.en,
+                  item.names?.la,
+                  getLocalizedText(item.summary, 'pt'),
+                  getLocalizedText(item.summary, 'en'),
+                  getLocalizedText(item.function, 'pt'),
+                  getLocalizedText(item.function, 'en'),
+                ].join(' '),
+              );
+              return hay.includes(normalizedQuery);
+            });
+        return matchingItems.length > 0 ? { ...group, items: matchingItems } : null;
+      })
+      .filter(Boolean);
+  }, [groups, normalizedQuery, uiLanguage]);
+
+  const effectiveActiveGroupId = activeGroupId ?? groups[0]?.id ?? null;
+
+  const isGroupExpanded = (groupId) => {
+    if (normalizedQuery) return true;
+    if (!hasMultipleGroups) return true;
+    if (groupId === effectiveActiveGroupId) return true;
+    return expandedGroups.has(groupId);
+  };
+
+  const toggleGroup = (groupId) => {
+    setExpandedGroups((prev) => {
+      const base =
+        prev.size === 0 && effectiveActiveGroupId ? new Set([effectiveActiveGroupId]) : new Set(prev);
+      if (base.has(groupId)) {
+        base.delete(groupId);
+      } else {
+        base.add(groupId);
+        onChangeActiveGroup?.(groupId);
+      }
+      return base;
+    });
+  };
+
+  const clinicalBullets = useMemo(
+    () => extractClinicalBullets(selectedItem, uiLanguage),
+    [selectedItem, uiLanguage],
   );
-  const revealedCount = pins.filter((p) => revealedPinIds.has(p.id)).length;
-  const allRevealed = pins.length > 0 && revealedCount === pins.length;
+  const secondaryNames = useMemo(
+    () => (selectedItem ? getSecondaryNames(selectedItem.names, anatomyLanguage) : []),
+    [anatomyLanguage, selectedItem],
+  );
+  const selectedLabel = selectedItem
+    ? getAnatomyName(selectedItem, anatomyLanguage) || selectedItem.id
+    : '';
+  const selectedGroup = selectedItem
+    ? groups.find((g) => g.id === selectedItem.groupId)
+    : null;
+  const selectedGroupTitle = selectedGroup
+    ? getLocalizedText(selectedGroup.title, uiLanguage)
+    : '';
+  const selectedSummary = getLocalizedText(selectedItem?.summary, uiLanguage);
+  const selectedFunction = getLocalizedText(selectedItem?.function, uiLanguage);
+  const selectedRelations = getLocalizedText(selectedItem?.relations, uiLanguage);
+  const selectedVascularization = getLocalizedText(
+    selectedItem?.vascularization ?? selectedItem?.bloodSupply,
+    uiLanguage,
+  );
+  const selectedInnervation = getLocalizedText(selectedItem?.innervation, uiLanguage);
+
+  // Quando o Tutor IA está aberto no desktop, recolhemos visualmente o roteiro à esquerda
+  // para evitar sobreposição e manter o centro da peça 3D completamente livre.
+  const isCollapsed = drawerCollapsed || tutorOpen;
 
   return (
-    <section
-      aria-label={title}
-      className={`pointer-events-auto fixed z-20 flex max-h-[calc(100dvh-7.5rem)] w-[calc(100vw-1.5rem)] max-w-xs flex-col rounded-2xl border border-white/12 bg-zinc-900/95 p-3.5 text-zinc-100 shadow-2xl sm:w-80 ${
-        studyDockOpen
-          ? 'bottom-[calc(4.75rem+env(safe-area-inset-bottom))] left-3 hidden xl:flex'
-          : 'bottom-[calc(4.75rem+env(safe-area-inset-bottom))] left-3 lg:bottom-4 lg:left-4'
-      }`}
-    >
-      {/* Topo: Voltar ao Laboratório + Resetar câmera */}
-      <div className="mb-2.5 flex items-center justify-between gap-2">
-        <button
-          type="button"
-          onClick={onBackToCatalog}
-          className="flex min-h-[32px] items-center gap-1.5 rounded-full border border-white/12 bg-zinc-950/80 px-3 py-1 text-xs font-medium text-zinc-100 transition hover:border-amber-300/50 hover:text-amber-200"
-        >
-          <ArrowLeft className="h-3.5 w-3.5 shrink-0" />
-          <span>Voltar ao Laboratório</span>
-        </button>
-
-        {onResetCamera && (
+    <>
+      {/* Painel esquerdo retrátil: Roteiro da peça */}
+      {isCollapsed ? (
+        <div className="pointer-events-auto fixed left-3 top-[4.5rem] z-20 flex flex-wrap items-center gap-1.5 sm:left-4">
           <button
             type="button"
-            onClick={onResetCamera}
-            title="Centralizar peça"
-            aria-label="Centralizar peça"
-            className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-white/12 bg-zinc-950/70 text-zinc-300 transition hover:border-white/25 hover:text-white"
+            onClick={onBackToCatalog}
+            title={t.labBackToCatalogTooltip}
+            className="flex h-9 items-center gap-1.5 rounded-full border border-white/12 bg-zinc-900/92 px-3 text-xs font-medium text-zinc-100 shadow-lg transition hover:border-white/30 hover:text-white"
           >
-            <RotateCcw className="h-3.5 w-3.5" />
+            <ArrowLeft className="h-3.5 w-3.5 shrink-0" />
+            <span className="hidden sm:inline">{t.labHeading}</span>
           </button>
-        )}
-      </div>
 
-      {/* Identificação da peça */}
-      <div className="mb-2.5 border-b border-white/10 pb-2.5">
-        <div className="flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-wider text-amber-300">
-          <Microscope className="h-3 w-3 shrink-0" />
-          <span className="truncate">
-            {getLabRegionLabel(specimen.region)}
-            {specimen.type ? ` · ${specimen.type}` : ''}
-          </span>
-        </div>
-        <h2 className="mt-0.5 text-sm font-semibold leading-snug text-zinc-50">{title}</h2>
-      </div>
-
-      {/* Controles: Modo Prova + Tutor IA */}
-      <div className="mb-2.5 flex items-center gap-1.5">
-        <button
-          type="button"
-          onClick={onToggleExamMode}
-          aria-pressed={examMode}
-          className={`flex flex-1 items-center justify-center gap-1.5 rounded-xl border px-2.5 py-2 text-xs font-semibold transition ${
-            examMode
-              ? 'border-amber-300/60 bg-amber-300 text-zinc-950'
-              : 'border-white/10 bg-zinc-950/60 text-zinc-200 hover:border-white/25 hover:bg-white/10'
-          }`}
-        >
-          <GraduationCap className="h-3.5 w-3.5 shrink-0" />
-          <span>Modo Prova</span>
-        </button>
-
-        <button
-          type="button"
-          onClick={onOpenTutor}
-          className="flex items-center justify-center gap-1.5 rounded-xl border border-white/10 bg-zinc-950/60 px-3 py-2 text-xs font-semibold text-zinc-200 transition hover:border-amber-300/45 hover:text-amber-200"
-        >
-          <Bot className="h-3.5 w-3.5 shrink-0 text-amber-300" />
-          <span>Tutor IA</span>
-        </button>
-      </div>
-
-      {/* Barra auxiliar do Modo Prova */}
-      {examMode && (
-        <div className="mb-2.5 rounded-xl border border-amber-300/25 bg-amber-300/8 p-2.5">
-          <div className="flex items-center justify-between gap-2 text-[11px]">
-            <span className="font-medium text-amber-200">
-              Reveladas: {revealedCount}/{pins.length}
-            </span>
+          {!tutorOpen && (
             <button
               type="button"
-              onClick={allRevealed ? onHideAllPins : onRevealAllPins}
-              className="text-[11px] font-semibold text-amber-300 underline decoration-amber-300/40 transition hover:text-amber-100"
+              onClick={() => setDrawerCollapsed(false)}
+              className="flex h-9 items-center gap-1.5 rounded-full border border-white/15 bg-zinc-900/92 px-3 text-xs font-semibold text-zinc-100 shadow-lg transition hover:border-white/30 hover:text-white"
             >
-              {allRevealed ? 'Ocultar todas' : 'Revelar todas'}
-            </button>
-          </div>
-
-          {isSelectedUnrevealed && selectedPin ? (
-            <div className="mt-2 flex items-center justify-between gap-2 border-t border-amber-300/20 pt-2">
-              <span className="text-[11px] text-zinc-200">
-                Pin <strong className="text-amber-300">#{selectedPin.number}</strong> em foco
+              <ListTree className="h-3.5 w-3.5 shrink-0 text-amber-300" />
+              <span>{t.labGuideButton}</span>
+              <span className="rounded-full bg-white/10 px-1.5 py-0.5 text-[10px] tabular-nums text-zinc-300">
+                {allItems.length}
               </span>
-              <button
-                type="button"
-                onClick={() => onRevealPin(selectedPin.id)}
-                className="inline-flex items-center gap-1 rounded-lg bg-amber-300 px-2.5 py-1 text-[11px] font-semibold text-zinc-950 transition hover:bg-amber-200"
-              >
-                <Eye className="h-3 w-3" />
-                <span>Revelar</span>
-              </button>
-            </div>
-          ) : (
-            <p className="mt-1 text-[10px] leading-relaxed text-zinc-300">
-              Clique em um pin numerado para inspecionar e tente lembrar o nome antes de revelar.
-            </p>
+            </button>
+          )}
+
+          {!tutorOpen && (
+            <button
+              type="button"
+              onClick={onOpenTutor}
+              className="flex h-9 items-center gap-1.5 rounded-full border border-white/12 bg-zinc-900/92 px-3 text-xs font-semibold text-zinc-100 shadow-lg transition hover:border-white/30 hover:text-white"
+            >
+              <Bot className="h-3.5 w-3.5 shrink-0 text-zinc-300" />
+              <span>{t.aiTutorButton}</span>
+            </button>
+          )}
+
+          {onResetCamera && (
+            <button
+              type="button"
+              onClick={onResetCamera}
+              title={t.labCenterSpecimenTooltip}
+              aria-label={t.labCenterSpecimenTooltip}
+              className="flex h-9 w-9 items-center justify-center rounded-full border border-white/12 bg-zinc-900/92 text-zinc-300 shadow-lg transition hover:border-white/30 hover:text-white"
+            >
+              <RotateCcw className="h-3.5 w-3.5" />
+            </button>
           )}
         </div>
-      )}
+      ) : (
+        <section
+          aria-label={title}
+          className="pointer-events-auto fixed left-3 top-[4.5rem] z-20 flex max-h-[calc(100dvh-5.75rem)] w-[min(264px,calc(100vw-1.5rem))] flex-col rounded-2xl border border-white/10 bg-zinc-900/92 p-3 text-zinc-100 shadow-2xl sm:left-4"
+        >
+          {/* Barra superior compacta */}
+          <div className="mb-2.5 flex items-center justify-between gap-1.5">
+            <button
+              type="button"
+              onClick={onBackToCatalog}
+              className="flex h-7 items-center gap-1 rounded-full border border-white/10 bg-zinc-950/75 px-2.5 text-[11px] font-medium text-zinc-200 transition hover:border-white/25 hover:text-white"
+            >
+              <ArrowLeft className="h-3 w-3 shrink-0" />
+              <span>{t.labHeading}</span>
+            </button>
 
-      {/* Lista de pins numerados clicáveis */}
-      <div className="flex min-h-0 flex-1 flex-col">
-        <p className="mb-1.5 text-[11px] font-medium text-zinc-400">
-          Estruturas mapeadas ({pins.length})
-        </p>
-        <div className="custom-scrollbar max-h-52 space-y-1 overflow-y-auto pr-0.5">
-          {pins.map((pin) => {
-            const isSelected = selectedId === pin.id;
-            const isHidden = examMode && !revealedPinIds.has(pin.id);
-            const label = pin.names[language] ?? pin.names.pt;
-
-            return (
-              <div
-                key={pin.id}
-                className={`flex items-center gap-1 rounded-xl border transition ${
-                  isSelected
-                    ? 'border-amber-300/70 bg-amber-300 text-zinc-950'
-                    : 'border-white/8 bg-zinc-950/60 text-zinc-200 hover:border-amber-300/40'
-                }`}
-              >
+            <div className="flex items-center gap-1">
+              {onResetCamera && (
                 <button
                   type="button"
-                  onClick={() => onSelectPin(pin)}
-                  className="flex min-w-0 flex-1 items-center gap-2 px-2.5 py-1.5 text-left text-xs"
+                  onClick={onResetCamera}
+                  title={t.labCenterSpecimenTooltip}
+                  aria-label={t.labCenterSpecimenTooltip}
+                  className="flex h-7 w-7 items-center justify-center rounded-full border border-white/10 bg-zinc-950/70 text-zinc-400 transition hover:border-white/25 hover:text-white"
                 >
-                  <span
-                    className={`flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[10px] font-bold ${
-                      isSelected ? 'bg-zinc-950/20 text-zinc-950' : 'bg-white/10 text-amber-300'
-                    }`}
-                  >
-                    {pin.number}
-                  </span>
-                  {isHidden ? (
-                    <span
-                      className={`truncate italic ${
-                        isSelected ? 'font-medium text-zinc-900' : 'text-zinc-500'
+                  <RotateCcw className="h-3.5 w-3.5" />
+                </button>
+              )}
+              <button
+                type="button"
+                onClick={() => setDrawerCollapsed(true)}
+                title={t.labCollapseGuideTooltip}
+                aria-label={t.labCollapseGuideTooltip}
+                className="flex h-7 w-7 items-center justify-center rounded-full border border-white/10 bg-zinc-950/70 text-zinc-400 transition hover:border-white/25 hover:text-white"
+              >
+                <PanelLeftClose className="h-3.5 w-3.5" />
+              </button>
+            </div>
+          </div>
+
+          {/* Identificação enxuta da peça */}
+          <div className="mb-2.5 border-b border-white/8 pb-2.5">
+            <div className="flex items-center gap-1.5 text-[10px] font-medium uppercase tracking-wider text-zinc-400">
+              <Microscope className="h-3 w-3 shrink-0 text-zinc-500" />
+              <span className="truncate">
+                {getLabRegionLabel(specimen.region, uiLanguage)}
+                {typeLabel ? ` · ${typeLabel}` : ''}
+              </span>
+            </div>
+            <h2 className="mt-0.5 text-[13px] font-semibold leading-snug text-zinc-50">{title}</h2>
+          </div>
+
+          {/* Ação rápida do Tutor IA */}
+          <button
+            type="button"
+            onClick={onOpenTutor}
+            className="mb-2.5 flex w-full items-center justify-center gap-1.5 rounded-xl border border-white/12 bg-white/[0.06] px-3 py-1.5 text-xs font-semibold text-zinc-100 transition hover:border-white/25 hover:bg-white/[0.11] hover:text-white"
+          >
+            <Bot className="h-3.5 w-3.5 shrink-0 text-amber-300" />
+            <span>{t.labStudyWithTutor}</span>
+          </button>
+
+          {/* Controle de pins no 3D + busca compacta */}
+          <div className="mb-2 space-y-1.5">
+            <div className="flex items-center justify-between gap-1.5">
+              <span className="text-[10px] font-medium uppercase tracking-wider text-zinc-500">
+                {t.labPinsLabel}
+              </span>
+              <div className="flex items-center gap-0.5 rounded-lg border border-white/10 bg-zinc-950/75 p-0.5">
+                {PIN_VISIBILITY_IDS.map((optId) => {
+                  const active = pinVisibilityMode === optId;
+                  return (
+                    <button
+                      key={optId}
+                      type="button"
+                      onClick={() => onChangePinVisibilityMode?.(optId)}
+                      className={`rounded-md px-2 py-0.5 text-[10px] font-medium transition ${
+                        active
+                          ? 'bg-white/15 text-white'
+                          : 'text-zinc-400 hover:text-zinc-200'
                       }`}
                     >
-                      Estrutura oculta · #{pin.number}
-                    </span>
-                  ) : (
-                    <span className={`truncate ${isSelected ? 'font-semibold' : ''}`}>{label}</span>
-                  )}
+                      {t.labPinModes[optId]}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            <div className="relative">
+              <Search className="pointer-events-none absolute left-2.5 top-1/2 h-3 w-3 -translate-y-1/2 text-zinc-500" />
+              <input
+                type="text"
+                value={filterQuery}
+                onChange={(e) => setFilterQuery(e.target.value)}
+                placeholder={t.labFilterGuidePlaceholder}
+                aria-label={t.labFilterGuideAria}
+                className="w-full rounded-lg border border-white/10 bg-zinc-950/70 py-1.5 pl-7 pr-6 text-[11px] text-zinc-100 placeholder:text-zinc-500 focus:border-white/25 focus:outline-none"
+              />
+              {filterQuery && (
+                <button
+                  type="button"
+                  onClick={() => setFilterQuery('')}
+                  aria-label={t.labClearFilterAria}
+                  className="absolute right-1.5 top-1/2 -translate-y-1/2 rounded p-0.5 text-zinc-400 hover:text-white"
+                >
+                  <X className="h-3 w-3" />
                 </button>
+              )}
+            </div>
+          </div>
 
-                {isHidden && (
-                  <button
-                    type="button"
-                    onClick={() => onRevealPin(pin.id)}
-                    title={`Revelar pin #${pin.number}`}
-                    aria-label={`Revelar pin #${pin.number}`}
-                    className={`mr-1 flex h-6 shrink-0 items-center gap-1 rounded-lg px-2 text-[10px] font-semibold transition ${
-                      isSelected
-                        ? 'bg-zinc-950/15 text-zinc-950 hover:bg-zinc-950/25'
-                        : 'bg-white/8 text-amber-300 hover:bg-amber-300/20'
-                    }`}
+          {/* Grupos do roteiro */}
+          <div className="custom-scrollbar min-h-0 flex-1 space-y-1.5 overflow-y-auto pr-0.5">
+            {filteredGroups.length === 0 ? (
+              <p className="py-4 text-center text-[11px] text-zinc-500">
+                {t.noResults}
+              </p>
+            ) : (
+              filteredGroups.map((group) => {
+                const expanded = isGroupExpanded(group.id);
+                const groupTitle = getLocalizedText(group.title, uiLanguage) || group.id;
+                const isActiveGroup = group.id === effectiveActiveGroupId;
+
+                return (
+                  <div
+                    key={group.id}
+                    className="overflow-hidden rounded-xl border border-white/8 bg-zinc-950/45"
                   >
-                    <Eye className="h-3 w-3" />
-                    <span className="hidden sm:inline">Revelar</span>
-                  </button>
+                    {hasMultipleGroups && (
+                      <button
+                        type="button"
+                        onClick={() => toggleGroup(group.id)}
+                        aria-expanded={expanded}
+                        className={`flex w-full items-center justify-between gap-2 px-2.5 py-2 text-left text-[11px] font-semibold transition ${
+                          isActiveGroup && expanded
+                            ? 'bg-white/[0.06] text-white'
+                            : 'text-zinc-300 hover:bg-white/[0.04] hover:text-white'
+                        }`}
+                      >
+                        <span className="flex min-w-0 items-center gap-1.5">
+                          {expanded ? (
+                            <ChevronDown className="h-3 w-3 shrink-0 text-zinc-400" />
+                          ) : (
+                            <ChevronRight className="h-3 w-3 shrink-0 text-zinc-500" />
+                          )}
+                          <span className="truncate">{groupTitle}</span>
+                        </span>
+                        <span className="shrink-0 text-[10px] font-normal tabular-nums text-zinc-500">
+                          {group.items.length}
+                        </span>
+                      </button>
+                    )}
+
+                    {expanded && (
+                      <div
+                        className={`space-y-0.5 ${
+                          hasMultipleGroups ? 'border-t border-white/6 p-1' : 'p-1'
+                        }`}
+                      >
+                        {group.items.map((item) => {
+                          const isSelected = selectedId === item.id;
+                          const label = getAnatomyName(item, anatomyLanguage) || item.id;
+
+                          return (
+                            <button
+                              key={item.id}
+                              type="button"
+                              onClick={() => {
+                                if (group.id) onChangeActiveGroup?.(group.id);
+                                onSelectPin(item);
+                              }}
+                              className={`flex w-full items-center gap-2 rounded-lg px-2 py-1.5 text-left text-[11px] transition ${
+                                isSelected
+                                  ? 'bg-amber-300/15 font-semibold text-amber-100 ring-1 ring-amber-300/35'
+                                  : 'text-zinc-200 hover:bg-white/[0.06] hover:text-white'
+                              }`}
+                            >
+                              {item.hasPin ? (
+                                <span
+                                  className={`flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[10px] font-bold tabular-nums ${
+                                    isSelected
+                                      ? 'bg-amber-300 text-zinc-950'
+                                      : 'bg-white/10 text-zinc-300'
+                                  }`}
+                                >
+                                  {item.number ?? <MapPin className="h-2.5 w-2.5" />}
+                                </span>
+                              ) : (
+                                <span className="flex h-5 w-5 shrink-0 items-center justify-center text-zinc-500">
+                                  <FileText className="h-3 w-3" />
+                                </span>
+                              )}
+                              <span className="min-w-0 flex-1 truncate">{label}</span>
+                            </button>
+                          );
+                        })}
+                      </div>
+                    )}
+                  </div>
+                );
+              })
+            )}
+          </div>
+
+          {/* Créditos discretos */}
+          {specimen.credits && (
+            <div className="mt-2 flex items-center justify-between gap-2 border-t border-white/8 pt-2 text-[10px] text-zinc-500">
+              <span className="truncate">
+                {specimen.credits.author} · {specimen.credits.license}
+              </span>
+              {specimen.credits.url && (
+                <a
+                  href={specimen.credits.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex shrink-0 items-center gap-0.5 text-zinc-400 underline decoration-white/20 transition hover:text-zinc-200"
+                >
+                  <span>{t.labSourceLink}</span>
+                  <ExternalLink className="h-2.5 w-2.5" />
+                </a>
+              )}
+            </div>
+          )}
+        </section>
+      )}
+
+      {/* Card flutuante compacto à direita: Ficha da estrutura selecionada */}
+      {selectedItem && (
+        <aside
+          aria-label={selectedLabel}
+          className="pointer-events-auto fixed bottom-3 right-3 z-20 flex max-h-[min(64dvh,500px)] w-[min(320px,calc(100vw-1.5rem))] flex-col overflow-hidden rounded-2xl border border-white/12 bg-zinc-900/94 text-zinc-100 shadow-2xl sm:right-4 lg:bottom-auto lg:top-[4.5rem] lg:max-h-[calc(100dvh-6rem)]"
+        >
+          {/* Cabeçalho da ficha */}
+          <div className="flex items-start justify-between gap-2 border-b border-white/10 px-4 py-3">
+            <div className="min-w-0 flex-1">
+              <div className="flex items-center gap-1.5">
+                {selectedItem.hasPin && selectedItem.number != null ? (
+                  <span className="inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-amber-300 px-1.5 text-[10px] font-bold tabular-nums text-zinc-950">
+                    #{selectedItem.number}
+                  </span>
+                ) : (
+                  <span className="inline-flex items-center gap-1 rounded-full border border-white/15 bg-white/[0.06] px-2 py-0.5 text-[9px] font-semibold uppercase tracking-wide text-zinc-300">
+                    <FileText className="h-2.5 w-2.5 shrink-0 text-zinc-400" />
+                    <span>{t.labNoPinBadge}</span>
+                  </span>
                 )}
-
-                {!isHidden && examMode && (
-                  <span
-                    aria-hidden="true"
-                    className={`mr-2 shrink-0 ${isSelected ? 'text-zinc-900/70' : 'text-zinc-500'}`}
-                  >
-                    <EyeOff className="h-3 w-3 opacity-0" />
+                {selectedGroupTitle && (
+                  <span className="truncate text-[10px] font-medium uppercase tracking-wider text-zinc-400">
+                    {selectedGroupTitle}
                   </span>
                 )}
               </div>
-            );
-          })}
-        </div>
-      </div>
+              <h3 className="mt-1 text-sm font-semibold leading-snug text-white">
+                {selectedLabel}
+              </h3>
+              {secondaryNames.length > 0 && (
+                <div className="mt-1 flex flex-wrap gap-x-2.5 gap-y-0.5 text-[11px] text-zinc-400">
+                  {secondaryNames.map((entry) => (
+                    <span key={entry.code} className={entry.isLatin ? 'italic' : ''}>
+                      <span className="mr-1 text-[9px] font-semibold uppercase not-italic text-zinc-500">
+                        {entry.code}
+                      </span>
+                      {entry.text}
+                    </span>
+                  ))}
+                </div>
+              )}
+            </div>
 
-      {/* Créditos discretos da licença no rodapé */}
-      {specimen.credits && (
-        <div className="mt-2.5 flex items-center justify-between gap-2 border-t border-white/10 pt-2 text-[10px] text-zinc-400">
-          <span className="truncate">
-            {specimen.credits.author}
-            {specimen.credits.source ? ` · ${specimen.credits.source}` : ''} ·{' '}
-            {specimen.credits.license}
-          </span>
-          {specimen.credits.url && (
-            <a
-              href={specimen.credits.url}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex shrink-0 items-center gap-1 text-zinc-300 underline decoration-white/25 transition hover:text-white"
+            <button
+              type="button"
+              onClick={onCloseSelection}
+              aria-label={t.labCloseCardAria}
+              title={t.labCloseCardAria}
+              className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-zinc-400 transition hover:bg-white/10 hover:text-white"
             >
-              <span>Fonte</span>
-              <ExternalLink className="h-2.5 w-2.5" />
-            </a>
-          )}
-        </div>
+              <X className="h-4 w-4" />
+            </button>
+          </div>
+
+          {/* Corpo enxuto com rolagem limpa */}
+          <div className="custom-scrollbar min-h-0 flex-1 space-y-3 overflow-y-auto px-4 py-3 text-xs leading-relaxed">
+            {!selectedItem.hasPin && (
+              <p className="rounded-xl border border-white/8 bg-white/[0.03] px-2.5 py-1.5 text-[11px] text-zinc-400">
+                {t.labNoPinNotice}
+              </p>
+            )}
+
+            {(selectedSummary || selectedFunction) && (
+              <div>
+                <p className="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">
+                  {t.labWhereWhatHeader}
+                </p>
+                <ul className="mt-1.5 space-y-1.5 text-zinc-200">
+                  {selectedSummary && (
+                    <li className="flex gap-2">
+                      <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-amber-300/80" />
+                      <span>{selectedSummary}</span>
+                    </li>
+                  )}
+                  {selectedFunction && (
+                    <li className="flex gap-2">
+                      <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-zinc-400" />
+                      <span className="text-zinc-300">{selectedFunction}</span>
+                    </li>
+                  )}
+                </ul>
+              </div>
+            )}
+
+            {selectedRelations && (
+              <div>
+                <p className="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">
+                  {t.detailRelations}
+                </p>
+                <p className="mt-1 text-zinc-300">{selectedRelations}</p>
+              </div>
+            )}
+
+            {selectedVascularization && (
+              <div>
+                <p className="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">
+                  {t.detailBloodSupply}
+                </p>
+                <p className="mt-1 text-zinc-200">{selectedVascularization}</p>
+              </div>
+            )}
+
+            {selectedInnervation && (
+              <div>
+                <p className="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">
+                  {t.detailInnervation}
+                </p>
+                <p className="mt-1 text-zinc-200">{selectedInnervation}</p>
+              </div>
+            )}
+
+            {clinicalBullets.length > 0 && (
+              <div className="rounded-xl border border-white/8 bg-white/[0.03] p-2.5">
+                <p className="flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-wider text-zinc-400">
+                  <Stethoscope className="h-3 w-3 text-amber-300" />
+                  <span>{t.labClinicalHeader}</span>
+                </p>
+                <ul className="mt-1.5 space-y-1.5 text-[11px] leading-relaxed text-zinc-300">
+                  {clinicalBullets.map((bullet) => (
+                    <li key={bullet} className="flex gap-2">
+                      <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-zinc-500" />
+                      <span>{bullet}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+          </div>
+
+          {/* Rodapé: ação direta para o Tutor IA */}
+          <div className="border-t border-white/10 p-2.5">
+            <button
+              type="button"
+              onClick={onOpenTutor}
+              className="flex w-full items-center justify-center gap-1.5 rounded-xl bg-white px-3 py-2 text-xs font-semibold text-zinc-950 transition hover:bg-zinc-200"
+            >
+              <Sparkles className="h-3.5 w-3.5 shrink-0" />
+              <span>{t.labAskTutorPoint}</span>
+            </button>
+          </div>
+        </aside>
       )}
-    </section>
+    </>
   );
 }

@@ -1,4 +1,6 @@
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
 import test from 'node:test';
 import {
   getLabSpecimenById,
@@ -8,6 +10,19 @@ import {
   labSpecimenToCatalogEntry,
   searchLabSpecimens,
 } from '../src/data/labSpecimens.js';
+import { clearAnatomyDataCache, loadLabGuide } from '../src/services/anatomyDataLoader.js';
+import { buildAnatomyLinkIndex } from '../src/utils/anatomyLinker.js';
+
+function createLocalLabFetch() {
+  return async (url) => {
+    const fp = path.resolve('public', url.replace(/^\/+/, ''));
+    if (!fs.existsSync(fp)) return { ok: false, status: 404 };
+    return {
+      ok: true,
+      json: async () => JSON.parse(fs.readFileSync(fp, 'utf8')),
+    };
+  };
+}
 
 test('LAB_SPECIMENS possui as duas peças iniciais com todos os campos obrigatórios', () => {
   assert.ok(LAB_SPECIMENS.length >= 2);
@@ -29,11 +44,76 @@ test('LAB_SPECIMENS possui as duas peças iniciais com todos os campos obrigató
   }
 });
 
-test('busca inteligente encontra peça por nome de pin interno (seio frontal e sulco calcarino)', () => {
+test('paridade total de IDs, contagem, nomes (names:{pt,en,la}) e numeração entre LAB_SPECIMENS e public/data/lab/*.json', async () => {
+  clearAnatomyDataCache();
+  const fetchImpl = createLocalLabFetch();
+
+  for (const specimen of LAB_SPECIMENS) {
+    const jsonPath = path.resolve('public/data/lab', `${specimen.id}.json`);
+    const rawJson = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
+    const rawItems = rawJson.groups.flatMap((g) => g.items);
+
+    // Schema padronizado: todos os itens usam names: { pt, en, la }
+    for (const item of rawItems) {
+      assert.ok(item.names?.pt && item.names?.en && item.names?.la, `${specimen.id}:${item.id} deve usar names:{pt,en,la}`);
+      assert.equal('pt' in item, false, `${specimen.id}:${item.id} não deve ter chave plana pt`);
+      assert.equal('en' in item, false, `${specimen.id}:${item.id} não deve ter chave plana en`);
+      assert.equal('la' in item, false, `${specimen.id}:${item.id} não deve ter chave plana la`);
+    }
+
+    const guide = await loadLabGuide(specimen.id, specimen, { fetchImpl });
+    assert.equal(guide.isFallback, false);
+    const guideItems = guide.groups.flatMap((g) => g.items);
+
+    // Contagem exata e paridade de IDs
+    assert.equal(specimen.pins.length, guideItems.length, `Contagem divergente em ${specimen.id}`);
+    assert.deepEqual(
+      specimen.pins.map((p) => p.id),
+      guideItems.map((i) => i.id),
+      `IDs divergentes em ${specimen.id}`,
+    );
+
+    // Sem números falsos ou duplicados em itens sem pin
+    const seenNumbers = new Set();
+    let expectedPinNum = 0;
+    for (const item of guideItems) {
+      if (item.hasPin) {
+        expectedPinNum += 1;
+        assert.equal(item.number, expectedPinNum, `${specimen.id}:${item.id} número sequencial incorreto`);
+        assert.equal(seenNumbers.has(item.number), false, `Número duplicado ${item.number} em ${specimen.id}`);
+        seenNumbers.add(item.number);
+      } else {
+        assert.equal(item.number, null, `${specimen.id}:${item.id} sem pin deve ter number: null`);
+      }
+    }
+
+    // Paridade de nomes e groupId
+    for (let i = 0; i < guideItems.length; i += 1) {
+      assert.deepEqual(specimen.pins[i].names, guideItems[i].names);
+      assert.equal(specimen.pins[i].groupId, guideItems[i].groupId);
+      assert.equal(specimen.pins[i].number, guideItems[i].number);
+    }
+  }
+});
+
+test('busca inteligente encontra peças por estruturas de todos os grupos (com e sem pin)', () => {
   const frontalResults = searchLabSpecimens(LAB_SPECIMENS, { query: 'seio frontal' });
   assert.equal(frontalResults.length, 1);
   assert.equal(frontalResults[0].specimen.id, 'head_sagittal');
-  assert.ok(frontalResults[0].matchedPins.some((pin) => pin.id === 'sec:head:frontal_sinus'));
+  assert.ok(frontalResults[0].matchedPins.some((pin) => pin.id === 'seio-frontal'));
+
+  const epiglottisResults = searchLabSpecimens(LAB_SPECIMENS, { query: 'epiglottis' });
+  assert.equal(epiglottisResults.length, 1);
+  assert.equal(epiglottisResults[0].specimen.id, 'head_sagittal');
+  assert.ok(epiglottisResults[0].matchedPins.some((pin) => pin.id === 'cartilagem-epiglote-valecula'));
+
+  const hyoidResults = searchLabSpecimens(LAB_SPECIMENS, { query: 'osso hioide' });
+  assert.equal(hyoidResults.length, 1);
+  assert.ok(hyoidResults[0].matchedPins.some((pin) => pin.id === 'osso-hioide'));
+
+  const vocalResults = searchLabSpecimens(LAB_SPECIMENS, { query: 'vocal folds' });
+  assert.equal(vocalResults.length, 1);
+  assert.ok(vocalResults[0].matchedPins.some((pin) => pin.id === 'pregas-vocais'));
 
   const calcarineResults = searchLabSpecimens(LAB_SPECIMENS, { query: 'sulco calcarino' });
   assert.equal(calcarineResults.length, 1);
@@ -53,16 +133,69 @@ test('busca inteligente ignora acentos e filtra por região', () => {
   assert.equal(thoraxOnly.length, 0);
 });
 
-test('conversão de pin e peça para entrada de catálogo do Tutor IA funciona', () => {
+test('classificação de system por estrutura individual e conversão para Tutor IA', async () => {
+  clearAnatomyDataCache();
+  const fetchImpl = createLocalLabFetch();
+
   const brain = getLabSpecimenById('brain_midsagittal');
-  assert.ok(brain);
+  const brainGuide = await loadLabGuide('brain_midsagittal', brain, { fetchImpl });
+  const brainItems = brainGuide.groups.flatMap((g) => g.items);
 
-  const pinEntry = labPinToCatalogEntry(brain, brain.pins[0]);
-  assert.equal(pinEntry.id, brain.pins[0].id);
-  assert.equal(pinEntry.names.pt, brain.pins[0].names.pt);
-  assert.equal(pinEntry.sectionPieceId, 'brain_midsagittal');
+  const acaEntry = labPinToCatalogEntry(brain, brainItems.find((i) => i.id === 'sec:brain:aca'));
+  assert.equal(acaEntry.system, 'vascular');
+  const ponsEntry = labPinToCatalogEntry(brain, brainItems.find((i) => i.id === 'sec:brain:pons'));
+  assert.equal(ponsEntry.system, 'nervous');
 
-  const specimenEntry = labSpecimenToCatalogEntry(brain);
-  assert.equal(specimenEntry.id, 'lab-specimen:brain_midsagittal');
-  assert.equal(specimenEntry.names.pt, brain.title.pt);
+  const head = getLabSpecimenById('head_sagittal');
+  const headGuide = await loadLabGuide('head_sagittal', head, { fetchImpl });
+  const headItems = headGuide.groups.flatMap((g) => g.items);
+
+  const hyoidEntry = labPinToCatalogEntry(head, headItems.find((i) => i.id === 'osso-hioide'));
+  assert.equal(hyoidEntry.system, 'skeletal');
+  const genioglossusEntry = labPinToCatalogEntry(
+    head,
+    headItems.find((i) => i.id === 'musculo-genioglosso'),
+  );
+  assert.equal(genioglossusEntry.system, 'muscular');
+  const frontalSinusEntry = labPinToCatalogEntry(head, headItems.find((i) => i.id === 'seio-frontal'));
+  assert.equal(frontalSinusEntry.system, 'organs');
+
+  const specimenEntry = labSpecimenToCatalogEntry(head, headItems);
+  assert.equal(specimenEntry.id, 'lab-specimen:head_sagittal');
+  assert.match(specimenEntry.summary.pt, /Pregas vocais e Glote/);
+  assert.match(specimenEntry.summary.en, /Vocal folds & Glottis/);
+});
+
+test('anatomyLinker vincula termos do Tutor IA aos IDs canônicos e groupId do roteiro JSON', async () => {
+  clearAnatomyDataCache();
+  const fetchImpl = createLocalLabFetch();
+
+  const head = getLabSpecimenById('head_sagittal');
+  const headGuide = await loadLabGuide('head_sagittal', head, { fetchImpl });
+  const headItems = headGuide.groups.flatMap((g) => g.items);
+
+  const headLinkIndex = buildAnatomyLinkIndex({
+    labSpecimen: head,
+    labGuideItems: headItems,
+    anatomyLanguage: 'pt',
+  });
+  const frontalHit = headLinkIndex.termMap.get('seio frontal');
+  assert.ok(frontalHit);
+  assert.equal(frontalHit.kind, 'labPin');
+  assert.equal(frontalHit.id, 'seio-frontal');
+  assert.equal(frontalHit.pin.groupId, 'seios-paranasais');
+
+  const brain = getLabSpecimenById('brain_midsagittal');
+  const brainGuide = await loadLabGuide('brain_midsagittal', brain, { fetchImpl });
+  const brainItems = brainGuide.groups.flatMap((g) => g.items);
+
+  const brainLinkIndex = buildAnatomyLinkIndex({
+    labSpecimen: brain,
+    labGuideItems: brainItems,
+    anatomyLanguage: 'en',
+  });
+  const fornixHit = brainLinkIndex.termMap.get('fornix');
+  assert.ok(fornixHit);
+  assert.equal(fornixHit.id, 'sec:brain:fornix');
+  assert.equal(fornixHit.pin.groupId, 'commissures_limbic');
 });

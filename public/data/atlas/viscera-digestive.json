@@ -1,0 +1,1389 @@
+{
+  "Gingiva": {
+    "pt": "Gengiva",
+    "en": "Gingiva",
+    "la": "Gingiva",
+    "group": {
+      "pt": "Cavidade oral",
+      "en": "Oral cavity"
+    },
+    "innervation": {
+      "pt": "Maxilar superior: ramos alveolares superiores, nasopalatino e palatino maior (V2); Mandíbula: ramos alveolar inferior, bucal e lingual (V3)",
+      "en": "Maxilla: superior alveolar, nasopalatine, and greater palatine branches (V2); Mandible: inferior alveolar, buccal, and lingual branches (V3)"
+    },
+    "bloodSupply": {
+      "pt": "Ramos das artérias alveolares superiores e inferior, palatina maior, bucal e lingual",
+      "en": "Branches of the superior and inferior alveolar, greater palatine, buccal, and lingual arteries"
+    },
+    "relations": {
+      "pt": "Mucosa fibrosa aderida firmemente aos processos alveolares da maxila e da mandíbula, envolvendo o colo dos dentes",
+      "en": "Fibrous mucosa firmly bound to the alveolar processes of the maxilla and mandible, surrounding the necks of the teeth"
+    },
+    "clinical": {
+      "pt": "Inflamação crônica (gengivite) pode evoluir para periodontite com perda óssea alveolar; hiperplasia gengival ocorre como efeito adverso clássico de fenitoína, ciclosporina e bloqueadores de canal de cálcio.",
+      "en": "Chronic inflammation (gingivitis) can progress to periodontitis with alveolar bone loss; gingival hyperplasia is a classic adverse effect of phenytoin, cyclosporine, and calcium channel blockers."
+    },
+    "substructures": {
+      "pt": [
+        "Gengiva inserida (aderida ao processo alveolar)",
+        "Gengiva livre (marginal)",
+        "Papila interdental"
+      ],
+      "en": [
+        "Attached gingiva (bound to the alveolar process)",
+        "Free (marginal) gingiva",
+        "Interdental papilla"
+      ]
+    }
+  },
+  "Tongue": {
+    "pt": "Língua",
+    "en": "Tongue",
+    "la": "Lingua",
+    "group": {
+      "pt": "Cavidade oral",
+      "en": "Oral cavity"
+    },
+    "innervation": {
+      "pt": "Motricidade: nervo hipoglosso (NC XII), exceto palatoglosso (NC X). Sensibilidade geral: n. lingual (V3) nos 2/3 anteriores e NC IX no 1/3 posterior. Gustação: corda do tímpano (NC VII) nos 2/3 anteriores e NC IX no 1/3 posterior",
+      "en": "Motor: hypoglossal nerve (CN XII), except palatoglossus (CN X). General sensation: lingual nerve (V3) for the anterior two-thirds and CN IX for the posterior one-third. Taste: chorda tympani (CN VII) for the anterior two-thirds and CN IX for the posterior one-third"
+    },
+    "bloodSupply": {
+      "pt": "Artéria lingual (ramo da carótida externa) e veias linguais drenando para a veia jugular interna",
+      "en": "Lingual artery (branch of the external carotid artery) and lingual veins draining into the internal jugular vein"
+    },
+    "relations": {
+      "pt": "O sulco terminal em 'V' (com o forame cego no ápice) separa o corpo oral (2/3 anteriores) da raiz/base faríngea (1/3 posterior); fixa-se ao assoalho bucal pelo frênulo lingual",
+      "en": "The V-shaped terminal sulcus (with the foramen cecum at its apex) separates the oral body (anterior two-thirds) from the pharyngeal root/base (posterior one-third); tethered to the floor of the mouth by the lingual frenulum"
+    },
+    "clinical": {
+      "pt": "Na lesão unilateral do NC XII, a língua protrusa desvia para o lado da lesão; a região sublingual rica em veias profundas permite absorção rápida de fármacos (ex.: nitratos); o forame cego marca o ponto embrionário do ducto tireoglosso.",
+      "en": "In unilateral CN XII palsy, the protruded tongue deviates toward the affected side; the rich sublingual venous plexus allows rapid drug absorption (e.g., nitroglycerin); the foramen cecum marks the embryological origin of the thyroglossal duct."
+    },
+    "substructures": {
+      "pt": [
+        "Ápice, corpo e base (raiz)",
+        "Frênulo lingual",
+        "Sulco terminal ('V' lingual) e forame cego",
+        "Papilas linguais (filiformes, fungiformes, folhadas e circunvaladas)",
+        "Músculos intrínsecos (longitudinais superior/inferior, transverso e vertical)",
+        "Músculos extrínsecos (genioglosso, hioglosso, estiloglosso e palatoglosso)"
+      ],
+      "en": [
+        "Apex, body, and root (base)",
+        "Lingual frenulum",
+        "Terminal sulcus and foramen cecum",
+        "Lingual papillae (filiform, fungiform, foliate, and circumvallate)",
+        "Intrinsic muscles (superior/inferior longitudinal, transverse, and vertical)",
+        "Extrinsic muscles (genioglossus, hyoglossus, styloglossus, and palatoglossus)"
+      ]
+    }
+  },
+  "Soft palate": {
+    "pt": "Palato mole",
+    "en": "Soft palate",
+    "la": "Palatum molle",
+    "group": {
+      "pt": "Cavidade oral e istmo das fauces",
+      "en": "Oral cavity and isthmus of the fauces"
+    },
+    "innervation": {
+      "pt": "Motricidade pelo nervo vago (NC X) via plexo faríngeo, exceto m. tensor do véu palatino (nervo mandibular, V3); sensibilidade pelos nervos palatinos menores (V2)",
+      "en": "Motor via the vagus nerve (CN X) through the pharyngeal plexus, except tensor veli palatini (mandibular nerve, V3); sensory via the lesser palatine nerves (V2)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria palatina ascendente (facial), artéria palatina menor (maxilar) e ramos da faríngea ascendente",
+      "en": "Ascending palatine artery (facial), lesser palatine artery (maxillary), and branches of the ascending pharyngeal artery"
+    },
+    "relations": {
+      "pt": "Estende-se posteriormente a partir da margem posterior do palato duro, separando a nasofaringe da orofaringe e continuando-se lateralmente nos arcos palatoglosso e palatofaríngeo",
+      "en": "Extends posteriorly from the posterior border of the hard palate, separating the nasopharynx from the oropharynx and continuing laterally as the palatoglossal and palatopharyngeal arches"
+    },
+    "clinical": {
+      "pt": "Eleva-se durante a deglutição para impedir refluxo nasal; paralisia vagal provoca queda do arco palatino do lado afetado e desvio da úvula para o lado sadio.",
+      "en": "Elevates during swallowing to prevent nasal regurgitation; vagal palsy causes drooping of the ipsilateral palatal arch and uvular deviation toward the intact side."
+    },
+    "substructures": {
+      "pt": [
+        "Aponeurose palatina",
+        "Arco palatoglosso (pilar anterior)",
+        "Arco palatofaríngeo (pilar posterior)",
+        "Istmo das fauces",
+        "Úvula palatina"
+      ],
+      "en": [
+        "Palatine aponeurosis",
+        "Palatoglossal arch (anterior tonsillar pillar)",
+        "Palatopharyngeal arch (posterior tonsillar pillar)",
+        "Isthmus of the fauces",
+        "Uvula of the palate"
+      ]
+    }
+  },
+  "Uvula of palate": {
+    "pt": "Úvula palatina",
+    "en": "Uvula of palate",
+    "la": "Uvula palatina",
+    "group": {
+      "pt": "Cavidade oral e palato mole",
+      "en": "Oral cavity and soft palate"
+    },
+    "innervation": {
+      "pt": "Músculo da úvula inervado pelo nervo vago (NC X) via plexo faríngeo; sensibilidade pelo nervo palatino menor (V2)",
+      "en": "Musculus uvulae innervated by the vagus nerve (CN X) via the pharyngeal plexus; sensory via the lesser palatine nerve (V2)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias palatinas ascendente e menor",
+      "en": "Ascending palatine and lesser palatine arteries"
+    },
+    "relations": {
+      "pt": "Projeção cônica mediana pendente da margem livre posterior do palato mole, logo acima da raiz da língua",
+      "en": "Midline conical projection hanging from the free posterior border of the soft palate, just superior to the root of the tongue"
+    },
+    "clinical": {
+      "pt": "Avaliada no exame dos nervos cranianos IX e X (ao fonar 'ah', desvia para o lado contralateral à lesão vagal); úvula bífida pode sinalizar fissura palatina submucosa.",
+      "en": "Assessed during CN IX and CN X examination (on saying 'ah', it deviates away from a vagal lesion); a bifid uvula may indicate a submucous cleft palate."
+    }
+  },
+  "Palatine tonsil": {
+    "pt": "Tonsila palatina",
+    "en": "Palatine tonsil",
+    "la": "Tonsilla palatina",
+    "group": {
+      "pt": "Orofaringe e anel linfático",
+      "en": "Oropharynx and Waldeyer's tonsillar ring"
+    },
+    "innervation": {
+      "pt": "Plexo tonsilar formado pelos nervos glossofaríngeo (NC IX) e ramos palatinos menores (V2)",
+      "en": "Tonsillar plexus formed by the glossopharyngeal nerve (CN IX) and lesser palatine branches (V2)"
+    },
+    "bloodSupply": {
+      "pt": "Principalmente ramo tonsilar da artéria facial, além de ramos das artérias faríngea ascendente, lingual, palatina descendente e palatina ascendente",
+      "en": "Primarily the tonsillar branch of the facial artery, supplemented by branches of the ascending pharyngeal, lingual, descending palatine, and ascending palatine arteries"
+    },
+    "relations": {
+      "pt": "Alojada na fossa tonsilar entre os arcos palatoglosso (anterior) e palatofaríngeo (posterior), sobre o músculo constritor superior da faringe e a veia palatina externa",
+      "en": "Lodged in the tonsillar fossa between the palatoglossal arch (anteriorly) and palatopharyngeal arch (posteriorly), overlying the superior pharyngeal constrictor and external palatine vein"
+    },
+    "clinical": {
+      "pt": "Abscesso peritonsilar desloca a úvula para o lado oposto e causa trismo; sangramento pós-tonsilectomia frequentemente origina-se da veia palatina externa ou de ramos da artéria facial no leito tonsilar.",
+      "en": "Peritonsillar abscess (quinsy) displaces the uvula contralaterally and causes trismus; post-tonsillectomy hemorrhage most often arises from the external palatine vein or facial artery branches in the tonsillar bed."
+    },
+    "substructures": {
+      "pt": [
+        "Fossa tonsilar",
+        "Criptas tonsilares",
+        "Cápsula fibrosa tonsilar"
+      ],
+      "en": [
+        "Tonsillar fossa",
+        "Tonsillar crypts",
+        "Fibrous tonsillar capsule"
+      ]
+    }
+  },
+  "Parotid gland": {
+    "pt": "Glândula parótida",
+    "en": "Parotid gland",
+    "la": "Glandula parotidea",
+    "group": {
+      "pt": "Glândulas salivares maiores",
+      "en": "Major salivary glands"
+    },
+    "innervation": {
+      "pt": "Fibras parassimpáticas secretomotoras do nervo glossofaríngeo (NC IX) via gânglio ótico e nervo auriculotemporal (V3); cápsula inervada sensitivamente pelo nervo auricular magno (C2–C3)",
+      "en": "Parasympathetic secretomotor fibers from the glossopharyngeal nerve (CN IX) via the otic ganglion and auriculotemporal nerve (V3); capsule sensory innervation via the great auricular nerve (C2–C3)"
+    },
+    "bloodSupply": {
+      "pt": "Ramos da artéria carótida externa e artéria temporal superficial; drenagem pela veia retromandibular",
+      "en": "Branches of the external carotid and superficial temporal arteries; venous drainage via the retromandibular vein"
+    },
+    "relations": {
+      "pt": "Maior glândula salivar (predominantemente serosa), situada na loja parotídea anterior e inferior à orelha; atravessada de superficial para profundo pelo plexo do nervo facial (NC VII), veia retromandibular e artéria carótida externa",
+      "en": "Largest salivary gland (predominantly serous), occupying the parotid bed anterior and inferior to the ear; traversed from superficial to deep by the facial nerve plexus (CN VII), retromandibular vein, and external carotid artery"
+    },
+    "clinical": {
+      "pt": "Edema glandular inflamatório (ex.: parotidite/caxumba) gera dor intensa pela distensão da cápsula fibrosa inelástica; tumores malignos ou cirurgias parotídeas colocam em risco direto os ramos motores do nervo facial.",
+      "en": "Inflammatory glandular swelling (e.g., mumps/parotitis) causes intense pain due to stretching of its inelastic fibrous capsule; malignant tumors or parotidectomy place the motor branches of the facial nerve at direct risk."
+    },
+    "substructures": {
+      "pt": [
+        "Parte superficial",
+        "Parte profunda",
+        "Ducto parotídeo (de Stensen)",
+        "Óstio parotídeo (em frente ao 2º molar superior)"
+      ],
+      "en": [
+        "Superficial part",
+        "Deep part",
+        "Parotid duct (Stensen's duct)",
+        "Parotid papilla/orifice (opposite the maxillary 2nd molar)"
+      ]
+    }
+  },
+  "(Accessory parotid gland)": {
+    "pt": "Glândula parótida acessória",
+    "en": "Accessory parotid gland",
+    "la": "Glandula parotidea accessoria",
+    "group": {
+      "pt": "Glândulas salivares maiores",
+      "en": "Major salivary glands"
+    },
+    "innervation": {
+      "pt": "Mesma inervação secretomotora da parótida (NC IX via gânglio ótico e nervo auriculotemporal)",
+      "en": "Same secretomotor innervation as the parotid gland (CN IX via the otic ganglion and auriculotemporal nerve)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria facial transversa",
+      "en": "Transverse facial artery"
+    },
+    "relations": {
+      "pt": "Pequeno nódulo de tecido salivar (presente em ~20% da população) situado sobre o músculo masseter, logo acima do ducto parotídeo e separado da glândula principal",
+      "en": "Small nodule of salivary tissue (present in ~20% of the population) overlying the masseter muscle just superior to the parotid duct and separate from the main gland"
+    },
+    "clinical": {
+      "pt": "Pode originar neoplasias salivares no terço médio da bochecha, frequentemente confundidas clinicamente com cistos cutâneos ou linfonodos bucinadores.",
+      "en": "Can give rise to salivary neoplasms in the mid-cheek, frequently misdiagnosed clinically as cutaneous cysts or buccinator lymph nodes."
+    }
+  },
+  "Parotid duct": {
+    "pt": "Ducto parotídeo (de Stensen)",
+    "en": "Parotid duct",
+    "la": "Ductus parotideus",
+    "group": {
+      "pt": "Glândulas salivares maiores",
+      "en": "Major salivary glands"
+    },
+    "innervation": {
+      "pt": "Ramos sensitivos do nervo bucal (V3)",
+      "en": "Sensory branches of the buccal nerve (V3)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria facial transversa",
+      "en": "Transverse facial artery"
+    },
+    "relations": {
+      "pt": "Emerge da margem anterior da parótida, cruza horizontalmente o músculo masseter, contorna sua borda anterior, perfura o corpo adiposo da bochecha e o músculo bucinador e desemboca no vestíbulo bucal em frente ao 2º dente molar superior",
+      "en": "Emerges from the anterior border of the parotid gland, runs horizontally across the masseter, turns around its anterior border, pierces the buccal fat pad and buccinator muscle, and opens into the oral vestibule opposite the maxillary 2nd molar"
+    },
+    "clinical": {
+      "pt": "Traumas cortantes na bochecha na linha entre o trago e o filtro labial podem seccionar o ducto, exigindo reparo microcirúrgico; cálculos salivares (sialolitíase) podem obstruir seu óstio.",
+      "en": "Cheek lacerations along a line from the tragus to the philtrum can transect the duct, requiring microsurgical repair; salivary stones (sialolithiasis) may obstruct its orifice."
+    }
+  },
+  "Submandibular gland": {
+    "pt": "Glândula submandibular",
+    "en": "Submandibular gland",
+    "la": "Glandula submandibularis",
+    "group": {
+      "pt": "Glândulas salivares maiores",
+      "en": "Major salivary glands"
+    },
+    "innervation": {
+      "pt": "Fibras parassimpáticas secretomotoras do nervo facial (NC VII, via corda do tímpano e nervo lingual) fazendo sinapse no gânglio submandibular",
+      "en": "Parasympathetic secretomotor fibers from the facial nerve (CN VII, via chorda tympani and lingual nerve) synapsing in the submandibular ganglion"
+    },
+    "bloodSupply": {
+      "pt": "Ramos glandulares das artérias facial e submentual",
+      "en": "Glandular branches of the facial and submental arteries"
+    },
+    "relations": {
+      "pt": "Glândula mista (predomínio seroso) em forma de 'C' que envolve a margem posterior livre do músculo milo-hióideo, dividindo-se em partes superficial (trígono submandibular) e profunda; sulcada posteriormente pela artéria facial",
+      "en": "Mixed (predominantly serous) C-shaped gland wrapping around the free posterior border of the mylohyoid muscle into superficial (submandibular triangle) and deep parts; grooved posteriorly by the facial artery"
+    },
+    "clinical": {
+      "pt": "Sítio mais comum de sialolitíase (~80% dos cálculos salivares) devido ao trajeto longo e ascendente do ducto de Wharton e à saliva mais viscosa e alcalina; na sua excisão cirúrgica, protegem-se os nervos marginal da mandíbula, lingual e hipoglosso.",
+      "en": "Most common site of sialolithiasis (~80% of salivary stones) due to the long, ascending course of Wharton's duct and more viscous, alkaline saliva; during surgical excision, the marginal mandibular, lingual, and hypoglossal nerves must be preserved."
+    },
+    "substructures": {
+      "pt": [
+        "Parte superficial",
+        "Parte profunda",
+        "Ducto submandibular (de Wharton)"
+      ],
+      "en": [
+        "Superficial part",
+        "Deep part",
+        "Submandibular duct (Wharton's duct)"
+      ]
+    }
+  },
+  "Submandibular duct": {
+    "pt": "Ducto submandibular (de Wharton)",
+    "en": "Submandibular duct",
+    "la": "Ductus submandibularis",
+    "group": {
+      "pt": "Glândulas salivares maiores",
+      "en": "Major salivary glands"
+    },
+    "innervation": {
+      "pt": "Ramos do nervo lingual (V3)",
+      "en": "Branches of the lingual nerve (V3)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria sublingual",
+      "en": "Sublingual artery"
+    },
+    "relations": {
+      "pt": "Origina-se na parte profunda da glândula, cursa anterossuperiormente sobre o músculo hioglosso (onde é cruzado duas vezes pelo nervo lingual) e abre-se na carúncula sublingual ao lado do frênulo lingual",
+      "en": "Arises from the deep part of the gland, courses anterosuperiorly across the hyoglossus (where it is doubly crossed by the lingual nerve), and opens at the sublingual caruncle beside the lingual frenulum"
+    },
+    "clinical": {
+      "pt": "Cálculos impactados neste ducto provocam dor e edema submandibular recorrente logo antes e durante as refeições (cólica salivar).",
+      "en": "Impacted stones in this duct cause recurrent submandibular pain and swelling just before and during meals (salivary colic)."
+    }
+  },
+  "Sublingual gland": {
+    "pt": "Glândula sublingual",
+    "en": "Sublingual gland",
+    "la": "Glandula sublingualis",
+    "group": {
+      "pt": "Glândulas salivares maiores",
+      "en": "Major salivary glands"
+    },
+    "innervation": {
+      "pt": "Fibras parassimpáticas do nervo facial (NC VII, via corda do tímpano e nervo lingual) pelo gânglio submandibular",
+      "en": "Parasympathetic fibers from the facial nerve (CN VII, via chorda tympani and lingual nerve) through the submandibular ganglion"
+    },
+    "bloodSupply": {
+      "pt": "Artérias sublingual (da lingual) e submentual (da facial)",
+      "en": "Sublingual artery (from lingual) and submental artery (from facial)"
+    },
+    "relations": {
+      "pt": "Menor das três glândulas salivares maiores (predominantemente mucosa), alojada na fóvea sublingual da mandíbula, acima do milo-hióideo e lateral ao genioglosso; drena por múltiplos ductos menores na prega sublingual",
+      "en": "Smallest of the three major salivary glands (predominantly mucous), situated in the sublingual fossa of the mandible superior to mylohyoid and lateral to genioglossus; drains via multiple minor sublingual ducts along the sublingual fold"
+    },
+    "clinical": {
+      "pt": "Obstrução ou extravasamento mucoso de seus ductos no assoalho bucal origina a rânula (pseudocisto translúcido sob a língua).",
+      "en": "Obstruction or mucous extravasation from its ducts in the floor of the mouth causes a ranula (translucent pseudocyst beneath the tongue)."
+    }
+  },
+  "Nasopharynx": {
+    "pt": "Nasofaringe (parte nasal da faringe)",
+    "en": "Nasopharynx",
+    "la": "Pars nasalis pharyngis",
+    "group": {
+      "pt": "Faringe (via aérea superior)",
+      "en": "Pharynx (upper airway)"
+    },
+    "innervation": {
+      "pt": "Sensibilidade pelo ramo faríngeo do nervo maxilar (V2) e nervo glossofaríngeo (NC IX)",
+      "en": "Sensory via the pharyngeal branch of the maxillary nerve (V2) and glossopharyngeal nerve (CN IX)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria faríngea ascendente e ramos da artéria maxilar",
+      "en": "Ascending pharyngeal artery and branches of the maxillary artery"
+    },
+    "relations": {
+      "pt": "Segmento exclusivamente respiratório posterior aos cóanos e acima do palato mole; abriga a tonsila faríngea no teto e o óstio da tuba auditiva ladeado pelo toro tubário na parede lateral",
+      "en": "Exclusively respiratory segment posterior to the choanae and superior to the soft palate; houses the pharyngeal tonsil in its roof and the auditory tube opening bordered by the torus tubarius on its lateral wall"
+    },
+    "clinical": {
+      "pt": "Hipertrofia adenoideana na infância causa respiração bucal e otite média recorrente por obstrução tubária; o recesso faríngeo (de Rosenmüller) é o local clássico de carcinoma nasofaríngeo.",
+      "en": "Adenoid hypertrophy in childhood causes mouth breathing and recurrent otitis media from Eustachian tube obstruction; the pharyngeal recess (fossa of Rosenmüller) is the classic site of nasopharyngeal carcinoma."
+    },
+    "substructures": {
+      "pt": [
+        "Óstio faríngeo da tuba auditiva",
+        "Toro tubário",
+        "Prega salpingofaríngea",
+        "Recesso faríngeo",
+        "Tonsila faríngea (adenoide)"
+      ],
+      "en": [
+        "Pharyngeal opening of the auditory tube",
+        "Torus tubarius",
+        "Salpingopharyngeal fold",
+        "Pharyngeal recess (fossa of Rosenmüller)",
+        "Pharyngeal tonsil (adenoid)"
+      ]
+    }
+  },
+  "Oropharynx": {
+    "pt": "Orofaringe (parte oral da faringe)",
+    "en": "Oropharynx",
+    "la": "Pars oralis pharyngis",
+    "group": {
+      "pt": "Faringe (via aerodigestiva)",
+      "en": "Pharynx (aerodigestive tract)"
+    },
+    "innervation": {
+      "pt": "Sensibilidade pelo nervo glossofaríngeo (NC IX); musculatura constritora pelo nervo vago (NC X) via plexo faríngeo",
+      "en": "Sensory via the glossopharyngeal nerve (CN IX); constrictor musculature via the vagus nerve (CN X) through the pharyngeal plexus"
+    },
+    "bloodSupply": {
+      "pt": "Artérias faríngea ascendente, tonsilar (facial) e ramos linguais",
+      "en": "Ascending pharyngeal, tonsillar (facial), and lingual arterial branches"
+    },
+    "relations": {
+      "pt": "Estende-se do palato mole até a margem superior da epiglote; comunica-se anteriormente com a cavidade oral pelo istmo das fauces e contém as fossas tonsilares lateralmente e as valéculas epiglóticas anteriormente",
+      "en": "Extends from the soft palate to the superior border of the epiglottis; communicates anteriorly with the oral cavity via the isthmus of the fauces, with the tonsillar fossae laterally and epiglottic valleculae anteriorly"
+    },
+    "clinical": {
+      "pt": "A estimulação da parede posterior da orofaringe testa o reflexo nauseoso (via aferente pelo NC IX e via eferente motora pelo NC X).",
+      "en": "Stimulation of the posterior oropharyngeal wall tests the gag reflex (afferent limb via CN IX, efferent motor limb via CN X)."
+    },
+    "substructures": {
+      "pt": [
+        "Istmo das fauces",
+        "Arcos palatoglosso e palatofaríngeo",
+        "Fossa tonsilar e tonsila palatina",
+        "Valéculas epiglóticas"
+      ],
+      "en": [
+        "Isthmus of the fauces",
+        "Palatoglossal and palatopharyngeal arches",
+        "Tonsillar fossa and palatine tonsil",
+        "Epiglottic valleculae"
+      ]
+    }
+  },
+  "Laryngopharynx": {
+    "pt": "Laringofaringe (hipofaringe)",
+    "en": "Laryngopharynx",
+    "la": "Pars laryngea pharyngis",
+    "group": {
+      "pt": "Faringe (via aerodigestiva)",
+      "en": "Pharynx (aerodigestive tract)"
+    },
+    "innervation": {
+      "pt": "Nervo vago (NC X) via plexo faríngeo e ramo interno do nervo laríngeo superior (sob a mucosa do recesso piriforme)",
+      "en": "Vagus nerve (CN X) via the pharyngeal plexus and the internal branch of the superior laryngeal nerve (deep to the piriform recess mucosa)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias faríngea ascendente e tireóideas superior e inferior",
+      "en": "Ascending pharyngeal and superior and inferior thyroid arteries"
+    },
+    "relations": {
+      "pt": "Estende-se da margem superior da epiglote (C4) até a margem inferior da cartilagem cricóidea (C6), onde continua como esôfago; apresenta os recessos piriformes de cada lado do ádito laríngeo",
+      "en": "Extends from the superior border of the epiglottis (C4) to the inferior border of the cricoid cartilage (C6), continuing as the esophagus; features the piriform recesses flanking the laryngeal inlet"
+    },
+    "clinical": {
+      "pt": "O recesso piriforme é o ponto mais comum de impactação de corpos estranhos (ex.: espinha de peixe), havendo risco de lesão do ramo interno do nervo laríngeo superior durante a retirada.",
+      "en": "The piriform recess is the most common site for foreign body impaction (e.g., fish bone), placing the internal laryngeal nerve at risk during retrieval."
+    },
+    "substructures": {
+      "pt": [
+        "Recesso piriforme",
+        "Constritor inferior da faringe (partes tireofaríngea e cricofaríngea)",
+        "Junção faringoesofágica (nível de C6)"
+      ],
+      "en": [
+        "Piriform recess",
+        "Inferior pharyngeal constrictor (thyropharyngeal and cricopharyngeal parts)",
+        "Pharyngoesophageal junction (C6 level)"
+      ]
+    }
+  },
+  "Stomach": {
+    "pt": "Estômago",
+    "en": "Stomach",
+    "la": "Gaster",
+    "group": {
+      "pt": "Sistema digestório supramesocólico",
+      "en": "Supramesocolic digestive system"
+    },
+    "innervation": {
+      "pt": "Parassimpática: troncos vagais anterior (esquerdo) e posterior (direito); Simpática: nervos esplâncnicos maiores (T6–T9) via plexo celíaco",
+      "en": "Parasympathetic: anterior (left) and posterior (right) vagal trunks; Sympathetic: greater splanchnic nerves (T6–T9) via the celiac plexus"
+    },
+    "bloodSupply": {
+      "pt": "Curvatura menor: artérias gástricas esquerda e direita; Curvatura maior: artérias gastromentais (gastroepiploicas) direita e esquerda; Fundo: artérias gástricas curtas e posterior. Drenagem venosa para o sistema porta hepático",
+      "en": "Lesser curvature: left and right gastric arteries; Greater curvature: right and left gastroomental (gastroepiploic) arteries; Fundus: short and posterior gastric arteries. Venous drainage into the hepatic portal system"
+    },
+    "relations": {
+      "pt": "Órgão intraperitoneal em forma de 'J' no quadrante superior esquerdo; relaciona-se posteriormente com o leito gástrico (bolsa omental, pâncreas, baço, rim/suprarrenal esquerdos e mesocolo transverso)",
+      "en": "J-shaped intraperitoneal organ in the left upper quadrant; posteriorly related to the stomach bed (omental bursa, pancreas, spleen, left kidney/suprarenal gland, and transverse mesocolon)"
+    },
+    "clinical": {
+      "pt": "Local clássico de úlceras pépticas (especialmente na curvatura menor e antro) e adenocarcinoma gástrico; úlceras da parede posterior podem erodir a artéria esplênica, causando hemorragia digestiva maciça; disfunção da junção esofagogástrica causa refluxo gastroesofágico.",
+      "en": "Classic site of peptic ulcers (especially along the lesser curvature and antrum) and gastric adenocarcinoma; posterior wall ulcers can erode into the splenic artery, causing massive GI hemorrhage; esophagogastric junction dysfunction causes gastroesophageal reflux disease (GERD)."
+    },
+    "substructures": {
+      "pt": [
+        "Cárdia e óstio cárdico",
+        "Fundo gástrico e incisura cárdica",
+        "Corpo gástrico",
+        "Curvatura menor (com incisura angular) e curvatura maior",
+        "Parte pilórica (antro pilórico, canal pilórico e esfíncter/óstio pilórico)",
+        "Pregas gástricas (rugae)"
+      ],
+      "en": [
+        "Cardia and cardial orifice",
+        "Gastric fundus and cardial notch",
+        "Body of the stomach",
+        "Lesser curvature (with angular incisure) and greater curvature",
+        "Pyloric part (pyloric antrum, pyloric canal, and pyloric sphincter/orifice)",
+        "Gastric folds (rugae)"
+      ]
+    }
+  },
+  "Greater omentum": {
+    "pt": "Omento maior",
+    "en": "Greater omentum",
+    "la": "Omentum majus",
+    "group": {
+      "pt": "Peritônio e cavidade abdominal",
+      "en": "Peritoneum and abdominal cavity"
+    },
+    "innervation": {
+      "pt": "Fibras autonômicas perivasculares acompanhando os vasos gastromentais",
+      "en": "Perivascular autonomic fibers accompanying the gastroomental vessels"
+    },
+    "bloodSupply": {
+      "pt": "Artérias gastromentais (gastroepiploicas) direita e esquerda",
+      "en": "Right and left gastroomental (gastroepiploic) arteries"
+    },
+    "relations": {
+      "pt": "Prega peritoneal quádrupla em forma de avental que desce da curvatura maior do estômago e duodeno proximal, recobre as alças intestinais e funde-se ao colo e mesocolo transverso (inclui os ligamentos gastrocólico, gastroesplênico e gastrofrênico)",
+      "en": "Apron-like four-layered peritoneal fold hanging from the greater curvature of the stomach and proximal duodenum over the intestinal loops and fusing with the transverse colon and mesocolon (includes the gastrocolic, gastrosplenic, and gastrophrenic ligaments)"
+    },
+    "clinical": {
+      "pt": "Conhecido como 'policial do abdome' por migrar e aderir-se a focos inflamatórios ou perfurações (ex.: apendicite ou úlcera), bloqueando a disseminação da peritonite; também é sítio comum de implantes peritoneais (omental cake) no câncer de ovário.",
+      "en": "Known as the 'policeman of the abdomen' for migrating to and walling off inflammatory foci or perforations (e.g., appendicitis or perforated ulcer), limiting peritonitis spread; also a common site of peritoneal metastases ('omental caking') in ovarian cancer."
+    }
+  },
+  "Lesser omentum": {
+    "pt": "Omento menor",
+    "en": "Lesser omentum",
+    "la": "Omentum minus",
+    "group": {
+      "pt": "Peritônio e cavidade abdominal",
+      "en": "Peritoneum and abdominal cavity"
+    },
+    "innervation": {
+      "pt": "Ramos hepáticos e gástricos dos troncos vagais e plexo celíaco",
+      "en": "Hepatic and gastric branches of the vagal trunks and celiac plexus"
+    },
+    "bloodSupply": {
+      "pt": "Artérias gástricas direita e esquerda (na curvatura menor) e vasos da tríade portal na sua borda livre",
+      "en": "Right and left gastric arteries (along the lesser curvature) and portal triad vessels within its free margin"
+    },
+    "relations": {
+      "pt": "Prega peritoneal dupla ligando a curvatura menor do estômago e o duodeno proximal à face visceral do fígado; compõe-se do ligamento hepatogástrico e do ligamento hepatoduodenal (cuja borda livre abriga a tríade portal e limita anteriormente o forame omental/epiploico de Winslow)",
+      "en": "Double-layered peritoneal fold connecting the lesser curvature of the stomach and proximal duodenum to the visceral surface of the liver; composed of the hepatogastric and hepatoduodenal ligaments (whose free edge contains the portal triad and forms the anterior boundary of the omental/epiploic foramen of Winslow)"
+    },
+    "clinical": {
+      "pt": "A compressão manual da borda livre do ligamento hepatoduodenal (manobra de Pringle) controla temporariamente hemorragias hepáticas graves ao ocluir a artéria hepática própria e a veia porta.",
+      "en": "Manual clamping of the free edge of the hepatoduodenal ligament (Pringle maneuver) temporarily controls severe hepatic hemorrhage by occluding the proper hepatic artery and portal vein."
+    },
+    "substructures": {
+      "pt": [
+        "Ligamento hepatogástrico",
+        "Ligamento hepatoduodenal (contém a tríade portal)",
+        "Forame omental / epiploico (acesso à bolsa omental)"
+      ],
+      "en": [
+        "Hepatogastric ligament",
+        "Hepatoduodenal ligament (containing the portal triad)",
+        "Omental / epiploic foramen (entrance to the omental bursa)"
+      ]
+    }
+  },
+  "Duodenum": {
+    "pt": "Duodeno",
+    "en": "Duodenum",
+    "la": "Duodenum",
+    "group": {
+      "pt": "Intestino delgado",
+      "en": "Small intestine"
+    },
+    "innervation": {
+      "pt": "Nervos vagos e simpáticos via plexos celíaco e mesentérico superior",
+      "en": "Vagal and sympathetic fibers via the celiac and superior mesenteric plexuses"
+    },
+    "bloodSupply": {
+      "pt": "Zona de transição vascular: metade proximal (acima da papila maior) pelas artérias pancreaticoduodenais superiores (tronco celíaco / gastroduodenal); metade distal pelas pancreaticoduodenais inferiores (artéria mesentérica superior)",
+      "en": "Vascular transition zone: proximal half (above the major papilla) via superior pancreaticoduodenal arteries (celiac trunk / gastroduodenal); distal half via inferior pancreaticoduodenal arteries (superior mesenteric artery)"
+    },
+    "relations": {
+      "pt": "Primeira porção do intestino delgado (~25 cm) em 'C' ao redor da cabeça do pâncreas; exceto o bulbo duodenal (intraperitoneal), é secundariamente retroperitoneal; a 3ª porção cruza entre a aorta abdominal (atrás) e a artéria mesentérica superior (à frente)",
+      "en": "First part of the small intestine (~25 cm), C-shaped around the head of the pancreas; secondarily retroperitoneal except for the intraperitoneal duodenal bulb; the 3rd part passes between the abdominal aorta (posteriorly) and superior mesenteric artery (anteriorly)"
+    },
+    "clinical": {
+      "pt": "Úlceras da parede posterior do bulbo duodenal podem perfurar a artéria gastroduodenal; emagrecimento extremo reduz o coxim adiposo aortomesentérico, comprimindo a 3ª porção duodenal (síndrome da artéria mesentérica superior / pinça aortomesentérica).",
+      "en": "Posterior wall duodenal bulb ulcers can erode into the gastroduodenal artery; severe weight loss reduces the aortomesenteric fat pad, compressing the 3rd part of the duodenum (superior mesenteric artery syndrome)."
+    },
+    "substructures": {
+      "pt": [
+        "1ª porção (superior / bulbo duodenal)",
+        "2ª porção (descendente — papila duodenal maior com ampola de Vater e papila duodenal menor)",
+        "3ª porção (horizontal / inferior)",
+        "4ª porção (ascendente)",
+        "Flexura duodenojejunal (suspensa pelo músculo/ligamento de Treitz)"
+      ],
+      "en": [
+        "1st part (superior / duodenal bulb)",
+        "2nd part (descending — major duodenal papilla with ampulla of Vater and minor duodenal papilla)",
+        "3rd part (horizontal / inferior)",
+        "4th part (ascending)",
+        "Duodenojejunal flexure (suspended by the suspensory muscle/ligament of Treitz)"
+      ]
+    }
+  },
+  "Jejunum": {
+    "pt": "Jejuno (e transição jejunoileal)",
+    "en": "Jejunum",
+    "la": "Jejunum",
+    "group": {
+      "pt": "Intestino delgado",
+      "en": "Small intestine"
+    },
+    "innervation": {
+      "pt": "Plexo mesentérico superior (simpático de T9–T10 e parassimpático vagal) além do sistema nervoso entérico",
+      "en": "Superior mesenteric plexus (sympathetic T9–T10 and vagal parasympathetic) plus the enteric nervous system"
+    },
+    "bloodSupply": {
+      "pt": "Artérias jejunais (da artéria mesentérica superior), caracterizadas por poucas arcadas arteriais e vasos retos longos; drenagem pela veia mesentérica superior",
+      "en": "Jejunal arteries (from the superior mesenteric artery), characterized by few arterial arcades and long vasa recta; venous drainage via the superior mesenteric vein"
+    },
+    "relations": {
+      "pt": "Inicia-se na flexura duodenojejunal (ângulo de Treitz), ocupa predominantemente o quadrante superior esquerdo do abdome e suspende-se pelo mesentério; comparado ao íleo, tem maior calibre, parede mais espessa, mais pregas circulares e menos gordura mesentérica",
+      "en": "Begins at the duodenojejunal flexure (ligament of Treitz), occupies predominantly the left upper quadrant, and is suspended by the mesentery; compared with the ileum, it has a wider caliber, thicker wall, more numerous plicae circulares, and less mesenteric fat"
+    },
+    "clinical": {
+      "pt": "A flexura duodenojejunal (ligamento de Treitz) é o marco anatômico que divide hemorragia digestiva alta (proximal) de hemorragia digestiva baixa (distal).",
+      "en": "The duodenojejunal flexure (ligament of Treitz) is the anatomical landmark separating upper GI bleeding (proximal) from lower GI bleeding (distal)."
+    },
+    "substructures": {
+      "pt": [
+        "Flexura duodenojejunal (ângulo de Treitz)",
+        "Pregas circulares (válvulas coniventes)",
+        "Mesentério",
+        "Arcadas arteriais e vasos retos jejunais"
+      ],
+      "en": [
+        "Duodenojejunal flexure (ligament of Treitz)",
+        "Circular folds (plicae circulares / valves of Kerckring)",
+        "Mesentery",
+        "Jejunal arterial arcades and vasa recta"
+      ]
+    }
+  },
+  "Vermiform appendix": {
+    "pt": "Apêndice vermiforme",
+    "en": "Vermiform appendix",
+    "la": "Appendix vermiformis",
+    "group": {
+      "pt": "Intestino grosso (região ileocecal)",
+      "en": "Large intestine (ileocecal region)"
+    },
+    "innervation": {
+      "pt": "Plexo mesentérico superior (fibras aferentes de dor visceral entram em T10, gerando dor inicial periumbilical)",
+      "en": "Superior mesenteric plexus (visceral pain afferents enter at T10, producing initial periumbilical pain)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria apendicular (ramo terminal da artéria ileocólica, da mesentérica superior) — circulação terminal",
+      "en": "Appendicular artery (end-artery branch of the ileocolic artery, from the SMA)"
+    },
+    "relations": {
+      "pt": "Tubo fundo-cego rico em tecido linfoide fixado à face posteromedial do ceco no ponto de convergência das três tênias do colo; posição mais comum é retrocecal (seguida da pélvica)",
+      "en": "Blind-ended lymphoid-rich tube attached to the posteromedial cecum where the three teniae coli converge; most commonly retrocecal (followed by pelvic) in position"
+    },
+    "clinical": {
+      "pt": "Obstrução luminal (fecalito ou hiperplasia linfoide) provoca apendicite aguda: dor inicialmente periumbilical (visceral, T10) que migra para a fossa ilíaca direita no ponto de McBurney quando inflama o peritônio parietal.",
+      "en": "Luminal obstruction (fecalith or lymphoid hyperplasia) causes acute appendicitis: initial periumbilical visceral pain (T10) migrating to the right iliac fossa at McBurney's point once the parietal peritoneum becomes inflamed."
+    },
+    "substructures": {
+      "pt": [
+        "Base (convergência das tênias do ceco)",
+        "Óstio do apêndice vermiforme",
+        "Mesoapêndice e artéria apendicular"
+      ],
+      "en": [
+        "Base (convergence of the cecal teniae coli)",
+        "Orifice of the vermiform appendix",
+        "Mesoappendix and appendicular artery"
+      ]
+    }
+  },
+  "Meso-appendix": {
+    "pt": "Mesoapêndice",
+    "en": "Mesoappendix",
+    "la": "Mesoappendix",
+    "group": {
+      "pt": "Peritônio e região ileocecal",
+      "en": "Peritoneum and ileocecal region"
+    },
+    "innervation": {
+      "pt": "Fibras autonômicas acompanhando os vasos apendiculares",
+      "en": "Autonomic fibers accompanying the appendicular vessels"
+    },
+    "bloodSupply": {
+      "pt": "Contém a artéria e veia apendiculares (ramos dos vasos ileocólicos) em sua margem livre",
+      "en": "Contains the appendicular artery and vein (branches of the ileocolic vessels) within its free margin"
+    },
+    "relations": {
+      "pt": "Curta prega peritoneal triangular que conecta o apêndice vermiforme à face posterior do mesentério do íleo terminal",
+      "en": "Short triangular peritoneal fold attaching the vermiform appendix to the posterior aspect of the mesentery of the terminal ileum"
+    },
+    "clinical": {
+      "pt": "Na apendicectomia, a ligadura cuidadosa do mesoapêndice controla a artéria apendicular antes da secção da base do apêndice.",
+      "en": "During appendectomy, careful ligation of the mesoappendix secures the appendicular artery prior to dividing the appendiceal base."
+    }
+  },
+  "Ascending colon": {
+    "pt": "Colo ascendente",
+    "en": "Ascending colon",
+    "la": "Colon ascendens",
+    "group": {
+      "pt": "Intestino grosso",
+      "en": "Large intestine"
+    },
+    "innervation": {
+      "pt": "Plexo mesentérico superior (parassimpático vagal e simpático T10–T12)",
+      "en": "Superior mesenteric plexus (vagal parasympathetic and T10–T12 sympathetic)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias ileocólica e cólica direita (ramos da artéria mesentérica superior) e arco justacólico (artéria marginal); drenagem para a veia mesentérica superior",
+      "en": "Ileocolic and right colic arteries (from the SMA) and the marginal artery (of Drummond); venous drainage to the superior mesenteric vein"
+    },
+    "relations": {
+      "pt": "Estende-se secundariamente retroperitoneal do ceco até a flexura cólica direita (hepática), sob o lobo direito do fígado; ladeado lateralmente pelo sulco (canal) paracólico direito",
+      "en": "Secondarily retroperitoneal segment extending from the cecum to the right colic (hepatic) flexure beneath the right liver lobe; flanked laterally by the right paracolic gutter"
+    },
+    "clinical": {
+      "pt": "O sulco paracólico direito serve de corredor anatômico para disseminação de líquido livre ou pus entre a fossa ilíaca direita e o recesso hepatorrenal (espaço de Morison).",
+      "en": "The right paracolic gutter serves as an anatomical conduit for free fluid or pus tracking between the right iliac fossa and the hepatorenal recess (Morison's pouch)."
+    },
+    "substructures": {
+      "pt": [
+        "Ceco e valva/óstio ileocecal (na origem inferior)",
+        "Tênias do colo, haustrações e apêndices omentais",
+        "Flexura cólica direita (hepática)",
+        "Sulco paracólico direito"
+      ],
+      "en": [
+        "Cecum and ileocecal valve/orifice (at its inferior origin)",
+        "Teniae coli, haustra, and omental appendices (appendices epiploicae)",
+        "Right colic (hepatic) flexure",
+        "Right paracolic gutter"
+      ]
+    }
+  },
+  "Transverse colon": {
+    "pt": "Colo transverso",
+    "en": "Transverse colon",
+    "la": "Colon transversum",
+    "group": {
+      "pt": "Intestino grosso",
+      "en": "Large intestine"
+    },
+    "innervation": {
+      "pt": "2/3 proximais: plexo mesentérico superior (vago); 1/3 distal: plexo mesentérico inferior (nervos esplâncnicos pélvicos S2–S4)",
+      "en": "Proximal two-thirds: superior mesenteric plexus (vagus); distal one-third: inferior mesenteric plexus (pelvic splanchnic nerves, S2–S4)"
+    },
+    "bloodSupply": {
+      "pt": "Principalmente artéria cólica média (AMS), com anastomoses pela artéria marginal com as cólicas direita e esquerda (AMI)",
+      "en": "Primarily the middle colic artery (SMA), anastomosing via the marginal artery with the right and left colic arteries (IMA)"
+    },
+    "relations": {
+      "pt": "Maior e mais móvel segmento do colo, totalmente intraperitoneal (suspenso pelo mesocolo transverso), cruzando da flexura hepática até a flexura cólica esquerda (esplênica, mais alta e fixada pelo ligamento frenocólico)",
+      "en": "Largest and most mobile colonic segment, completely intraperitoneal (suspended by the transverse mesocolon), crossing from the hepatic flexure to the left colic (splenic) flexure (higher and tethered by the phrenicocolic ligament)"
+    },
+    "clinical": {
+      "pt": "A transição entre os 2/3 proximais e o 1/3 distal marca a fronteira embriológica entre intestino médio (AMS/vago) e intestino posterior (AMI/parassimpático sacral); a flexura esplênica (ponto de Griffiths) é área vulnerável a colite isquêmica.",
+      "en": "The junction of its proximal two-thirds and distal one-third marks the embryological boundary between midgut (SMA/vagus) and hindgut (IMA/sacral parasympathetic); the splenic flexure (Griffiths' point) is a watershed zone vulnerable to ischemic colitis."
+    },
+    "substructures": {
+      "pt": [
+        "Flexura cólica direita (hepática)",
+        "Flexura cólica esquerda (esplênica) e ligamento frenocólico",
+        "Mesocolo transverso",
+        "Haustrações e apêndices omentais"
+      ],
+      "en": [
+        "Right colic (hepatic) flexure",
+        "Left colic (splenic) flexure and phrenicocolic ligament",
+        "Transverse mesocolon",
+        "Haustra and omental appendices"
+      ]
+    }
+  },
+  "Descending colon": {
+    "pt": "Colo descendente",
+    "en": "Descending colon",
+    "la": "Colon descendens",
+    "group": {
+      "pt": "Intestino grosso",
+      "en": "Large intestine"
+    },
+    "innervation": {
+      "pt": "Plexo mesentérico inferior (simpático lombar L1–L2 e parassimpático pelos nervos esplâncnicos pélvicos S2–S4)",
+      "en": "Inferior mesenteric plexus (lumbar sympathetic L1–L2 and parasympathetic via pelvic splanchnic nerves S2–S4)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria cólica esquerda e ramo sigmóideo superior (da artéria mesentérica inferior); drenagem pela veia mesentérica inferior (para a veia esplênica/porta)",
+      "en": "Left colic artery and superior sigmoid branch (from the IMA); venous drainage via the inferior mesenteric vein (into the splenic/portal vein)"
+    },
+    "relations": {
+      "pt": "Segmento secundariamente retroperitoneal estendendo-se da flexura cólica esquerda até a fossa ilíaca esquerda (transição para o colo sigmoide); ladeado pelo sulco paracólico esquerdo",
+      "en": "Secondarily retroperitoneal segment extending from the left colic flexure to the left iliac fossa (continuing as the sigmoid colon); flanked laterally by the left paracolic gutter"
+    },
+    "clinical": {
+      "pt": "O ligamento frenocólico na flexura esplênica limita parcialmente a ascensão de fluidos pelo sulco paracólico esquerdo até o recesso subfrênico esquerdo.",
+      "en": "The phrenicocolic ligament at the splenic flexure partially restricts fluid from ascending along the left paracolic gutter into the left subphrenic space."
+    },
+    "substructures": {
+      "pt": [
+        "Sulco paracólico esquerdo",
+        "Tênias do colo e haustrações",
+        "Apêndices omentais (epiploicos)"
+      ],
+      "en": [
+        "Left paracolic gutter",
+        "Teniae coli and haustra",
+        "Omental appendices (appendices epiploicae)"
+      ]
+    }
+  },
+  "Sigmoid colon": {
+    "pt": "Colo sigmoide",
+    "en": "Sigmoid colon",
+    "la": "Colon sigmoideum",
+    "group": {
+      "pt": "Intestino grosso",
+      "en": "Large intestine"
+    },
+    "innervation": {
+      "pt": "Plexo mesentérico inferior e plexo hipogástrico superior/inferior (nervos esplâncnicos pélvicos S2–S4)",
+      "en": "Inferior mesenteric plexus and superior/inferior hypogastric plexuses (pelvic splanchnic nerves S2–S4)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias sigmóideas (ramos da artéria mesentérica inferior); drenagem pela veia mesentérica inferior",
+      "en": "Sigmoid arteries (branches of the inferior mesenteric artery); venous drainage via the inferior mesenteric vein"
+    },
+    "relations": {
+      "pt": "Alça intraperitoneal em forma de 'S' suspensa pelo mesocolo sigmoide, unindo o colo descendente ao reto ao nível da vértebra S3 (onde terminam as tênias e haustrações)",
+      "en": "S-shaped intraperitoneal loop suspended by the sigmoid mesocolon, joining the descending colon to the rectum at the level of S3 (where teniae coli and haustra terminate)"
+    },
+    "clinical": {
+      "pt": "Local mais frequente de doença diverticular (diverticulite à esquerda), volvo intestinal (torção do mesocolo sigmoide causando obstrução) e neoplasias colorretais; a transição retossigmoide (ponto de Sudeck) é área crítica de isquemia.",
+      "en": "Most frequent site of diverticular disease (left-sided diverticulitis), colonic volvulus (twisting of the sigmoid mesocolon causing obstruction), and colorectal neoplasms; the rectosigmoid junction (Sudeck's point) is a critical watershed area for ischemia."
+    },
+    "substructures": {
+      "pt": [
+        "Mesocolo sigmoide",
+        "Apêndices omentais abundantes",
+        "Junção retossigmóidea (nível de S3)"
+      ],
+      "en": [
+        "Sigmoid mesocolon",
+        "Abundant omental appendices",
+        "Rectosigmoid junction (S3 level)"
+      ]
+    }
+  },
+  "Mesocolon": {
+    "pt": "Mesocolo (transverso e sigmoide)",
+    "en": "Mesocolon",
+    "la": "Mesocolon",
+    "group": {
+      "pt": "Peritônio e cavidade abdominal",
+      "en": "Peritoneum and abdominal cavity"
+    },
+    "innervation": {
+      "pt": "Plexos nervosos autonômicos que acompanham os vasos cólicos médios e sigmóideos",
+      "en": "Autonomic nerve plexuses accompanying the middle colic and sigmoid vessels"
+    },
+    "bloodSupply": {
+      "pt": "Contém a artéria cólica média (no mesocolo transverso) e as artérias sigmóideas (no mesocolo sigmoide)",
+      "en": "Contains the middle colic artery (in the transverse mesocolon) and sigmoid arteries (in the sigmoid mesocolon)"
+    },
+    "relations": {
+      "pt": "O mesocolo transverso fixa-se ao longo da borda anterior do pâncreas e divide a cavidade peritoneal nos andares supramesocólico e inframesocólico; o mesocolo sigmoide tem raiz em 'V' invertido cruzando sobre o ureter esquerdo e a bifurcação ilíaca comum esquerda",
+      "en": "The transverse mesocolon attaches along the anterior border of the pancreas, dividing the peritoneal cavity into supramesocolic and inframesocolic compartments; the sigmoid mesocolon has an inverted V-shaped root crossing over the left ureter and left common iliac bifurcation"
+    },
+    "clinical": {
+      "pt": "A raiz do mesocolo sigmoide é referência cirúrgica clássica para identificar e proteger o ureter esquerdo antes da ligadura dos vasos sigmóideos.",
+      "en": "The root of the sigmoid mesocolon is a classic surgical landmark for identifying and protecting the left ureter prior to ligating the sigmoid vessels."
+    }
+  },
+  "Free taenia": {
+    "pt": "Tênia livre do colo",
+    "en": "Free taenia (taenia libera)",
+    "la": "Taenia libera",
+    "group": {
+      "pt": "Intestino grosso (musculatura longitudinal)",
+      "en": "Large intestine (longitudinal musculature)"
+    },
+    "innervation": {
+      "pt": "Plexos mioentérico (de Auerbach) e autonômico mesentérico",
+      "en": "Myenteric (Auerbach's) and mesenteric autonomic plexuses"
+    },
+    "bloodSupply": {
+      "pt": "Vasos retos cólicos da artéria marginal",
+      "en": "Colic vasa recta from the marginal artery"
+    },
+    "relations": {
+      "pt": "Uma das três faixas longitudinais espessadas da camada muscular externa do colo (sem inserção de mesocolo nem omento), visível na face anterior dos colos ascendente/descendente e inferior do colo transverso",
+      "en": "One of the three thickened longitudinal bands of the colonic outer muscular layer (with no mesocolic or omental attachment), visible on the anterior surface of the ascending/descending colon and inferior surface of the transverse colon"
+    },
+    "clinical": {
+      "pt": "Por serem mais curtas que o tubo colônico, as três tênias geram os haustros; todas convergem na base do apêndice vermiforme — guia cirúrgico direto para encontrá-lo.",
+      "en": "Because they are shorter than the colon itself, the three teniae create the haustra; all three converge at the base of the vermiform appendix, serving as a direct surgical guide to locate it."
+    }
+  },
+  "Mesocolic taenia": {
+    "pt": "Tênia mesocólica",
+    "en": "Mesocolic taenia",
+    "la": "Taenia mesocolica",
+    "group": {
+      "pt": "Intestino grosso (musculatura longitudinal)",
+      "en": "Large intestine (longitudinal musculature)"
+    },
+    "innervation": {
+      "pt": "Plexo mioentérico e fibras autonômicas colônicas",
+      "en": "Myenteric plexus and colonic autonomic fibers"
+    },
+    "bloodSupply": {
+      "pt": "Vasos retos que penetram na parede colônica junto à borda mesocólica",
+      "en": "Vasa recta penetrating the colonic wall along the mesocolic border"
+    },
+    "relations": {
+      "pt": "Faixa muscular longitudinal onde se inserem os mesocolos transverso e sigmoide (posição posteromedial nos colos ascendente e descendente)",
+      "en": "Longitudinal muscular band serving as the attachment site for the transverse and sigmoid mesocolons (posteromedial in the ascending and descending colon)"
+    },
+    "clinical": {
+      "pt": "Os pontos de penetração dos vasos retos próximos às tênias mesocólica e omental criam zonas de menor resistência na parede muscular, onde se herniam os divertículos colônicos.",
+      "en": "Sites where vasa recta pierce the muscularis adjacent to the mesocolic and omental teniae create points of weakness through which colonic diverticula herniate."
+    }
+  },
+  "Omental taenia": {
+    "pt": "Tênia omental",
+    "en": "Omental taenia",
+    "la": "Taenia omentalis",
+    "group": {
+      "pt": "Intestino grosso (musculatura longitudinal)",
+      "en": "Large intestine (longitudinal musculature)"
+    },
+    "innervation": {
+      "pt": "Plexo mioentérico e fibras autonômicas colônicas",
+      "en": "Myenteric plexus and colonic autonomic fibers"
+    },
+    "bloodSupply": {
+      "pt": "Vasos retos da artéria marginal do colo",
+      "en": "Vasa recta from the marginal artery of the colon"
+    },
+    "relations": {
+      "pt": "Faixa muscular longitudinal onde se fixam os apêndices omentais e o omento maior no colo transverso (posição posterolateral nos colos ascendente e descendente)",
+      "en": "Longitudinal muscular band to which the omental appendices attach, as well as the greater omentum on the transverse colon (posterolateral in the ascending and descending colon)"
+    },
+    "clinical": {
+      "pt": "A torção ou infarto de um apêndice omental fixado ao longo desta tênia causa apendagite epiploica, mimetizando apendicite ou diverticulite.",
+      "en": "Torsion or infarction of an omental appendix attached along this tenia causes epiploic appendagitis, mimicking appendicitis or diverticulitis."
+    }
+  },
+  "Liver": {
+    "pt": "Fígado",
+    "en": "Liver",
+    "la": "Hepar",
+    "group": {
+      "pt": "Órgãos anexos do sistema digestório",
+      "en": "Accessory digestive organs"
+    },
+    "innervation": {
+      "pt": "Plexo hepático (fibras simpáticas do plexo celíaco e parassimpáticas dos troncos vagais); cápsula de Glisson recebe fibras sensitivas do nervo frênico direito",
+      "en": "Hepatic plexus (sympathetic fibers from the celiac plexus and parasympathetic fibers from the vagal trunks); Glisson's capsule receives sensory fibers from the right phrenic nerve"
+    },
+    "bloodSupply": {
+      "pt": "Duplo suprimento: veia porta hepática (~75% do fluxo, sangue venoso rico em nutrientes) e artéria hepática própria (~25%, sangue arterial rico em O2); drenagem pelas veias hepáticas direita, média e esquerda diretamente para a veia cava inferior",
+      "en": "Dual blood supply: hepatic portal vein (~75% of flow, nutrient-rich venous blood) and proper hepatic artery (~25%, oxygen-rich arterial blood); venous drainage via the right, middle, and left hepatic veins directly into the inferior vena cava"
+    },
+    "relations": {
+      "pt": "Maior glândula do corpo (quadrante superior direito sob a cúpula diafragmática); face visceral moldada em 'H' contendo hilo hepático (tríade portal), vesícula biliar, veia cava inferior e fissuras dos ligamentos redondo e venoso; dividido funcionalmente em 8 segmentos independentes de Couinaud",
+      "en": "Largest gland in the body (right upper quadrant beneath the right hemidiaphragm); H-shaped visceral surface featuring the porta hepatis (portal triad), gallbladder, inferior vena cava, and fissures for the round and venous ligaments; functionally divided into 8 independent Couinaud segments"
+    },
+    "clinical": {
+      "pt": "Palpável logo abaixo da margem costal direita na inspiração; cirrose eleva a pressão portal gerando varizes esofágicas, cabeça de medusa e hemorroidas; irritação de sua cápsula/diafragma gera dor referida no ombro direito (C3–C5).",
+      "en": "Palpable just below the right costal margin on inspiration; cirrhosis causes portal hypertension leading to esophageal varices, caput medusae, and hemorrhoids; irritation of its capsule/diaphragm refers pain to the right shoulder (C3–C5)."
+    },
+    "substructures": {
+      "pt": [
+        "Lobos anatômicos: direito, esquerdo, caudado (I) e quadrado (IVb)",
+        "8 segmentos funcionais de Couinaud (I a VIII)",
+        "Área nua e cápsula fibrosa (de Glisson)",
+        "Ligamentos falciforme, redondo, coronário, triangulares e venoso",
+        "Hilo hepático (veia porta, artéria hepática própria e ducto hepático comum)",
+        "Veias hepáticas direita, média e esquerda"
+      ],
+      "en": [
+        "Anatomical lobes: right, left, caudate (I), and quadrate (IVb)",
+        "8 functional Couinaud segments (I–VIII)",
+        "Bare area and fibrous capsule (Glisson's capsule)",
+        "Falciform, round (teres), coronary, triangular, and venosum ligaments",
+        "Porta hepatis (portal vein, proper hepatic artery, and common hepatic duct)",
+        "Right, middle, and left hepatic veins"
+      ]
+    }
+  },
+  "Posterior segment of liver (I)": {
+    "pt": "Segmento I do fígado (lobo caudado)",
+    "en": "Caudate lobe / Segment I of liver",
+    "la": "Segmentum posterius hepatis (I) / Lobus caudatus",
+    "group": {
+      "pt": "Segmentação hepática de Couinaud",
+      "en": "Couinaud hepatic segmentation"
+    },
+    "innervation": {
+      "pt": "Plexo hepático",
+      "en": "Hepatic plexus"
+    },
+    "bloodSupply": {
+      "pt": "Recebe ramos portais e arteriais TANTO do lado direito quanto do esquerdo e drena diretamente por pequenas veias hepáticas próprias para a veia cava inferior",
+      "en": "Receives portal and arterial branches from BOTH right and left sides and drains directly into the inferior vena cava via small independent emissary hepatic veins"
+    },
+    "relations": {
+      "pt": "Situa-se posteriormente entre a veia cava inferior (à direita) e a fissura do ligamento venoso (à esquerda), acima do hilo hepático",
+      "en": "Located posteriorly between the inferior vena cava (on the right) and the fissure for the ligamentum venosum (on the left), superior to the porta hepatis"
+    },
+    "clinical": {
+      "pt": "Por ter drenagem venosa direta independente para a veia cava inferior, é poupado e sofre hipertrofia compensatória clássica na síndrome de Budd-Chiari (trombose das veias hepáticas principais).",
+      "en": "Because of its independent direct venous drainage into the inferior vena cava, it is spared and undergoes classic compensatory hypertrophy in Budd-Chiari syndrome (hepatic vein thrombosis)."
+    }
+  },
+  "Left posterior lateral segment of liver (II)": {
+    "pt": "Segmento II do fígado (lateral esquerdo superior)",
+    "en": "Liver segment II (left lateral superior)",
+    "la": "Segmentum posterius laterale sinistrum hepatis (II)",
+    "group": {
+      "pt": "Segmentação hepática de Couinaud",
+      "en": "Couinaud hepatic segmentation"
+    },
+    "innervation": {
+      "pt": "Plexo hepático",
+      "en": "Hepatic plexus"
+    },
+    "bloodSupply": {
+      "pt": "Ramo esquerdo da veia porta e artéria hepática esquerda; drenagem pela veia hepática esquerda",
+      "en": "Left branch of the portal vein and left hepatic artery; venous drainage via the left hepatic vein"
+    },
+    "relations": {
+      "pt": "Porção superior e posterior do setor lateral esquerdo, à esquerda da veia hepática esquerda e do ligamento falciforme",
+      "en": "Superior and posterior portion of the left lateral section, lateral to the left hepatic vein and falciform ligament"
+    },
+    "clinical": {
+      "pt": "Junto ao segmento III compõe o setor lateral esquerdo — frequentemente doado em transplante hepático intervivos pediátrico.",
+      "en": "Together with segment III, it forms the left lateral section — frequently harvested for pediatric living-donor liver transplantation."
+    }
+  },
+  "Left anterior lateral segment of liver (III)": {
+    "pt": "Segmento III do fígado (lateral esquerdo inferior)",
+    "en": "Liver segment III (left lateral inferior)",
+    "la": "Segmentum anterius laterale sinistrum hepatis (III)",
+    "group": {
+      "pt": "Segmentação hepática de Couinaud",
+      "en": "Couinaud hepatic segmentation"
+    },
+    "innervation": {
+      "pt": "Plexo hepático",
+      "en": "Hepatic plexus"
+    },
+    "bloodSupply": {
+      "pt": "Ramo esquerdo da veia porta e artéria hepática esquerda; drenagem pela veia hepática esquerda",
+      "en": "Left branch of the portal vein and left hepatic artery; venous drainage via the left hepatic vein"
+    },
+    "relations": {
+      "pt": "Porção inferior e anterior do setor lateral esquerdo, abaixo do plano portal e à esquerda do ligamento falciforme/redondo",
+      "en": "Inferior and anterior portion of the left lateral section, inferior to the portal plane and lateral to the falciform/round ligament"
+    },
+    "clinical": {
+      "pt": "A segmentação independente de Couinaud permite ressecções oncológicas anatômicas (segmentectomias) preservando o parênquima saudável.",
+      "en": "Couinaud's independent vascular segmentation enables anatomical oncologic resections (segmentectomies) while sparing healthy liver parenchyma."
+    }
+  },
+  "Left medial segment of liver (IV)": {
+    "pt": "Segmento IV do fígado (medial esquerdo — IVa e IVb)",
+    "en": "Liver segment IV (left medial / quadrate)",
+    "la": "Segmentum mediale sinistrum hepatis (IV)",
+    "group": {
+      "pt": "Segmentação hepática de Couinaud",
+      "en": "Couinaud hepatic segmentation"
+    },
+    "innervation": {
+      "pt": "Plexo hepático",
+      "en": "Hepatic plexus"
+    },
+    "bloodSupply": {
+      "pt": "Ramo esquerdo da veia porta e artéria hepática esquerda (frequentemente artéria hepática média); drenagem pelas veias hepáticas média e esquerda",
+      "en": "Left branch of the portal vein and left hepatic artery (often middle hepatic artery); venous drainage via the middle and left hepatic veins"
+    },
+    "relations": {
+      "pt": "Localiza-se entre o ligamento falciforme (à esquerda) e a linha de Cantlie / veia hepática média (à direita); sua metade inferior (IVb) corresponde ao lobo quadrado",
+      "en": "Lies between the falciform ligament (left) and Cantlie's line / middle hepatic vein (right); its inferior half (IVb) corresponds to the quadrate lobe"
+    },
+    "clinical": {
+      "pt": "Apesar de situar-se anatomicamente próximo ao lobo direito na face visceral, o lobo quadrado (IVb) pertence funcionalmente ao fígado ESQUERDO.",
+      "en": "Although anatomically adjacent to the right lobe on the visceral surface, the quadrate lobe (IVb) belongs functionally to the LEFT hemiliver."
+    }
+  },
+  "Anterior medial segment of liver (V)": {
+    "pt": "Segmento V do fígado (anterior medial direito / anteroinferior)",
+    "en": "Liver segment V (right anterior inferior)",
+    "la": "Segmentum anterius mediale dextrum hepatis (V)",
+    "group": {
+      "pt": "Segmentação hepática de Couinaud",
+      "en": "Couinaud hepatic segmentation"
+    },
+    "innervation": {
+      "pt": "Plexo hepático",
+      "en": "Hepatic plexus"
+    },
+    "bloodSupply": {
+      "pt": "Ramo anterior direito da veia porta e artéria hepática direita; drenagem pelas veias hepáticas média e direita",
+      "en": "Right anterior portal vein branch and right hepatic artery; venous drainage via the middle and right hepatic veins"
+    },
+    "relations": {
+      "pt": "Porção inferomedial do hemifígado direito, diretamente adjacente ao leito da vesícula biliar e abaixo do plano portal",
+      "en": "Inferomedial portion of the right hemiliver, directly adjacent to the gallbladder bed and inferior to the portal plane"
+    },
+    "clinical": {
+      "pt": "Local de invasão direta por neoplasias da vesícula biliar (que frequentemente exigem ressecção em cunha dos segmentos IVb e V).",
+      "en": "Site of direct invasion by gallbladder carcinoma (which frequently requires wedge resection of segments IVb and V)."
+    }
+  },
+  "Anterior lateral segment of liver (VI)": {
+    "pt": "Segmento VI do fígado (posterior/lateral direito inferior)",
+    "en": "Liver segment VI (right posterior inferior)",
+    "la": "Segmentum anterius laterale dextrum hepatis (VI)",
+    "group": {
+      "pt": "Segmentação hepática de Couinaud",
+      "en": "Couinaud hepatic segmentation"
+    },
+    "innervation": {
+      "pt": "Plexo hepático",
+      "en": "Hepatic plexus"
+    },
+    "bloodSupply": {
+      "pt": "Ramo posterior direito da veia porta e artéria hepática direita; drenagem pela veia hepática direita",
+      "en": "Right posterior portal vein branch and right hepatic artery; venous drainage via the right hepatic vein"
+    },
+    "relations": {
+      "pt": "Porção inferolateral do hemifígado direito, em contato direto com o rim direito (formando o limite anterior do recesso hepatorrenal de Morison) e a flexura cólica direita",
+      "en": "Inferolateral portion of the right hemiliver, in direct contact with the right kidney (forming the anterior boundary of the hepatorenal recess / Morison's pouch) and the right colic flexure"
+    },
+    "clinical": {
+      "pt": "Janela ultrassonográfica clássica no exame FAST do trauma abdominal para avaliar líquido livre no espaço hepatorrenal (de Morison).",
+      "en": "Classic acoustic window in the abdominal trauma FAST exam to detect free intraperitoneal fluid in the hepatorenal recess (Morison's pouch)."
+    }
+  },
+  "Posterior lateral segment of liver (VII)": {
+    "pt": "Segmento VII do fígado (posterior direito superior)",
+    "en": "Liver segment VII (right posterior superior)",
+    "la": "Segmentum posterius laterale dextrum hepatis (VII)",
+    "group": {
+      "pt": "Segmentação hepática de Couinaud",
+      "en": "Couinaud hepatic segmentation"
+    },
+    "innervation": {
+      "pt": "Plexo hepático",
+      "en": "Hepatic plexus"
+    },
+    "bloodSupply": {
+      "pt": "Ramo posterior direito da veia porta e artéria hepática direita; drenagem pela veia hepática direita",
+      "en": "Right posterior portal vein branch and right hepatic artery; venous drainage via the right hepatic vein"
+    },
+    "relations": {
+      "pt": "Porção posterossuperior direita do fígado, acima do segmento VI e atrás da veia hepática direita, junto à área nua e ao diafragma",
+      "en": "Posterosuperior portion of the right hemiliver, superior to segment VI and posterior to the right hepatic vein, adjacent to the bare area and diaphragm"
+    },
+    "clinical": {
+      "pt": "Sua localização posterior sob o gradil costal direito exige mobilização dos ligamentos coronário e triangular direito em ressecções cirúrgicas.",
+      "en": "Its posterior location beneath the right rib cage requires mobilization of the right coronary and triangular ligaments during surgical resection."
+    }
+  },
+  "Posterior medial segment of liver (VIII)": {
+    "pt": "Segmento VIII do fígado (anterior direito superior)",
+    "en": "Liver segment VIII (right anterior superior)",
+    "la": "Segmentum posterius mediale dextrum hepatis (VIII)",
+    "group": {
+      "pt": "Segmentação hepática de Couinaud",
+      "en": "Couinaud hepatic segmentation"
+    },
+    "innervation": {
+      "pt": "Plexo hepático",
+      "en": "Hepatic plexus"
+    },
+    "bloodSupply": {
+      "pt": "Ramo anterior direito da veia porta e artéria hepática direita; drenagem pelas veias hepáticas média e direita",
+      "en": "Right anterior portal vein branch and right hepatic artery; venous drainage via the middle and right hepatic veins"
+    },
+    "relations": {
+      "pt": "Segmento da cúpula hepática direita, entre as veias hepáticas média e direita, superiormente ao segmento V",
+      "en": "Dome segment of the right hemiliver, between the middle and right hepatic veins, superior to segment V"
+    },
+    "clinical": {
+      "pt": "Maior segmento hepático isolado; visível na face diafragmática (anterior/superior), porém praticamente oculto na face visceral inferior.",
+      "en": "Largest individual hepatic segment; visible on the diaphragmatic (anterior/superior) surface, yet virtually hidden on the inferior visceral surface."
+    }
+  },
+  "Gallbladder": {
+    "pt": "Vesícula biliar",
+    "en": "Gallbladder",
+    "la": "Vesica biliaris",
+    "group": {
+      "pt": "Vias biliares extra-hepáticas",
+      "en": "Extrahepatic biliary tract"
+    },
+    "innervation": {
+      "pt": "Plexo celíaco (simpático e dor visceral) e nervo vago (contração via colecistocinina e estímulo parassimpático); nervo frênico direito se irritar o peritônio diafragmático",
+      "en": "Celiac plexus (sympathetic and visceral pain) and vagus nerve (contraction via cholecystokinin and parasympathetic stimulation); right phrenic nerve if diaphragmatic peritoneum is irritated"
+    },
+    "bloodSupply": {
+      "pt": "Artéria cística (geralmente ramo da artéria hepática direita, cursando dentro do trígono cisto-hepático de Calot)",
+      "en": "Cystic artery (usually a branch of the right hepatic artery, coursing within the cystohepatic triangle of Calot)"
+    },
+    "relations": {
+      "pt": "Alojada na fossa da vesícula biliar entre os segmentos IVb e V; seu fundo projeta-se na junção da margem costal direita com a linha medioclavicular (borda lateral do reto abdominal)",
+      "en": "Lodged in the gallbladder fossa between segments IVb and V; its fundus projects at the intersection of the right costal margin and midclavicular line (lateral border of rectus abdominis)"
+    },
+    "clinical": {
+      "pt": "Na colecistite aguda ocorre dor à inspiração profunda sob o rebordo costal direito (sinal de Murphy positivo); a identificação da artéria e do ducto císticos no trígono de Calot é passo crítico de segurança na colecistectomia.",
+      "en": "Acute cholecystitis causes inspiratory arrest from pain on right subcostal palpation (positive Murphy's sign); identifying the cystic artery and duct within Calot's triangle is the critical view of safety in cholecystectomy."
+    },
+    "substructures": {
+      "pt": [
+        "Fundo, corpo e colo (com bolsa de Hartmann)",
+        "Ducto cístico (com prega espiral de Heister)",
+        "Artéria cística",
+        "Trígono cisto-hepático (de Calot: ducto cístico, ducto hepático comum e margem inferior do fígado)"
+      ],
+      "en": [
+        "Fundus, body, and neck (with Hartmann's pouch)",
+        "Cystic duct (with spiral valve of Heister)",
+        "Cystic artery",
+        "Cystohepatic triangle (of Calot: cystic duct, common hepatic duct, and inferior border of liver)"
+      ]
+    }
+  },
+  "Bile duct": {
+    "pt": "Ducto colédoco (e vias biliares extra-hepáticas)",
+    "en": "Common bile duct",
+    "la": "Ductus choledochus",
+    "group": {
+      "pt": "Vias biliares extra-hepáticas",
+      "en": "Extrahepatic biliary tract"
+    },
+    "innervation": {
+      "pt": "Plexo hepático (vagal e simpático)",
+      "en": "Hepatic plexus (vagal and sympathetic)"
+    },
+    "bloodSupply": {
+      "pt": "Ramos das artérias cística, hepática direita e pancreaticoduodenal superior posterior",
+      "en": "Branches of the cystic, right hepatic, and posterior superior pancreaticoduodenal arteries"
+    },
+    "relations": {
+      "pt": "Formado pela união do ducto hepático comum com o ducto cístico; desce na margem direita do ligamento hepatoduodenal (anterior à veia porta e à direita da artéria hepática própria), passa atrás da 1ª porção do duodeno e pela cabeça do pâncreas até unir-se ao ducto pancreático principal na ampola hepatopancreática (de Vater)",
+      "en": "Formed by the union of the common hepatic and cystic ducts; descends in the right free edge of the hepatoduodenal ligament (anterior to the portal vein and right of the proper hepatic artery), passes posterior to the 1st part of the duodenum and through the pancreatic head to join the main pancreatic duct at the hepatopancreatic ampulla (of Vater)"
+    },
+    "clinical": {
+      "pt": "Obstrução por cálculo (coledocolitíase) ou compressão por tumor da cabeça do pâncreas provoca icterícia obstrutiva, colúria e acolia fecal (podendo evoluir para colangite aguda).",
+      "en": "Obstruction by a stone (choledocholithiasis) or compression by a pancreatic head tumor causes obstructive jaundice, dark urine, and acholic stools (with risk of acute ascending cholangitis)."
+    },
+    "substructures": {
+      "pt": [
+        "Ductos hepáticos direito, esquerdo e comum",
+        "Ducto cístico",
+        "Porções supraduodenal, retroduodenal, intrapancreática e intramural",
+        "Ampola hepatopancreática (de Vater) e esfíncter de Oddi"
+      ],
+      "en": [
+        "Right, left, and common hepatic ducts",
+        "Cystic duct",
+        "Supraduodenal, retroduodenal, intrapancreatic, and intramural portions",
+        "Hepatopancreatic ampulla (of Vater) and sphincter of Oddi"
+      ]
+    }
+  },
+  "Pancreas": {
+    "pt": "Pâncreas",
+    "en": "Pancreas",
+    "la": "Pancreas",
+    "group": {
+      "pt": "Órgãos anexos do sistema digestório e endócrino",
+      "en": "Accessory digestive and endocrine organs"
+    },
+    "innervation": {
+      "pt": "Plexos celíaco e mesentérico superior (vago e nervos esplâncnicos torácicos)",
+      "en": "Celiac and superior mesenteric plexuses (vagal and thoracic splanchnic nerves)"
+    },
+    "bloodSupply": {
+      "pt": "Cabeça: arcadas das artérias pancreaticoduodenais superiores (gastroduodenal) e inferiores (AMS); Corpo e cauda: artéria esplênica (pancreática dorsal, pancreática magna e caudais)",
+      "en": "Head: superior (gastroduodenal) and inferior (SMA) pancreaticoduodenal arterial arcades; Body and tail: splenic artery branches (dorsal pancreatic, great pancreatic, and caudal pancreatic arteries)"
+    },
+    "relations": {
+      "pt": "Glândula mista (exócrina e endócrina) secundariamente retroperitoneal (exceto a ponta da cauda no ligamento esplenorrenal), cruzando posteriormente à bolsa omental e ao estômago; os vasos mesentéricos superiores passam atrás do colo e na frente do processo uncinado",
+      "en": "Mixed exocrine and endocrine gland, secondarily retroperitoneal (except the tip of the tail in the splenorenal ligament), crossing posterior to the omental bursa and stomach; the superior mesenteric vessels pass posterior to the neck and anterior to the uncinate process"
+    },
+    "clinical": {
+      "pt": "Por sua posição retroperitoneal, a dor da pancreatite irradia-se classicamente em faixa para o dorso; neoplasias da cabeça do pâncreas causam icterícia indolor precoce por compressão do ducto colédoco intrapancreático.",
+      "en": "Because of its retroperitoneal location, pancreatitis pain classically radiates straight through to the back; pancreatic head neoplasms cause early painless jaundice by compressing the intrapancreatic common bile duct."
+    },
+    "substructures": {
+      "pt": [
+        "Cabeça e processo uncinado",
+        "Colo (anterior à formação da veia porta)",
+        "Corpo e cauda (em direção ao hilo esplênico)",
+        "Ducto pancreático principal (de Wirsung)",
+        "Ducto pancreático acessório (de Santorini)"
+      ],
+      "en": [
+        "Head and uncinate process",
+        "Neck (anterior to the portal vein confluence)",
+        "Body and tail (extending toward the splenic hilum)",
+        "Main pancreatic duct (of Wirsung)",
+        "Accessory pancreatic duct (of Santorini)"
+      ]
+    }
+  },
+  "Pancreatic duct": {
+    "pt": "Ducto pancreático principal (de Wirsung)",
+    "en": "Main pancreatic duct",
+    "la": "Ductus pancreaticus",
+    "group": {
+      "pt": "Órgãos anexos do sistema digestório",
+      "en": "Accessory digestive organs"
+    },
+    "innervation": {
+      "pt": "Plexo celíaco (fibras autonômicas)",
+      "en": "Celiac plexus (autonomic fibers)"
+    },
+    "bloodSupply": {
+      "pt": "Ramos parenquimatosos das artérias esplênica e pancreaticoduodenais",
+      "en": "Parenchymal branches of the splenic and pancreaticoduodenal arteries"
+    },
+    "relations": {
+      "pt": "Percorre todo o eixo do pâncreas da cauda à cabeça e une-se ao ducto colédoco para formar a ampola hepatopancreática (de Vater), desembocando na papila duodenal maior (2ª porção do duodeno)",
+      "en": "Courses along the entire axis of the pancreas from tail to head and joins the common bile duct to form the hepatopancreatic ampulla (of Vater), opening at the major duodenal papilla (2nd part of the duodenum)"
+    },
+    "clinical": {
+      "pt": "Impactação de um cálculo biliar na ampola hepatopancreática obstrui simultaneamente o colédoco e o ducto de Wirsung, sendo a principal causa de pancreatite aguda biliar.",
+      "en": "Impaction of a gallstone at the hepatopancreatic ampulla simultaneously obstructs the common bile duct and duct of Wirsung, representing the leading cause of acute gallstone pancreatitis."
+    }
+  },
+  "Accessory pancreatic duct": {
+    "pt": "Ducto pancreático acessório (de Santorini)",
+    "en": "Accessory pancreatic duct",
+    "la": "Ductus pancreaticus accessorius",
+    "group": {
+      "pt": "Órgãos anexos do sistema digestório",
+      "en": "Accessory digestive organs"
+    },
+    "innervation": {
+      "pt": "Plexo celíaco",
+      "en": "Celiac plexus"
+    },
+    "bloodSupply": {
+      "pt": "Arcadas arteriais pancreaticoduodenais",
+      "en": "Pancreaticoduodenal arterial arcades"
+    },
+    "relations": {
+      "pt": "Drena a porção anterossuperior da cabeça do pâncreas e geralmente comunica-se com o ducto principal, desembocando na papila duodenal menor (~2 cm acima da papila maior)",
+      "en": "Drains the anterosuperior part of the pancreatic head and usually communicates with the main duct, opening at the minor duodenal papilla (~2 cm proximal to the major papilla)"
+    },
+    "clinical": {
+      "pt": "Na anomalia congênita chamada pancreas divisum (falha de fusão dos brotos ductais), a maior parte do pâncreas drena apenas pelo ducto acessório na papila menor, predispondo a pancreatite recorrente.",
+      "en": "In the congenital anomaly pancreas divisum (failed fusion of the dorsal and ventral pancreatic ducts), most of the pancreas drains solely via the accessory duct through the minor papilla, predisposing to recurrent pancreatitis."
+    }
+  }
+}

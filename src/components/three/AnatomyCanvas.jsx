@@ -1,9 +1,10 @@
 import { Environment, Html, Lightformer, OrbitControls } from '@react-three/drei';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
-import { useCallback, useEffect, useMemo, useRef } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { SYSTEM_GLB_PATHS } from '../../hooks/useAvailableGlbSystems';
 import { useTrackpadOrbitControls } from '../../hooks/useTrackpadOrbitControls';
+import { getAnatomyName } from '../../i18n/localeHelpers';
 import { DEFAULT_CAMERA_POS, DEFAULT_CAMERA_TARGET } from '../../utils/camera';
 import { createClipPlane, updateThreeClipPlane } from '../../utils/cutPlane';
 import { GlbLayerLoader } from './GlbLayerLoader';
@@ -158,12 +159,14 @@ function CameraRig({ command }) {
   );
 }
 
-function FloatingLabel({ structure, activeLandmark, language, showLatinSubtitle }) {
+function FloatingLabel({ structure, activeLandmark, anatomyLanguage, showLatinSubtitle }) {
   const groupRef = useExplodeFollow(structure.id);
   const [x, y, z] = activeLandmark ? activeLandmark.position : structure.focusTarget;
-  const primaryName = activeLandmark ? activeLandmark.names[language] : structure.names[language];
+  const primaryName = activeLandmark
+    ? getAnatomyName(activeLandmark, anatomyLanguage)
+    : getAnatomyName(structure, anatomyLanguage);
   const latinName = activeLandmark ? activeLandmark.names.la : structure.names.la;
-  const showLatin = showLatinSubtitle && language !== 'la' && latinName !== primaryName;
+  const showLatin = showLatinSubtitle && anatomyLanguage !== 'la' && latinName !== primaryName;
 
   return (
     <group ref={groupRef}>
@@ -236,7 +239,43 @@ function CutPlaneSync({ clipPlane, cutState }) {
   );
 }
 
+function WebGLContextMonitor({ isAtlasMode, onContextLost, onContextRestored }) {
+  const gl = useThree((state) => state.gl);
+  const invalidate = useThree((state) => state.invalidate);
+
+  useEffect(() => {
+    const canvas = gl?.domElement;
+    if (!canvas) return undefined;
+
+    const handleContextLost = (event) => {
+      event.preventDefault();
+      onContextLost?.();
+    };
+
+    const handleContextRestored = () => {
+      gl.localClippingEnabled = true;
+      onContextRestored?.();
+      invalidate();
+    };
+
+    canvas.addEventListener('webglcontextlost', handleContextLost, false);
+    canvas.addEventListener('webglcontextrestored', handleContextRestored, false);
+
+    return () => {
+      canvas.removeEventListener('webglcontextlost', handleContextLost, false);
+      canvas.removeEventListener('webglcontextrestored', handleContextRestored, false);
+    };
+  }, [gl, invalidate, onContextLost, onContextRestored]);
+
+  useEffect(() => {
+    invalidate();
+  }, [invalidate, isAtlasMode]);
+
+  return null;
+}
+
 export function AnatomyCanvas({
+  appMode = 'whole_body',
   theme = 'dark',
   layers,
   activatedSystems,
@@ -248,7 +287,8 @@ export function AnatomyCanvas({
   selectedIds = [],
   structurePanelOpen = false,
   isolatedIds = [],
-  language,
+  uiLanguage = 'pt',
+  anatomyLanguage = 'pt',
   showLatinSubtitle,
   availableGlbs,
   catalogById,
@@ -263,6 +303,9 @@ export function AnatomyCanvas({
   detachedOffsetsById = null,
   cutState,
   activeSectionPiece,
+  sectionGuideItems = null,
+  sectionActiveGroupId = null,
+  sectionPinVisibilityMode = 'group',
   hideSectionPinNames,
   revealedSectionPinIds,
   sectionGridMode = false,
@@ -274,6 +317,28 @@ export function AnatomyCanvas({
   const studioBg = useMemo(() => createStudioBackgroundTexture(), []);
   const clipPlane = useMemo(() => createClipPlane(), []);
   const isLightTheme = theme === 'light';
+  const isAtlasMode = appMode === 'whole_body' && !activeSectionPiece;
+  const [hasEnteredAtlas, setHasEnteredAtlas] = useState(() => isAtlasMode);
+  const [contextLost, setContextLost] = useState(false);
+
+  if (isAtlasMode && !hasEnteredAtlas) {
+    setHasEnteredAtlas(true);
+  }
+
+  useEffect(() => {
+    return () => {
+      studioBg.dispose();
+    };
+  }, [studioBg]);
+
+  const handleContextLost = useCallback(() => {
+    setContextLost(true);
+  }, []);
+
+  const handleContextRestored = useCallback(() => {
+    setContextLost(false);
+  }, []);
+
   const activeStructure = selectedId ? catalogById[selectedId] : undefined;
   const activeLandmark = activeLandmarkId
     ? landmarks.find((lm) => lm.id === activeLandmarkId)
@@ -374,7 +439,7 @@ export function AnatomyCanvas({
         <CameraFillLight intensity={activeSectionPiece ? 0.25 : 0.3} />
 
         {/* Base circular minimalista abaixo dos pés */}
-        {!activeSectionPiece && (
+        {isAtlasMode && (
           <group position={[0, 0.02, 0]}>
             <mesh rotation={[-Math.PI / 2, 0, 0]}>
               <ringGeometry args={[0.31, 0.322, 64]} />
@@ -387,24 +452,31 @@ export function AnatomyCanvas({
           </group>
         )}
 
-        {activeSectionPiece ? (
+        {activeSectionPiece && (
           <SectionPieceScene
             piece={activeSectionPiece}
-            language={language}
+            guideItems={sectionGuideItems}
+            uiLanguage={uiLanguage}
+            anatomyLanguage={anatomyLanguage}
             activeStructureId={selectedId}
+            activeGroupId={sectionActiveGroupId}
+            pinVisibilityMode={sectionPinVisibilityMode}
             hidePinNames={hideSectionPinNames}
             revealedPinIds={revealedSectionPinIds}
             showGrid={sectionGridMode}
             onSelectStructure={onSelectSectionStructure}
           />
-        ) : (
-          <>
+        )}
+
+        {hasEnteredAtlas && (
+          <group visible={isAtlasMode}>
             {Object.keys(SYSTEM_GLB_PATHS).map((system) =>
               availableGlbs[system] && activatedSystems[system] ? (
                 <GlbLayerLoader
                   key={system}
                   system={system}
                   url={SYSTEM_GLB_PATHS[system]}
+                  active={isAtlasMode}
                   layer={layers[system]}
                   showFascia={showFascia}
                   selectedId={selectedId}
@@ -429,12 +501,16 @@ export function AnatomyCanvas({
                 />
               ) : null,
             )}
+          </group>
+        )}
 
+        {isAtlasMode && (
+          <>
             {showLandmarks && landmarks.length > 0 && (
               <LandmarkPins
                 landmarks={landmarks}
                 activeLandmarkId={activeLandmarkId}
-                language={language}
+                anatomyLanguage={anatomyLanguage}
                 onSelectLandmark={onSelectLandmark}
                 partId={selectedId}
               />
@@ -444,7 +520,7 @@ export function AnatomyCanvas({
               <FloatingLabel
                 structure={activeStructure}
                 activeLandmark={activeLandmark}
-                language={language}
+                anatomyLanguage={anatomyLanguage}
                 showLatinSubtitle={showLatinSubtitle}
               />
             )}
@@ -453,8 +529,41 @@ export function AnatomyCanvas({
           </>
         )}
 
+        <WebGLContextMonitor
+          isAtlasMode={isAtlasMode}
+          onContextLost={handleContextLost}
+          onContextRestored={handleContextRestored}
+        />
+
         <CameraRig command={cameraCommand} />
       </Canvas>
+
+      {contextLost && (
+        <div
+          role="alert"
+          className="absolute inset-0 z-40 flex items-center justify-center bg-zinc-950/90 px-4 text-center"
+        >
+          <div className="max-w-sm rounded-2xl border border-amber-400/30 bg-zinc-900 p-5 shadow-2xl">
+            <p className="text-sm font-semibold text-zinc-100">
+              {uiLanguage === 'en'
+                ? '3D graphics context interrupted'
+                : 'Contexto gráfico 3D interrompido'}
+            </p>
+            <p className="mt-1.5 text-xs text-zinc-400">
+              {uiLanguage === 'en'
+                ? 'Attempting to restore WebGL automatically. If the model does not reappear, reload the page.'
+                : 'Tentando restaurar o WebGL automaticamente. Se o modelo não reaparecer, recarregue a página.'}
+            </p>
+            <button
+              type="button"
+              onClick={() => window.location.reload()}
+              className="mt-4 rounded-xl bg-white px-3.5 py-1.5 text-xs font-semibold text-zinc-950 transition hover:bg-zinc-200"
+            >
+              {uiLanguage === 'en' ? 'Reload page' : 'Recarregar página'}
+            </button>
+          </div>
+        </div>
+      )}
     </div>
   );
 }

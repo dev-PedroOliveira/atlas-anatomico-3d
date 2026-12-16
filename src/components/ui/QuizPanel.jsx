@@ -10,6 +10,7 @@ import {
   X,
 } from 'lucide-react';
 import { useState } from 'react';
+import { getAnatomyName, getLocalizedText } from '../../i18n/localeHelpers';
 import { translations } from '../../i18n/translations';
 
 const QUIZ_SYSTEMS = ['skeletal', 'muscular', 'vascular', 'nervous', 'organs'];
@@ -30,7 +31,8 @@ function maskTargetName(text, target) {
 }
 
 export function QuizPanel({
-  language,
+  uiLanguage = 'pt',
+  anatomyLanguage = 'pt',
   status,
   minimized,
   config,
@@ -66,15 +68,26 @@ export function QuizPanel({
   onReview,
   embedded = false,
 }) {
-  const t = translations.pt;
+  const t = translations[uiLanguage] ?? translations.pt;
   const [confirmClose, setConfirmClose] = useState(false);
-  const targetName = target?.names[language];
+  const targetName = getAnatomyName(target, anatomyLanguage);
   const identifyAvailable = availableCount >= 4;
   const requestedCountAvailable = Math.min(config.questionCount, availableCount);
-  const proseLang = 'pt';
-  const hintDescription = target
-    ? maskTargetName(target.summary[proseLang], target)
-    : '';
+  const innervationHint = getLocalizedText(target?.innervation, uiLanguage);
+  const originHint = getLocalizedText(target?.proximalInsertion, uiLanguage);
+  const clinicalHint = getLocalizedText(target?.clinical, uiLanguage);
+  const richHintParts = target
+    ? [
+        innervationHint ? `${t.quizHintInnervationPrefix}: ${innervationHint}` : null,
+        originHint ? `${t.quizHintOriginPrefix}: ${originHint}` : null,
+        clinicalHint ? `${t.quizHintClinicalPrefix}: ${clinicalHint}` : null,
+      ].filter(Boolean)
+    : [];
+  const rawHintText =
+    richHintParts.length > 0
+      ? richHintParts.slice(0, 2).join(' · ')
+      : getLocalizedText(target?.summary, uiLanguage);
+  const hintDescription = target ? maskTargetName(rawHintText, target) : '';
 
   const handleCloseRequest = () => {
     if (hasProgress && status !== 'config') {
@@ -103,10 +116,8 @@ export function QuizPanel({
     );
   }
 
-  const summaryQuestions =
-    requestedCountAvailable === 1 ? '1 pergunta' : `${requestedCountAvailable} perguntas`;
-  const summaryStructures =
-    availableCount === 1 ? '1 estrutura no filtro atual' : `${availableCount} estruturas no filtro atual`;
+  const summaryQuestions = t.quizSummaryQuestions(requestedCountAvailable);
+  const summaryStructures = t.quizSummaryStructures(availableCount);
 
   const panel = (
     <section
@@ -120,7 +131,7 @@ export function QuizPanel({
       <div className="flex items-center justify-between gap-3 border-b border-white/8 px-3.5 py-2.5">
         <div className="min-w-0">
           <h2 className="text-xs font-semibold tracking-wide text-zinc-100">
-            {status === 'config' ? 'Configurar Quiz 3D' : t.quizTitle}
+            {status === 'config' ? t.quizConfigHeader : t.quizTitle}
           </h2>
           {status === 'active' && (
             <p className="mt-0.5 text-[11px] text-zinc-400">
@@ -228,7 +239,7 @@ export function QuizPanel({
                     : 'border-white/10 bg-zinc-950/60 text-zinc-300 hover:border-white/25 hover:text-white'
                 }`}
               >
-                Todas
+                {t.quizAllRegions}
               </button>
               {QUIZ_REGIONS.map((region) => {
                 const count = regionCounts[region] ?? 0;
@@ -254,7 +265,7 @@ export function QuizPanel({
           {/* Formato: 2 colunas lado a lado com micro-descrição */}
           <div>
             <p className="mb-1.5 text-[10px] font-semibold uppercase tracking-wider text-zinc-500">
-              Formato
+              {t.quizConfigMode}
             </p>
             <div className="grid grid-cols-2 gap-1.5">
               <button
@@ -267,9 +278,9 @@ export function QuizPanel({
                     : 'border-white/10 bg-zinc-950/60 text-zinc-300 hover:border-white/25 hover:text-white'
                 }`}
               >
-                <span className="block text-xs font-medium">Identificar</span>
+                <span className="block text-xs font-medium">{t.quizModeIdentify}</span>
                 <span className="mt-0.5 block text-[10px] leading-snug text-zinc-400">
-                  Peça destacada → responder
+                  {t.quizModeIdentifyHint}
                 </span>
               </button>
               <button
@@ -281,9 +292,9 @@ export function QuizPanel({
                     : 'border-white/10 bg-zinc-950/60 text-zinc-300 hover:border-white/25 hover:text-white'
                 }`}
               >
-                <span className="block text-xs font-medium">Localizar</span>
+                <span className="block text-xs font-medium">{t.quizModeFind}</span>
                 <span className="mt-0.5 block text-[10px] leading-snug text-zinc-400">
-                  Nome exibido → clicar no 3D
+                  {t.quizModeFindHint}
                 </span>
               </button>
             </div>
@@ -292,7 +303,7 @@ export function QuizPanel({
           {/* Quantidade: controle segmentado compacto */}
           <div>
             <p className="mb-1.5 text-[10px] font-semibold uppercase tracking-wider text-zinc-500">
-              Quantidade
+              {t.quizConfigQuestionCount}
             </p>
             <div className="grid grid-cols-3 gap-0.5 rounded-xl border border-white/10 bg-zinc-950/80 p-0.5">
               {QUESTION_COUNTS.map((count) => (
@@ -323,7 +334,7 @@ export function QuizPanel({
               disabled={availableCount === 0}
               className="flex w-full items-center justify-center gap-2 rounded-xl bg-white px-4 py-2 text-xs font-semibold text-zinc-950 transition hover:bg-neutral-200 disabled:cursor-not-allowed disabled:opacity-40"
             >
-              <span>Iniciar sessão</span>
+              <span>{t.quizStart}</span>
               <ArrowRight className="h-3.5 w-3.5" />
             </button>
           </div>
@@ -349,7 +360,7 @@ export function QuizPanel({
                     disabled={answered}
                     className="rounded-xl border border-white/10 bg-white/[0.03] px-3 py-2 text-left text-xs font-medium text-zinc-200 transition hover:border-white/30 hover:bg-white/10 disabled:cursor-not-allowed disabled:opacity-60"
                   >
-                    {choice.names[language]}
+                    {getAnatomyName(choice, anatomyLanguage)}
                   </button>
                 ))}
               </div>
@@ -366,7 +377,7 @@ export function QuizPanel({
             >
               {feedback === 'correct'
                 ? t.quizCorrect
-                : t.quizWrongClicked(wrongStructure?.names[language] ?? '')}
+                : t.quizWrongClicked(getAnatomyName(wrongStructure, anatomyLanguage))}
             </div>
           )}
 
@@ -461,7 +472,7 @@ export function QuizPanel({
                   >
                     <span className="min-w-0">
                       <span className="block truncate text-xs font-medium text-zinc-100">
-                        {item.structure.names[language]}
+                        {getAnatomyName(item.structure, anatomyLanguage)}
                       </span>
                       <span className="text-[10px] text-zinc-500">
                         {item.status === 'skipped' ? t.quizReviewSkipped : t.quizReviewWrong}

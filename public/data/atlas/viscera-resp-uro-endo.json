@@ -1,0 +1,1293 @@
+{
+  "Mucosa of nasal cavity": {
+    "pt": "Túnica mucosa da cavidade nasal",
+    "en": "Mucosa of nasal cavity",
+    "la": "Tunica mucosa cavitatis nasi",
+    "group": {
+      "pt": "Sistema respiratório (vias aéreas superiores)",
+      "en": "Respiratory system (upper airway)"
+    },
+    "innervation": {
+      "pt": "Sensibilidade geral pelos ramos dos nervos oftálmico (V1 — etmoidal anterior) e maxilar (V2 — nasopalatino e nasais posteriores); olfação no teto pelo nervo olfatório (NC I)",
+      "en": "General sensation via branches of the ophthalmic (V1 — anterior ethmoidal) and maxillary (V2 — nasopalatine and posterior nasal) nerves; olfaction in the roof via the olfactory nerve (CN I)"
+    },
+    "bloodSupply": {
+      "pt": "Rica rede anastomótica das artérias etmoidais anterior/posterior (carótida interna), esfenopalatina, palatina maior e labial superior (carótida externa)",
+      "en": "Rich anastomotic network of the anterior/posterior ethmoidal arteries (internal carotid) and sphenopalatine, greater palatine, and superior labial arteries (external carotid)"
+    },
+    "relations": {
+      "pt": "Reveste as conchas nasais, meatos e septo nasal, com área respiratória inferior (aquecimento, umidificação e filtração) e área olfatória no teto e concha superior",
+      "en": "Lines the nasal conchae, meatuses, and nasal septum, comprising an inferior respiratory region (warming, humidifying, and filtering air) and a superior olfactory region over the roof and superior concha"
+    },
+    "clinical": {
+      "pt": "A convergência arterial na porção anteroinferior do septo nasal forma o plexo de Kiesselbach (área de Little), origem de ~90% das epistaxes (sangramentos nasais anteriores).",
+      "en": "Arterial convergence on the anteroinferior nasal septum forms Kiesselbach's plexus (Little's area), the source of ~90% of epistaxis (anterior nosebleeds)."
+    },
+    "substructures": {
+      "pt": [
+        "Área respiratória (epitélio pseudoestratificado ciliado)",
+        "Área olfatória (teto e concha nasal superior)",
+        "Plexo arterial de Kiesselbach (septo anterior)",
+        "Meatos nasais superior, médio (hiato semilunar) e inferior (ducto lacrimonasal)"
+      ],
+      "en": [
+        "Respiratory region (pseudostratified ciliated columnar epithelium)",
+        "Olfactory region (roof and superior nasal concha)",
+        "Kiesselbach's arterial plexus (anterior septum)",
+        "Superior, middle (semilunar hiatus), and inferior (nasolacrimal duct) nasal meatuses"
+      ]
+    }
+  },
+  "Epiglottis": {
+    "pt": "Epiglote (cartilagem epiglótica)",
+    "en": "Epiglottis",
+    "la": "Epiglottis",
+    "group": {
+      "pt": "Sistema respiratório (laringe)",
+      "en": "Respiratory system (larynx)"
+    },
+    "innervation": {
+      "pt": "Sensibilidade da face laríngea pelo ramo interno do nervo laríngeo superior (NC X); base e valéculas pelo nervo glossofaríngeo (NC IX)",
+      "en": "Sensory innervation of the laryngeal surface via the internal branch of the superior laryngeal nerve (CN X); base and valleculae via the glossopharyngeal nerve (CN IX)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria laríngea superior (ramo da artéria tireóidea superior)",
+      "en": "Superior laryngeal artery (branch of the superior thyroid artery)"
+    },
+    "relations": {
+      "pt": "Cartilagem elástica em forma de folha fixada anteriormente à face interna da cartilagem tireóidea (ligamento tireoepiglótico) e ao osso hioide (ligamento hioepiglótico), separada da raiz da língua pelas valéculas epiglóticas",
+      "en": "Leaf-shaped elastic cartilage attached anteriorly to the inner aspect of the thyroid cartilage (thyroepiglottic ligament) and hyoid bone (hyoepiglottic ligament), separated from the root of the tongue by the epiglottic valleculae"
+    },
+    "clinical": {
+      "pt": "Atua como tampa protetora sobre o ádito laríngeo durante a deglutição; na intubação orotraqueal com lâmina curva (Macintosh), a ponta da lâmina apoia-se na valécula epiglótica para elevar a epiglote e expor as pregas vocais; epiglotite aguda é emergência de via aérea.",
+      "en": "Acts as a protective flap over the laryngeal inlet during swallowing; during endotracheal intubation with a curved (Macintosh) blade, the blade tip rests in the vallecula to lift the epiglottis and expose the vocal folds; acute epiglottitis is a life-threatening airway emergency."
+    }
+  },
+  "Trachea": {
+    "pt": "Traqueia",
+    "en": "Trachea",
+    "la": "Trachea",
+    "group": {
+      "pt": "Sistema respiratório (vias aéreas inferiores)",
+      "en": "Respiratory system (lower airway)"
+    },
+    "innervation": {
+      "pt": "Plexo pulmonar (parassimpático pelos nervos vagos e laríngeos recorrentes; simpático pelos troncos simpáticos)",
+      "en": "Pulmonary plexus (parasympathetic via vagus and recurrent laryngeal nerves; sympathetic via sympathetic trunks)"
+    },
+    "bloodSupply": {
+      "pt": "Porção cervical pela artéria tireóidea inferior; porção torácica pelos ramos bronquiais da aorta torácica",
+      "en": "Cervical part via the inferior thyroid artery; thoracic part via bronchial branches of the thoracic aorta"
+    },
+    "relations": {
+      "pt": "Tubo fibrocartilagíneo de ~10–12 cm (16 a 20 anéis cartilagíneos em 'C' abertos posteriormente pela parede membranácea/músculo traqueal), estendendo-se de C6 (abaixo da cricóidea) até a carina no plano do ângulo esternal (T4–T5), anterior ao esôfago",
+      "en": "Fibrocartilaginous tube ~10–12 cm long (16–20 C-shaped hyaline cartilage rings completed posteriorly by the membranous wall and trachealis muscle), extending from C6 (inferior to the cricoid) to the carina at the sternal angle plane (T4–T5), anterior to the esophagus"
+    },
+    "clinical": {
+      "pt": "A traqueostomia clássica é realizada entre o 2º e 4º anéis traqueais (abaixo do istmo da tireoide); a carina é zona extremamente reflexogênica para tosse e referência na broncoscopia e posicionamento do tubo endotraqueal.",
+      "en": "Classic tracheostomy is performed between the 2nd and 4th tracheal rings (inferior to the thyroid isthmus); the carina is highly sensitive to trigger the cough reflex and serves as a key landmark for bronchoscopy and endotracheal tube depth."
+    },
+    "substructures": {
+      "pt": [
+        "Cartilagens traqueais (anéis em 'C') e ligamentos anulares",
+        "Parede membranácea e músculo traqueal (posterior)",
+        "Carina da traqueia (nível T4–T5 / ângulo esternal)"
+      ],
+      "en": [
+        "Tracheal cartilages (C-shaped rings) and annular ligaments",
+        "Membranous wall and trachealis muscle (posterior)",
+        "Tracheal carina (T4–T5 / sternal angle level)"
+      ]
+    }
+  },
+  "Right main bronchus": {
+    "pt": "Brônquio principal direito",
+    "en": "Right main bronchus",
+    "la": "Bronchus principalis dexter",
+    "group": {
+      "pt": "Árvore traqueobronquial",
+      "en": "Tracheobronchial tree"
+    },
+    "innervation": {
+      "pt": "Plexo pulmonar (vago e simpático)",
+      "en": "Pulmonary plexus (vagal and sympathetic)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria bronquial direita (geralmente ramo da 3ª artéria intercostal posterior)",
+      "en": "Right bronchial artery (typically a branch of the 3rd posterior intercostal artery)"
+    },
+    "relations": {
+      "pt": "Mais curto (~2,5 cm), mais largo e mais vertical que o esquerdo; passa abaixo do arco da veia ázigo e emite o brônquio lobar superior direito antes de entrar no hilo pulmonar (posição eparterial)",
+      "en": "Shorter (~2.5 cm), wider, and more vertical than the left; passes inferior to the arch of the azygos vein and gives off the right superior lobar bronchus prior to entering the pulmonary hilum (eparterial position)"
+    },
+    "clinical": {
+      "pt": "Por ser mais calibroso e mais verticalizado em continuidade com a traqueia, é o trajeto mais frequente de aspiração de corpos estranhos e de intubação seletiva acidental.",
+      "en": "Because it is wider and more vertically aligned with the trachea, it is the most common pathway for aspirated foreign bodies and inadvertent right mainstem intubation."
+    }
+  },
+  "Left main bronchus": {
+    "pt": "Brônquio principal esquerdo",
+    "en": "Left main bronchus",
+    "la": "Bronchus principalis sinister",
+    "group": {
+      "pt": "Árvore traqueobronquial",
+      "en": "Tracheobronchial tree"
+    },
+    "innervation": {
+      "pt": "Plexo pulmonar (vago e simpático)",
+      "en": "Pulmonary plexus (vagal and sympathetic)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias bronquiais esquerdas (ramos diretos da aorta torácica)",
+      "en": "Left bronchial arteries (direct branches of the thoracic aorta)"
+    },
+    "relations": {
+      "pt": "Mais longo (~5 cm), mais estreito e mais horizontal que o direito; cruza inferiormente ao arco da aorta e anteriormente ao esôfago e à aorta descendente, abaixo da artéria pulmonar esquerda (posição hiparterial)",
+      "en": "Longer (~5 cm), narrower, and more horizontal than the right; passes inferior to the aortic arch and anterior to the esophagus and descending thoracic aorta, inferior to the left pulmonary artery (hyparterial position)"
+    },
+    "clinical": {
+      "pt": "Aumento acentuado do átrio esquerdo (ex.: estenose mitral) pode elevar e comprimir o brônquio principal esquerdo, abrindo o ângulo da carina na radiografia de tórax.",
+      "en": "Marked left atrial enlargement (e.g., in mitral stenosis) can elevate and compress the left main bronchus, widening the carinal angle on chest radiography."
+    }
+  },
+  "Intermediate bronchus": {
+    "pt": "Brônquio intermédio",
+    "en": "Bronchus intermedius",
+    "la": "Bronchus intermedius",
+    "group": {
+      "pt": "Árvore traqueobronquial",
+      "en": "Tracheobronchial tree"
+    },
+    "innervation": {
+      "pt": "Plexo pulmonar",
+      "en": "Pulmonary plexus"
+    },
+    "bloodSupply": {
+      "pt": "Artéria bronquial direita",
+      "en": "Right bronchial artery"
+    },
+    "relations": {
+      "pt": "Segmento exclusivo do pulmão direito que continua o brônquio principal direito logo após a origem do brônquio lobar superior direito, bifurcando-se distalmente nos brônquios lobares médio e inferior direitos",
+      "en": "Segment unique to the right lung continuing the right main bronchus just distal to the origin of the right superior lobar bronchus, dividing distally into the middle and right inferior lobar bronchi"
+    },
+    "clinical": {
+      "pt": "Marco anatômico obrigatório na broncoscopia e tomografia de tórax para diferenciar a árvore brônquica direita da esquerda; obstrução neste nível gera atelectasia conjunta dos lobos médio e inferior direitos.",
+      "en": "Essential landmark on bronchoscopy and chest CT to distinguish the right from the left bronchial tree; obstruction here causes combined collapse of the right middle and lower lobes."
+    }
+  },
+  "Right superior lobar bronchus": {
+    "pt": "Brônquio lobar superior direito",
+    "en": "Right superior lobar bronchus",
+    "la": "Bronchus lobaris superior dexter",
+    "group": {
+      "pt": "Árvore traqueobronquial",
+      "en": "Tracheobronchial tree"
+    },
+    "innervation": {
+      "pt": "Plexo pulmonar",
+      "en": "Pulmonary plexus"
+    },
+    "bloodSupply": {
+      "pt": "Artéria bronquial direita",
+      "en": "Right bronchial artery"
+    },
+    "relations": {
+      "pt": "Origina-se lateralmente do brônquio principal direito ainda fora do hilo (acima da artéria pulmonar direita) e divide-se nos três brônquios segmentares do lobo superior (apical BI, posterior BII e anterior BIII)",
+      "en": "Arises laterally from the right main bronchus outside the hilum (superior to the right pulmonary artery) and divides into the three segmental bronchi of the superior lobe (apical BI, posterior BII, and anterior BIII)"
+    },
+    "clinical": {
+      "pt": "O segmento posterior (BII) é um dos sítios clássicos de pneumonia aspirativa em pacientes acamados em decúbito dorsal.",
+      "en": "The posterior segment (BII) is a classic site for aspiration pneumonia in supine bedridden patients."
+    }
+  },
+  "Middle lobar bronchus": {
+    "pt": "Brônquio lobar médio",
+    "en": "Middle lobar bronchus",
+    "la": "Bronchus lobaris medius",
+    "group": {
+      "pt": "Árvore traqueobronquial",
+      "en": "Tracheobronchial tree"
+    },
+    "innervation": {
+      "pt": "Plexo pulmonar",
+      "en": "Pulmonary plexus"
+    },
+    "bloodSupply": {
+      "pt": "Artéria bronquial direita",
+      "en": "Right bronchial artery"
+    },
+    "relations": {
+      "pt": "Nasce da face anterior da extremidade distal do brônquio intermédio e divide-se nos brônquios segmentares lateral (BIV) e medial (BV) do lobo médio direito",
+      "en": "Arises from the anterior aspect of the distal bronchus intermedius and divides into the lateral (BIV) and medial (BV) segmental bronchi of the right middle lobe"
+    },
+    "clinical": {
+      "pt": "Por ser relativamente estreito, longo e cercado por linfonodos peribrônquicos, é vulnerável a compressão extrínseca e atelectasia crônica ('síndrome do lobo médio').",
+      "en": "Because it is relatively narrow, long, and surrounded by peribronchial lymph nodes, it is susceptible to extrinsic compression and chronic atelectasis ('right middle lobe syndrome')."
+    }
+  },
+  "Right inferior lobar bronchus": {
+    "pt": "Brônquio lobar inferior direito",
+    "en": "Right inferior lobar bronchus",
+    "la": "Bronchus lobaris inferior dexter",
+    "group": {
+      "pt": "Árvore traqueobronquial",
+      "en": "Tracheobronchial tree"
+    },
+    "innervation": {
+      "pt": "Plexo pulmonar",
+      "en": "Pulmonary plexus"
+    },
+    "bloodSupply": {
+      "pt": "Artéria bronquial direita",
+      "en": "Right bronchial artery"
+    },
+    "relations": {
+      "pt": "Continuação direta do brônquio intermédio, originando o brônquio segmentar superior (BVI) posteriormente e os quatro brônquios basais (medial BVII, anterior BVIII, lateral BIX e posterior BX)",
+      "en": "Direct continuation of the bronchus intermedius, giving off the superior segmental bronchus (BVI) posteriorly and the four basal segmental bronchi (medial BVII, anterior BVIII, lateral BIX, and posterior BX)"
+    },
+    "clinical": {
+      "pt": "Corpos estranhos aspirados em posição ortostática alojam-se preferencialmente nos segmentos basais do lobo inferior direito.",
+      "en": "Foreign bodies aspirated in the upright position preferentially lodge in the basal segments of the right lower lobe."
+    }
+  },
+  "Left superior lobar bronchus": {
+    "pt": "Brônquio lobar superior esquerdo",
+    "en": "Left superior lobar bronchus",
+    "la": "Bronchus lobaris superior sinister",
+    "group": {
+      "pt": "Árvore traqueobronquial",
+      "en": "Tracheobronchial tree"
+    },
+    "innervation": {
+      "pt": "Plexo pulmonar",
+      "en": "Pulmonary plexus"
+    },
+    "bloodSupply": {
+      "pt": "Artérias bronquiais esquerdas",
+      "en": "Left bronchial arteries"
+    },
+    "relations": {
+      "pt": "Divide-se em divisão superior (segmentos apicoposterior BI+II e anterior BIII) e divisão lingular (segmentos lingular superior BIV e lingular inferior BV — homólogos funcionais do lobo médio direito)",
+      "en": "Bifurcates into a superior division (apicoposterior BI+II and anterior BIII segments) and a lingular division (superior lingular BIV and inferior lingular BV segments — functional homologs of the right middle lobe)"
+    },
+    "clinical": {
+      "pt": "Na radiografia em PA, consolidações da língula borram a silhueta cardíaca esquerda (sinal da silhueta positivo).",
+      "en": "On a PA chest radiograph, lingular consolidation obliterates the left heart border (positive silhouette sign)."
+    }
+  },
+  "Left inferior lobar bronchus": {
+    "pt": "Brônquio lobar inferior esquerdo",
+    "en": "Left inferior lobar bronchus",
+    "la": "Bronchus lobaris inferior sinister",
+    "group": {
+      "pt": "Árvore traqueobronquial",
+      "en": "Tracheobronchial tree"
+    },
+    "innervation": {
+      "pt": "Plexo pulmonar",
+      "en": "Pulmonary plexus"
+    },
+    "bloodSupply": {
+      "pt": "Artérias bronquiais esquerdas",
+      "en": "Left bronchial arteries"
+    },
+    "relations": {
+      "pt": "Continuação inferior do brônquio principal esquerdo, dividindo-se no brônquio segmentar superior (BVI) e nos brônquios basais (anteromedial BVII+VIII, lateral BIX e posterior BX)",
+      "en": "Inferior continuation of the left main bronchus, dividing into the superior segmental bronchus (BVI) and the basal segmental bronchi (anteromedial BVII+VIII, lateral BIX, and posterior BX)"
+    },
+    "clinical": {
+      "pt": "O segmento superior (BVI) é o principal alvo de aspiração pulmonar em decúbito dorsal no pulmão esquerdo.",
+      "en": "The superior segment (BVI) is the primary site for supine aspiration in the left lung."
+    }
+  },
+  "Superior lobe of right lung": {
+    "pt": "Lobo superior do pulmão direito",
+    "en": "Superior lobe of right lung",
+    "la": "Lobus superior pulmonis dextri",
+    "group": {
+      "pt": "Pulmões",
+      "en": "Lungs"
+    },
+    "innervation": {
+      "pt": "Plexo pulmonar (fibras autonômicas; o parênquima pulmonar não possui fibras de dor somática)",
+      "en": "Pulmonary plexus (autonomic fibers; lung parenchyma lacks somatic pain fibers)"
+    },
+    "bloodSupply": {
+      "pt": "Circulação funcional (hematose): artéria e veia pulmonares superiores direitas; Nutrição: artéria bronquial direita",
+      "en": "Functional circulation (gas exchange): right superior pulmonary artery and vein; Nutrient supply: right bronchial artery"
+    },
+    "relations": {
+      "pt": "Separado do lobo médio pela fissura horizontal (nível da 4ª costela) e do lobo inferior pela fissura oblíqua; seu ápice ultrapassa a 1ª costela na raiz do pescoço, próximo ao plexo braquial e vasos subclávios",
+      "en": "Separated from the middle lobe by the horizontal fissure (4th rib level) and from the inferior lobe by the oblique fissure; its apex projects above the 1st rib into the root of the neck near the brachial plexus and subclavian vessels"
+    },
+    "clinical": {
+      "pt": "Tumores no ápice pulmonar (tumor de Pancoast) podem invadir o tronco inferior do plexo braquial (dor ulnar) e a cadeia simpática cervical (síndrome de Horner); reativação de tuberculose tem predileção clássica pelos ápices.",
+      "en": "Apical lung tumors (Pancoast tumors) can invade the lower trunk of the brachial plexus (ulnar-distribution pain) and cervical sympathetic chain (Horner syndrome); reactivation tuberculosis classically favors the lung apices."
+    },
+    "substructures": {
+      "pt": [
+        "Ápice pulmonar e cúpula pleural",
+        "Segmento apical (SI)",
+        "Segmento posterior (SII)",
+        "Segmento anterior (SIII)",
+        "Fissura horizontal (limite inferior)"
+      ],
+      "en": [
+        "Pulmonary apex and cervical pleura (cupula)",
+        "Apical segment (SI)",
+        "Posterior segment (SII)",
+        "Anterior segment (SIII)",
+        "Horizontal fissure (inferior boundary)"
+      ]
+    }
+  },
+  "Middle lobe of right lung": {
+    "pt": "Lobo médio do pulmão direito",
+    "en": "Middle lobe of right lung",
+    "la": "Lobus medius pulmonis dextri",
+    "group": {
+      "pt": "Pulmões",
+      "en": "Lungs"
+    },
+    "innervation": {
+      "pt": "Plexo pulmonar",
+      "en": "Pulmonary plexus"
+    },
+    "bloodSupply": {
+      "pt": "Ramos da artéria pulmonar direita, veia pulmonar superior direita e artéria bronquial direita",
+      "en": "Branches of the right pulmonary artery, right superior pulmonary vein, and right bronchial artery"
+    },
+    "relations": {
+      "pt": "Exclusivo do pulmão direito, delimitado superiormente pela fissura horizontal e posteroinferiormente pela fissura oblíqua; projeta-se apenas na parede anterolateral do tórax (não alcança o dorso)",
+      "en": "Unique to the right lung, bounded superiorly by the horizontal fissure and posteroinferiorly by the oblique fissure; projects solely onto the anterolateral chest wall (does not reach the back)"
+    },
+    "clinical": {
+      "pt": "Na radiografia de tórax em PA, uma pneumonia do lobo médio apaga a borda cardíaca direita (sinal da silhueta positivo); deve ser auscultado na região inframamária/axilar anterior direita.",
+      "en": "On a PA chest radiograph, right middle lobe pneumonia obscures the right heart border (positive silhouette sign); auscultated over the right inframammary and anterior axillary regions."
+    },
+    "substructures": {
+      "pt": [
+        "Segmento lateral (SIV)",
+        "Segmento medial (SV)",
+        "Fissura horizontal (acima) e fissura oblíqua (abaixo)"
+      ],
+      "en": [
+        "Lateral segment (SIV)",
+        "Medial segment (SV)",
+        "Horizontal fissure (superiorly) and oblique fissure (inferiorly)"
+      ]
+    }
+  },
+  "Inferior lobe of right lung": {
+    "pt": "Lobo inferior do pulmão direito",
+    "en": "Inferior lobe of right lung",
+    "la": "Lobus inferior pulmonis dextri",
+    "group": {
+      "pt": "Pulmões",
+      "en": "Lungs"
+    },
+    "innervation": {
+      "pt": "Plexo pulmonar",
+      "en": "Pulmonary plexus"
+    },
+    "bloodSupply": {
+      "pt": "Artéria pulmonar direita, veia pulmonar inferior direita e artéria bronquial direita",
+      "en": "Right pulmonary artery, right inferior pulmonary vein, and right bronchial artery"
+    },
+    "relations": {
+      "pt": "Separado dos lobos superior e médio pela fissura oblíqua; compõe quase toda a face posterior e a base diafragmática direita (sobre o fígado), contendo 5 segmentos broncopulmonares",
+      "en": "Separated from the superior and middle lobes by the oblique fissure; forms almost the entire posterior surface and right diaphragmatic base (overlying the liver), comprising 5 bronchopulmonary segments"
+    },
+    "clinical": {
+      "pt": "É a sede mais comum de pneumonias aspirativas; auscultado predominantemente na parede posterior do tórax abaixo da espinha da escápula.",
+      "en": "Most common site of aspiration pneumonia; auscultated predominantly over the posterior chest wall below the scapular spine."
+    },
+    "substructures": {
+      "pt": [
+        "Segmento superior (SVI)",
+        "Segmentos basais medial (SVII), anterior (SVIII), lateral (SIX) e posterior (SX)",
+        "Face diafragmática (base pulmonar)"
+      ],
+      "en": [
+        "Superior segment (SVI)",
+        "Medial (SVII), anterior (SVIII), lateral (SIX), and posterior (SX) basal segments",
+        "Diaphragmatic surface (lung base)"
+      ]
+    }
+  },
+  "Superior lobe of left lung": {
+    "pt": "Lobo superior do pulmão esquerdo",
+    "en": "Superior lobe of left lung",
+    "la": "Lobus superior pulmonis sinistri",
+    "group": {
+      "pt": "Pulmões",
+      "en": "Lungs"
+    },
+    "innervation": {
+      "pt": "Plexo pulmonar",
+      "en": "Pulmonary plexus"
+    },
+    "bloodSupply": {
+      "pt": "Artéria pulmonar esquerda, veia pulmonar superior esquerda e artérias bronquiais esquerdas",
+      "en": "Left pulmonary artery, left superior pulmonary vein, and left bronchial arteries"
+    },
+    "relations": {
+      "pt": "Separado do lobo inferior apenas pela fissura oblíqua; apresenta anteriormente a incisura cardíaca e a língula (equivalente anatômico do lobo médio direito) sobre o ventrículo esquerdo",
+      "en": "Separated from the inferior lobe solely by the oblique fissure; features anteriorly the cardiac notch and lingula (anatomical counterpart of the right middle lobe) overlying the left ventricle"
+    },
+    "clinical": {
+      "pt": "Consolidados na língula borram a margem esquerda do coração na radiografia; a incisura cardíaca deixa parte do pericárdio em contato direto com a parede torácica anterior (janela acústica ecocardiográfica).",
+      "en": "Lingular consolidation obscures the left heart border on chest X-ray; the cardiac notch leaves part of the pericardium in direct contact with the anterior chest wall (echocardiographic acoustic window)."
+    },
+    "substructures": {
+      "pt": [
+        "Segmento apicoposterior (SI+II) e anterior (SIII)",
+        "Incisura cardíaca",
+        "Língula (segmentos lingular superior SIV e inferior SV)",
+        "Impressão do arco da aorta (face mediastinal)"
+      ],
+      "en": [
+        "Apicoposterior (SI+II) and anterior (SIII) segments",
+        "Cardiac notch",
+        "Lingula (superior lingular SIV and inferior lingular SV segments)",
+        "Groove for the aortic arch (mediastinal surface)"
+      ]
+    }
+  },
+  "Inferior lobe of left lung": {
+    "pt": "Lobo inferior do pulmão esquerdo",
+    "en": "Inferior lobe of left lung",
+    "la": "Lobus inferior pulmonis sinistri",
+    "group": {
+      "pt": "Pulmões",
+      "en": "Lungs"
+    },
+    "innervation": {
+      "pt": "Plexo pulmonar",
+      "en": "Pulmonary plexus"
+    },
+    "bloodSupply": {
+      "pt": "Artéria pulmonar esquerda, veia pulmonar inferior esquerda e artérias bronquiais esquerdas",
+      "en": "Left pulmonary artery, left inferior pulmonary vein, and left bronchial arteries"
+    },
+    "relations": {
+      "pt": "Situa-se posteriormente e inferiormente à fissura oblíqua esquerda, repousando sobre a hemicúpula diafragmática esquerda (acima do estômago e baço) e sulcado posteriormente pela aorta torácica descendente",
+      "en": "Lies posterior and inferior to the left oblique fissure, resting on the left hemidiaphragm (above the stomach and spleen) and grooved posteriorly by the descending thoracic aorta"
+    },
+    "clinical": {
+      "pt": "Na radiografia de tórax, opacidades do lobo inferior esquerdo preservam a borda cardíaca esquerda (por serem posteriores ao coração), mas podem borrar o hemidiafragma esquerdo.",
+      "en": "On chest radiography, left lower lobe opacities preserve the left heart border (lying posterior to the heart) but may obscure the left hemidiaphragm."
+    },
+    "substructures": {
+      "pt": [
+        "Segmento superior (SVI)",
+        "Segmentos basais anteromedial (SVII+VIII), lateral (SIX) e posterior (SX)",
+        "Sulco da aorta torácica"
+      ],
+      "en": [
+        "Superior segment (SVI)",
+        "Anteromedial (SVII+VIII), lateral (SIX), and posterior (SX) basal segments",
+        "Groove for the thoracic aorta"
+      ]
+    }
+  },
+  "Pleura": {
+    "pt": "Pleura (parietal e visceral)",
+    "en": "Pleura",
+    "la": "Pleura",
+    "group": {
+      "pt": "Cavidades pleurais e pulmões",
+      "en": "Pleural cavities and lungs"
+    },
+    "innervation": {
+      "pt": "Pleura parietal: altamente sensível à dor somática — nervos intercostais (partes costal e diafragmática periférica) e nervo frênico (partes mediastinal e diafragmática central); Pleura visceral: autonômica (insensível à dor)",
+      "en": "Parietal pleura: highly sensitive to somatic pain — intercostal nerves (costal and peripheral diaphragmatic parts) and phrenic nerve (mediastinal and central diaphragmatic parts); Visceral pleura: autonomic (insensitive to pain)"
+    },
+    "bloodSupply": {
+      "pt": "Pleura parietal: artérias intercostais, torácica interna e musculofrênica; Pleura visceral: artérias bronquiais",
+      "en": "Parietal pleura: intercostal, internal thoracic, and musculophrenic arteries; Visceral pleura: bronchial arteries"
+    },
+    "relations": {
+      "pt": "Membrana serosa dupla que delimita a cavidade pleural com pressão negativa; forma os recessos costodiafragmático (onde se acumulam derrames) e costomediastinal, e a cúpula pleural acima da 1ª costela",
+      "en": "Double serous membrane enclosing the negative-pressure pleural cavity; forms the costodiaphragmatic recess (where effusions accumulate), costomediastinal recess, and cervical pleura (cupula) above the 1st rib"
+    },
+    "clinical": {
+      "pt": "Entrada de ar na cavidade pleural causa pneumotórax; acúmulo de líquido causa derrame pleural (obliterando o seio costofrênico na radiografia); toracocentese é feita no 7º–9º espaço intercostal posterior, sempre na margem SUPERIOR da costela inferior.",
+      "en": "Air in the pleural cavity causes pneumothorax; fluid accumulation causes pleural effusion (blunting the costophrenic angle on X-ray); thoracentesis is performed in the 7th–9th posterior intercostal space, always along the SUPERIOR border of the lower rib."
+    },
+    "substructures": {
+      "pt": [
+        "Pleura visceral (aderida ao pulmão e fissuras)",
+        "Pleura parietal (partes costal, mediastinal, diafragmática e cúpula pleural)",
+        "Cavidade pleural (espaço virtual com líquido seroso)",
+        "Recesso costodiafragmático e recesso costomediastinal",
+        "Ligamento pulmonar (inferior ao hilo)"
+      ],
+      "en": [
+        "Visceral pleura (adherent to lung and fissures)",
+        "Parietal pleura (costal, mediastinal, diaphragmatic parts, and cervical cupula)",
+        "Pleural cavity (potential space containing serous fluid)",
+        "Costodiaphragmatic recess and costomediastinal recess",
+        "Pulmonary ligament (inferior to the hilum)"
+      ]
+    }
+  },
+  "Kidney": {
+    "pt": "Rim",
+    "en": "Kidney",
+    "la": "Ren",
+    "group": {
+      "pt": "Sistema urinário",
+      "en": "Urinary system"
+    },
+    "innervation": {
+      "pt": "Plexo renal (fibras simpáticas de T10–L1 e parassimpáticas vagais; dor renal refere-se aos dermátomos T10–L1 em flanco e região inguinal)",
+      "en": "Renal plexus (T10–L1 sympathetic and vagal parasympathetic fibers; renal pain refers to T10–L1 dermatomes in the flank and groin)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria renal (ramo direto da aorta abdominal ao nível de L1–L2, dividindo-se em 5 artérias segmentares terminais); veia renal drena para a veia cava inferior (veia renal esquerda é mais longa e cruza anteriormente à aorta sob a AMS)",
+      "en": "Renal artery (direct branch of the abdominal aorta at L1–L2, dividing into 5 segmental end-arteries); renal vein drains to the IVC (the longer left renal vein crosses anterior to the aorta beneath the SMA)"
+    },
+    "relations": {
+      "pt": "Órgão retroperitoneal situado entre T12 e L3 (o rim direito fica ~1–2 cm mais baixo devido ao fígado), envolto por cápsula fibrosa, gordura perirrenal, fáscia renal (de Gerota) e gordura pararrenal; no hilo, de anterior para posterior: Veia, Artéria e Pelve renal (VAP)",
+      "en": "Retroperitoneal organ spanning T12–L3 (right kidney ~1–2 cm lower due to the liver), surrounded by fibrous capsule, perirenal fat, renal (Gerota's) fascia, and pararenal fat; at the hilum from anterior to posterior: Vein, Artery, Pelvis (VAP)"
+    },
+    "clinical": {
+      "pt": "Compressão da veia renal esquerda entre a aorta e a artéria mesentérica superior causa a síndrome do quebra-nozes (hematúria e varicocele esquerda); percussão no ângulo costovertebral (sinal de Giordano positivo) sugere pielonefrite ou nefrolitíase.",
+      "en": "Compression of the left renal vein between the aorta and SMA causes nutcracker syndrome (hematuria and left varicocele); costovertebral angle tenderness (positive Giordano/Murphy punch sign) suggests pyelonephritis or nephrolithiasis."
+    },
+    "substructures": {
+      "pt": [
+        "Córtex renal e colunas renais (de Bertin)",
+        "Medula renal: pirâmides renais (de Malpighi) e papilas renais",
+        "Seio renal e hilo renal (ordem anteroposterior: Veia, Artéria, Pelve)",
+        "Cálices renais menores e maiores",
+        "Cápsula fibrosa e fáscia renal (de Gerota)"
+      ],
+      "en": [
+        "Renal cortex and renal columns (of Bertin)",
+        "Renal medulla: renal pyramids (of Malpighi) and renal papillae",
+        "Renal sinus and renal hilum (anteroposterior order: Vein, Artery, Pelvis)",
+        "Minor and major renal calyces",
+        "Fibrous capsule and renal fascia (Gerota's fascia)"
+      ]
+    }
+  },
+  "Renal pelvis": {
+    "pt": "Pelve renal",
+    "en": "Renal pelvis",
+    "la": "Pelvis renalis",
+    "group": {
+      "pt": "Sistema urinário (vias excretoras)",
+      "en": "Urinary system (collecting system)"
+    },
+    "innervation": {
+      "pt": "Plexo renal (T11–L2)",
+      "en": "Renal plexus (T11–L2)"
+    },
+    "bloodSupply": {
+      "pt": "Ramos das artérias renais e uretéricas superiores",
+      "en": "Branches of the renal and superior ureteric arteries"
+    },
+    "relations": {
+      "pt": "Expansão funiliforme da extremidade proximal do ureter formada pela confluência dos 2 a 3 cálices renais maiores; ocupa a posição mais posterior do pedículo no hilo renal e estreita-se na junção ureteropélvica (JUP)",
+      "en": "Funnel-shaped proximal expansion of the ureter formed by confluence of 2–3 major calyces; occupies the most posterior position in the renal hilum and narrows at the ureteropelvic junction (UPJ)"
+    },
+    "clinical": {
+      "pt": "A junção ureteropélvica (JUP) é o primeiro dos três estreitamentos anatômicos fisiológicos onde cálculos renais costumam impactar, causando hidronefrose e cólica nefrética intensa.",
+      "en": "The ureteropelvic junction (UPJ) is the first of three physiological anatomical constrictions where kidney stones commonly impact, causing hydronephrosis and severe renal colic."
+    }
+  },
+  "Ureter": {
+    "pt": "Ureter",
+    "en": "Ureter",
+    "la": "Ureter",
+    "group": {
+      "pt": "Sistema urinário (vias excretoras)",
+      "en": "Urinary system (urinary tract)"
+    },
+    "innervation": {
+      "pt": "Plexos renal, aórtico abdominal e hipogástrico superior/inferior (aferentes de dor em T11–L2: dor em cólica irradiando do flanco à virilha/escroto ou grandes lábios)",
+      "en": "Renal, abdominal aortic, and superior/inferior hypogastric plexuses (pain afferents T11–L2: colicky pain radiating from flank to groin/scrotum or labia majora)"
+    },
+    "bloodSupply": {
+      "pt": "Irrigação segmentar anastomótica: artérias renal (terço superior), gonadal/aorta/ilíaca comum (terço médio) e ilíaca interna/vesical inferior ou uterina (terço distal)",
+      "en": "Segmental anastomotic supply: renal artery (upper third), gonadal/aortic/common iliac arteries (middle third), and internal iliac/inferior vesical or uterine arteries (distal third)"
+    },
+    "relations": {
+      "pt": "Tubo muscular retroperitoneal de ~25–30 cm que desce sobre o músculo psoas maior (cruzado anteriormente pelos vasos gonadais), cruza anteriormente a bifurcação dos vasos ilíacos comuns ao entrar na pelve e penetra obliquamente na parede posterior da bexiga (passando sob a artéria uterina na mulher — 'água sob a ponte' — e sob o ducto deferente no homem)",
+      "en": "Retroperitoneal muscular tube ~25–30 cm long descending over psoas major (crossed anteriorly by gonadal vessels), crossing anterior to the common iliac bifurcation at the pelvic brim, and entering the posterior bladder wall obliquely (passing beneath the uterine artery in females — 'water under the bridge' — and beneath the ductus deferens in males)"
+    },
+    "clinical": {
+      "pt": "Apresenta 3 pontos clássicos de impactação de cálculos (estreitamentos): (1) junção ureteropélvica (JUP), (2) cruzamento dos vasos ilíacos na abertura superior da pelve e (3) junção ureterovesical (intramural — local mais estreito); em histerectomias, há alto risco de lesão ureteral na ligadura da artéria uterina.",
+      "en": "Has 3 classic sites of stone impaction (constrictions): (1) ureteropelvic junction (UPJ), (2) pelvic brim crossing the iliac vessels, and (3) intramural ureterovesical junction (UVJ — narrowest point); high risk of ureteral injury during hysterectomy when ligating the uterine artery."
+    },
+    "substructures": {
+      "pt": [
+        "Parte abdominal (sobre o m. psoas maior)",
+        "Parte pélvica (cruza a bifurcação ilíaca comum)",
+        "Parte intramural (trajeto oblíquo antirrefluxo na bexiga)",
+        "Três estreitamentos fisiológicos (JUP, vasos ilíacos e JUV)"
+      ],
+      "en": [
+        "Abdominal part (over psoas major)",
+        "Pelvic part (crossing the common iliac bifurcation)",
+        "Intramural part (oblique antireflux course through the bladder wall)",
+        "Three physiological constrictions (UPJ, iliac vessels, and UVJ)"
+      ]
+    }
+  },
+  "Urinary bladder": {
+    "pt": "Bexiga urinária",
+    "en": "Urinary bladder",
+    "la": "Vesica urinaria",
+    "group": {
+      "pt": "Sistema urinário",
+      "en": "Urinary system"
+    },
+    "innervation": {
+      "pt": "Parassimpática (nervos esplâncnicos pélvicos S2–S4): contrai o músculo detrusor e relaxa o esfíncter interno (micção); Simpática (T11–L2 via plexo hipogástrico): relaxa o detrusor e contrai o colo vesical (enchimento)",
+      "en": "Parasympathetic (pelvic splanchnic nerves, S2–S4): contracts detrusor and relaxes internal sphincter (micturition); Sympathetic (T11–L2 via hypogastric plexus): relaxes detrusor and contracts bladder neck (storage)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias vesicais superiores (da artéria umbilical/ilíaca interna) e artérias vesicais inferiores (no homem) ou vaginais (na mulher); plexo venoso vesical drena para as veias ilíacas internas",
+      "en": "Superior vesical arteries (from umbilical/internal iliac) and inferior vesical (male) or vaginal (female) arteries; vesical venous plexus drains to internal iliac veins"
+    },
+    "relations": {
+      "pt": "Víscera muscular oca subperitoneal situada posteriormente à sínfise púbica (separada pelo espaço retropúbico de Retzius); na face posterior relaciona-se ao reto/glândulas seminais no homem e ao útero/vagina na mulher; quando cheia, ascende acima da sínfise púbica descolando o peritônio",
+      "en": "Hollow subperitoneal muscular viscus posterior to the pubic symphysis (separated by the retropubic space of Retzius); posteriorly related to the rectum and seminal glands in males, and uterus/vagina in females; when distended, rises above the pubic symphysis lifting the peritoneum"
+    },
+    "clinical": {
+      "pt": "A ascensão da bexiga cheia permite punção suprapúbica (cistostomia) sem perfurar o peritônio; traumas pélvicos com fratura do púbis causam ruptura vesical extraperitoneal, enquanto impacto em bexiga cheia causa ruptura intraperitoneal no ápice.",
+      "en": "Ascent of the full bladder allows suprapubic catheterization without breaching the peritoneum; pelvic fractures typically cause extraperitoneal bladder rupture, whereas blunt impact to a distended bladder causes intraperitoneal rupture at the dome."
+    },
+    "substructures": {
+      "pt": [
+        "Ápice (ligamento umbilical mediano / úraco)",
+        "Corpo, fundo (base) e colo vesical",
+        "Músculo detrusor da bexiga",
+        "Trígono da bexiga (mucosa lisa entre os dois óstios ureterais e o óstio interno da uretra)",
+        "Úvula da bexiga"
+      ],
+      "en": [
+        "Apex (median umbilical ligament / urachus)",
+        "Body, fundus (base), and bladder neck",
+        "Detrusor muscle",
+        "Trigone of the bladder (smooth mucosa between both ureteric orifices and internal urethral orifice)",
+        "Uvula of the bladder"
+      ]
+    }
+  },
+  "Urethra": {
+    "pt": "Uretra",
+    "en": "Urethra",
+    "la": "Urethra",
+    "group": {
+      "pt": "Sistema urinário e reprodutor",
+      "en": "Urinary and reproductive systems"
+    },
+    "innervation": {
+      "pt": "Plexo prostático/vesical (autonômico) e nervo pudendo (S2–S4 — esfíncter externo voluntário e sensibilidade da uretra esponjosa/distal)",
+      "en": "Prostatic/vesical plexus (autonomic) and pudendal nerve (S2–S4 — voluntary external urethral sphincter and sensation of the spongy/distal urethra)"
+    },
+    "bloodSupply": {
+      "pt": "No homem: ramos prostáticos (vesical inferior e retal média) e ramos da artéria pudenda interna (uretral e bulbar); na mulher: artérias pudenda interna e vaginal",
+      "en": "Male: prostatic branches (inferior vesical and middle rectal) and internal pudendal branches (urethral and bulbar); Female: internal pudendal and vaginal arteries"
+    },
+    "relations": {
+      "pt": "No homem (~18–20 cm) divide-se em 4 porções: intramural (pré-prostática), prostática (com colículo seminal e abertura dos ductos ejaculatórios), membranácea (mais estreita e fixa, envolvida pelo esfíncter externo) e esponjosa (no corpo esponjoso do pênis até a fossa navicular); na mulher (~4 cm) abre-se no vestíbulo vaginal anterior à vagina",
+      "en": "In males (~18–20 cm), divided into 4 parts: intramural (preprostatic), prostatic (with seminal colliculus and ejaculatory duct openings), membranous (narrowest and least distensible, surrounded by external sphincter), and spongy (within corpus spongiosum to navicular fossa); in females (~4 cm), opens into the vaginal vestibule anterior to the vagina"
+    },
+    "clinical": {
+      "pt": "Na sondagem vesical masculina, a uretra membranácea e a curvatura bulbar são pontos de maior risco de falso trajeto; fraturas pélvicas rompem classicamente a uretra membranácea (uretrorragia contraindica sondagem cega); a uretra feminina curta explica a maior incidência de infecções urinárias.",
+      "en": "During male urinary catheterization, the membranous urethra and bulbar curvature carry the highest risk of false passage; pelvic fractures classically disrupt the membranous urethra (blood at the meatus contraindicates blind catheterization); the short female urethra explains the higher incidence of urinary tract infections."
+    },
+    "substructures": {
+      "pt": [
+        "Parte intramural (pré-prostática)",
+        "Parte prostática (crista uretral, colículo seminal e utrículo prostático)",
+        "Parte membranácea (intermédia — esfíncter externo da uretra)",
+        "Parte esponjosa (bulbar, peniana e fossa navicular)",
+        "Óstio externo da uretra"
+      ],
+      "en": [
+        "Intramural (preprostatic) part",
+        "Prostatic part (urethral crest, seminal colliculus, and prostatic utricle)",
+        "Membranous (intermediate) part — external urethral sphincter",
+        "Spongy part (bulbar, penile, and navicular fossa)",
+        "External urethral orifice"
+      ]
+    }
+  },
+  "Testis": {
+    "pt": "Testículo",
+    "en": "Testis",
+    "la": "Testis",
+    "group": {
+      "pt": "Sistema genital masculino",
+      "en": "Male reproductive system"
+    },
+    "innervation": {
+      "pt": "Plexo testicular (fibras simpáticas T10–T11 e parassimpáticas vagais — dor testicular refere-se ao abdome inferior/região periumbilical, não ao escroto)",
+      "en": "Testicular plexus (T10–T11 sympathetic and vagal parasympathetic fibers — testicular pain refers to the lower abdomen/periumbilical region rather than the scrotum)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria testicular (ramo direto da aorta abdominal logo abaixo das artérias renais); drenagem pelo plexo venoso pampiniforme (veia testicular direita drena para a VCI; esquerda drena em ângulo de 90° para a veia renal esquerda)",
+      "en": "Testicular artery (direct branch of the abdominal aorta just inferior to the renal arteries); drainage via the pampiniform venous plexus (right testicular vein drains to IVC; left drains at a 90° angle into the left renal vein)"
+    },
+    "relations": {
+      "pt": "Gônada ovoide suspensa no escroto pelo funículo espermático (o esquerdo habitualmente mais baixo), revestida pela túnica albugínea e envolvida anteriormente pela túnica vaginal (derivada do peritônio); drenagem linfática vai para linfonodos LOMBARES (para-aórticos), e não inguinais",
+      "en": "Ovoid gonad suspended in the scrotum by the spermatic cord (left typically hangs lower), enclosed by the tunica albuginea and covered anteriorly by the tunica vaginalis (peritoneal derivative); lymphatic drainage goes to LUMBAR (para-aortic) lymph nodes, not inguinal nodes"
+    },
+    "clinical": {
+      "pt": "Torção testicular (rotação do funículo espermático) é emergência urológica com janela de ~6 horas para salvamento; acúmulo de líquido na túnica vaginal causa hidrocele; varicocele é mais comum à esquerda devido à drenagem perpendicular na veia renal esquerda; câncer testicular metastatiza para linfonodos retroperitoneais para-aórticos.",
+      "en": "Testicular torsion (twisting of the spermatic cord) is a urologic emergency with a ~6-hour salvage window; fluid within the tunica vaginalis causes a hydrocele; varicocele is far more common on the left due to perpendicular drainage into the left renal vein; testicular cancer metastasizes to retroperitoneal para-aortic lymph nodes."
+    },
+    "substructures": {
+      "pt": [
+        "Túnica vaginal (lâminas parietal e visceral) e túnica albugínea",
+        "Lóbulos testiculares e túbulos seminíferos contorcidos",
+        "Mediastino testicular e rede testicular (rete testis)",
+        "Dúctulos eferentes"
+      ],
+      "en": [
+        "Tunica vaginalis (parietal and visceral layers) and tunica albuginea",
+        "Testicular lobules and convoluted seminiferous tubules",
+        "Mediastinum testis and rete testis",
+        "Efferent ductules"
+      ]
+    }
+  },
+  "Epididymis": {
+    "pt": "Epidídimo",
+    "en": "Epididymis",
+    "la": "Epididymis",
+    "group": {
+      "pt": "Sistema genital masculino",
+      "en": "Male reproductive system"
+    },
+    "innervation": {
+      "pt": "Plexos testicular e deferencial (autonômico)",
+      "en": "Testicular and deferential plexuses (autonomic)"
+    },
+    "bloodSupply": {
+      "pt": "Ramos da artéria testicular e anastomoses com a artéria do ducto deferente",
+      "en": "Branches of the testicular artery anastomosing with the artery to the ductus deferens"
+    },
+    "relations": {
+      "pt": "Estrutura em vírgula aplicada à margem posterior do testículo, dividida em cabeça (recebe os dúctulos eferentes), corpo e cauda (continua-se inferiormente como ducto deferente); armazena e promove a maturação dos espermatozoides",
+      "en": "Comma-shaped structure applied to the posterior border of the testis, divided into head (receiving efferent ductules), body, and tail (continuing inferiorly as the ductus deferens); stores and matures spermatozoa"
+    },
+    "clinical": {
+      "pt": "A epididimite aguda é a principal causa diferencial de escroto agudo frente à torção testicular (sinal de Prehn positivo: melhora da dor à elevação escrotal sugere epididimite); cistos na cabeça do epidídimo formam a espermatocele.",
+      "en": "Acute epididymitis is the main differential diagnosis of acute scrotum versus testicular torsion (positive Prehn's sign: pain relief on scrotal elevation favors epididymitis); cysts in the epididymal head form a spermatocele."
+    },
+    "substructures": {
+      "pt": [
+        "Cabeça do epidídimo",
+        "Corpo do epidídimo",
+        "Cauda do epidídimo (transição para o ducto deferente)"
+      ],
+      "en": [
+        "Head of the epididymis",
+        "Body of the epididymis",
+        "Tail of the epididymis (transition to the ductus deferens)"
+      ]
+    }
+  },
+  "Ductus deferens": {
+    "pt": "Ducto deferente",
+    "en": "Ductus deferens (vas deferens)",
+    "la": "Ductus deferens",
+    "group": {
+      "pt": "Sistema genital masculino",
+      "en": "Male reproductive system"
+    },
+    "innervation": {
+      "pt": "Plexo hipogástrico inferior (rica inervação simpática para propulsão rápida na ejaculação)",
+      "en": "Inferior hypogastric plexus (rich sympathetic innervation for rapid peristaltic propulsion during ejaculation)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria do ducto deferente (geralmente ramo da artéria vesical superior ou inferior)",
+      "en": "Artery to the ductus deferens (usually from the superior or inferior vesical artery)"
+    },
+    "relations": {
+      "pt": "Tubo muscular de parede muito espessa (~45 cm) que ascende na parte posterior do funículo espermático, atravessa o canal inguinal, contorna lateralmente os vasos epigástricos inferiores, cruza superiormente o ureter próximo à bexiga e dilata-se na ampola do ducto deferente antes de unir-se ao ducto da glândula seminal",
+      "en": "Thick-walled muscular tube (~45 cm) ascending in the posterior spermatic cord, traversing the inguinal canal, hooking lateral to the inferior epigastric vessels, crossing superior to the ureter near the bladder, and dilating into the ampulla before joining the seminal gland duct"
+    },
+    "clinical": {
+      "pt": "Facilmente palpável no funículo espermático como um cordão firme ('fio de macarrão cru'), onde é seccionado e ligado na vasectomia (esterilização cirúrgica masculina).",
+      "en": "Easily palpated within the spermatic cord as a firm cord ('al dente spaghetti'), where it is divided and ligated during vasectomy (male surgical sterilization)."
+    }
+  },
+  "Seminal gland": {
+    "pt": "Glândula seminal (vesícula seminal)",
+    "en": "Seminal gland (seminal vesicle)",
+    "la": "Glandula vesiculosa",
+    "group": {
+      "pt": "Sistema genital masculino",
+      "en": "Male reproductive system"
+    },
+    "innervation": {
+      "pt": "Plexos hipogástrico inferior e prostático (fibras simpáticas para emissão e parassimpáticas para secreção)",
+      "en": "Inferior hypogastric and prostatic plexuses (sympathetic fibers for emission, parasympathetic for secretion)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias vesical inferior e retal média",
+      "en": "Inferior vesical and middle rectal arteries"
+    },
+    "relations": {
+      "pt": "Par de glândulas tubulares enoveladas (~5 cm) situadas obliquamente entre o fundo da bexiga (anteriormente) e o reto (posteriormente), laterais às ampolas dos ductos deferentes e acima da próstata; produzem ~60–70% do volume do sêmen (líquido alcalino rico em frutose)",
+      "en": "Pair of coiled tubular glands (~5 cm) lying obliquely between the bladder fundus (anteriorly) and rectum (posteriorly), lateral to the ampullae of the ductus deferentes and superior to the prostate; produce ~60–70% of semen volume (alkaline fructose-rich fluid)"
+    },
+    "clinical": {
+      "pt": "Não armazenam espermatozoides (produzem secreção seminal); podem ser avaliadas quanto a invasão local no estadiamento do adenocarcinoma de próstata.",
+      "en": "Do not store spermatozoa (they secrete seminal fluid); evaluated for local invasion in the staging of prostate adenocarcinoma."
+    }
+  },
+  "Ejaculatory duct": {
+    "pt": "Ducto ejaculatório",
+    "en": "Ejaculatory duct",
+    "la": "Ductus ejaculatorius",
+    "group": {
+      "pt": "Sistema genital masculino",
+      "en": "Male reproductive system"
+    },
+    "innervation": {
+      "pt": "Plexo prostático (simpático e parassimpático)",
+      "en": "Prostatic plexus (sympathetic and parasympathetic)"
+    },
+    "bloodSupply": {
+      "pt": "Ramos da artéria do ducto deferente e artéria vesical inferior",
+      "en": "Branches of the artery to the ductus deferens and inferior vesical artery"
+    },
+    "relations": {
+      "pt": "Curto tubo (~2 cm) formado pela união da ampola do ducto deferente com o ducto excretor da glândula seminal; atravessa obliquamente a porção posterior da próstata e abre-se no colículo seminal da uretra prostática",
+      "en": "Short tube (~2 cm) formed by union of the ampulla of the ductus deferens and the excretory duct of the seminal gland; traverses the posterior prostate obliquely to open on the seminal colliculus of the prostatic urethra"
+    },
+    "clinical": {
+      "pt": "Obstrução congênita ou inflamatória dos ductos ejaculatórios é causa tratável de infertilidade masculina caracterizada por azoospermia com baixo volume seminal e pH ácido.",
+      "en": "Congenital or inflammatory ejaculatory duct obstruction is a treatable cause of male infertility characterized by low-volume acidic azoospermia."
+    }
+  },
+  "Prostate": {
+    "pt": "Próstata",
+    "en": "Prostate",
+    "la": "Prostata",
+    "group": {
+      "pt": "Sistema genital masculino",
+      "en": "Male reproductive system"
+    },
+    "innervation": {
+      "pt": "Plexo prostático (derivado do plexo hipogástrico inferior; os nervos cavernosos correm em feixes neurovasculares posterolaterais à cápsula prostática)",
+      "en": "Prostatic plexus (from the inferior hypogastric plexus; cavernous nerves course within neurovascular bundles posterolateral to the prostatic capsule)"
+    },
+    "bloodSupply": {
+      "pt": "Ramos prostáticos das artérias vesical inferior, pudenda interna e retal média; plexo venoso prostático comunica-se com o plexo venoso vertebral interno (de Batson)",
+      "en": "Prostatic branches of the inferior vesical, internal pudendal, and middle rectal arteries; the prostatic venous plexus communicates with the internal vertebral venous plexus (of Batson)"
+    },
+    "relations": {
+      "pt": "Maior glândula acessória masculina (formato de castanha), situada imediatamente abaixo do colo da bexiga e atravessada pela uretra prostática e ductos ejaculatórios; separada posteriormente do reto pela fáscia retovesical (de Denonvilliers)",
+      "en": "Largest male accessory sex gland (walnut-shaped), situated immediately inferior to the bladder neck and traversed by the prostatic urethra and ejaculatory ducts; separated posteriorly from the rectum by the rectovesical septum (Denonvilliers' fascia)"
+    },
+    "clinical": {
+      "pt": "Hiperplasia prostática benigna (HPB) afeta classicamente a zona de transição (periuretral), causando sintomas obstrutivos urinários; adenocarcinoma prostático surge em ~70% na zona periférica (posterior, palpável ao toque retal) e dissemina-se frequentemente para vértebras lombares pelo plexo venoso de Batson; prostatectomia radical pode lesar os feixes neurovasculares causando disfunção erétil.",
+      "en": "Benign prostatic hyperplasia (BPH) classically affects the periurethral transition zone, causing obstructive urinary symptoms; ~70% of prostate adenocarcinomas arise in the posterior peripheral zone (palpable on digital rectal exam) and frequently metastasize to lumbar vertebrae via Batson's venous plexus; radical prostatectomy risks injuring the neurovascular bundles, causing erectile dysfunction."
+    },
+    "substructures": {
+      "pt": [
+        "Base (junto ao colo vesical) e ápice (sobre o esfíncter externo)",
+        "Zona periférica (principal sede de câncer, palpável ao toque retal)",
+        "Zona de transição (periuretral — principal sede de HPB)",
+        "Zona central (atravessada pelos ductos ejaculatórios) e estroma fibromuscular anterior",
+        "Uretra prostática e colículo seminal"
+      ],
+      "en": [
+        "Base (against the bladder neck) and apex (resting on the external urethral sphincter)",
+        "Peripheral zone (primary site of carcinoma, palpable on digital rectal exam)",
+        "Transition zone (periurethral — primary site of BPH)",
+        "Central zone (traversed by ejaculatory ducts) and anterior fibromuscular stroma",
+        "Prostatic urethra and seminal colliculus"
+      ]
+    }
+  },
+  "Corpus cavernosum of penis": {
+    "pt": "Corpo cavernoso do pênis",
+    "en": "Corpus cavernosum of penis",
+    "la": "Corpus cavernosum penis",
+    "group": {
+      "pt": "Sistema genital masculino (genitália externa)",
+      "en": "Male reproductive system (external genitalia)"
+    },
+    "innervation": {
+      "pt": "Nervos cavernosos do plexo prostático (parassimpático S2–S4 promove vasodilatação e ereção; simpático T11–L2 promove detumescência)",
+      "en": "Cavernous nerves from the prostatic plexus (parasympathetic S2–S4 mediates vasodilation and erection; sympathetic T11–L2 mediates detumescence)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias profundas do pênis (ramos terminais da artéria pudenda interna) dando origem às artérias helicinas; drenagem pela veia dorsal profunda do pênis",
+      "en": "Deep arteries of the penis (terminal branches of the internal pudendal artery) giving off helicine arteries; drainage via the deep dorsal vein of the penis"
+    },
+    "relations": {
+      "pt": "Par de cilindros eréteis dorsais originados nos ramos do pênis (fixados aos ramos isquiopúbicos e cobertos pelos músculos isquiocavernosos), fundidos no corpo peniano com septo incompleto e envoltos pela espessa túnica albugínea e fáscia profunda do pênis (de Buck)",
+      "en": "Pair of dorsal erectile cylinders arising as the crura of the penis (attached to the ischiopubic rami and covered by ischiocavernosus muscles), fused in the shaft with an incomplete septum and enclosed by the thick tunica albuginea and deep fascia of the penis (Buck's fascia)"
+    },
+    "clinical": {
+      "pt": "Trauma peniano durante a ereção pode romper a túnica albugínea ('fratura peniana', emergência cirúrgica); placas fibrosas na túnica albugínea causam curvatura dolorosa (doença de Peyronie); ereção prolongada dolorosa (>4h) configura priapismo isquêmico.",
+      "en": "Blunt trauma to the erect penis can rupture the tunica albuginea ('penile fracture', a surgical emergency); fibrotic plaques in the tunica albuginea cause painful curvature (Peyronie disease); painful erection lasting >4 hours defines ischemic priapism."
+    }
+  },
+  "Corpus spongiosum of penis": {
+    "pt": "Corpo esponjoso do pênis",
+    "en": "Corpus spongiosum of penis",
+    "la": "Corpus spongiosum penis",
+    "group": {
+      "pt": "Sistema genital masculino (genitália externa)",
+      "en": "Male reproductive system (external genitalia)"
+    },
+    "innervation": {
+      "pt": "Nervos cavernosos (autonômico) e nervo pudendo (sensibilidade)",
+      "en": "Cavernous nerves (autonomic) and pudendal nerve (sensory)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria do bulbo do pênis e artéria uretral (ramos da artéria pudenda interna)",
+      "en": "Artery of the bulb of the penis and urethral artery (branches of the internal pudendal artery)"
+    },
+    "relations": {
+      "pt": "Cilindro erétil ventral mediano que se expande posteriormente no bulbo do pênis (recoberto pelo músculo bulboesponjoso) e anteriormente na glande do pênis; atravessado em toda a sua extensão pela uretra esponjosa",
+      "en": "Midline ventral erectile cylinder expanding posteriorly as the bulb of the penis (covered by bulbospongiosus) and anteriorly as the glans penis; traversed throughout its length by the spongy urethra"
+    },
+    "clinical": {
+      "pt": "Mantém pressão venosa menor que os corpos cavernosos durante a ereção para evitar o colabamento da uretra esponjosa durante a ejaculação.",
+      "en": "Maintains lower venous pressure than the corpora cavernosa during erection to prevent compression and collapse of the spongy urethra during ejaculation."
+    }
+  },
+  "Glans penis": {
+    "pt": "Glande do pênis",
+    "en": "Glans penis",
+    "la": "Glans penis",
+    "group": {
+      "pt": "Sistema genital masculino (genitália externa)",
+      "en": "Male reproductive system (external genitalia)"
+    },
+    "innervation": {
+      "pt": "Nervo dorsal do pênis (ramo terminal sensitivo do nervo pudendo, S2–S4)",
+      "en": "Dorsal nerve of the penis (terminal sensory branch of the pudendal nerve, S2–S4)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria dorsal do pênis (ramo da artéria pudenda interna)",
+      "en": "Dorsal artery of the penis (branch of the internal pudendal artery)"
+    },
+    "relations": {
+      "pt": "Expansão cônica distal do corpo esponjoso que reveste as extremidades dos corpos cavernosos; delimitada posteriormente pela coroa e colo da glande, contendo na ponta o óstio externo da uretra e recoberta pelo prepúcio",
+      "en": "Conical distal expansion of the corpus spongiosum capping the ends of the corpora cavernosa; bounded posteriorly by the corona and neck of the glans, bearing the external urethral orifice at its tip and covered by the prepuce"
+    },
+    "clinical": {
+      "pt": "Estreitamento do prepúcio impedindo expor a glande é a fimose; retração forçada do prepúcio estreito atrás da coroa com estrangulamento venoso é a parafimose (emergência urológica); drenagem linfática da pele/prepúcio vai para linfonodos inguinais superficiais e a da glande para inguinais profundos e ilíacos externos.",
+      "en": "Tightening of the prepuce preventing retraction over the glans is phimosis; forced retraction of a tight prepuce behind the corona causing venous strangulation is paraphimosis (urologic emergency); skin/prepuce lymphatics drain to superficial inguinal nodes, whereas the glans drains to deep inguinal and external iliac nodes."
+    },
+    "substructures": {
+      "pt": [
+        "Coroa e colo da glande",
+        "Óstio externo da uretra",
+        "Frênulo do prepúcio"
+      ],
+      "en": [
+        "Corona and neck of the glans",
+        "External urethral orifice",
+        "Frenulum of the prepuce"
+      ]
+    }
+  },
+  "Adenohypophysis": {
+    "pt": "Adeno-hipófise (lobo anterior da hipófise)",
+    "en": "Adenohypophysis (anterior pituitary)",
+    "la": "Adenohypophysis",
+    "group": {
+      "pt": "Sistema endócrino",
+      "en": "Endocrine system"
+    },
+    "innervation": {
+      "pt": "Controle regulado por hormônios liberadores/inibidores hipotalâmicos via sistema porta hipofisário (sem inervação secretomotora direta)",
+      "en": "Regulated by hypothalamic releasing/inhibiting hormones via the hypophyseal portal system (no direct secretomotor innervation)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias hipofisárias superiores (da carótida interna) formando o plexo capilar primário e o sistema porta hipofisário que irriga a adeno-hipófise",
+      "en": "Superior hypophyseal arteries (from the internal carotid) forming the primary capillary plexus and hypophyseal portal system supplying the adenohypophysis"
+    },
+    "relations": {
+      "pt": "Derivada da bolsa de Rathke (ectoderma oral), ocupa a porção anterior da fossa hipofisária (sela turca do esfenoide), diretamente abaixo do diafragma da sela e do quiasma óptico e entre os dois seios cavernosos",
+      "en": "Derived from Rathke's pouch (oral ectoderm), occupying the anterior hypophyseal fossa (sella turcica of the sphenoid), directly beneath the diaphragma sellae and optic chiasm and between both cavernous sinuses"
+    },
+    "clinical": {
+      "pt": "Secreta GH, prolactina, ACTH, TSH, LH e FSH; adenomas hipofisários em expansão superior comprimem o quiasma óptico provocando hemianopsia bitemporal; necrose isquêmica pós-parto por hemorragia grave caracteriza a síndrome de Sheehan; acesso cirúrgico padrão é endoscópico transesfenoidal (pelo seio esfenoidal).",
+      "en": "Secretes GH, prolactin, ACTH, TSH, LH, and FSH; pituitary adenomas expanding superiorly compress the optic chiasm causing bitemporal hemianopia; postpartum ischemic necrosis after severe hemorrhage defines Sheehan syndrome; standard surgical approach is endoscopic transsphenoidal (via the sphenoid sinus)."
+    }
+  },
+  "Neurohypophysis": {
+    "pt": "Neuro-hipófise (lobo posterior da hipófise)",
+    "en": "Neurohypophysis (posterior pituitary)",
+    "la": "Neurohypophysis",
+    "group": {
+      "pt": "Sistema endócrino",
+      "en": "Endocrine system"
+    },
+    "innervation": {
+      "pt": "Trato hipotálamo-hipofisário (axônios diretos dos núcleos supraóptico e paraventricular do hipotálamo)",
+      "en": "Hypothalamohypophyseal tract (direct axons from the supraoptic and paraventricular nuclei of the hypothalamus)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias hipofisárias inferiores (ramos da parte cavernosa da artéria carótida interna)",
+      "en": "Inferior hypophyseal arteries (branches of the cavernous internal carotid artery)"
+    },
+    "relations": {
+      "pt": "Derivada do neuroectoderma (evaginação do assoalho do diencéfalo), ligada ao hipotálamo pelo infundíbulo e alojada na porção posterior da sela turca",
+      "en": "Derived from neuroectoderm (downgrowth of the diencephalic floor), connected to the hypothalamus by the infundibulum and housed in the posterior sella turcica"
+    },
+    "clinical": {
+      "pt": "Não sintetiza hormônios — apenas armazena e libera ADH (vasopressina) e ocitocina produzidos no hipotálamo; lesão da haste ou neuro-hipófise provoca diabetes insípido central (poliúria maciça diluída e polidipsia).",
+      "en": "Does not synthesize hormones — it stores and releases ADH (vasopressin) and oxytocin synthesized in the hypothalamus; injury to the stalk or neurohypophysis causes central diabetes insipidus (massive dilute polyuria and polydipsia)."
+    }
+  },
+  "Pineal gland": {
+    "pt": "Glândula pineal (corpo pineal)",
+    "en": "Pineal gland",
+    "la": "Glandula pinealis",
+    "group": {
+      "pt": "Sistema endócrino (epitálamo)",
+      "en": "Endocrine system (epithalamus)"
+    },
+    "innervation": {
+      "pt": "Fibras simpáticas pós-ganglionares do gânglio cervical superior (controladas pela via retino-hipotalâmica / núcleo supraquiasmático)",
+      "en": "Postganglionic sympathetic fibers from the superior cervical ganglion (regulated by the retinohypothalamic tract / suprachiasmatic nucleus)"
+    },
+    "bloodSupply": {
+      "pt": "Ramos das artérias corióideas posteriores mediais (da artéria cerebral posterior)",
+      "en": "Branches of the medial posterior choroidal arteries (from the posterior cerebral artery)"
+    },
+    "relations": {
+      "pt": "Pequena estrutura mediana do epitálamo situada na parede posterior do 3º ventrículo, imediatamente acima dos colículos superiores do mesencéfalo e abaixo do esplênio do corpo caloso",
+      "en": "Small midline epithalamic structure on the posterior wall of the third ventricle, immediately superior to the midbrain superior colliculi and inferior to the splenium of the corpus callosum"
+    },
+    "clinical": {
+      "pt": "Secreta melatonina regulando o ciclo circadiano; calcifica-se fisiologicamente após a adolescência servindo como marco de linha média em TC de crânio; tumores pineais comprimem o aqueduto cerebral (hidrocefalia obstrutiva) e os colículos superiores (síndrome de Parinaud — paralisia do olhar conjugado para cima).",
+      "en": "Secretes melatonin to regulate circadian rhythms; physiologically calcifies after adolescence, serving as a midline landmark on head CT; pineal tumors compress the cerebral aqueduct (obstructive hydrocephalus) and superior colliculi (Parinaud syndrome — conjugate upward gaze palsy)."
+    }
+  },
+  "Thyroid gland": {
+    "pt": "Glândula tireoide",
+    "en": "Thyroid gland",
+    "la": "Glandula thyroidea",
+    "group": {
+      "pt": "Sistema endócrino",
+      "en": "Endocrine system"
+    },
+    "innervation": {
+      "pt": "Plexos vasomotores simpáticos dos gânglios cervicais superior, médio e inferior (secreção regulada hormonalmente pelo TSH)",
+      "en": "Sympathetic vasomotor plexuses from the superior, middle, and inferior cervical ganglia (hormone secretion regulated by TSH)"
+    },
+    "bloodSupply": {
+      "pt": "Altamente vascularizada: artéria tireóidea superior (1º ramo da carótida externa), artéria tireóidea inferior (do tronco tireocervical) e ocasionalmente artéria tireóidea ima; veias tireóideas superior e média drenam para a jugular interna e inferior para a braquiocefálica",
+      "en": "Richly vascularized: superior thyroid artery (1st branch of external carotid), inferior thyroid artery (from thyrocervical trunk), and occasionally thyroid ima artery; superior and middle thyroid veins drain to the internal jugular vein, inferior to the brachiocephalic vein"
+    },
+    "relations": {
+      "pt": "Glândula em forma de borboleta (dois lobos ligados pelo istmo anterior ao 2º–4º anéis traqueais, frequentemente com lobo piramidal remanescente do ducto tireoglosso) envolta pela lâmina pré-traqueal da fáscia cervical (por isso sobe à deglutição); relação crítica posterior com as paratireoides e os nervos laríngeos recorrentes",
+      "en": "Butterfly-shaped gland (two lobes joined by an isthmus anterior to the 2nd–4th tracheal rings, often with a pyramidal lobe remnant of the thyroglossal duct) enclosed by the pretracheal layer of deep cervical fascia (hence elevates on swallowing); closely related posteriorly to the parathyroid glands and recurrent laryngeal nerves"
+    },
+    "clinical": {
+      "pt": "Durante a tireoidectomia, a ligadura da artéria tireóidea superior ameaça o ramo externo do nervo laríngeo superior e a ligadura da artéria tireóidea inferior ameaça o nervo laríngeo recorrente (rouquidão/estridor) e a vascularização das paratireoides (hipocalcemia).",
+      "en": "During thyroidectomy, ligating the superior thyroid artery risks the external branch of the superior laryngeal nerve, and ligating the inferior thyroid artery risks the recurrent laryngeal nerve (hoarseness/stridor) and parathyroid blood supply (hypocalcemia)."
+    },
+    "substructures": {
+      "pt": [
+        "Lobos direito e esquerdo",
+        "Istmo da tireoide (sobre o 2º–4º anéis traqueais)",
+        "Lobo piramidal (inconstante — vestígio do ducto tireoglosso)",
+        "Cápsula fibrosa e lâmina pré-traqueal da fáscia cervical"
+      ],
+      "en": [
+        "Right and left lobes",
+        "Thyroid isthmus (overlying the 2nd–4th tracheal rings)",
+        "Pyramidal lobe (variable — thyroglossal duct remnant)",
+        "Fibrous capsule and pretracheal layer of deep cervical fascia"
+      ]
+    }
+  },
+  "Superior parathyroid gland": {
+    "pt": "Glândula paratireoide superior",
+    "en": "Superior parathyroid gland",
+    "la": "Glandula parathyroidea superior",
+    "group": {
+      "pt": "Sistema endócrino",
+      "en": "Endocrine system"
+    },
+    "innervation": {
+      "pt": "Fibras simpáticas vasomotoras cervicais (secreção de PTH regulada diretamente pelo cálcio sérico)",
+      "en": "Cervical sympathetic vasomotor fibers (PTH secretion directly regulated by serum calcium)"
+    },
+    "bloodSupply": {
+      "pt": "Principalmente ramos da artéria tireóidea inferior (com contribuição anastomótica da tireóidea superior)",
+      "en": "Primarily branches of the inferior thyroid artery (with anastomotic contribution from the superior thyroid artery)"
+    },
+    "relations": {
+      "pt": "Par de pequenas glândulas ovoides (derivadas da 4ª bolsa faríngea) com posição anatômica mais constante que as inferiores, situadas na face posterior do terço médio/superior dos lobos da tireoide, acima da entrada do nervo laríngeo recorrente na laringe",
+      "en": "Pair of small ovoid glands (derived from the 4th pharyngeal pouch) with a more constant anatomical position than the inferior glands, located on the posterior aspect of the middle/upper third of the thyroid lobes superior to the laryngeal entry of the recurrent laryngeal nerve"
+    },
+    "clinical": {
+      "pt": "Secreta paratormônio (PTH), regulando a homeostase do cálcio; remoção ou desvascularização inadvertida em tireoidectomias provoca hipoparatireoidismo agudo com hipocalcemia e tetania (sinais de Chvostek e Trousseau).",
+      "en": "Secretes parathyroid hormone (PTH), regulating calcium homeostasis; inadvertent removal or devascularization during thyroidectomy causes acute hypoparathyroidism with hypocalcemia and tetany (Chvostek and Trousseau signs)."
+    }
+  },
+  "Inferior parathyroid gland": {
+    "pt": "Glândula paratireoide inferior",
+    "en": "Inferior parathyroid gland",
+    "la": "Glandula parathyroidea inferior",
+    "group": {
+      "pt": "Sistema endócrino",
+      "en": "Endocrine system"
+    },
+    "innervation": {
+      "pt": "Fibras simpáticas vasomotoras cervicais",
+      "en": "Cervical sympathetic vasomotor fibers"
+    },
+    "bloodSupply": {
+      "pt": "Artéria tireóidea inferior",
+      "en": "Inferior thyroid artery"
+    },
+    "relations": {
+      "pt": "Derivadas da 3ª bolsa faríngea junto ao timo (por isso têm migração embrionária mais longa e localização muito mais variável), habitualmente situadas próximo ao polo inferior posterior da tireoide, mas podendo ser ectópicas até o mediastino superior/timo",
+      "en": "Derived from the 3rd pharyngeal pouch alongside the thymus (accounting for their longer embryological descent and highly variable position), usually near the inferior posterior thyroid pole but potentially ectopic down to the superior mediastinum/thymus"
+    },
+    "clinical": {
+      "pt": "Adenoma de paratireoide é a principal causa de hiperparatireoidismo primário (hipercalcemia, nefrolitíase e osteoporose); sua variabilidade ectópica exige localização pré-operatória por cintilografia/ultrassom.",
+      "en": "Parathyroid adenoma is the leading cause of primary hyperparathyroidism (hypercalcemia, nephrolithiasis, and osteoporosis); ectopic variability requires preoperative localization via sestamibi scan or ultrasound."
+    }
+  },
+  "Suprarenal gland": {
+    "pt": "Glândula suprarrenal (adrenal)",
+    "en": "Suprarenal gland (adrenal gland)",
+    "la": "Glandula suprarenalis",
+    "group": {
+      "pt": "Sistema endócrino",
+      "en": "Endocrine system"
+    },
+    "innervation": {
+      "pt": "Fibras simpáticas PRÉ-ganglionares (nervos esplâncnicos abdomino-pélvicos, T8–L1) sinaptizam diretamente nas células cromafins da medula adrenal (que funcionam como neurônios pós-ganglionares modificados)",
+      "en": "PREganglionic sympathetic fibers (abdominopelvic splanchnic nerves, T8–L1) synapse directly on chromaffin cells of the adrenal medulla (which act as modified postganglionic neurons)"
+    },
+    "bloodSupply": {
+      "pt": "Três fontes arteriais: artérias suprarrenais superior (da frênica inferior), média (direta da aorta) e inferior (da artéria renal); veia suprarrenal ÚNICA (direita drena diretamente e curtamente na VCI; esquerda drena para a veia renal esquerda)",
+      "en": "Triple arterial supply: superior (from inferior phrenic), middle (direct from aorta), and inferior (from renal artery) suprarenal arteries; SINGLE suprarenal vein (right drains via a very short vein directly into IVC; left drains into the left renal vein)"
+    },
+    "relations": {
+      "pt": "Glândulas retroperitoneais situadas no polo superomedial dos rins dentro da fáscia renal (mas separadas do rim por septo fibroso); a direita tem formato piramidal (atrás da VCI e fígado) e a esquerda tem formato semilunar (próxima à cauda do pâncreas e baço)",
+      "en": "Retroperitoneal glands atop the superomedial renal poles within Gerota's fascia (separated from the kidney by a fibrous septum); the right is pyramidal (posterior to IVC and liver) and the left is semilunar (adjacent to pancreatic tail and spleen)"
+    },
+    "clinical": {
+      "pt": "Córtex produz mineralocorticoides, glicocorticoides e androgênios (doença de Addison na insuficiência; síndrome de Cushing no excesso); medula produz adrenalina/noradrenalina (feocromocitoma gera crises hipertensivas); a veia suprarrenal direita muito curta é ponto delicado de sangramento em adrenalectomias.",
+      "en": "Cortex produces mineralocorticoids, glucocorticoids, and androgens (Addison disease in insufficiency; Cushing syndrome in excess); medulla secretes epinephrine/norepinephrine (pheochromocytoma causes hypertensive crises); the very short right suprarenal vein is a critical hemorrhage hazard during adrenalectomy."
+    },
+    "substructures": {
+      "pt": [
+        "Córtex suprarrenal (zonas glomerulosa, fasciculada e reticular)",
+        "Medula suprarrenal (células cromafins)",
+        "Veia suprarrenal central"
+      ],
+      "en": [
+        "Suprarenal cortex (zona glomerulosa, fasciculata, and reticularis)",
+        "Suprarenal medulla (chromaffin cells)",
+        "Central suprarenal vein"
+      ]
+    }
+  },
+  "Right lobe of thymus": {
+    "pt": "Timo (lobo direito)",
+    "en": "Thymus (right lobe)",
+    "la": "Thymus (lobus dexter)",
+    "group": {
+      "pt": "Sistema linfoide (mediastino superior/anterior)",
+      "en": "Lymphoid system (superior/anterior mediastinum)"
+    },
+    "innervation": {
+      "pt": "Ramos simpáticos e parassimpáticos (vago) do plexo cardíaco/cervical",
+      "en": "Sympathetic and parasympathetic (vagal) branches from the cardiac and cervical plexuses"
+    },
+    "bloodSupply": {
+      "pt": "Ramos tímicos da artéria torácica interna e artéria tireóidea inferior; drenagem pela veia braquiocefálica esquerda e torácica interna",
+      "en": "Thymic branches of the internal thoracic and inferior thyroid arteries; venous drainage to the left brachiocephalic and internal thoracic veins"
+    },
+    "relations": {
+      "pt": "Órgão linfoide primário (maturação de linfócitos T) situado no mediastino superior e anterior, imediatamente posterior ao manúbrio do esterno e anterior ao pericárdio, arco aórtico e veia braquiocefálica esquerda",
+      "en": "Primary lymphoid organ (site of T-lymphocyte maturation) in the superior and anterior mediastinum, immediately posterior to the manubrium and anterior to the pericardium, aortic arch, and left brachiocephalic vein"
+    },
+    "clinical": {
+      "pt": "Atinge seu tamanho relativo máximo na infância e sofre involução adiposa progressiva após a puberdade; timomas e hiperplasia tímica no mediastino anterior têm forte associação clínica com miastenia gravis.",
+      "en": "Reaches peak relative size in childhood and undergoes progressive fatty involution after puberty; anterior mediastinal thymomas and thymic hyperplasia are strongly associated with myasthenia gravis."
+    }
+  },
+  "Left lobe of thymus": {
+    "pt": "Timo (lobo esquerdo)",
+    "en": "Thymus (left lobe)",
+    "la": "Thymus (lobus sinister)",
+    "group": {
+      "pt": "Sistema linfoide (mediastino superior/anterior)",
+      "en": "Lymphoid system (superior/anterior mediastinum)"
+    },
+    "innervation": {
+      "pt": "Ramos autonômicos cervicais e vagais",
+      "en": "Cervical and vagal autonomic branches"
+    },
+    "bloodSupply": {
+      "pt": "Artéria torácica interna e artéria tireóidea inferior; veias tímicas drenam diretamente para a veia braquiocefálica esquerda",
+      "en": "Internal thoracic and inferior thyroid arteries; thymic veins drain directly into the left brachiocephalic vein"
+    },
+    "relations": {
+      "pt": "Unido ao lobo direito por tecido conjuntivo frouxo no mediastino superior/anterior, sobrepondo-se aos grandes vasos da base do coração e à pleura mediastinal esquerda",
+      "en": "Joined to the right lobe by loose connective tissue in the superior/anterior mediastinum, overlying the great vessels at the base of the heart and the left mediastinal pleura"
+    },
+    "clinical": {
+      "pt": "Na radiografia de tórax pediátrica, a sombra tímica normal pode formar o 'sinal da vela de barco' (não confundir com massa mediastinal); sua ausência congênita ocorre na síndrome de DiGeorge (deleção 22q11.2, defeito da 3ª/4ª bolsas faríngeas).",
+      "en": "On pediatric chest radiographs, the normal thymic shadow may produce the 'sail sign' (not to be mistaken for a mediastinal mass); congenital thymic aplasia occurs in DiGeorge syndrome (22q11.2 deletion, 3rd/4th pharyngeal pouch defect)."
+    }
+  },
+  "Spleen": {
+    "pt": "Baço",
+    "en": "Spleen",
+    "la": "Splen (Lien)",
+    "group": {
+      "pt": "Sistema linfoide e hematológico",
+      "en": "Lymphoid and hematologic system"
+    },
+    "innervation": {
+      "pt": "Plexo celíaco (fibras predominantemente simpáticas vasomotoras acompanhando a artéria esplênica)",
+      "en": "Celiac plexus (predominantly sympathetic vasomotor fibers accompanying the splenic artery)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria esplênica (maior ramo do tronco celíaco, trajeto tortuoso na borda superior do pâncreas); veia esplênica une-se à mesentérica superior atrás do colo do pâncreas para formar a veia porta hepática",
+      "en": "Splenic artery (largest branch of the celiac trunk, tortuous course along the superior pancreatic border); splenic vein joins the superior mesenteric vein behind the pancreatic neck to form the hepatic portal vein"
+    },
+    "relations": {
+      "pt": "Maior órgão linfoide do corpo, intraperitoneal no hipocôndrio esquerdo protegido pela 9ª a 11ª costelas (eixo paralelo à 10ª costela); relaciona-se com estômago (ligamento gastroesplênico com vasos gástricos curtos), rim esquerdo e cauda do pâncreas (ligamento esplenorrenal) e flexura cólica esquerda",
+      "en": "Largest lymphoid organ in the body, intraperitoneal in the left hypochondrium protected by ribs 9–11 (long axis along the 10th rib); related to the stomach (gastrosplenic ligament with short gastric vessels), left kidney and pancreatic tail (splenorenal ligament), and left colic flexure"
+    },
+    "clinical": {
+      "pt": "É o órgão abdominal mais frequentemente lesionado no trauma abdominal contuso (especialmente com fratura da 9ª–11ª costelas esquerdas), podendo causar hemoperitônio maciço e dor referida no ombro esquerdo (sinal de Kehr por irritação diafragmática); normalmente impalpável até dobrar/triplicar de tamanho (esplenomegalia cresce em direção à fossa ilíaca direita); na esplenectomia deve-se proteger a cauda do pâncreas no hilo e vacinar contra bactérias encapsuladas.",
+      "en": "Most frequently injured abdominal organ in blunt abdominal trauma (especially with left 9th–11th rib fractures), causing massive hemoperitoneum and referred left shoulder pain (Kehr's sign from diaphragmatic irritation); normally non-palpable until enlarged 2–3× (splenomegaly enlarges inferomedially toward the right iliac fossa); splenectomy requires protecting the pancreatic tail at the hilum and vaccinating against encapsulated bacteria."
+    },
+    "substructures": {
+      "pt": [
+        "Face diafragmática (convexa) e face visceral (impressões gástrica, renal e cólica)",
+        "Margem superior crenada (incisuras esplênicas palpáveis na esplenomegalia)",
+        "Hilo esplênico (vasos esplênicos e proximidade da cauda do pâncreas)",
+        "Ligamentos gastroesplênico e esplenorrenal",
+        "Polpa branca (imune) e polpa vermelha (filtração de hemácias)"
+      ],
+      "en": [
+        "Diaphragmatic surface (convex) and visceral surface (gastric, renal, and colic impressions)",
+        "Notched superior border (splenic notches palpable in splenomegaly)",
+        "Splenic hilum (splenic vessels adjacent to the pancreatic tail)",
+        "Gastrosplenic and splenorenal ligaments",
+        "White pulp (immune) and red pulp (erythrocyte filtration)"
+      ]
+    }
+  }
+}

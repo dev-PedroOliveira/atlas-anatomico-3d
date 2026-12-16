@@ -175,7 +175,7 @@ export function resolveAnatomyMaterialSpec(srcMat, system, partName, isMirrored)
   const matName = srcMat?.name ?? '';
   const isThinSheet = /fascia|ligament|capsule|cartilage|bursa|peritoneum|pleura/i.test(matName);
   const isTendon = /tendon|aponeurosis|ligament|cartilage/i.test(matName);
-  const side = isThinSheet ? THREE.DoubleSide : isMirrored ? THREE.BackSide : THREE.FrontSide;
+  const side = isThinSheet ? THREE.DoubleSide : THREE.FrontSide;
 
   const color = srcMat?.color ? srcMat.color.clone() : new THREE.Color('#cccccc');
   const metalness = srcMat?.metalness ?? 0;

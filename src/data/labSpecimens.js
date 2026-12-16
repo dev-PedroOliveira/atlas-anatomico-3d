@@ -1,3 +1,5 @@
+import { getLocalizedText } from '../i18n/localeHelpers.js';
+
 export const LAB_REGIONS = [
   { id: 'all', label: 'Todos', labels: { pt: 'Todos', en: 'All', la: 'Omnia' } },
   {
@@ -19,6 +21,11 @@ export const LAB_REGIONS = [
   { id: 'limbs', label: 'Membros', labels: { pt: 'Membros', en: 'Limbs', la: 'Membra' } },
 ];
 
+/**
+ * Metadados das peças do Laboratório e índice leve de estruturas sincronizado
+ * com os roteiros canônicos em `public/data/lab/<specimenId>.json`.
+ * O conteúdo descritivo rico reside exclusivamente nos JSONs de `public/data/lab/`.
+ */
 export const LAB_SPECIMENS = [
   {
     id: 'head_sagittal',
@@ -28,9 +35,9 @@ export const LAB_SPECIMENS = [
       la: 'Caput et Cavitas Nasi (Sectio Sagittalis)',
     },
     subtitle: {
-      pt: 'Seios paranasais, conchas nasais, faringe, palato e encéfalo em corte mediano.',
-      en: 'Paranasal sinuses, nasal conchae, pharynx, palate, and encephalon in midsagittal section.',
-      la: 'Sinus paranasales, conchae nasales, pharynx, palatum et encephalon in sectione mediana.',
+      pt: 'Cavidade nasal, seios paranasais, cavidade oral, faringe e laringe em corte sagital.',
+      en: 'Nasal cavity, paranasal sinuses, oral cavity, pharynx, and larynx in sagittal section.',
+      la: 'Cavitas nasi, sinus paranasales, cavitas oris, pharynx et larynx in sectione sagittali.',
     },
     region: 'head_neck',
     type: {
@@ -46,10 +53,29 @@ export const LAB_SPECIMENS = [
       'nariz',
       'cavidade nasal',
       'seios paranasais',
+      'cavidade oral',
       'faringe',
+      'laringe',
+      'pregas vocais',
+      'epiglote',
+      'osso hioide',
       'corte sagital',
       'otorrino',
       'vias aéreas',
+      'head',
+      'neck',
+      'nose',
+      'nasal cavity',
+      'paranasal sinuses',
+      'oral cavity',
+      'pharynx',
+      'larynx',
+      'vocal folds',
+      'epiglottis',
+      'hyoid',
+      'sagittal section',
+      'ent',
+      'airways',
     ],
     targetHeight: 1.05,
     rotationY: -Math.PI / 2,
@@ -66,162 +92,293 @@ export const LAB_SPECIMENS = [
     },
     pins: [
       {
-        id: 'sec:head:frontal_sinus',
+        id: 'vestibulo-nasal',
+        groupId: 'cavidade-nasal',
+        system: 'organs',
+        number: null,
+        names: { pt: 'Vestíbulo nasal', en: 'Nasal vestibule', la: 'Vestibulum nasi' },
+      },
+      {
+        id: 'concha-nasal-superior',
+        groupId: 'cavidade-nasal',
+        system: 'skeletal',
         number: 1,
-        pin2d: [-0.21, 1.19],
-        names: { pt: 'Seio Frontal', en: 'Frontal Sinus', la: 'Sinus frontalis' },
-        summary:
-          'Cavidade pneumática localizada no osso frontal, acima das órbitas, revestida por mucosa respiratória.',
-        function:
-          'Reduz o peso do crânio, aquece e umidifica o ar inspirado e atua na ressonância vocal.',
-      },
-      {
-        id: 'sec:head:sphenoid_sinus',
-        number: 2,
-        pin2d: [-0.06, 1.09],
-        names: { pt: 'Seio Esfenoidal', en: 'Sphenoid Sinus', la: 'Sinus sphenoidalis' },
-        summary:
-          'Cavidade paranasal situada no corpo do osso esfenoide, logo abaixo da sela turca e da hipófise.',
-        function:
-          'Drena no recesso esfenoetmoidal e mantém relação anatômica crítica com a hipófise e o nervo óptico.',
-      },
-      {
-        id: 'sec:head:superior_concha',
-        number: 3,
         pin2d: [-0.14, 1.09],
         names: {
-          pt: 'Concha Nasal Superior',
-          en: 'Superior Nasal Concha',
+          pt: 'Concha nasal superior',
+          en: 'Superior nasal concha',
           la: 'Concha nasalis superior',
         },
-        summary: 'Projeção óssea superior do osso etmoide na parede lateral da cavidade nasal.',
-        function:
-          'Delimita o meato nasal superior, onde drenam as células etmoidais posteriores, e auxilia na olfação.',
       },
       {
-        id: 'sec:head:middle_concha',
-        number: 4,
+        id: 'concha-nasal-media',
+        groupId: 'cavidade-nasal',
+        system: 'skeletal',
+        number: 2,
         pin2d: [-0.14, 1.05],
         names: {
-          pt: 'Concha Nasal Média',
-          en: 'Middle Nasal Concha',
+          pt: 'Concha nasal média',
+          en: 'Middle nasal concha',
           la: 'Concha nasalis media',
         },
-        summary: 'Projeção intermediária do osso etmoide recoberta por mucosa respiratória.',
-        function:
-          'Recobre o meato nasal médio, principal via de drenagem dos seios frontal, maxilar e etmoidais anteriores.',
       },
       {
-        id: 'sec:head:inferior_concha',
-        number: 5,
+        id: 'concha-nasal-inferior',
+        groupId: 'cavidade-nasal',
+        system: 'skeletal',
+        number: 3,
         pin2d: [-0.15, 1.01],
         names: {
-          pt: 'Concha Nasal Inferior',
-          en: 'Inferior Nasal Concha',
+          pt: 'Concha nasal inferior',
+          en: 'Inferior nasal concha',
           la: 'Concha nasalis inferior',
         },
-        summary: 'Osso independente situado na porção inferior da parede lateral da cavidade nasal.',
-        function:
-          'Aumenta a superfície de contato com o ar e recobre o meato nasal inferior (drenagem do ducto nasolacrimal).',
       },
       {
-        id: 'sec:head:nasopharynx',
+        id: 'recesso-esfenoetmoidal',
+        groupId: 'cavidade-nasal',
+        system: 'organs',
+        number: null,
+        names: {
+          pt: 'Recesso esfenoetmoidal',
+          en: 'Sphenoethmoidal recess',
+          la: 'Recessus sphenoethmoidalis',
+        },
+      },
+      {
+        id: 'meato-nasal-superior',
+        groupId: 'cavidade-nasal',
+        system: 'organs',
+        number: null,
+        names: {
+          pt: 'Meato nasal superior',
+          en: 'Superior nasal meatus',
+          la: 'Meatus nasi superior',
+        },
+      },
+      {
+        id: 'meato-nasal-medio',
+        groupId: 'cavidade-nasal',
+        system: 'organs',
+        number: null,
+        names: {
+          pt: 'Meato nasal médio e Hiato semilunar',
+          en: 'Middle nasal meatus & Semilunar hiatus',
+          la: 'Meatus nasi medius / Hiatus semilunaris',
+        },
+      },
+      {
+        id: 'meato-nasal-inferior',
+        groupId: 'cavidade-nasal',
+        system: 'organs',
+        number: null,
+        names: {
+          pt: 'Meato nasal inferior',
+          en: 'Inferior nasal meatus',
+          la: 'Meatus nasi inferior',
+        },
+      },
+      {
+        id: 'septo-nasal',
+        groupId: 'cavidade-nasal',
+        system: 'skeletal',
+        number: null,
+        names: {
+          pt: 'Septo nasal (ósseo e cartilagíneo)',
+          en: 'Nasal septum',
+          la: 'Septum nasi',
+        },
+      },
+      {
+        id: 'seio-frontal',
+        groupId: 'seios-paranasais',
+        system: 'organs',
+        number: 4,
+        pin2d: [-0.21, 1.19],
+        names: { pt: 'Seio frontal', en: 'Frontal sinus', la: 'Sinus frontalis' },
+      },
+      {
+        id: 'seio-esfenoidal',
+        groupId: 'seios-paranasais',
+        system: 'organs',
+        number: 5,
+        pin2d: [-0.06, 1.09],
+        names: { pt: 'Seio esfenoidal', en: 'Sphenoid sinus', la: 'Sinus sphenoidalis' },
+      },
+      {
+        id: 'celulas-etmoidais',
+        groupId: 'seios-paranasais',
+        system: 'organs',
+        number: null,
+        names: {
+          pt: 'Células etmoidais',
+          en: 'Ethmoidal cells',
+          la: 'Cellulae ethmoidales',
+        },
+      },
+      {
+        id: 'seio-maxilar',
+        groupId: 'seios-paranasais',
+        system: 'organs',
+        number: null,
+        names: { pt: 'Seio maxilar', en: 'Maxillary sinus', la: 'Sinus maxillaris' },
+      },
+      {
+        id: 'palato-duro',
+        groupId: 'cavidade-oral-lingua',
+        system: 'organs',
         number: 6,
-        pin2d: [-0.04, 0.98],
-        names: {
-          pt: 'Parte Nasal da Faringe (Nasofaringe)',
-          en: 'Nasopharynx',
-          la: 'Pars nasalis pharyngis',
-        },
-        summary:
-          'Porção superior da faringe localizada posteriormente às coanas e acima do palato mole.',
-        function:
-          'Conduz o ar da cavidade nasal para a orofaringe e abriga a tonsila faríngea e o óstio da tuba auditiva.',
+        pin2d: [-0.15, 0.93],
+        names: { pt: 'Palato duro', en: 'Hard palate', la: 'Palatum durum' },
       },
       {
-        id: 'sec:head:auditory_tube',
+        id: 'palato-mole-uvula',
+        groupId: 'cavidade-oral-lingua',
+        system: 'organs',
+        number: null,
+        names: {
+          pt: 'Palato mole e Úvula palatina',
+          en: 'Soft palate & Uvula',
+          la: 'Palatum molle et Uvula palatina',
+        },
+      },
+      {
+        id: 'lingua-corpo-base',
+        groupId: 'cavidade-oral-lingua',
+        system: 'organs',
         number: 7,
-        pin2d: [-0.07, 1.01],
+        pin2d: [-0.14, 0.85],
         names: {
-          pt: 'Óstio Faríngeo da Tuba Auditiva',
-          en: 'Pharyngeal Opening of Auditory Tube',
-          la: 'Ostium pharyngeum tubae auditivae',
+          pt: 'Língua (Ápice, Corpo, Base e Sulco terminal)',
+          en: 'Tongue (Apex, Body, Root & Terminal sulcus)',
+          la: 'Lingua (Apex, Corpus, Radix et Sulcus terminalis)',
         },
-        summary: 'Abertura localizada na parede lateral da nasofaringe, delimitada pelo toro tubário.',
-        function:
-          'Comunica a nasofaringe com a cavidade timpânica, equalizando a pressão na orelha média.',
       },
       {
-        id: 'sec:head:palate',
+        id: 'musculo-genioglosso',
+        groupId: 'cavidade-oral-lingua',
+        system: 'muscular',
+        number: null,
+        names: {
+          pt: 'Músculo genioglosso',
+          en: 'Genioglossus muscle',
+          la: 'Musculus genioglossus',
+        },
+      },
+      {
+        id: 'tonsila-palatina-fossa',
+        groupId: 'cavidade-oral-lingua',
+        system: 'organs',
+        number: null,
+        names: {
+          pt: 'Tonsila palatina e Fossa tonsilar',
+          en: 'Palatine tonsil & Tonsillar fossa',
+          la: 'Tonsilla palatina et Fossa tonsillaris',
+        },
+      },
+      {
+        id: 'nasofaringe-tonsila-faringea',
+        groupId: 'faringe',
+        system: 'organs',
         number: 8,
-        pin2d: [-0.16, 0.95],
+        pin2d: [-0.04, 0.99],
         names: {
-          pt: 'Palato Duro e Palato Mole',
-          en: 'Hard and Soft Palate',
-          la: 'Palatum durum et molle',
+          pt: 'Nasofaringe e Tonsila faríngea',
+          en: 'Nasopharynx & Pharyngeal tonsil',
+          la: 'Pars nasalis pharyngis / Tonsilla pharyngealis',
         },
-        summary:
-          'Teto da cavidade oral que a separa da cavidade nasal; anterior ósseo (duro) e posterior muscular (mole).',
-        function:
-          'Separa as vias digestória e respiratória; o palato mole eleva-se na deglutição para fechar a nasofaringe.',
       },
       {
-        id: 'sec:head:tongue',
+        id: 'ostio-tuba-auditiva-toro',
+        groupId: 'faringe',
+        system: 'organs',
         number: 9,
-        pin2d: [-0.15, 0.89],
-        names: { pt: 'Língua', en: 'Tongue', la: 'Lingua' },
-        summary:
-          'Órgão muscular móvel no assoalho da cavidade oral composto por músculos intrínsecos e extrínsecos.',
-        function: 'Participa da mastigação, gustação, deglutição e articulação da fala.',
-      },
-      {
-        id: 'sec:head:corpus_callosum',
-        number: 10,
-        pin2d: [0.04, 1.21],
-        names: { pt: 'Corpo Caloso', en: 'Corpus Callosum', la: 'Corpus callosum' },
-        summary: 'Maior comissura de substância branca do encéfalo (rostro, joelho, tronco e esplênio).',
-        function:
-          'Integra e coordena informações sensitivas, motoras e cognitivas entre os hemisférios cerebrais direito e esquerdo.',
-      },
-      {
-        id: 'sec:head:third_ventricle',
-        number: 11,
-        pin2d: [0.03, 1.15],
-        names: { pt: 'Terceiro Ventrículo', en: 'Third Ventricle', la: 'Ventriculus tertius' },
-        summary: 'Cavidade mediana estreita do diencéfalo situada entre os dois tálamos.',
-        function:
-          'Recebe líquor dos ventrículos laterais (forame interventricular) e drena para o aqueduto do mesencéfalo.',
-      },
-      {
-        id: 'sec:head:pons',
-        number: 12,
-        pin2d: [0.03, 1.09],
-        names: { pt: 'Ponte', en: 'Pons', la: 'Pons' },
-        summary: 'Porção média e anterior proeminente do tronco encefálico, entre o mesencéfalo e o bulbo.',
-        function:
-          'Conecta o córtex cerebral ao cerebelo, abriga núcleos de nervos cranianos (V–VIII) e participa do controle respiratório.',
-      },
-      {
-        id: 'sec:head:medulla',
-        number: 13,
-        pin2d: [0.06, 1.02],
+        pin2d: [-0.05, 1.02],
         names: {
-          pt: 'Bulbo (Medula Oblonga)',
-          en: 'Medulla Oblongata',
-          la: 'Medulla oblongata',
+          pt: 'Óstio faríngeo da tuba auditiva e Toro tubário',
+          en: 'Pharyngeal opening of auditory tube & Torus tubarius',
+          la: 'Ostium pharyngeum tubae auditivae / Torus tubarius',
         },
-        summary: 'Porção inferior do tronco encefálico, contínua com a medula espinal no forame magno.',
-        function:
-          'Controla funções vitais autonômicas (frequência cardíaca, pressão arterial e respiração) e reflexos de deglutição/tosse.',
       },
       {
-        id: 'sec:head:cerebellum',
-        number: 14,
-        pin2d: [0.14, 1.06],
-        names: { pt: 'Cerebelo (Árvore da Vida)', en: 'Cerebellum', la: 'Cerebellum' },
-        summary:
-          'Localizado na fossa posterior, exibe no corte sagital a substância branca ramificada ("arbor vitae").',
-        function: 'Coordena equilíbrio, postura, tônus muscular e precisão dos movimentos motores.',
+        id: 'orofaringe',
+        groupId: 'faringe',
+        system: 'organs',
+        number: null,
+        names: { pt: 'Orofaringe', en: 'Oropharynx', la: 'Pars oralis pharyngis' },
+      },
+      {
+        id: 'laringofaringe-recesso-piriforme',
+        groupId: 'faringe',
+        system: 'organs',
+        number: null,
+        names: {
+          pt: 'Laringofaringe e Recesso piriforme',
+          en: 'Laryngopharynx & Piriform recess',
+          la: 'Pars laryngea pharyngis / Recessus piriformis',
+        },
+      },
+      {
+        id: 'osso-hioide',
+        groupId: 'laringe-traqueia',
+        system: 'skeletal',
+        number: null,
+        names: { pt: 'Osso hioide', en: 'Hyoid bone', la: 'Os hyoideum' },
+      },
+      {
+        id: 'cartilagem-epiglote-valecula',
+        groupId: 'laringe-traqueia',
+        system: 'skeletal',
+        number: null,
+        names: {
+          pt: 'Cartilagem epiglótica e Valécula epiglótica',
+          en: 'Epiglottis & Epiglottic vallecula',
+          la: 'Cartilago epiglottica / Vallecula epiglottica',
+        },
+      },
+      {
+        id: 'cartilagem-tireoidea',
+        groupId: 'laringe-traqueia',
+        system: 'skeletal',
+        number: null,
+        names: {
+          pt: 'Cartilagem tireóidea',
+          en: 'Thyroid cartilage',
+          la: 'Cartilago thyroidea',
+        },
+      },
+      {
+        id: 'cartilagem-cricoidea',
+        groupId: 'laringe-traqueia',
+        system: 'skeletal',
+        number: null,
+        names: {
+          pt: 'Cartilagem cricóidea',
+          en: 'Cricoid cartilage',
+          la: 'Cartilago cricoidea',
+        },
+      },
+      {
+        id: 'pregas-vestibulares-ventriculo',
+        groupId: 'laringe-traqueia',
+        system: 'organs',
+        number: null,
+        names: {
+          pt: 'Vestíbulo, Pregas vestibulares e Ventrículo da laringe',
+          en: 'Laryngeal vestibule, Vestibular folds & Ventricle',
+          la: 'Vestibulum laryngis, Plicae vestibulares et Ventriculus laryngis',
+        },
+      },
+      {
+        id: 'pregas-vocais',
+        groupId: 'laringe-traqueia',
+        system: 'organs',
+        number: null,
+        names: {
+          pt: 'Pregas vocais e Glote',
+          en: 'Vocal folds & Glottis',
+          la: 'Plicae vocales et Glottis',
+        },
       },
     ],
   },
@@ -255,6 +412,13 @@ export const LAB_SPECIMENS = [
       'corte mediano',
       'tronco encefálico',
       'cerebelo',
+      'neuroanatomy',
+      'brain',
+      'encephalon',
+      'arteries',
+      'midsagittal',
+      'brainstem',
+      'cerebellum',
     ],
     targetHeight: 0.95,
     rotationY: 0,
@@ -272,6 +436,8 @@ export const LAB_SPECIMENS = [
     pins: [
       {
         id: 'sec:brain:aca',
+        groupId: 'medial_cortex_vessels',
+        system: 'vascular',
         number: 1,
         pin2d: [-0.14, 1.07],
         names: {
@@ -279,98 +445,98 @@ export const LAB_SPECIMENS = [
           en: 'Anterior Cerebral / Pericallosal Artery',
           la: 'Arteria cerebri anterior',
         },
-        summary: 'Ramo terminal da artéria carótida interna que contorna o joelho e o tronco do corpo caloso.',
-        function:
-          'Irriga a face medial dos lobos frontal e parietal (incluindo a área motora/sensitiva do membro inferior).',
+      },
+      {
+        id: 'sec:brain:calcarine',
+        groupId: 'medial_cortex_vessels',
+        system: 'nervous',
+        number: 2,
+        pin2d: [0.24, 0.92],
+        names: {
+          pt: 'Sulco Calcarino (Lobo Occipital)',
+          en: 'Calcarine Sulcus (Occipital Lobe)',
+          la: 'Sulcus calcarinus',
+        },
       },
       {
         id: 'sec:brain:corpus_callosum',
-        number: 2,
+        groupId: 'commissures_limbic',
+        system: 'nervous',
+        number: 3,
         pin2d: [-0.04, 1.05],
         names: { pt: 'Corpo Caloso', en: 'Corpus Callosum', la: 'Corpus callosum' },
-        summary: 'Feixe espesso de fibras comissurais dividido em rostro, joelho, tronco e esplênio.',
-        function: 'Comunicação inter-hemisférica entre áreas corticais homólogas.',
       },
       {
         id: 'sec:brain:fornix',
-        number: 3,
+        groupId: 'commissures_limbic',
+        system: 'nervous',
+        number: 4,
         pin2d: [-0.02, 0.99],
         names: { pt: 'Fórnix', en: 'Fornix', la: 'Fornix' },
-        summary:
-          'Feixe arqueado de fibras de substância branca situado abaixo do corpo caloso e do septo pelúcido.',
-        function:
-          'Principal via eferente do hipocampo para os corpos mamilares, essencial na consolidação da memória.',
       },
       {
         id: 'sec:brain:thalamus',
-        number: 4,
+        groupId: 'diencephalon_ventricles',
+        system: 'nervous',
+        number: 5,
         pin2d: [-0.01, 0.93],
-        names: { pt: 'Tálamo e Aderência Intertalâmica', en: 'Thalamus', la: 'Thalamus' },
-        summary: 'Grande massa ovoide de substância cinzenta que forma a parede lateral do terceiro ventrículo.',
-        function:
-          'Estação de retransmissão e filtragem de quase todas as vias sensitivas (exceto olfação) para o córtex.',
+        names: {
+          pt: 'Tálamo e Aderência Intertalâmica',
+          en: 'Thalamus & Interthalamic Adhesion',
+          la: 'Thalamus',
+        },
+      },
+      {
+        id: 'sec:brain:fourth_ventricle',
+        groupId: 'diencephalon_ventricles',
+        system: 'nervous',
+        number: 6,
+        pin2d: [0.05, 0.78],
+        names: { pt: 'Quarto Ventrículo', en: 'Fourth Ventricle', la: 'Ventriculus quartus' },
       },
       {
         id: 'sec:brain:midbrain',
-        number: 5,
+        groupId: 'brainstem_cerebellum',
+        system: 'nervous',
+        number: 7,
         pin2d: [0.01, 0.85],
         names: {
           pt: 'Mesencéfalo e Aqueduto Cerebral',
           en: 'Midbrain & Cerebral Aqueduct',
           la: 'Mesencephalon',
         },
-        summary: 'Segmento superior do tronco encefálico com colículos superiores/inferiores e aqueduto de Sylvius.',
-        function:
-          'Reflexos visuais e auditivos, controle oculomotor (NC III e IV) e passagem de líquor ao 4º ventrículo.',
       },
       {
         id: 'sec:brain:pons',
-        number: 6,
+        groupId: 'brainstem_cerebellum',
+        system: 'nervous',
+        number: 8,
         pin2d: [-0.03, 0.77],
         names: { pt: 'Ponte', en: 'Pons', la: 'Pons' },
-        summary: 'Porção média do tronco encefálico situada anteriormente ao quarto ventrículo.',
-        function: 'Via de comunicação córtico-ponto-cerebelar e sede de núcleos dos nervos cranianos V a VIII.',
       },
       {
         id: 'sec:brain:medulla',
-        number: 7,
+        groupId: 'brainstem_cerebellum',
+        system: 'nervous',
+        number: 9,
         pin2d: [0.03, 0.65],
         names: {
           pt: 'Bulbo (Medula Oblonga)',
           en: 'Medulla Oblongata',
           la: 'Medulla oblongata',
         },
-        summary: 'Segmento caudal do tronco encefálico contínuo com a medula espinal.',
-        function: 'Centros vitais cardiorrespiratórios e decussação das pirâmides motoras.',
-      },
-      {
-        id: 'sec:brain:fourth_ventricle',
-        number: 8,
-        pin2d: [0.05, 0.78],
-        names: { pt: 'Quarto Ventrículo', en: 'Fourth Ventricle', la: 'Ventriculus quartus' },
-        summary: 'Cavidade em forma de tenda entre a ponte/bulbo (anterior) e o cerebelo (posterior).',
-        function:
-          'Drena o líquor para o espaço subaracnóideo pelas aberturas mediana (Magendie) e laterais (Luschka).',
       },
       {
         id: 'sec:brain:cerebellum',
-        number: 9,
-        pin2d: [0.14, 0.75],
-        names: { pt: 'Cerebelo (Árvore da Vida)', en: 'Cerebellum', la: 'Cerebellum' },
-        summary: 'Corte mediano do verme cerebelar mostrando as folhas corticais e a substância branca central.',
-        function: 'Equilíbrio, coordenação motora fina e aprendizagem motora.',
-      },
-      {
-        id: 'sec:brain:calcarine',
+        groupId: 'brainstem_cerebellum',
+        system: 'nervous',
         number: 10,
-        pin2d: [0.24, 0.92],
+        pin2d: [0.14, 0.75],
         names: {
-          pt: 'Sulco Calcarino (Lobo Occipital)',
-          en: 'Calcarine Sulcus',
-          la: 'Sulcus calcarinus',
+          pt: 'Cerebelo (Árvore da Vida)',
+          en: 'Cerebellum (Arbor Vitae)',
+          la: 'Cerebellum',
         },
-        summary: 'Sulco profundo na face medial do lobo occipital, entre o cúneo e o giro lingual.',
-        function: 'Localização do córtex visual primário (área 17 de Brodmann).',
       },
     ],
   },
@@ -429,47 +595,77 @@ export function getLabSpecimenById(id) {
   return LAB_SPECIMENS.find((specimen) => specimen.id === id) ?? null;
 }
 
+function toBilingualObject(value) {
+  if (value && typeof value === 'object' && !Array.isArray(value)) {
+    return {
+      pt: value.pt ?? value.en ?? '',
+      en: value.en ?? value.pt ?? '',
+    };
+  }
+  const str = typeof value === 'string' ? value : '';
+  return { pt: str, en: str };
+}
+
 export function labPinToCatalogEntry(specimen, pin) {
   if (!specimen || !pin) return null;
+  const names = pin.names ?? {
+    pt: pin.pt ?? pin.en ?? pin.la ?? pin.id,
+    en: pin.en ?? pin.pt ?? pin.la ?? pin.id,
+    la: pin.la ?? pin.en ?? pin.pt ?? pin.id,
+  };
   return {
     id: pin.id,
-    system: LAB_REGION_TO_CATALOG_SYSTEM[specimen.region] ?? 'organs',
+    system: pin.system ?? LAB_REGION_TO_CATALOG_SYSTEM[specimen.region] ?? 'organs',
     region: LAB_REGION_TO_CATALOG_REGION[specimen.region] ?? 'head',
-    names: pin.names,
-    summary: { pt: pin.summary, en: pin.summary, la: pin.summary },
-    functionText: { pt: pin.function, en: pin.function, la: pin.function },
+    names,
+    summary: toBilingualObject(pin.summary),
+    functionText: toBilingualObject(pin.function ?? pin.actions),
+    group: pin.group ?? null,
+    proximalInsertion: pin.proximalInsertion ?? null,
+    distalInsertion: pin.distalInsertion ?? null,
+    innervation: pin.innervation ?? null,
+    bloodSupply: pin.bloodSupply ?? pin.vascularization ?? null,
+    actions: pin.actions ?? null,
+    relations: pin.relations ?? null,
+    clinical: pin.clinical ?? null,
+    clinicalBullets: pin.clinicalBullets ?? null,
+    guidingQuestion: pin.guidingQuestion ?? null,
+    substructures: pin.substructures ?? null,
     connections: [],
     isSectionStructure: true,
     sectionPieceId: specimen.id,
   };
 }
 
-export function labSpecimenToCatalogEntry(specimen) {
+export function labSpecimenToCatalogEntry(specimen, guideItems = null) {
   if (!specimen) return null;
   const titleObj =
     typeof specimen.title === 'string'
       ? { pt: specimen.title, en: specimen.title, la: specimen.title }
       : specimen.title;
-  const pinNames = (specimen.pins ?? []).map((p) => p.names?.pt).filter(Boolean).join(', ');
+  const items =
+    Array.isArray(guideItems) && guideItems.length > 0 ? guideItems : (specimen.pins ?? []);
+  const pinNamesPt = items.map((p) => p.names?.pt).filter(Boolean).join(', ');
+  const pinNamesEn = items.map((p) => p.names?.en).filter(Boolean).join(', ');
   const subtitlePt = getSpecimenSubtitle(specimen, 'pt');
   const subtitleEn = getSpecimenSubtitle(specimen, 'en');
-  const subtitleLa = getSpecimenSubtitle(specimen, 'la');
   const summaryPt = subtitlePt
-    ? `${subtitlePt}${pinNames ? ` Estruturas mapeadas: ${pinNames}.` : ''}`
-    : pinNames;
+    ? `${subtitlePt}${pinNamesPt ? ` Estruturas mapeadas: ${pinNamesPt}.` : ''}`
+    : pinNamesPt;
+  const summaryEn = subtitleEn
+    ? `${subtitleEn}${pinNamesEn ? ` Mapped structures: ${pinNamesEn}.` : ''}`
+    : pinNamesEn;
   const typePt = getSpecimenType(specimen, 'pt');
   const typeEn = getSpecimenType(specimen, 'en');
-  const typeLa = getSpecimenType(specimen, 'la');
   return {
     id: `lab-specimen:${specimen.id}`,
     system: LAB_REGION_TO_CATALOG_SYSTEM[specimen.region] ?? 'organs',
     region: LAB_REGION_TO_CATALOG_REGION[specimen.region] ?? 'head',
     names: titleObj,
-    summary: { pt: summaryPt, en: subtitleEn || summaryPt, la: subtitleLa || summaryPt },
+    summary: { pt: summaryPt, en: summaryEn || summaryPt },
     functionText: {
       pt: `Peça anatômica de laboratório (${typePt}) da região ${getLabRegionLabel(specimen.region, 'pt')}.`,
       en: `Laboratory anatomical specimen (${typeEn}) — ${getLabRegionLabel(specimen.region, 'en')}.`,
-      la: `Specimen anatomicum (${typeLa}).`,
     },
     connections: [],
     isSectionStructure: true,
@@ -517,7 +713,15 @@ export function searchLabSpecimens(specimens = LAB_SPECIMENS, { query = '', regi
 
       const matchedPins = (specimen.pins ?? []).filter((pin) => {
         const pinHaystack = normalizeLabSearchText(
-          [pin.names?.pt, pin.names?.en, pin.names?.la, pin.summary, pin.function].join(' '),
+          [
+            pin.names?.pt,
+            pin.names?.en,
+            pin.names?.la,
+            getLocalizedText(pin.summary, 'pt'),
+            getLocalizedText(pin.summary, 'en'),
+            getLocalizedText(pin.function, 'pt'),
+            getLocalizedText(pin.function, 'en'),
+          ].join(' '),
         );
         return pinHaystack.includes(normalizedQuery);
       });

@@ -1,18 +1,13 @@
 import { Eye, EyeOff, FlipHorizontal2, Scissors, X } from 'lucide-react';
+import { getAnatomyName } from '../../i18n/localeHelpers';
 import { translations } from '../../i18n/translations';
 import { CUT_AXES, CUT_PRESETS, getCutPresetById, getCutRange } from '../../utils/cutPlane';
-
-const SHORT_PRESET_LABELS = {
-  head_nasal: 'Cabeça & Nariz',
-  brain_sagittal: 'Encéfalo',
-  heart_coronal: 'Coração',
-  lungs_coronal: 'Pulmões',
-};
 
 export function CutPlanePanel({
   open = true,
   cutState,
-  language,
+  uiLanguage = 'pt',
+  anatomyLanguage = 'pt',
   catalogById,
   selectedId,
   selectedStructure,
@@ -26,7 +21,7 @@ export function CutPlanePanel({
   onDisableCut,
   onClose,
 }) {
-  const t = translations.pt;
+  const t = translations[uiLanguage] ?? translations.pt;
   const [min, max] = getCutRange(cutState.axis, selectedStructure, cutState.presetId);
   const clampedPos = Math.min(Math.max(cutState.position, min), max);
   const cmLabel = `${(clampedPos * 100).toFixed(1)} cm`;
@@ -65,7 +60,7 @@ export function CutPlanePanel({
               title={t.cutDisableLabel}
               className="rounded-lg px-2 py-0.5 text-[11px] font-medium text-zinc-400 transition hover:bg-white/8 hover:text-zinc-100"
             >
-              Desativar
+              {t.cutDisableShort}
             </button>
           )}
           <button
@@ -82,7 +77,7 @@ export function CutPlanePanel({
 
       {/* 1º bloco — Plano */}
       <div className="mb-2.5">
-        <p className="mb-1 text-[11px] font-medium text-zinc-400">Plano</p>
+        <p className="mb-1 text-[11px] font-medium text-zinc-400">{t.cutPlaneLabel}</p>
         <div className="grid grid-cols-3 gap-0.5 rounded-xl border border-white/10 bg-zinc-950/80 p-0.5">
           {CUT_AXES.map((axis) => {
             const active = cutState.enabled && cutState.axis === axis;
@@ -107,7 +102,7 @@ export function CutPlanePanel({
       {/* 2º bloco — Profundidade + Inverter / Guia */}
       <div className="mb-2.5">
         <div className="mb-1 flex items-center justify-between text-[11px]">
-          <span className="font-medium text-zinc-400">Profundidade</span>
+          <span className="font-medium text-zinc-400">{t.cutDepthShort}</span>
           <span className="font-mono text-zinc-200">{cmLabel}</span>
         </div>
         <input
@@ -122,7 +117,7 @@ export function CutPlanePanel({
         />
         {selectedStructure && !cutState.presetId && (
           <p className="mt-1 truncate text-[10px] text-zinc-500">
-            {t.cutFocusedHint(selectedStructure.names.pt)}
+            {t.cutFocusedHint(getAnatomyName(selectedStructure, anatomyLanguage))}
           </p>
         )}
 
@@ -143,8 +138,8 @@ export function CutPlanePanel({
           <button
             type="button"
             onClick={onToggleGuide}
-            title={cutState.showGuide ? 'Ocultar plano de corte' : 'Exibir plano de corte'}
-            aria-label={cutState.showGuide ? 'Ocultar plano de corte' : 'Exibir plano de corte'}
+            title={cutState.showGuide ? t.cutGuideHideTooltip : t.cutGuideShowTooltip}
+            aria-label={cutState.showGuide ? t.cutGuideHideTooltip : t.cutGuideShowTooltip}
             aria-pressed={cutState.showGuide}
             className={`flex items-center justify-center gap-1.5 rounded-xl border px-2.5 py-1.5 text-[11px] font-medium transition ${
               cutState.showGuide
@@ -157,17 +152,17 @@ export function CutPlanePanel({
             ) : (
               <EyeOff className="h-3.5 w-3.5 shrink-0" />
             )}
-            <span>Guia</span>
+            <span>{t.cutGuideShort}</span>
           </button>
         </div>
       </div>
 
       {/* 3º bloco — Atalhos (4 chips compactos em grade 2x2) */}
       <div>
-        <p className="mb-1 text-[11px] font-medium text-zinc-400">Atalhos</p>
+        <p className="mb-1 text-[11px] font-medium text-zinc-400">{t.cutPresetsLabel}</p>
         <div className="grid grid-cols-2 gap-1.5">
           {CUT_PRESETS.map((preset) => {
-            const label = SHORT_PRESET_LABELS[preset.id] ?? t.cutPresets[preset.id]?.title;
+            const label = t.cutPresets[preset.id]?.title ?? preset.id;
             const active = cutState.enabled && cutState.presetId === preset.id;
             return (
               <button
@@ -206,7 +201,7 @@ export function CutPlanePanel({
                       : 'border-white/10 bg-zinc-950/70 text-zinc-300 hover:border-white/20 hover:text-white'
                   }`}
                 >
-                  {item.names[language] ?? item.names.pt}
+                  {getAnatomyName(item, anatomyLanguage)}
                 </button>
               );
             })}

@@ -5,6 +5,7 @@ import { translations } from '../../i18n/translations';
 const VIEW_PRESETS = ['front', 'back', 'right', 'left'];
 
 export function CameraBar({
+  uiLanguage = 'pt',
   studyDockOpen,
   currentSystem,
   explodeMode,
@@ -23,7 +24,7 @@ export function CameraBar({
   onToggleMultiSelect,
   onReturnAllDetached,
 }) {
-  const t = translations.pt;
+  const t = translations[uiLanguage] ?? translations.pt;
   const [viewMenuOpen, setViewMenuOpen] = useState(false);
   const [activeView, setActiveView] = useState('front');
   const viewMenuRef = useRef(null);
@@ -63,7 +64,7 @@ export function CameraBar({
     >
       <div className="flex items-center gap-2.5 rounded-full border border-white/12 bg-zinc-900/95 px-3 py-1.5 shadow-xl">
         <span className="text-[11px] font-medium text-zinc-400 select-none">
-          {explodeMode === 'layers' ? 'Camadas' : 'Separação'}
+          {explodeMode === 'layers' ? t.layersCombineLabel : t.separationLabel}
         </span>
         <input
           type="range"
@@ -72,7 +73,7 @@ export function CameraBar({
           step={0.01}
           value={explodeIntensity}
           tabIndex={isExploded ? 0 : -1}
-          aria-label="Intensidade da separação"
+          aria-label={t.separationIntensityAria}
           onChange={(e) => onChangeExplodeIntensity(parseFloat(e.target.value))}
           className="h-1 w-28 cursor-pointer appearance-none rounded-full bg-zinc-700 accent-white sm:w-32"
         />
@@ -102,7 +103,7 @@ export function CameraBar({
             <Layers className="h-3.5 w-3.5 shrink-0" />
           )}
           <span className="sm:hidden">
-            {isExploded ? t.restoreExplodedLabel : 'Separar'}
+            {isExploded ? t.restoreExplodedLabel : t.separateShort}
           </span>
           <span className="hidden sm:inline">
             {isExploded ? t.restoreSystemLabel : t.explodeSystemLabel}
@@ -116,8 +117,8 @@ export function CameraBar({
           aria-pressed={multiSelectMode}
           title={
             multiSelectMode
-              ? 'Desativar seleção múltipla (ou use Shift/Cmd+clique)'
-              : 'Ativar seleção múltipla de peças (ou use Shift/Cmd+clique)'
+              ? t.multiSelectDisableTooltip
+              : t.multiSelectEnableTooltip
           }
           className={`flex min-h-[34px] shrink-0 items-center gap-1.5 rounded-full border px-2.5 py-1.5 text-xs font-medium transition sm:px-3 ${
             multiSelectMode
@@ -126,7 +127,7 @@ export function CameraBar({
           }`}
         >
           <ListChecks className="h-3.5 w-3.5 shrink-0" />
-          <span>Multi</span>
+          <span>{t.multiSelectShort}</span>
           {selectedCount >= 2 && (
             <span className="rounded-full bg-white/15 px-1.5 py-0.2 text-[10px] font-semibold tabular-nums text-white">
               {selectedCount}
@@ -138,12 +139,12 @@ export function CameraBar({
         <button
           type="button"
           onClick={onReturnAllDetached}
-          title="Devolver todas as peças destacadas ao corpo"
+          title={t.returnAllDetachedTooltip}
           className="flex min-h-[34px] shrink-0 items-center gap-1.5 rounded-full border border-white/20 bg-white/12 px-2.5 py-1.5 text-xs font-medium text-white transition hover:bg-white/20 sm:px-3"
         >
           <RotateCcw className="h-3.5 w-3.5 shrink-0" />
-          <span className="sm:hidden">Devolver</span>
-          <span className="hidden sm:inline">Devolver peças</span>
+          <span className="sm:hidden">{t.returnAllDetachedShort}</span>
+          <span className="hidden sm:inline">{t.returnAllDetachedLabel}</span>
         </button>
       )}
       {onToggleCutPanel && (

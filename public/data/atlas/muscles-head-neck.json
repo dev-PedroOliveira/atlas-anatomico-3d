@@ -1,0 +1,2777 @@
+{
+  "Frontalis muscle": {
+    "pt": "Músculo occipitofrontal (ventre frontal)",
+    "en": "Occipitofrontalis muscle (frontal belly)",
+    "la": "Musculus occipitofrontalis (venter frontalis)",
+    "group": {
+      "pt": "Músculos da expressão facial",
+      "en": "Muscles of facial expression"
+    },
+    "proximalInsertion": {
+      "pt": "Aponeurose epicrânica (gálea aponeurótica) ao nível da sutura coronal",
+      "en": "Epicranial aponeurosis (galea aponeurotica) at the level of the coronal suture"
+    },
+    "distalInsertion": {
+      "pt": "Pele da região frontal e dos supercílios, misturando-se ao orbicular do olho",
+      "en": "Skin of the forehead and eyebrows, blending with the orbicularis oculi"
+    },
+    "innervation": {
+      "pt": "Ramos temporais do nervo facial (NC VII)",
+      "en": "Temporal branches of the facial nerve (CN VII)"
+    },
+    "bloodSupply": {
+      "pt": "Ramo frontal da artéria temporal superficial e artérias supraorbital e supratroclear",
+      "en": "Frontal branch of the superficial temporal artery and the supraorbital and supratrochlear arteries"
+    },
+    "actions": {
+      "pt": "Eleva os supercílios e enruga horizontalmente a pele da fronte (expressão de surpresa)",
+      "en": "Elevates the eyebrows and horizontally wrinkles the skin of the forehead (expression of surprise)"
+    },
+    "relations": {
+      "pt": "Sem fixação óssea direta; atua em conjunto com o ventre occipital através da aponeurose epicrânica",
+      "en": "Has no direct bony attachment; acts together with the occipital belly via the epicranial aponeurosis"
+    },
+    "clinical": {
+      "pt": "A perda da capacidade de enrugar a fronte ipsilateral diferencia paralisia facial periférica (paralisia de Bell, lesão do NC VII) de lesão central supranuclear (que poupa o terço superior da face).",
+      "en": "Loss of the ability to wrinkle the ipsilateral forehead differentiates peripheral facial palsy (Bell's palsy, CN VII lesion) from a central supranuclear lesion (which spares the upper third of the face)."
+    }
+  },
+  "Occipitalis muscle": {
+    "pt": "Músculo occipitofrontal (ventre occipital)",
+    "en": "Occipitofrontalis muscle (occipital belly)",
+    "la": "Musculus occipitofrontalis (venter occipitalis)",
+    "group": {
+      "pt": "Músculos da expressão facial",
+      "en": "Muscles of facial expression"
+    },
+    "proximalInsertion": {
+      "pt": "Dois terços laterais da linha nucal superior do osso occipital e processo mastoide",
+      "en": "Lateral two-thirds of the superior nuchal line of the occipital bone and the mastoid process"
+    },
+    "distalInsertion": {
+      "pt": "Margem posterior da aponeurose epicrânica",
+      "en": "Posterior margin of the epicranial aponeurosis"
+    },
+    "innervation": {
+      "pt": "Nervo auricular posterior (ramo do nervo facial, NC VII)",
+      "en": "Posterior auricular nerve (branch of the facial nerve, CN VII)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria occipital e ramo occipital da artéria auricular posterior",
+      "en": "Occipital artery and occipital branch of the posterior auricular artery"
+    },
+    "actions": {
+      "pt": "Traciona o couro cabeludo posteriormente e ancora a aponeurose epicrânica para a ação do ventre frontal",
+      "en": "Retracts the scalp posteriorly and anchors the epicranial aponeurosis for the action of the frontal belly"
+    },
+    "relations": {
+      "pt": "Situa-se na camada músculo-aponeurótica do couro cabeludo sobre a escama occipital",
+      "en": "Lies in the musculoaponeurotic layer of the scalp overlying the occipital squama"
+    },
+    "clinical": {
+      "pt": "Ferimentos no couro cabeludo que seccionam a aponeurose epicrânica abrem amplamente devido à tração oposta dos ventres frontal e occipital.",
+      "en": "Scalp lacerations that divide the epicranial aponeurosis gape widely due to the opposing traction of the frontal and occipital bellies."
+    }
+  },
+  "Epicranial aponeurosis": {
+    "pt": "Aponeurose epicrânica (gálea aponeurótica)",
+    "en": "Epicranial aponeurosis (galea aponeurotica)",
+    "la": "Galea aponeurotica",
+    "group": {
+      "pt": "Couro cabeludo e fáscias cranianas",
+      "en": "Scalp and cranial fasciae"
+    },
+    "proximalInsertion": {
+      "pt": "Continua-se posteriormente com o ventre occipital e a protuberância occipital externa",
+      "en": "Continuous posteriorly with the occipital belly and the external occipital protuberance"
+    },
+    "distalInsertion": {
+      "pt": "Continua-se anteriormente com o ventre frontal e lateralmente com a fáscia temporal superficial",
+      "en": "Continuous anteriorly with the frontal belly and laterally with the superficial temporal fascia"
+    },
+    "innervation": {
+      "pt": "Inervação sensitiva pelos nervos trigêmeo (V1/V2/V3) e ramos cervicais (occipitais maior e menor)",
+      "en": "Sensory innervation from the trigeminal nerve (V1/V2/V3) and cervical branches (greater and lesser occipital nerves)"
+    },
+    "bloodSupply": {
+      "pt": "Rica rede anastomótica das artérias supraorbital, supratroclear, temporal superficial, auricular posterior e occipital",
+      "en": "Rich anastomotic network of the supraorbital, supratrochlear, superficial temporal, posterior auricular, and occipital arteries"
+    },
+    "actions": {
+      "pt": "Transmite a força de tração entre os ventres frontal e occipital sobre a calvária",
+      "en": "Transmits traction forces between the frontal and occipital bellies across the calvaria"
+    },
+    "relations": {
+      "pt": "Compõe a 3ª camada do couro cabeludo (SCALP), acima do tecido conjuntivo frouxo ('zona de perigo')",
+      "en": "Forms the 3rd layer of the scalp (SCALP), superficial to the loose areolar connective tissue ('danger area')"
+    },
+    "clinical": {
+      "pt": "Lacerações que ultrapassam a aponeurose gálea sangram intensamente e afastam as bordas, exigindo sutura da camada aponeurótica; infecções abaixo dela disseminam-se facilmente pelas veias emissárias.",
+      "en": "Lacerations extending through the galea aponeurotica bleed profusely and gape, requiring suture closure of the aponeurotic layer; infections deep to it spread readily via emissary veins."
+    }
+  },
+  "Temporoparietalis muscle": {
+    "pt": "Músculo temporoparietal",
+    "en": "Temporoparietalis muscle",
+    "la": "Musculus temporoparietalis",
+    "group": {
+      "pt": "Músculos da expressão facial / epicrânio",
+      "en": "Muscles of facial expression / epicranius"
+    },
+    "proximalInsertion": {
+      "pt": "Fáscia temporal acima e anteriormente à orelha",
+      "en": "Temporal fascia superior and anterior to the ear"
+    },
+    "distalInsertion": {
+      "pt": "Margem lateral da aponeurose epicrânica",
+      "en": "Lateral margin of the epicranial aponeurosis"
+    },
+    "innervation": {
+      "pt": "Ramos temporais do nervo facial (NC VII)",
+      "en": "Temporal branches of the facial nerve (CN VII)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria temporal superficial",
+      "en": "Superficial temporal artery"
+    },
+    "actions": {
+      "pt": "Tensiona lateralmente a aponeurose epicrânica e auxilia discretamente na movimentação da orelha",
+      "en": "Laterally tenses the epicranial aponeurosis and mildly assists in moving the auricle"
+    },
+    "relations": {
+      "pt": "Lâmina muscular fina e variável situada na fáscia temporoparietal",
+      "en": "Thin, variable muscular sheet situated within the temporoparietal fascia"
+    },
+    "clinical": {
+      "pt": "A fáscia temporoparietal que o envolve é muito usada como retalho vascularizado em cirurgia reconstrutiva craniofacial.",
+      "en": "The enclosing temporoparietal fascia is widely used as a vascularized flap in craniofacial reconstructive surgery."
+    }
+  },
+  "Orbital part of orbicularis oculi": {
+    "pt": "Músculo orbicular do olho (parte orbital)",
+    "en": "Orbicularis oculi (orbital part)",
+    "la": "Musculus orbicularis oculi (pars orbitalis)",
+    "group": {
+      "pt": "Músculos da expressão facial",
+      "en": "Muscles of facial expression"
+    },
+    "proximalInsertion": {
+      "pt": "Margem medial da órbita, ligamento palpebral medial e parte nasal do osso frontal",
+      "en": "Medial orbital margin, medial palpebral ligament, and nasal part of the frontal bone"
+    },
+    "distalInsertion": {
+      "pt": "Fibras concêntricas que retornam à origem medial e pele periorbital",
+      "en": "Concentric fibers returning to the medial origin and periorbital skin"
+    },
+    "innervation": {
+      "pt": "Ramos temporais e zigomáticos do nervo facial (NC VII)",
+      "en": "Temporal and zygomatic branches of the facial nerve (CN VII)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias facial (angular), temporal superficial e ramos da artéria oftálmica",
+      "en": "Facial (angular) artery, superficial temporal artery, and branches of the ophthalmic artery"
+    },
+    "actions": {
+      "pt": "Fecha vigorosamente as pálpebras (esfíncter protetor do olho) e gera rugas periorbitais laterais",
+      "en": "Forcefully closes the eyelids (protective sphincter of the eye) and produces lateral periorbital wrinkles"
+    },
+    "relations": {
+      "pt": "Circunda a rima orbital externamente à parte palpebral",
+      "en": "Surrounds the orbital rim external to the palpebral part"
+    },
+    "clinical": {
+      "pt": "Paralisia na lesão do nervo facial impede o fechamento ocular completo (lagoftalmo), com risco de ressecamento e úlcera de córnea.",
+      "en": "Paralysis in facial nerve injury prevents complete eyelid closure (lagophthalmos), carrying a risk of corneal drying and ulceration."
+    }
+  },
+  "Palpebral part of orbicularis oculi": {
+    "pt": "Músculo orbicular do olho (parte palpebral)",
+    "en": "Orbicularis oculi (palpebral part)",
+    "la": "Musculus orbicularis oculi (pars palpebralis)",
+    "group": {
+      "pt": "Músculos da expressão facial",
+      "en": "Muscles of facial expression"
+    },
+    "proximalInsertion": {
+      "pt": "Ligamento palpebral medial e osso lacrimal",
+      "en": "Medial palpebral ligament and lacrimal bone"
+    },
+    "distalInsertion": {
+      "pt": "Rafe palpebral lateral",
+      "en": "Lateral palpebral raphe"
+    },
+    "innervation": {
+      "pt": "Ramos zigomáticos e temporais do nervo facial (NC VII)",
+      "en": "Zygomatic and temporal branches of the facial nerve (CN VII)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias palpebrais mediais e laterais e artéria angular",
+      "en": "Medial and lateral palpebral arteries and angular artery"
+    },
+    "actions": {
+      "pt": "Fecha suavemente as pálpebras durante o piscar reflexo e o sono, direcionando as lágrimas ao saco lacrimal",
+      "en": "Gently closes the eyelids during reflex blinking and sleep, directing tears toward the lacrimal sac"
+    },
+    "relations": {
+      "pt": "Situa-se diretamente anterior aos tarsos superior e inferior dentro das pálpebras",
+      "en": "Lies directly anterior to the superior and inferior tarsi within the eyelids"
+    },
+    "clinical": {
+      "pt": "Via eferente do reflexo corneano (aferência por V1 e fechamento palpebral pelo NC VII); sua fraqueza causa epífora (lacrimejamento) e ectrópio paralítico.",
+      "en": "Efferent limb of the corneal reflex (afferent via V1, eyelid closure via CN VII); weakness causes epiphora (excessive tearing) and paralytic ectropion."
+    }
+  },
+  "Corrugator supercilii": {
+    "pt": "Músculo corrugador do supercílio",
+    "en": "Corrugator supercilii",
+    "la": "Musculus corrugator supercilii",
+    "group": {
+      "pt": "Músculos da expressão facial",
+      "en": "Muscles of facial expression"
+    },
+    "proximalInsertion": {
+      "pt": "Extremidade medial do arco superciliar (osso frontal)",
+      "en": "Medial end of the superciliary arch (frontal bone)"
+    },
+    "distalInsertion": {
+      "pt": "Pele da metade medial do supercílio",
+      "en": "Skin of the medial half of the eyebrow"
+    },
+    "innervation": {
+      "pt": "Ramos temporais e zigomáticos do nervo facial (NC VII)",
+      "en": "Temporal and zygomatic branches of the facial nerve (CN VII)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria supraorbital e ramo anterior da artéria temporal superficial",
+      "en": "Supraorbital artery and anterior branch of the superficial temporal artery"
+    },
+    "actions": {
+      "pt": "Traciona o supercílio medial e inferiormente, criando sulcos verticais na glabela (expressão de preocupação/franzir a testa)",
+      "en": "Draws the eyebrow medially and inferiorly, creating vertical furrows in the glabella (frowning/expression of concern)"
+    },
+    "relations": {
+      "pt": "Situa-se profundamente ao ventre frontal e ao orbicular do olho, atravessado pelos nervos supratroclear e supraorbital",
+      "en": "Lies deep to the frontal belly and orbicularis oculi, traversed by the supratrochlear and supraorbital nerves"
+    },
+    "clinical": {
+      "pt": "Alvo clássico da toxina botulínica para linhas glabelares e também associado a compressão nervosa em cefaleias frontais.",
+      "en": "Classic target for botulinum toxin to treat glabellar lines and also implicated in nerve compression causing frontal headaches."
+    }
+  },
+  "Procerus muscle": {
+    "pt": "Músculo prócero",
+    "en": "Procerus muscle",
+    "la": "Musculus procerus",
+    "group": {
+      "pt": "Músculos da expressão facial",
+      "en": "Muscles of facial expression"
+    },
+    "proximalInsertion": {
+      "pt": "Fáscia sobre a parte inferior do osso nasal e cartilagem lateral do nariz",
+      "en": "Fascia over the inferior part of the nasal bone and lateral nasal cartilage"
+    },
+    "distalInsertion": {
+      "pt": "Pele da região glabelar entre e acima dos supercílios",
+      "en": "Skin of the glabellar region between and superior to the eyebrows"
+    },
+    "innervation": {
+      "pt": "Ramos temporais e zigomáticos (ou bucais) do nervo facial (NC VII)",
+      "en": "Temporal and zygomatic (or buccal) branches of the facial nerve (CN VII)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria angular e ramo nasal lateral da artéria facial",
+      "en": "Angular artery and lateral nasal branch of the facial artery"
+    },
+    "actions": {
+      "pt": "Abaixa a extremidade medial dos supercílios e forma rugas transversas sobre a raiz do nariz",
+      "en": "Depresses the medial end of the eyebrows and produces transverse wrinkles across the root of the nose"
+    },
+    "relations": {
+      "pt": "Pequeno músculo piramidal mediano contínuo superiormente com o ventre frontal",
+      "en": "Small midline pyramidal muscle continuous superiorly with the frontal belly"
+    },
+    "clinical": {
+      "pt": "Atua sinergicamente com o corrugador do supercílio nas expressões de desconforto e fotofobia.",
+      "en": "Acts synergistically with the corrugator supercilii in expressions of discomfort and photophobia."
+    }
+  },
+  "Nasalis muscle": {
+    "pt": "Músculo nasal",
+    "en": "Nasalis muscle",
+    "la": "Musculus nasalis",
+    "group": {
+      "pt": "Músculos da expressão facial",
+      "en": "Muscles of facial expression"
+    },
+    "proximalInsertion": {
+      "pt": "Eminência canina da maxila, superior e lateral à fossa incisiva",
+      "en": "Canine eminence of the maxilla, superior and lateral to the incisive fossa"
+    },
+    "distalInsertion": {
+      "pt": "Parte transversa: aponeurose sobre o dorso do nariz; Parte alar: cartilagem alar maior",
+      "en": "Transverse part: aponeurosis across the dorsum of the nose; Alar part: major alar cartilage"
+    },
+    "innervation": {
+      "pt": "Ramos zigomáticos e bucais do nervo facial (NC VII)",
+      "en": "Zygomatic and buccal branches of the facial nerve (CN VII)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria labial superior e ramos nasal lateral e septal da artéria facial",
+      "en": "Superior labial artery and lateral nasal and septal branches of the facial artery"
+    },
+    "actions": {
+      "pt": "Parte transversa comprime a abertura nasal; parte alar dilata as narinas na inspiração forçada",
+      "en": "Transverse part compresses the nasal aperture; alar part dilates the nostrils during forced inspiration"
+    },
+    "relations": {
+      "pt": "Recobre o dorso e a asa do nariz",
+      "en": "Covers the dorsum and ala of the nose"
+    },
+    "clinical": {
+      "pt": "O batimento de asa de nariz (recrutamento intenso da parte alar) é sinal clínico clássico de desconforto respiratório, especialmente em pediatria.",
+      "en": "Nasal flaring (intense recruitment of the alar part) is a classic clinical sign of respiratory distress, especially in pediatrics."
+    }
+  },
+  "Depressor septi nasi": {
+    "pt": "Músculo abaixador do septo nasal",
+    "en": "Depressor septi nasi",
+    "la": "Musculus depressor septi nasi",
+    "group": {
+      "pt": "Músculos da expressão facial",
+      "en": "Muscles of facial expression"
+    },
+    "proximalInsertion": {
+      "pt": "Fossa incisiva da maxila acima do incisivo central",
+      "en": "Incisive fossa of the maxilla superior to the central incisor"
+    },
+    "distalInsertion": {
+      "pt": "Porção móvel do septo nasal e parte posterior da asa do nariz",
+      "en": "Mobile portion of the nasal septum and posterior part of the nasal ala"
+    },
+    "innervation": {
+      "pt": "Ramos zigomáticos e bucais do nervo facial (NC VII)",
+      "en": "Zygomatic and buccal branches of the facial nerve (CN VII)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria labial superior (ramo da artéria facial)",
+      "en": "Superior labial artery (branch of the facial artery)"
+    },
+    "actions": {
+      "pt": "Traciona o septo e a ponta nasal inferiormente, estreitando a narina",
+      "en": "Draws the nasal septum and nasal tip inferiorly, narrowing the nostril"
+    },
+    "relations": {
+      "pt": "Situa-se profundamente à mucosa do lábio superior, entre o orbicular da boca e a maxila",
+      "en": "Lies deep to the mucosa of the upper lip, between the orbicularis oris and the maxilla"
+    },
+    "clinical": {
+      "pt": "Hiperatividade traciona a ponta nasal para baixo durante o sorriso, sendo avaliado em rinoplastias.",
+      "en": "Hyperactivity pulls the nasal tip downward during smiling and is routinely evaluated in rhinoplasty."
+    }
+  },
+  "Levator nasolabialis": {
+    "pt": "Músculo levantador do lábio superior e da asa do nariz",
+    "en": "Levator labii superioris alaeque nasi",
+    "la": "Musculus levator labii superioris alaeque nasi",
+    "group": {
+      "pt": "Músculos da expressão facial",
+      "en": "Muscles of facial expression"
+    },
+    "proximalInsertion": {
+      "pt": "Parte superior do processo frontal da maxila",
+      "en": "Superior part of the frontal process of the maxilla"
+    },
+    "distalInsertion": {
+      "pt": "Cartilagem alar maior, pele da asa do nariz e parte lateral do lábio superior",
+      "en": "Major alar cartilage, skin of the nasal ala, and lateral part of the upper lip"
+    },
+    "innervation": {
+      "pt": "Ramos zigomáticos e bucais do nervo facial (NC VII)",
+      "en": "Zygomatic and buccal branches of the facial nerve (CN VII)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias labial superior e angular da artéria facial",
+      "en": "Superior labial and angular arteries of the facial artery"
+    },
+    "actions": {
+      "pt": "Eleva o lábio superior, aprofunda o sulco nasolabial e dilata a narina",
+      "en": "Elevates the upper lip, deepens the nasolabial sulcus, and dilates the nostril"
+    },
+    "relations": {
+      "pt": "Desce ao longo da margem lateral do nariz junto à artéria angular",
+      "en": "Descends along the lateral border of the nose alongside the angular artery"
+    },
+    "clinical": {
+      "pt": "Sua hiperatividade contribui para a exposição gengival excessiva ('sorriso gengival').",
+      "en": "Hyperactivity contributes to excessive gingival display ('gummy smile')."
+    }
+  },
+  "Levator labii superioris": {
+    "pt": "Músculo levantador do lábio superior",
+    "en": "Levator labii superioris",
+    "la": "Musculus levator labii superioris",
+    "group": {
+      "pt": "Músculos da expressão facial",
+      "en": "Muscles of facial expression"
+    },
+    "proximalInsertion": {
+      "pt": "Margem infraorbital da maxila (imediatamente acima do forame infraorbital)",
+      "en": "Infraorbital margin of the maxilla (immediately superior to the infraorbital foramen)"
+    },
+    "distalInsertion": {
+      "pt": "Pele e musculatura do lábio superior",
+      "en": "Skin and musculature of the upper lip"
+    },
+    "innervation": {
+      "pt": "Ramos zigomáticos e bucais do nervo facial (NC VII)",
+      "en": "Zygomatic and buccal branches of the facial nerve (CN VII)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias labial superior e angular da artéria facial e artéria infraorbital",
+      "en": "Superior labial and angular branches of the facial artery and the infraorbital artery"
+    },
+    "actions": {
+      "pt": "Eleva e everte o lábio superior, aprofundando o sulco nasolabial",
+      "en": "Elevates and everts the upper lip, deepening the nasolabial sulcus"
+    },
+    "relations": {
+      "pt": "Recobre diretamente o forame infraorbital e o feixe neurovascular infraorbital",
+      "en": "Directly overlies the infraorbital foramen and infraorbital neurovascular bundle"
+    },
+    "clinical": {
+      "pt": "Referência superficial para o bloqueio do nervo infraorbital (V2).",
+      "en": "Superficial anatomical landmark for infraorbital nerve block (V2)."
+    }
+  },
+  "Levator anguli oris": {
+    "pt": "Músculo levantador do ângulo da boca",
+    "en": "Levator anguli oris",
+    "la": "Musculus levator anguli oris",
+    "group": {
+      "pt": "Músculos da expressão facial",
+      "en": "Muscles of facial expression"
+    },
+    "proximalInsertion": {
+      "pt": "Fossa canina da maxila, logo abaixo do forame infraorbital",
+      "en": "Canine fossa of the maxilla, just inferior to the infraorbital foramen"
+    },
+    "distalInsertion": {
+      "pt": "Modíolo e ângulo da boca",
+      "en": "Modiolus and angle of the mouth"
+    },
+    "innervation": {
+      "pt": "Ramos zigomáticos e bucais do nervo facial (NC VII)",
+      "en": "Zygomatic and buccal branches of the facial nerve (CN VII)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria labial superior e artéria infraorbital",
+      "en": "Superior labial artery and infraorbital artery"
+    },
+    "actions": {
+      "pt": "Eleva o ângulo da boca (auxilia no sorriso)",
+      "en": "Elevates the angle of the mouth (assists in smiling)"
+    },
+    "relations": {
+      "pt": "Situa-se profundamente ao levantador do lábio superior; o nervo infraorbital emerge entre as origens dos dois músculos",
+      "en": "Lies deep to the levator labii superioris; the infraorbital nerve emerges between the origins of the two muscles"
+    },
+    "clinical": {
+      "pt": "Sua fraqueza na paralisia facial contribui para a queda da comissura labial.",
+      "en": "Weakness in facial palsy contributes to drooping of the oral commissure."
+    }
+  },
+  "Zygomaticus minor muscle": {
+    "pt": "Músculo zigomático menor",
+    "en": "Zygomaticus minor muscle",
+    "la": "Musculus zygomaticus minor",
+    "group": {
+      "pt": "Músculos da expressão facial",
+      "en": "Muscles of facial expression"
+    },
+    "proximalInsertion": {
+      "pt": "Face lateral anterior do osso zigomático",
+      "en": "Anterior lateral surface of the zygomatic bone"
+    },
+    "distalInsertion": {
+      "pt": "Pele do lábio superior, medialmente ao ângulo da boca",
+      "en": "Skin of the upper lip, medial to the angle of the mouth"
+    },
+    "innervation": {
+      "pt": "Ramos zigomáticos e bucais do nervo facial (NC VII)",
+      "en": "Zygomatic and buccal branches of the facial nerve (CN VII)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria labial superior (ramo da artéria facial)",
+      "en": "Superior labial artery (branch of the facial artery)"
+    },
+    "actions": {
+      "pt": "Eleva o lábio superior e acentua o sulco nasolabial",
+      "en": "Elevates the upper lip and accentuates the nasolabial sulcus"
+    },
+    "relations": {
+      "pt": "Corre paralelamente e medialmente ao zigomático maior",
+      "en": "Runs parallel and medial to the zygomaticus major"
+    },
+    "clinical": {
+      "pt": "Avaliado em conjunto com os demais músculos periorais no exame motor do nervo facial.",
+      "en": "Assessed together with the other perioral muscles during motor examination of the facial nerve."
+    }
+  },
+  "Zygomaticus major muscle": {
+    "pt": "Músculo zigomático maior",
+    "en": "Zygomaticus major muscle",
+    "la": "Musculus zygomaticus major",
+    "group": {
+      "pt": "Músculos da expressão facial",
+      "en": "Muscles of facial expression"
+    },
+    "proximalInsertion": {
+      "pt": "Face lateral do osso zigomático (anterior à sutura zigomaticotemporal)",
+      "en": "Lateral surface of the zygomatic bone (anterior to the zygomaticotemporal suture)"
+    },
+    "distalInsertion": {
+      "pt": "Modíolo no ângulo da boca",
+      "en": "Modiolus at the angle of the mouth"
+    },
+    "innervation": {
+      "pt": "Ramos zigomáticos e bucais do nervo facial (NC VII)",
+      "en": "Zygomatic and buccal branches of the facial nerve (CN VII)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria labial superior e ramos da artéria facial",
+      "en": "Superior labial artery and branches of the facial artery"
+    },
+    "actions": {
+      "pt": "Traciona o ângulo da boca superior e posteriormente (principal músculo do sorriso franco)",
+      "en": "Draws the angle of the mouth superiorly and posteriorly (primary muscle of a broad smile)"
+    },
+    "relations": {
+      "pt": "Cruza superficialmente a artéria facial e o músculo bucinador",
+      "en": "Crosses superficial to the facial artery and buccinator muscle"
+    },
+    "clinical": {
+      "pt": "Assimetria do sorriso ao pedir para mostrar os dentes é um dos sinais mais evidentes de paralisia facial (central ou periférica).",
+      "en": "Smile asymmetry when asked to show the teeth is one of the most evident signs of facial palsy (central or peripheral)."
+    }
+  },
+  "Risorius muscle": {
+    "pt": "Músculo risório",
+    "en": "Risorius muscle",
+    "la": "Musculus risorius",
+    "group": {
+      "pt": "Músculos da expressão facial",
+      "en": "Muscles of facial expression"
+    },
+    "proximalInsertion": {
+      "pt": "Fáscia parotideomassetérica (superficial ao platisma)",
+      "en": "Parotideomasseteric fascia (superficial to the platysma)"
+    },
+    "distalInsertion": {
+      "pt": "Pele do ângulo da boca (modíolo)",
+      "en": "Skin at the angle of the mouth (modiolus)"
+    },
+    "innervation": {
+      "pt": "Ramos bucais e zigomáticos do nervo facial (NC VII)",
+      "en": "Buccal and zygomatic branches of the facial nerve (CN VII)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria labial superior e artéria facial transversa",
+      "en": "Superior labial artery and transverse facial artery"
+    },
+    "actions": {
+      "pt": "Retrai lateralmente o ângulo da boca",
+      "en": "Retracts the angle of the mouth laterally"
+    },
+    "relations": {
+      "pt": "Músculo fino e superficial da bochecha, com grande variação anatômica",
+      "en": "Thin superficial cheek muscle with considerable anatomical variation"
+    },
+    "clinical": {
+      "pt": "Seu espasmo tônico no tétano contribui para a expressão característica do riso sardônico.",
+      "en": "Tonic spasm in tetanus contributes to the characteristic expression of risus sardonicus."
+    }
+  },
+  "Orbicularis oris muscle": {
+    "pt": "Músculo orbicular da boca",
+    "en": "Orbicularis oris muscle",
+    "la": "Musculus orbicularis oris",
+    "group": {
+      "pt": "Músculos da expressão facial",
+      "en": "Muscles of facial expression"
+    },
+    "proximalInsertion": {
+      "pt": "Maxila e mandíbula na linha mediana, fibras convergentes dos músculos periorais e modíolo",
+      "en": "Maxilla and mandible in the midline, converging fibers of perioral muscles, and modiolus"
+    },
+    "distalInsertion": {
+      "pt": "Pele e túnica mucosa dos lábios superior e inferior",
+      "en": "Skin and mucous membrane of the upper and lower lips"
+    },
+    "innervation": {
+      "pt": "Ramos bucais e marginal da mandíbula do nervo facial (NC VII)",
+      "en": "Buccal and marginal mandibular branches of the facial nerve (CN VII)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias labiais superior e inferior (ramos da artéria facial)",
+      "en": "Superior and inferior labial arteries (branches of the facial artery)"
+    },
+    "actions": {
+      "pt": "Comprime, fecha e protrai os lábios (essencial na fala, sucção, assobio e contenção de alimentos)",
+      "en": "Compresses, closes, and protrudes the lips (essential for speech, sucking, whistling, and retaining food)"
+    },
+    "relations": {
+      "pt": "Esfíncter muscular que forma a maior parte da espessura labial",
+      "en": "Muscular sphincter forming the bulk of the lips"
+    },
+    "clinical": {
+      "pt": "Paralisia na lesão do NC VII impede assobiar ou manter líquidos na boca, causando escape salivar pela comissura.",
+      "en": "Paralysis in CN VII injury prevents whistling or retaining liquids in the mouth, causing drooling from the oral commissure."
+    }
+  },
+  "Bucinator": {
+    "pt": "Músculo bucinador",
+    "en": "Buccinator muscle",
+    "la": "Musculus buccinator",
+    "group": {
+      "pt": "Músculos da expressão facial (parede da bochecha)",
+      "en": "Muscles of facial expression (cheek wall)"
+    },
+    "proximalInsertion": {
+      "pt": "Processos alveolares da maxila e da mandíbula na região dos molares e rafe pterigomandibular",
+      "en": "Alveolar processes of the maxilla and mandible in the molar region and the pterygomandibular raphe"
+    },
+    "distalInsertion": {
+      "pt": "Ângulo da boca (modíolo), fundindo-se às fibras do orbicular da boca",
+      "en": "Angle of the mouth (modiolus), blending with the fibers of the orbicularis oris"
+    },
+    "innervation": {
+      "pt": "Ramos bucais do nervo facial (NC VII) — atenção: o nervo bucal de V3 apenas atravessa o músculo para dar sensibilidade à mucosa",
+      "en": "Buccal branches of the facial nerve (CN VII) — note: the buccal nerve from V3 merely pierces the muscle to supply sensation to the cheek mucosa"
+    },
+    "bloodSupply": {
+      "pt": "Artéria bucal (da artéria maxilar) e ramos da artéria facial",
+      "en": "Buccal artery (from the maxillary artery) and branches of the facial artery"
+    },
+    "actions": {
+      "pt": "Comprime a bochecha contra os dentes mantendo o bolo alimentar sobre as faces oclusais durante a mastigação e expele ar sob pressão",
+      "en": "Presses the cheek against the teeth, keeping the food bolus on the occlusal surfaces during mastication, and expels air under pressure"
+    },
+    "relations": {
+      "pt": "Perfurado pelo ducto parotídeo (de Stensen) em frente ao 2º molar superior; coberto externamente pelo corpo adiposo da bochecha",
+      "en": "Pierced by the parotid (Stensen's) duct opposite the upper 2nd molar; covered externally by the buccal fat pad"
+    },
+    "clinical": {
+      "pt": "Clássico de prova: apesar de auxiliar na mastigação, é inervado pelo NC VII (não pelo V3); sua paralisia faz o alimento acumular no vestíbulo bucal.",
+      "en": "Classic exam pearl: despite assisting in mastication, it is innervated by CN VII (not V3); paralysis causes food to accumulate in the oral vestibule."
+    }
+  },
+  "Depressor anguli oris": {
+    "pt": "Músculo abaixador do ângulo da boca",
+    "en": "Depressor anguli oris",
+    "la": "Musculus depressor anguli oris",
+    "group": {
+      "pt": "Músculos da expressão facial",
+      "en": "Muscles of facial expression"
+    },
+    "proximalInsertion": {
+      "pt": "Linha oblíqua da mandíbula (contínuo com o platisma)",
+      "en": "Oblique line of the mandible (continuous with the platysma)"
+    },
+    "distalInsertion": {
+      "pt": "Ângulo da boca (modíolo)",
+      "en": "Angle of the mouth (modiolus)"
+    },
+    "innervation": {
+      "pt": "Ramos marginal da mandíbula e bucal do nervo facial (NC VII)",
+      "en": "Marginal mandibular and buccal branches of the facial nerve (CN VII)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria labial inferior (ramo da artéria facial)",
+      "en": "Inferior labial artery (branch of the facial artery)"
+    },
+    "actions": {
+      "pt": "Abaixa o ângulo da boca lateral e inferiormente (expressão de tristeza/desagrado)",
+      "en": "Depresses the angle of the mouth laterally and inferiorly (expression of sadness/displeasure)"
+    },
+    "relations": {
+      "pt": "Situa-se superficialmente ao abaixador do lábio inferior",
+      "en": "Lies superficial to the depressor labii inferioris"
+    },
+    "clinical": {
+      "pt": "Lesão do ramo marginal da mandíbula em cirurgias submandibulares paralisa este músculo e o abaixador do lábio inferior.",
+      "en": "Injury to the marginal mandibular branch during submandibular surgery paralyzes this muscle and the depressor labii inferioris."
+    }
+  },
+  "Depressor labii inferioris": {
+    "pt": "Músculo abaixador do lábio inferior",
+    "en": "Depressor labii inferioris",
+    "la": "Musculus depressor labii inferioris",
+    "group": {
+      "pt": "Músculos da expressão facial",
+      "en": "Muscles of facial expression"
+    },
+    "proximalInsertion": {
+      "pt": "Face lateral da mandíbula entre a sínfise e o forame mentual",
+      "en": "Lateral surface of the mandible between the symphysis and the mental foramen"
+    },
+    "distalInsertion": {
+      "pt": "Pele do lábio inferior, misturando-se ao orbicular da boca",
+      "en": "Skin of the lower lip, blending with the orbicularis oris"
+    },
+    "innervation": {
+      "pt": "Ramos marginal da mandíbula e bucal do nervo facial (NC VII)",
+      "en": "Marginal mandibular and buccal branches of the facial nerve (CN VII)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria labial inferior e artéria mentual",
+      "en": "Inferior labial artery and mental artery"
+    },
+    "actions": {
+      "pt": "Abaixa e everte lateralmente o lábio inferior",
+      "en": "Depresses and laterally everts the lower lip"
+    },
+    "relations": {
+      "pt": "Recobre o forame mentual e o nervo mentual (ramo de V3)",
+      "en": "Overlies the mental foramen and mental nerve (branch of V3)"
+    },
+    "clinical": {
+      "pt": "Lesão iatrogênica do ramo marginal da mandíbula (NC VII) causa assimetria do lábio inferior ao sorrir ou falar.",
+      "en": "Iatrogenic injury to the marginal mandibular branch (CN VII) causes lower lip asymmetry when smiling or speaking."
+    }
+  },
+  "Mentalis muscle": {
+    "pt": "Músculo mentual",
+    "en": "Mentalis muscle",
+    "la": "Musculus mentalis",
+    "group": {
+      "pt": "Músculos da expressão facial",
+      "en": "Muscles of facial expression"
+    },
+    "proximalInsertion": {
+      "pt": "Fossa incisiva da mandíbula",
+      "en": "Incisive fossa of the mandible"
+    },
+    "distalInsertion": {
+      "pt": "Pele do mento (queixo)",
+      "en": "Skin of the chin (mentum)"
+    },
+    "innervation": {
+      "pt": "Ramo marginal da mandíbula do nervo facial (NC VII)",
+      "en": "Marginal mandibular branch of the facial nerve (CN VII)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria labial inferior e artéria mentual",
+      "en": "Inferior labial artery and mental artery"
+    },
+    "actions": {
+      "pt": "Eleva e protrai o lábio inferior e enruga a pele do mento",
+      "en": "Elevates and protrudes the lower lip and wrinkles the skin of the chin"
+    },
+    "relations": {
+      "pt": "Par de pequenos músculos cônicos situados na linha média da mandíbula",
+      "en": "Pair of small conical muscles located at the midline of the mandible"
+    },
+    "clinical": {
+      "pt": "Testado na avaliação do ramo marginal da mandíbula do NC VII.",
+      "en": "Tested when evaluating the marginal mandibular branch of CN VII."
+    }
+  },
+  "Platysma": {
+    "pt": "Músculo platisma",
+    "en": "Platysma",
+    "la": "Platysma",
+    "group": {
+      "pt": "Músculos superficiais do pescoço e expressão facial",
+      "en": "Superficial muscles of the neck and facial expression"
+    },
+    "proximalInsertion": {
+      "pt": "Tela subcutânea e fáscia das regiões peitoral superior e deltóidea (abaixo da clavícula)",
+      "en": "Subcutaneous tissue and fascia of the superior pectoral and deltoid regions (inferior to the clavicle)"
+    },
+    "distalInsertion": {
+      "pt": "Margem inferior da mandíbula, pele da porção inferior da face e ângulo da boca",
+      "en": "Inferior border of the mandible, skin of the lower face, and angle of the mouth"
+    },
+    "innervation": {
+      "pt": "Ramo cervical do nervo facial (NC VII)",
+      "en": "Cervical branch of the facial nerve (CN VII)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias submentual e supraescapular",
+      "en": "Submental and suprascapular arteries"
+    },
+    "actions": {
+      "pt": "Tensiona a pele do pescoço e auxilia no abaixamento da mandíbula e dos ângulos da boca",
+      "en": "Tenses the skin of the neck and assists in depressing the mandible and angles of the mouth"
+    },
+    "relations": {
+      "pt": "Lâmina muscular subcutânea situada diretamente sobre a veia jugular externa e os nervos cutâneos do plexo cervical",
+      "en": "Subcutaneous muscular sheet lying directly superficial to the external jugular vein and cutaneous nerves of the cervical plexus"
+    },
+    "clinical": {
+      "pt": "Nos traumas cervicais penetrantes, a violação do plano do músculo platisma define ferimento cervical profundo com risco às estruturas vasculares e aerodigestivas.",
+      "en": "In penetrating neck trauma, violation of the platysma defines a deep neck wound with risk of injury to major vascular and aerodigestive structures."
+    }
+  },
+  "Superficial part of masseter": {
+    "pt": "Músculo masseter (parte superficial)",
+    "en": "Masseter muscle (superficial part)",
+    "la": "Musculus masseter (pars superficialis)",
+    "group": {
+      "pt": "Músculos da mastigação",
+      "en": "Muscles of mastication"
+    },
+    "proximalInsertion": {
+      "pt": "Processo maxilar do zigomático e dois terços anteriores da margem inferior do arco zigomático",
+      "en": "Maxillary process of the zygomatic bone and anterior two-thirds of the inferior border of the zygomatic arch"
+    },
+    "distalInsertion": {
+      "pt": "Ângulo e metade inferior da face lateral do ramo da mandíbula (tuberosidade massetérica)",
+      "en": "Angle and inferior half of the lateral surface of the mandibular ramus (masseteric tuberosity)"
+    },
+    "innervation": {
+      "pt": "Nervo massetérico (ramo do nervo mandibular, V3)",
+      "en": "Masseteric nerve (branch of the mandibular nerve, V3)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria massetérica (da artéria maxilar), artéria facial transversa e ramo massetérico da facial",
+      "en": "Masseteric artery (from the maxillary artery), transverse facial artery, and masseteric branch of the facial artery"
+    },
+    "actions": {
+      "pt": "Eleva vigorosamente a mandíbula (oclusão dentária) e auxilia na protrusão mandibular",
+      "en": "Powerfully elevates the mandible (dental occlusion) and assists in mandibular protrusion"
+    },
+    "relations": {
+      "pt": "A glândula parótida recobre sua margem posterior e o ducto parotídeo cruza horizontalmente sua face lateral",
+      "en": "The parotid gland overlaps its posterior border and the parotid duct crosses horizontally across its lateral surface"
+    },
+    "clinical": {
+      "pt": "Palpado bilateralmente ao cerrar os dentes para testar a função motora do nervo trigêmeo (V3); hipertrofia associa-se ao bruxismo.",
+      "en": "Palpated bilaterally while clenching the teeth to test the motor function of the trigeminal nerve (V3); hypertrophy is associated with bruxism."
+    }
+  },
+  "Deep part of masseter": {
+    "pt": "Músculo masseter (parte profunda)",
+    "en": "Masseter muscle (deep part)",
+    "la": "Musculus masseter (pars profunda)",
+    "group": {
+      "pt": "Músculos da mastigação",
+      "en": "Muscles of mastication"
+    },
+    "proximalInsertion": {
+      "pt": "Face medial e terço posterior da margem inferior do arco zigomático",
+      "en": "Medial surface and posterior third of the inferior border of the zygomatic arch"
+    },
+    "distalInsertion": {
+      "pt": "Metade superior da face lateral do ramo e processo coronoide da mandíbula",
+      "en": "Superior half of the lateral surface of the ramus and coronoid process of the mandible"
+    },
+    "innervation": {
+      "pt": "Nervo massetérico (nervo mandibular, V3)",
+      "en": "Masseteric nerve (mandibular nerve, V3)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria massetérica (ramo da artéria maxilar)",
+      "en": "Masseteric artery (branch of the maxillary artery)"
+    },
+    "actions": {
+      "pt": "Eleva e retrai a mandíbula",
+      "en": "Elevates and retracts the mandible"
+    },
+    "relations": {
+      "pt": "Fibras mais verticais situadas profundamente à parte superficial, próximas à cápsula da ATM",
+      "en": "More vertically oriented fibers lying deep to the superficial part, close to the TMJ capsule"
+    },
+    "clinical": {
+      "pt": "Participa da estabilidade mandibular e é frequentemente sensível à palpação nas disfunções temporomandibulares (DTM).",
+      "en": "Contributes to mandibular stability and is frequently tender to palpation in temporomandibular disorders (TMD)."
+    }
+  },
+  "Temporalis muscle": {
+    "pt": "Músculo temporal",
+    "en": "Temporalis muscle",
+    "la": "Musculus temporalis",
+    "group": {
+      "pt": "Músculos da mastigação",
+      "en": "Muscles of mastication"
+    },
+    "proximalInsertion": {
+      "pt": "Assoalho da fossa temporal e face profunda da fáscia temporal",
+      "en": "Floor of the temporal fossa and deep surface of the temporal fascia"
+    },
+    "distalInsertion": {
+      "pt": "Ápice, margem anterior e face medial do processo coronoide e margem anterior do ramo da mandíbula",
+      "en": "Apex, anterior border, and medial surface of the coronoid process and anterior border of the mandibular ramus"
+    },
+    "innervation": {
+      "pt": "Nervos temporais profundos (ramos do nervo mandibular, V3)",
+      "en": "Deep temporal nerves (branches of the mandibular nerve, V3)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias temporais profundas (da artéria maxilar) e artéria temporal média (da temporal superficial)",
+      "en": "Deep temporal arteries (from the maxillary artery) and middle temporal artery (from the superficial temporal artery)"
+    },
+    "actions": {
+      "pt": "Fibras anteriores/verticais elevam a mandíbula; fibras posteriores/horizontais retraem a mandíbula",
+      "en": "Anterior/vertical fibers elevate the mandible; posterior/horizontal fibers retract the mandible"
+    },
+    "relations": {
+      "pt": "Seu tendão passa profundamente ao arco zigomático",
+      "en": "Its tendon passes deep to the zygomatic arch"
+    },
+    "clinical": {
+      "pt": "Palpado na fossa temporal para avaliar a divisão motora do NC V (V3); pontos-gatilho causam cefaleia temporal referida.",
+      "en": "Palpated in the temporal fossa to assess the motor division of CN V (V3); trigger points cause referred temporal headache."
+    }
+  },
+  "Superior head of lateral pterygoid muscle": {
+    "pt": "Músculo pterigóideo lateral (cabeça superior)",
+    "en": "Lateral pterygoid muscle (superior head)",
+    "la": "Musculus pterygoideus lateralis (caput superius)",
+    "group": {
+      "pt": "Músculos da mastigação",
+      "en": "Muscles of mastication"
+    },
+    "proximalInsertion": {
+      "pt": "Face e crista infratemporal da asa maior do osso esfenoide",
+      "en": "Infratemporal surface and crest of the greater wing of the sphenoid bone"
+    },
+    "distalInsertion": {
+      "pt": "Cápsula articular e margem anterior do disco articular da ATM (e fóvea pterigóidea)",
+      "en": "Articular capsule and anterior margin of the articular disc of the TMJ (and pterygoid fovea)"
+    },
+    "innervation": {
+      "pt": "Nervo pterigóideo lateral (nervo mandibular, V3)",
+      "en": "Lateral pterygoid nerve (mandibular nerve, V3)"
+    },
+    "bloodSupply": {
+      "pt": "Ramos pterigóideos da artéria maxilar",
+      "en": "Pterygoid branches of the maxillary artery"
+    },
+    "actions": {
+      "pt": "Estabiliza o disco articular durante o fechamento da boca e atua na protrusão mandibular",
+      "en": "Stabilizes the articular disc during mouth closure and assists in mandibular protrusion"
+    },
+    "relations": {
+      "pt": "Situa-se na fossa infratemporal em relação íntima com a artéria maxilar e o nervo mandibular",
+      "en": "Located in the infratemporal fossa in close relation to the maxillary artery and mandibular nerve"
+    },
+    "clinical": {
+      "pt": "Descoordenação ou espasmo associa-se ao deslocamento anterior do disco articular (estalidos na ATM).",
+      "en": "Incoordination or spasm is associated with anterior displacement of the articular disc (TMJ clicking)."
+    }
+  },
+  "Inferior head of lateral pterygoid muscle": {
+    "pt": "Músculo pterigóideo lateral (cabeça inferior)",
+    "en": "Lateral pterygoid muscle (inferior head)",
+    "la": "Musculus pterygoideus lateralis (caput inferius)",
+    "group": {
+      "pt": "Músculos da mastigação",
+      "en": "Muscles of mastication"
+    },
+    "proximalInsertion": {
+      "pt": "Face lateral da lâmina lateral do processo pterigoide",
+      "en": "Lateral surface of the lateral pterygoid plate"
+    },
+    "distalInsertion": {
+      "pt": "Fóvea pterigóidea do colo da mandíbula",
+      "en": "Pterygoid fovea on the neck of the mandible"
+    },
+    "innervation": {
+      "pt": "Nervo pterigóideo lateral (nervo mandibular, V3)",
+      "en": "Lateral pterygoid nerve (mandibular nerve, V3)"
+    },
+    "bloodSupply": {
+      "pt": "Ramos pterigóideos da artéria maxilar",
+      "en": "Pterygoid branches of the maxillary artery"
+    },
+    "actions": {
+      "pt": "Bilateralmente: protrai e abaixa a mandíbula (único músculo da mastigação que abre a boca); Unilateralmente: desvia o mento para o lado oposto (lateralidade)",
+      "en": "Bilaterally: protrudes and depresses the mandible (only muscle of mastication that opens the mouth); Unilaterally: deviates the chin to the opposite side (lateral excursion)"
+    },
+    "relations": {
+      "pt": "O nervo bucal (V3) emerge entre suas cabeças superior e inferior",
+      "en": "The buccal nerve (V3) emerges between its superior and inferior heads"
+    },
+    "clinical": {
+      "pt": "Na lesão unilateral de V3, ao abrir a boca a mandíbula desvia para o lado lesionado pela ação sem oposição do pterigóideo lateral saudável.",
+      "en": "In a unilateral V3 lesion, opening the mouth causes the mandible to deviate toward the injured side due to the unopposed action of the intact contralateral lateral pterygoid."
+    }
+  },
+  "Medial pterygoid muscle": {
+    "pt": "Músculo pterigóideo medial",
+    "en": "Medial pterygoid muscle",
+    "la": "Musculus pterygoideus medialis",
+    "group": {
+      "pt": "Músculos da mastigação",
+      "en": "Muscles of mastication"
+    },
+    "proximalInsertion": {
+      "pt": "Cabeça profunda: face medial da lâmina lateral do processo pterigoide e processo piramidal do palatino; Cabeça superficial: túber da maxila",
+      "en": "Deep head: medial surface of the lateral pterygoid plate and pyramidal process of the palatine bone; Superficial head: maxillary tuberosity"
+    },
+    "distalInsertion": {
+      "pt": "Face medial do ângulo e ramo da mandíbula (abaixo do forame da mandíbula)",
+      "en": "Medial surface of the angle and ramus of the mandible (inferior to the mandibular foramen)"
+    },
+    "innervation": {
+      "pt": "Nervo pterigóideo medial (nervo mandibular, V3)",
+      "en": "Medial pterygoid nerve (mandibular nerve, V3)"
+    },
+    "bloodSupply": {
+      "pt": "Ramos da artéria maxilar e artéria facial",
+      "en": "Branches of the maxillary and facial arteries"
+    },
+    "actions": {
+      "pt": "Eleva e auxilia a protrusão da mandíbula; agindo alternadamente, produz movimentos laterais de trituração",
+      "en": "Elevates and assists in protruding the mandible; acting alternately, produces side-to-side grinding movements"
+    },
+    "relations": {
+      "pt": "Forma com o masseter uma alça muscular (funda pterigomassetérica) ao redor do ângulo mandibular; os nervos lingual e alveolar inferior descem sobre sua face lateral",
+      "en": "Forms a muscular sling (pterygomasseteric sling) with the masseter around the mandibular angle; the lingual and inferior alveolar nerves descend along its lateral surface"
+    },
+    "clinical": {
+      "pt": "Contratura inflamatória após infecções odontogênicas ou bloqueio do nervo alveolar inferior provoca trismo (limitação dolorosa da abertura bucal).",
+      "en": "Inflammatory contracture following odontogenic infections or inferior alveolar nerve block causes trismus (painful limitation of mouth opening)."
+    }
+  },
+  "Levator palpebrae superioris": {
+    "pt": "Músculo levantador da pálpebra superior",
+    "en": "Levator palpebrae superioris",
+    "la": "Musculus levator palpebrae superioris",
+    "group": {
+      "pt": "Órbita e pálpebras",
+      "en": "Orbit and eyelids"
+    },
+    "proximalInsertion": {
+      "pt": "Face inferior da asa menor do esfenoide, anterior e superiormente ao canal óptico",
+      "en": "Inferior surface of the lesser wing of the sphenoid, anterior and superior to the optic canal"
+    },
+    "distalInsertion": {
+      "pt": "Tarso superior e pele da pálpebra superior (via aponeurose levantadora)",
+      "en": "Superior tarsus and skin of the upper eyelid (via the levator aponeurosis)"
+    },
+    "innervation": {
+      "pt": "Ramo superior do nervo oculomotor (NC III); sua lâmina lisa associada (m. tarsal superior de Müller) recebe fibras simpáticas",
+      "en": "Superior division of the oculomotor nerve (CN III); its associated smooth muscle layer (superior tarsal muscle of Müller) receives sympathetic fibers"
+    },
+    "bloodSupply": {
+      "pt": "Artéria oftálmica",
+      "en": "Ophthalmic artery"
+    },
+    "actions": {
+      "pt": "Eleva a pálpebra superior",
+      "en": "Elevates the upper eyelid"
+    },
+    "relations": {
+      "pt": "Situa-se diretamente acima do músculo reto superior no teto da órbita",
+      "en": "Lies directly superior to the superior rectus muscle in the roof of the orbit"
+    },
+    "clinical": {
+      "pt": "Lesão do NC III provoca ptose palpebral severa (pálpebra caída); lesão simpática (síndrome de Horner) gera ptose discreta por falência do músculo tarsal superior.",
+      "en": "CN III lesion causes severe ptosis (drooping eyelid); sympathetic lesion (Horner's syndrome) produces mild ptosis due to paralysis of the superior tarsal muscle."
+    }
+  },
+  "Superior rectus muscle": {
+    "pt": "Músculo reto superior",
+    "en": "Superior rectus muscle",
+    "la": "Musculus rectus superior",
+    "group": {
+      "pt": "Músculos extrínsecos do bulbo do olho",
+      "en": "Extraocular muscles"
+    },
+    "proximalInsertion": {
+      "pt": "Anel tendíneo comum (de Zinn) no ápice da órbita",
+      "en": "Common tendinous ring (annulus of Zinn) at the orbital apex"
+    },
+    "distalInsertion": {
+      "pt": "Face superior da esclera, posteriormente à junção esclerocorneal",
+      "en": "Superior aspect of the sclera, posterior to the corneoscleral junction"
+    },
+    "innervation": {
+      "pt": "Ramo superior do nervo oculomotor (NC III)",
+      "en": "Superior division of the oculomotor nerve (CN III)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria oftálmica (ramos musculares)",
+      "en": "Ophthalmic artery (muscular branches)"
+    },
+    "actions": {
+      "pt": "Eleva (principal ação com o olho abduzido), aduz e roda medialmente (intorção) o bulbo do olho",
+      "en": "Elevates (primary action with the eye abducted), adducts, and medially rotates (intorts) the eyeball"
+    },
+    "relations": {
+      "pt": "Situa-se imediatamente abaixo do levantador da pálpebra superior",
+      "en": "Lies immediately inferior to the levator palpebrae superioris"
+    },
+    "clinical": {
+      "pt": "Avaliado clinicamente pedindo ao paciente que olhe para fora (abdução) e depois para cima.",
+      "en": "Tested clinically by asking the patient to look laterally (abduction) and then upward."
+    }
+  },
+  "Inferior rectus muscle": {
+    "pt": "Músculo reto inferior",
+    "en": "Inferior rectus muscle",
+    "la": "Musculus rectus inferior",
+    "group": {
+      "pt": "Músculos extrínsecos do bulbo do olho",
+      "en": "Extraocular muscles"
+    },
+    "proximalInsertion": {
+      "pt": "Anel tendíneo comum (de Zinn)",
+      "en": "Common tendinous ring (annulus of Zinn)"
+    },
+    "distalInsertion": {
+      "pt": "Face inferior da esclera, posteriormente à junção esclerocorneal",
+      "en": "Inferior aspect of the sclera, posterior to the corneoscleral junction"
+    },
+    "innervation": {
+      "pt": "Ramo inferior do nervo oculomotor (NC III)",
+      "en": "Inferior division of the oculomotor nerve (CN III)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria oftálmica e artéria infraorbital",
+      "en": "Ophthalmic artery and infraorbital artery"
+    },
+    "actions": {
+      "pt": "Abaixa (principal ação com o olho abduzido), aduz e roda lateralmente (extorção) o bulbo do olho",
+      "en": "Depresses (primary action with the eye abducted), adducts, and laterally rotates (extorts) the eyeball"
+    },
+    "relations": {
+      "pt": "Repousa diretamente sobre o assoalho fino da órbita (teto do seio maxilar)",
+      "en": "Rests directly on the thin orbital floor (roof of the maxillary sinus)"
+    },
+    "clinical": {
+      "pt": "Em fraturas por 'explosão' (blow-out) do assoalho orbital, o reto inferior pode ficar encarcerado, causando diplopia e restrição do olhar para cima.",
+      "en": "In orbital floor 'blow-out' fractures, the inferior rectus may become entrapped, causing diplopia and restricted upward gaze."
+    }
+  },
+  "Medial rectus muscle": {
+    "pt": "Músculo reto medial",
+    "en": "Medial rectus muscle",
+    "la": "Musculus rectus medialis",
+    "group": {
+      "pt": "Músculos extrínsecos do bulbo do olho",
+      "en": "Extraocular muscles"
+    },
+    "proximalInsertion": {
+      "pt": "Anel tendíneo comum (de Zinn)",
+      "en": "Common tendinous ring (annulus of Zinn)"
+    },
+    "distalInsertion": {
+      "pt": "Face medial da esclera, posteriormente à junção esclerocorneal",
+      "en": "Medial aspect of the sclera, posterior to the corneoscleral junction"
+    },
+    "innervation": {
+      "pt": "Ramo inferior do nervo oculomotor (NC III)",
+      "en": "Inferior division of the oculomotor nerve (CN III)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria oftálmica",
+      "en": "Ophthalmic artery"
+    },
+    "actions": {
+      "pt": "Aduz o bulbo do olho (movimento puro no plano horizontal)",
+      "en": "Adducts the eyeball (pure movement in the horizontal plane)"
+    },
+    "relations": {
+      "pt": "Maior músculo extrínseco do olho, adjacente à lâmina orbital do etmoide",
+      "en": "Largest extraocular muscle, adjacent to the orbital plate of the ethmoid bone"
+    },
+    "clinical": {
+      "pt": "Na paralisia do NC III, o olho desvia para baixo e para fora ('down and out') pela ação sem oposição do reto lateral (NC VI) e oblíquo superior (NC IV).",
+      "en": "In CN III palsy, the eye deviates 'down and out' due to the unopposed action of the lateral rectus (CN VI) and superior oblique (CN IV)."
+    }
+  },
+  "Lateral rectus muscle": {
+    "pt": "Músculo reto lateral",
+    "en": "Lateral rectus muscle",
+    "la": "Musculus rectus lateralis",
+    "group": {
+      "pt": "Músculos extrínsecos do bulbo do olho",
+      "en": "Extraocular muscles"
+    },
+    "proximalInsertion": {
+      "pt": "Anel tendíneo comum (de Zinn) cruzando a fissura orbital superior",
+      "en": "Common tendinous ring (annulus of Zinn), bridging the superior orbital fissure"
+    },
+    "distalInsertion": {
+      "pt": "Face lateral da esclera, posteriormente à junção esclerocorneal",
+      "en": "Lateral aspect of the sclera, posterior to the corneoscleral junction"
+    },
+    "innervation": {
+      "pt": "Nervo abducente (NC VI)",
+      "en": "Abducens nerve (CN VI)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria oftálmica e artéria lacrimal",
+      "en": "Ophthalmic artery and lacrimal artery"
+    },
+    "actions": {
+      "pt": "Abduz o bulbo do olho (movimento puro para fora)",
+      "en": "Abducts the eyeball (pure outward movement)"
+    },
+    "relations": {
+      "pt": "O nervo abducente penetra diretamente em sua face medial dentro da órbita",
+      "en": "The abducens nerve enters directly into its medial surface within the orbit"
+    },
+    "clinical": {
+      "pt": "Lesão do NC VI (frequente na hipertensão intracraniana ou trombose do seio cavernoso) causa estrabismo convergente e diplopia horizontal ao olhar para o lado afetado.",
+      "en": "CN VI injury (common in intracranial hypertension or cavernous sinus thrombosis) causes convergent strabismus and horizontal diplopia on gaze toward the affected side."
+    }
+  },
+  "Superior oblique muscle": {
+    "pt": "Músculo oblíquo superior",
+    "en": "Superior oblique muscle",
+    "la": "Musculus obliquus superior",
+    "group": {
+      "pt": "Músculos extrínsecos do bulbo do olho",
+      "en": "Extraocular muscles"
+    },
+    "proximalInsertion": {
+      "pt": "Corpo do esfenoide, superomedialmente ao canal óptico",
+      "en": "Body of the sphenoid bone, superomedial to the optic canal"
+    },
+    "distalInsertion": {
+      "pt": "Seu tendão passa pela tróclea fibrocartilagínea e insere-se na face posterossuperior lateral da esclera",
+      "en": "Its tendon passes through the fibrocartilaginous trochlea and inserts onto the posterosuperior lateral sclera"
+    },
+    "innervation": {
+      "pt": "Nervo troclear (NC IV)",
+      "en": "Trochlear nerve (CN IV)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria oftálmica",
+      "en": "Ophthalmic artery"
+    },
+    "actions": {
+      "pt": "Roda medialmente (intorção), abaixa (principalmente com o olho aduzido) e abduz o bulbo do olho",
+      "en": "Medially rotates (intorts), depresses (primarily when the eye is adducted), and abducts the eyeball"
+    },
+    "relations": {
+      "pt": "Seu tendão reflete-se em ângulo agudo na tróclea e passa sob o reto superior",
+      "en": "Its tendon turns at an acute angle through the trochlea and passes inferior to the superior rectus"
+    },
+    "clinical": {
+      "pt": "Na paralisia do NC IV, o paciente relata diplopia vertical ao descer escadas ou ler e tende a inclinar a cabeça para o lado oposto à lesão para compensar a extorção.",
+      "en": "In CN IV palsy, patients report vertical diplopia when walking downstairs or reading and tend to tilt the head away from the affected side to compensate for extorsion."
+    }
+  },
+  "Inferior oblique muscle": {
+    "pt": "Músculo oblíquo inferior",
+    "en": "Inferior oblique muscle",
+    "la": "Musculus obliquus inferior",
+    "group": {
+      "pt": "Músculos extrínsecos do bulbo do olho",
+      "en": "Extraocular muscles"
+    },
+    "proximalInsertion": {
+      "pt": "Porção anteromedial do assoalho da órbita (maxila, lateral ao canal lacrimonasal)",
+      "en": "Anteromedial floor of the orbit (maxilla, lateral to the nasolacrimal canal)"
+    },
+    "distalInsertion": {
+      "pt": "Face posteroinferior lateral da esclera, profundamente ao reto lateral",
+      "en": "Posteroinferior lateral aspect of the sclera, deep to the lateral rectus"
+    },
+    "innervation": {
+      "pt": "Ramo inferior do nervo oculomotor (NC III)",
+      "en": "Inferior division of the oculomotor nerve (CN III)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria oftálmica e artéria infraorbital",
+      "en": "Ophthalmic artery and infraorbital artery"
+    },
+    "actions": {
+      "pt": "Roda lateralmente (extorção), eleva (especialmente com o olho aduzido) e abduz o bulbo do olho",
+      "en": "Laterally rotates (extorts), elevates (especially when the eye is adducted), and abducts the eyeball"
+    },
+    "relations": {
+      "pt": "Único músculo extrínseco do bulbo do olho que se origina na porção anterior da órbita (não no ápice/anel tendíneo)",
+      "en": "Only extraocular muscle originating from the anterior orbit (rather than the orbital apex/tendinous ring)"
+    },
+    "clinical": {
+      "pt": "Testado pedindo ao paciente que aduza o olho (olhar medialmente) e depois olhe para cima.",
+      "en": "Tested by asking the patient to adduct the eye (look medially) and then look upward."
+    }
+  },
+  "Common tendinous ring": {
+    "pt": "Anel tendíneo comum (de Zinn)",
+    "en": "Common tendinous ring",
+    "la": "Anulus tendineus communis",
+    "group": {
+      "pt": "Órbita e conteúdo",
+      "en": "Orbit and contents"
+    },
+    "proximalInsertion": {
+      "pt": "Ápice da órbita ao redor do canal óptico e porção medial da fissura orbital superior",
+      "en": "Apex of the orbit surrounding the optic canal and medial part of the superior orbital fissure"
+    },
+    "distalInsertion": {
+      "pt": "Origina os quatro músculos retos do bulbo do olho (superior, inferior, medial e lateral)",
+      "en": "Gives origin to the four rectus muscles of the eyeball (superior, inferior, medial, and lateral)"
+    },
+    "innervation": {
+      "pt": "Estruturas que o atravessam: NC II, divisões superior e inferior do NC III, nervo nasociliar (V1) e NC VI",
+      "en": "Structures traversing it: CN II, superior and inferior divisions of CN III, nasociliary nerve (V1), and CN VI"
+    },
+    "bloodSupply": {
+      "pt": "Artéria oftálmica (atravessa o anel junto ao nervo óptico)",
+      "en": "Ophthalmic artery (traverses the ring alongside the optic nerve)"
+    },
+    "actions": {
+      "pt": "Ancoragem fibrosa central para o cone muscular extrínseco do olho",
+      "en": "Central fibrous anchor for the extraocular muscle cone"
+    },
+    "relations": {
+      "pt": "Os nervos troclear (NC IV), frontal e lacrimal passam pela fissura orbital superior fora do anel tendíneo",
+      "en": "The trochlear (CN IV), frontal, and lacrimal nerves pass through the superior orbital fissure outside the tendinous ring"
+    },
+    "clinical": {
+      "pt": "Processos inflamatórios ou tumorais no ápice orbital comprimem múltiplas estruturas dentro do anel, gerando síndrome do ápice orbital (perda visual + oftalmoplegia).",
+      "en": "Inflammatory or neoplastic lesions at the orbital apex compress multiple structures within the ring, causing orbital apex syndrome (visual loss + ophthalmoplegia)."
+    }
+  },
+  "Trochlea of superior oblique muscle": {
+    "pt": "Tróclea do músculo oblíquo superior",
+    "en": "Trochlea of superior oblique muscle",
+    "la": "Trochlea musculi obliqui superioris",
+    "group": {
+      "pt": "Órbita e conteúdo",
+      "en": "Orbit and contents"
+    },
+    "proximalInsertion": {
+      "pt": "Fóvea troclear na porção superomedial do osso frontal",
+      "en": "Trochlear fovea on the superomedial part of the frontal bone"
+    },
+    "distalInsertion": {
+      "pt": "Polia fibrocartilagínea revestida por bainha sinovial que redireciona o tendão do oblíquo superior",
+      "en": "Fibrocartilaginous pulley lined by a synovial sheath that redirects the superior oblique tendon"
+    },
+    "innervation": {
+      "pt": "Ramos sensitivos do nervo supratroclear (V1)",
+      "en": "Sensory branches of the supratrochlear nerve (V1)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria supratroclear (ramo da oftálmica)",
+      "en": "Supratrochlear artery (branch of the ophthalmic artery)"
+    },
+    "actions": {
+      "pt": "Muda o vetor de tração do oblíquo superior para a direção posterolateral sobre o bulbo do olho",
+      "en": "Redirects the line of pull of the superior oblique posterolaterally onto the eyeball"
+    },
+    "relations": {
+      "pt": "Localizada no quadrante superomedial anterior da órbita",
+      "en": "Located in the anterior superomedial quadrant of the orbit"
+    },
+    "clinical": {
+      "pt": "Inflamação ou fibrose local restringe o deslizamento do tendão, causando a síndrome de Brown (incapacidade de elevar o olho em adução).",
+      "en": "Local inflammation or fibrosis restricts tendon gliding, causing Brown syndrome (inability to elevate the eye in adduction)."
+    }
+  },
+  "Superior tarsus": {
+    "pt": "Tarso superior",
+    "en": "Superior tarsus",
+    "la": "Tarsus superior",
+    "group": {
+      "pt": "Pálpebras",
+      "en": "Eyelids"
+    },
+    "proximalInsertion": {
+      "pt": "Ancorado aos ligamentos palpebrais medial e lateral e ao septo orbital",
+      "en": "Anchored to the medial and lateral palpebral ligaments and the orbital septum"
+    },
+    "distalInsertion": {
+      "pt": "Recebe a aponeurose do levantador da pálpebra superior e o músculo tarsal superior (de Müller)",
+      "en": "Receives the aponeurosis of the levator palpebrae superioris and the superior tarsal muscle (of Müller)"
+    },
+    "innervation": {
+      "pt": "Ramos palpebrais do nervo oftálmico (V1)",
+      "en": "Palpebral branches of the ophthalmic nerve (V1)"
+    },
+    "bloodSupply": {
+      "pt": "Arcos arteriais palpebrais superior e marginal",
+      "en": "Superior and marginal palpebral arterial arcades"
+    },
+    "actions": {
+      "pt": "Lâmina de tecido conjuntivo denso que confere rigidez e curvatura à pálpebra superior",
+      "en": "Dense connective tissue plate providing structural rigidity and curvature to the upper eyelid"
+    },
+    "relations": {
+      "pt": "Abriga em seu interior as glândulas tarsais (de Meibomius), responsáveis pela camada lipídica do filme lacrimal",
+      "en": "Houses the tarsal (Meibomian) glands, which secrete the lipid layer of the tear film"
+    },
+    "clinical": {
+      "pt": "Obstrução inflamatória crônica de uma glândula tarsal origina o calázio; eversão do tarso superior é manobra padrão para pesquisar corpos estranhos oculares.",
+      "en": "Chronic inflammatory obstruction of a tarsal gland produces a chalazion; eversion of the superior tarsus is standard practice to inspect for ocular foreign bodies."
+    }
+  },
+  "Inferior tarsus": {
+    "pt": "Tarso inferior",
+    "en": "Inferior tarsus",
+    "la": "Tarsus inferior",
+    "group": {
+      "pt": "Pálpebras",
+      "en": "Eyelids"
+    },
+    "proximalInsertion": {
+      "pt": "Ancorado aos ligamentos palpebrais medial e lateral e ao septo orbital",
+      "en": "Anchored to the medial and lateral palpebral ligaments and the orbital septum"
+    },
+    "distalInsertion": {
+      "pt": "Sustenta a margem livre da pálpebra inferior",
+      "en": "Supports the free margin of the lower eyelid"
+    },
+    "innervation": {
+      "pt": "Ramos palpebrais do nervo infraorbital (V2)",
+      "en": "Palpebral branches of the infraorbital nerve (V2)"
+    },
+    "bloodSupply": {
+      "pt": "Arco arterial palpebral inferior",
+      "en": "Inferior palpebral arterial arcade"
+    },
+    "actions": {
+      "pt": "Mantém o formato e a aposição da pálpebra inferior contra o bulbo do olho",
+      "en": "Maintains the contour and apposition of the lower eyelid against the eyeball"
+    },
+    "relations": {
+      "pt": "Menor em altura que o tarso superior; contém as glândulas tarsais inferiores",
+      "en": "Shorter in vertical height than the superior tarsus; contains the inferior tarsal glands"
+    },
+    "clinical": {
+      "pt": "A frouxidão senil dos tendões cantais ligados ao tarso inferior causa ectrópio (eversão) ou entrópio (inversão) palpebral.",
+      "en": "Age-related laxity of the canthal tendons attached to the inferior tarsus leads to ectropion (eversion) or entropion (inversion) of the eyelid."
+    }
+  },
+  "Genioglossus muscle": {
+    "pt": "Músculo genioglosso",
+    "en": "Genioglossus muscle",
+    "la": "Musculus genioglossus",
+    "group": {
+      "pt": "Músculos extrínsecos da língua",
+      "en": "Extrinsic muscles of the tongue"
+    },
+    "proximalInsertion": {
+      "pt": "Espinha geniana superior na face posterior da sínfise da mandíbula",
+      "en": "Superior mental spine (genial tubercle) on the posterior surface of the mandibular symphysis"
+    },
+    "distalInsertion": {
+      "pt": "Dorso da língua (do ápice à base) e corpo do osso hioide",
+      "en": "Dorsum of the tongue (from apex to base) and body of the hyoid bone"
+    },
+    "innervation": {
+      "pt": "Nervo hipoglosso (NC XII)",
+      "en": "Hypoglossal nerve (CN XII)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias sublingual e submentual",
+      "en": "Sublingual and submental arteries"
+    },
+    "actions": {
+      "pt": "Protrai a língua (fibras posteriores) e abaixa sua parte central (fibras anteriores)",
+      "en": "Protrudes the tongue (posterior fibers) and depresses its central part (anterior fibers)"
+    },
+    "relations": {
+      "pt": "Forma a maior massa muscular em leque da língua acima do genio-hióideo",
+      "en": "Forms the largest fan-shaped muscular mass of the tongue superior to the geniohyoid"
+    },
+    "clinical": {
+      "pt": "Usado no exame do NC XII: na lesão unilateral, a língua protrusa desvia para o lado da lesão ('lambe a lesão'); sob anestesia geral, seu relaxamento causa queda da base da língua e obstrução da via aérea.",
+      "en": "Used to test CN XII: in a unilateral lesion, the protruded tongue deviates toward the injured side ('licks the lesion'); under general anesthesia, its relaxation allows the tongue base to fall posteriorly and obstruct the airway."
+    }
+  },
+  "Hyoglossus muscle": {
+    "pt": "Músculo hioglosso",
+    "en": "Hyoglossus muscle",
+    "la": "Musculus hyoglossus",
+    "group": {
+      "pt": "Músculos extrínsecos da língua",
+      "en": "Extrinsic muscles of the tongue"
+    },
+    "proximalInsertion": {
+      "pt": "Corpo e corno maior do osso hioide",
+      "en": "Body and greater horn of the hyoid bone"
+    },
+    "distalInsertion": {
+      "pt": "Partes lateral e inferior da língua",
+      "en": "Lateral and inferior aspects of the tongue"
+    },
+    "innervation": {
+      "pt": "Nervo hipoglosso (NC XII)",
+      "en": "Hypoglossal nerve (CN XII)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria lingual (sublingual) e artéria submentual",
+      "en": "Lingual (sublingual) artery and submental artery"
+    },
+    "actions": {
+      "pt": "Abaixa e retrai a língua",
+      "en": "Depresses and retracts the tongue"
+    },
+    "relations": {
+      "pt": "Marco anatômico clássico da região submandibular: o nervo lingual, ducto submandibular e nervo hipoglosso passam lateralmente a ele, enquanto a artéria lingual passa profundamente (medialmente)",
+      "en": "Classic anatomical landmark of the submandibular region: the lingual nerve, submandibular duct, and hypoglossal nerve pass lateral to it, whereas the lingual artery passes deep (medial) to it"
+    },
+    "clinical": {
+      "pt": "Serve de plano de separação cirúrgica entre a artéria lingual profunda e o nervo hipoglosso superficial.",
+      "en": "Serves as a surgical plane separating the deep lingual artery from the superficial hypoglossal nerve."
+    }
+  },
+  "Anterior belly of digastric muscle": {
+    "pt": "Músculo digástrico (ventre anterior)",
+    "en": "Digastric muscle (anterior belly)",
+    "la": "Musculus digastricus (venter anterior)",
+    "group": {
+      "pt": "Músculos supra-hióideos",
+      "en": "Suprahyoid muscles"
+    },
+    "proximalInsertion": {
+      "pt": "Fossa digástrica na margem inferior da mandíbula",
+      "en": "Digastric fossa on the inferior border of the mandible"
+    },
+    "distalInsertion": {
+      "pt": "Tendão intermédio fixado ao corpo e corno maior do osso hioide por alça fibrosa",
+      "en": "Intermediate tendon tethered to the body and greater horn of the hyoid bone by a fibrous sling"
+    },
+    "innervation": {
+      "pt": "Nervo milo-hióideo (ramo do nervo mandibular, V3)",
+      "en": "Mylohyoid nerve (branch of the mandibular nerve, V3)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria submentual (ramo da artéria facial)",
+      "en": "Submental artery (branch of the facial artery)"
+    },
+    "actions": {
+      "pt": "Abaixa a mandíbula contra resistência (abre a boca) quando o hioide está fixo; eleva o hioide na deglutição",
+      "en": "Depresses the mandible against resistance (opens the mouth) when the hyoid is fixed; elevates the hyoid during swallowing"
+    },
+    "relations": {
+      "pt": "Delimita os trígonos submentual e submandibular no pescoço, repousando sobre o milo-hióideo",
+      "en": "Borders the submental and submandibular triangles of the neck, resting on the mylohyoid"
+    },
+    "clinical": {
+      "pt": "Derivado do 1º arco faríngeo (por isso inervado por V3), ao contrário do ventre posterior (2º arco, NC VII).",
+      "en": "Derived from the 1st pharyngeal arch (hence innervated by V3), unlike the posterior belly (2nd arch, CN VII)."
+    }
+  },
+  "Posterior belly of digastric muscle": {
+    "pt": "Músculo digástrico (ventre posterior)",
+    "en": "Digastric muscle (posterior belly)",
+    "la": "Musculus digastricus (venter posterior)",
+    "group": {
+      "pt": "Músculos supra-hióideos",
+      "en": "Suprahyoid muscles"
+    },
+    "proximalInsertion": {
+      "pt": "Incisura mastóidea do osso temporal",
+      "en": "Mastoid notch of the temporal bone"
+    },
+    "distalInsertion": {
+      "pt": "Tendão intermédio no osso hioide (perfurando o tendão do estilo-hióideo)",
+      "en": "Intermediate tendon at the hyoid bone (piercing the stylohyoid tendon)"
+    },
+    "innervation": {
+      "pt": "Ramo digástrico do nervo facial (NC VII)",
+      "en": "Digastric branch of the facial nerve (CN VII)"
+    },
+    "bloodSupply": {
+      "pt": "Ramos das artérias auricular posterior e occipital",
+      "en": "Branches of the posterior auricular and occipital arteries"
+    },
+    "actions": {
+      "pt": "Eleva e retrai o osso hioide e a base da língua durante a deglutição",
+      "en": "Elevates and retracts the hyoid bone and tongue base during swallowing"
+    },
+    "relations": {
+      "pt": "Marco cirúrgico essencial no pescoço: recobre a artéria carótida externa/interna, veia jugular interna e nervos cranianos IX, X, XI e XII",
+      "en": "Essential surgical landmark in the neck: overlies the external and internal carotid arteries, internal jugular vein, and cranial nerves IX, X, XI, and XII"
+    },
+    "clinical": {
+      "pt": "Referência anatômica na cirurgia cervical e parotídea — grandes vasos e nervos profundos ficam imediatamente mediais a ele.",
+      "en": "Key anatomical landmark in neck dissection and parotid surgery — major deep vessels and nerves lie immediately medial to it."
+    }
+  },
+  "Intermediate tendon of digastric muscle": {
+    "pt": "Tendão intermédio do músculo digástrico",
+    "en": "Intermediate tendon of digastric muscle",
+    "la": "Tendo intermedius musculi digastrici",
+    "group": {
+      "pt": "Músculos supra-hióideos",
+      "en": "Suprahyoid muscles"
+    },
+    "proximalInsertion": {
+      "pt": "Une os ventres posterior e anterior do músculo digástrico",
+      "en": "Connects the posterior and anterior bellies of the digastric muscle"
+    },
+    "distalInsertion": {
+      "pt": "Preso ao corpo e corno maior do osso hioide por uma alça (polia) fibrosa",
+      "en": "Anchored to the body and greater horn of the hyoid bone by a fibrous sling (pulley)"
+    },
+    "innervation": {
+      "pt": "Relaciona os dois ventres de dupla inervação (V3 anterior e NC VII posterior)",
+      "en": "Links the two dually innervated bellies (V3 anteriorly and CN VII posteriorly)"
+    },
+    "bloodSupply": {
+      "pt": "Ramos das artérias facial e lingual",
+      "en": "Branches of the facial and lingual arteries"
+    },
+    "actions": {
+      "pt": "Permite mudança de direção da tração muscular para elevar o osso hioide ou abrir a mandíbula",
+      "en": "Redirects muscular traction to elevate the hyoid bone or depress the mandible"
+    },
+    "relations": {
+      "pt": "Atravessa a bifurcação distal do músculo estilo-hióideo e forma o limite inferior do trígono submandibular",
+      "en": "Passes through the split distal tendon of the stylohyoid and forms the inferior border of the submandibular triangle"
+    },
+    "clinical": {
+      "pt": "Referência anatômica durante a excisão da glândula submandibular para proteger o nervo hipoglosso logo abaixo dele.",
+      "en": "Anatomical landmark during submandibular gland excision to protect the hypoglossal nerve lying just deep to it."
+    }
+  },
+  "Stylohyoid muscle": {
+    "pt": "Músculo estilo-hióideo",
+    "en": "Stylohyoid muscle",
+    "la": "Musculus stylohyoideus",
+    "group": {
+      "pt": "Músculos supra-hióideos",
+      "en": "Suprahyoid muscles"
+    },
+    "proximalInsertion": {
+      "pt": "Face posterior do processo estiloide do osso temporal",
+      "en": "Posterior surface of the styloid process of the temporal bone"
+    },
+    "distalInsertion": {
+      "pt": "Corpo do osso hioide na junção com o corno maior (bifurcando-se ao redor do tendão intermédio do digástrico)",
+      "en": "Body of the hyoid bone at its junction with the greater horn (splitting around the intermediate tendon of the digastric)"
+    },
+    "innervation": {
+      "pt": "Ramo estilo-hióideo do nervo facial (NC VII)",
+      "en": "Stylohyoid branch of the facial nerve (CN VII)"
+    },
+    "bloodSupply": {
+      "pt": "Ramos musculares das artérias facial e occipital",
+      "en": "Muscular branches of the facial and occipital arteries"
+    },
+    "actions": {
+      "pt": "Eleva e retrai o osso hioide, alongando o assoalho da boca na deglutição",
+      "en": "Elevates and retracts the hyoid bone, elongating the floor of the mouth during swallowing"
+    },
+    "relations": {
+      "pt": "Corre paralelamente e anteriormente ao ventre posterior do digástrico",
+      "en": "Runs parallel and anterior to the posterior belly of the digastric"
+    },
+    "clinical": {
+      "pt": "Compõe o 'ramalhete de Riolan' (junto ao estiloglosso e estilofaríngeo), ajudando a orientar a dissecção cervical alta.",
+      "en": "Forms part of Riolan's bouquet (with styloglossus and stylopharyngeus), helping guide high cervical dissection."
+    }
+  },
+  "Mylohyoid muscle": {
+    "pt": "Músculo milo-hióideo",
+    "en": "Mylohyoid muscle",
+    "la": "Musculus mylohyoideus",
+    "group": {
+      "pt": "Músculos supra-hióideos (assoalho da boca)",
+      "en": "Suprahyoid muscles (floor of the mouth)"
+    },
+    "proximalInsertion": {
+      "pt": "Linha milo-hióidea em toda a face interna do corpo da mandíbula",
+      "en": "Mylohyoid line along the entire inner aspect of the mandibular body"
+    },
+    "distalInsertion": {
+      "pt": "Rafe milo-hióidea mediana e face anterior do corpo do osso hioide",
+      "en": "Midline mylohyoid raphe and anterior surface of the body of the hyoid bone"
+    },
+    "innervation": {
+      "pt": "Nervo milo-hióideo (ramo do nervo alveolar inferior, V3)",
+      "en": "Mylohyoid nerve (branch of the inferior alveolar nerve, V3)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria sublingual (da lingual) e artéria submentual (da facial)",
+      "en": "Sublingual artery (from the lingual artery) and submental artery (from the facial artery)"
+    },
+    "actions": {
+      "pt": "Forma o diafragma muscular do assoalho da boca, eleva o hioide e a língua na deglutição e abaixa a mandíbula",
+      "en": "Forms the muscular diaphragm of the floor of the mouth, elevates the hyoid and tongue during swallowing, and depresses the mandible"
+    },
+    "relations": {
+      "pt": "Divide os espaços sublingual (acima) e submandibular (abaixo); a glândula submandibular contorna sua margem posterior livre",
+      "en": "Divides the sublingual space (above) from the submandibular space (below); the submandibular gland wraps around its free posterior border"
+    },
+    "clinical": {
+      "pt": "Determina a via de drenagem de infecções dentárias: raízes acima da linha milo-hióidea drenam para o espaço sublingual; as abaixo drenam para o espaço submandibular (risco de angina de Ludwig).",
+      "en": "Determines the spread of odontogenic infections: tooth roots above the mylohyoid line drain into the sublingual space, whereas those below drain into the submandibular space (risk of Ludwig's angina)."
+    }
+  },
+  "Geniohyoid muscle": {
+    "pt": "Músculo genio-hióideo",
+    "en": "Geniohyoid muscle",
+    "la": "Musculus geniohyoideus",
+    "group": {
+      "pt": "Músculos supra-hióideos",
+      "en": "Suprahyoid muscles"
+    },
+    "proximalInsertion": {
+      "pt": "Espinha geniana inferior na face posterior da sínfise mandibular",
+      "en": "Inferior mental spine on the posterior surface of the mandibular symphysis"
+    },
+    "distalInsertion": {
+      "pt": "Face anterior do corpo do osso hioide",
+      "en": "Anterior surface of the body of the hyoid bone"
+    },
+    "innervation": {
+      "pt": "Fibras do nervo espinal C1 carreadas pelo nervo hipoglosso (NC XII)",
+      "en": "C1 spinal nerve fibers hitchhiking via the hypoglossal nerve (CN XII)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria sublingual (ramo da artéria lingual)",
+      "en": "Sublingual artery (branch of the lingual artery)"
+    },
+    "actions": {
+      "pt": "Traciona o osso hioide anterossuperiormente (encurtando o assoalho da boca e abrindo a faringe na deglutição) e abaixa a mandíbula",
+      "en": "Draws the hyoid bone anterosuperiorly (shortening the floor of the mouth and widening the pharynx during swallowing) and depresses the mandible"
+    },
+    "relations": {
+      "pt": "Situa-se diretamente entre o milo-hióideo (abaixo) e o genioglosso (acima)",
+      "en": "Lies directly between the mylohyoid (inferiorly) and the genioglossus (superiorly)"
+    },
+    "clinical": {
+      "pt": "Exceção clássica de prova: único supra-hióideo inervado por C1 via nervo hipoglosso.",
+      "en": "Classic exam exception: the only suprahyoid muscle innervated by C1 via the hypoglossal nerve."
+    }
+  },
+  "Sternohyoid muscle": {
+    "pt": "Músculo esterno-hióideo",
+    "en": "Sternohyoid muscle",
+    "la": "Musculus sternohyoideus",
+    "group": {
+      "pt": "Músculos infra-hióideos (camada superficial)",
+      "en": "Infrahyoid muscles (superficial layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Face posterior do manúbrio do esterno, ligamento esternoclavicular posterior e extremidade medial da clavícula",
+      "en": "Posterior surface of the manubrium of the sternum, posterior sternoclavicular ligament, and medial end of the clavicle"
+    },
+    "distalInsertion": {
+      "pt": "Parte medial da margem inferior do corpo do osso hioide",
+      "en": "Medial part of the inferior border of the body of the hyoid bone"
+    },
+    "innervation": {
+      "pt": "Alça cervical (C1–C3)",
+      "en": "Ansa cervicalis (C1–C3)"
+    },
+    "bloodSupply": {
+      "pt": "Ramos da artéria tireóidea superior e ramo hióideo da artéria lingual",
+      "en": "Branches of the superior thyroid artery and hyoid branch of the lingual artery"
+    },
+    "actions": {
+      "pt": "Abaixa e estabiliza o osso hioide e a laringe após a deglutição",
+      "en": "Depresses and stabilizes the hyoid bone and larynx after swallowing"
+    },
+    "relations": {
+      "pt": "Músculo em fita superficial que recobre o esternotireóideo e a glândula tireoide; afastado lateralmente na linha mediana durante traqueostomia e tireoidectomia",
+      "en": "Superficial strap muscle overlying the sternothyroid and thyroid gland; retracted laterally in the midline during tracheostomy and thyroidectomy"
+    },
+    "clinical": {
+      "pt": "Na linha média entre os dois músculos esterno-hióideos há uma rafe avascular usada como via de acesso cirúrgico à traqueia e tireoide.",
+      "en": "An avascular midline raphe between the two sternohyoid muscles provides the surgical approach to the trachea and thyroid gland."
+    }
+  },
+  "Omohyoid muscle": {
+    "pt": "Músculo omo-hióideo",
+    "en": "Omohyoid muscle",
+    "la": "Musculus omohyoideus",
+    "group": {
+      "pt": "Músculos infra-hióideos (camada superficial)",
+      "en": "Infrahyoid muscles (superficial layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Ventre inferior: margem superior da escápula (próximo à incisura escapular) até tendão intermédio sob o esternocleidomastóideo; Ventre superior: desse tendão intermédio",
+      "en": "Inferior belly: superior border of the scapula (near the suprascapular notch) to an intermediate tendon deep to the sternocleidomastoid; Superior belly: from this intermediate tendon"
+    },
+    "distalInsertion": {
+      "pt": "Margem inferior do corpo do osso hioide (lateral ao esterno-hióideo)",
+      "en": "Inferior border of the body of the hyoid bone (lateral to the sternohyoid)"
+    },
+    "innervation": {
+      "pt": "Alça cervical (ventre superior pela raiz superior C1; ventre inferior pela alça C1–C3)",
+      "en": "Ansa cervicalis (superior belly via superior root C1; inferior belly via ansa C1–C3)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria tireóidea superior, artéria lingual e artéria cervical transversa",
+      "en": "Superior thyroid, lingual, and transverse cervical arteries"
+    },
+    "actions": {
+      "pt": "Abaixa, retrai e estabiliza o osso hioide",
+      "en": "Depresses, retracts, and stabilizes the hyoid bone"
+    },
+    "relations": {
+      "pt": "O ventre superior separa os trígonos carótico e muscular; o ventre inferior divide a região cervical lateral em trígonos occipital e omoclavicular (supraclavicular) e cruza sobre a veia jugular interna",
+      "en": "The superior belly separates the carotid and muscular triangles; the inferior belly divides the lateral cervical region into occipital and omoclavicular (supraclavicular) triangles and crosses superficial to the internal jugular vein"
+    },
+    "clinical": {
+      "pt": "Ponto de referência cirúrgico em esvaziamentos cervicais para localizar a veia jugular interna e os linfonodos jugulo-omo-hióideos.",
+      "en": "Surgical landmark during neck dissections to locate the internal jugular vein and jugulo-omohyoid lymph nodes."
+    }
+  },
+  "Sternothyroid muscle": {
+    "pt": "Músculo esternotireóideo",
+    "en": "Sternothyroid muscle",
+    "la": "Musculus sternothyroideus",
+    "group": {
+      "pt": "Músculos infra-hióideos (camada profunda)",
+      "en": "Infrahyoid muscles (deep layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Face posterior do manúbrio do esterno (inferiormente ao esterno-hióideo) e 1ª cartilagem costal",
+      "en": "Posterior surface of the manubrium of the sternum (inferior to the sternohyoid) and 1st costal cartilage"
+    },
+    "distalInsertion": {
+      "pt": "Linha oblíqua na lâmina da cartilagem tireóidea",
+      "en": "Oblique line on the lamina of the thyroid cartilage"
+    },
+    "innervation": {
+      "pt": "Alça cervical (C1–C3)",
+      "en": "Ansa cervicalis (C1–C3)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria tireóidea superior e artéria tireóidea inferior",
+      "en": "Superior and inferior thyroid arteries"
+    },
+    "actions": {
+      "pt": "Abaixa a cartilagem tireóidea e a laringe",
+      "en": "Depresses the thyroid cartilage and larynx"
+    },
+    "relations": {
+      "pt": "Recobre diretamente os lobos da glândula tireoide; sua inserção na linha oblíqua limita a expansão superior de bócios tireoidianos",
+      "en": "Directly covers the lobes of the thyroid gland; its attachment to the oblique line limits superior enlargement of thyroid goiters"
+    },
+    "clinical": {
+      "pt": "Durante tireoidectomias, sua secção facilita a exposição do polo superior da tireoide e a preservação do ramo externo do nervo laríngeo superior.",
+      "en": "During thyroidectomy, dividing this muscle facilitates exposure of the superior thyroid pole and preservation of the external branch of the superior laryngeal nerve."
+    }
+  },
+  "Thyrohyoid muscle": {
+    "pt": "Músculo tireo-hióideo",
+    "en": "Thyrohyoid muscle",
+    "la": "Musculus thyrohyoideus",
+    "group": {
+      "pt": "Músculos infra-hióideos (camada profunda)",
+      "en": "Infrahyoid muscles (deep layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Linha oblíqua na lâmina da cartilagem tireóidea",
+      "en": "Oblique line on the lamina of the thyroid cartilage"
+    },
+    "distalInsertion": {
+      "pt": "Margem inferior do corpo e corno maior do osso hioide",
+      "en": "Inferior border of the body and greater horn of the hyoid bone"
+    },
+    "innervation": {
+      "pt": "Ramo tireo-hióideo de C1 via nervo hipoglosso (NC XII)",
+      "en": "Thyrohyoid branch of C1 via the hypoglossal nerve (CN XII)"
+    },
+    "bloodSupply": {
+      "pt": "Ramo hióideo da artéria tireóidea superior",
+      "en": "Hyoid branch of the superior thyroid artery"
+    },
+    "actions": {
+      "pt": "Abaixa o osso hioide ou eleva a laringe quando o hioide está fixado",
+      "en": "Depresses the hyoid bone or elevates the larynx when the hyoid is fixed"
+    },
+    "relations": {
+      "pt": "Recobre a membrana tireo-hióidea, que é perfurada profundamente por ele pelo ramo interno do nervo laríngeo superior e vasos laríngeos superiores",
+      "en": "Overlies the thyrohyoid membrane, which is pierced deep to it by the internal branch of the superior laryngeal nerve and superior laryngeal vessels"
+    },
+    "clinical": {
+      "pt": "Exceção clássica de prova: único músculo infra-hióideo NÃO inervado pela alça cervical (recebe fibras de C1 via NC XII).",
+      "en": "Classic exam exception: the only infrahyoid muscle NOT innervated by the ansa cervicalis (receives C1 fibers via CN XII)."
+    }
+  },
+  "Sternocleidomastoid muscle": {
+    "pt": "Músculo esternocleidomastóideo",
+    "en": "Sternocleidomastoid muscle",
+    "la": "Musculus sternocleidomastoideus",
+    "group": {
+      "pt": "Pescoço (região lateral/superficial)",
+      "en": "Neck (lateral/superficial region)"
+    },
+    "proximalInsertion": {
+      "pt": "Cabeça esternal: face anterior do manúbrio do esterno; Cabeça clavicular: face superior do terço medial da clavícula",
+      "en": "Sternal head: anterior surface of the manubrium of the sternum; Clavicular head: superior surface of the medial third of the clavicle"
+    },
+    "distalInsertion": {
+      "pt": "Face lateral do processo mastoide do temporal e metade lateral da linha nucal superior do occipital",
+      "en": "Lateral surface of the mastoid process of the temporal bone and lateral half of the superior nuchal line of the occipital bone"
+    },
+    "innervation": {
+      "pt": "Nervo acessório (NC XI — motor) e ramos anteriores de C2–C3 (propriocepção)",
+      "en": "Accessory nerve (CN XI — motor) and anterior rami of C2–C3 (proprioception)"
+    },
+    "bloodSupply": {
+      "pt": "Ramos das artérias tireóidea superior, occipital, auricular posterior e supraescapular",
+      "en": "Branches of the superior thyroid, occipital, posterior auricular, and suprascapular arteries"
+    },
+    "actions": {
+      "pt": "Unilateralmente: inclina a cabeça para o mesmo lado e roda a face para o lado OPOSTO; Bilateralmente: flexiona o pescoço e atua como músculo acessório da inspiração",
+      "en": "Unilaterally: laterally flexes the head to the same side and rotates the face to the OPPOSITE side; Bilaterally: flexes the neck and acts as an accessory muscle of inspiration"
+    },
+    "relations": {
+      "pt": "Divide o pescoço em regiões cervicais anterior e lateral; recobre a bainha carótica e a veia jugular interna; a veia jugular externa cruza sua superfície",
+      "en": "Divides the neck into anterior and lateral cervical regions; overlies the carotid sheath and internal jugular vein; the external jugular vein crosses its superficial surface"
+    },
+    "clinical": {
+      "pt": "Avalia o NC XI ao rodar o queixo contra resistência para o lado oposto; o 'ponto nervoso do pescoço' (ponto de Erb) na sua borda posterior é referência para bloqueio do plexo cervical; entre suas duas cabeças acessa-se a veia jugular interna (acesso venoso central).",
+      "en": "Tests CN XI by turning the chin against resistance to the opposite side; the 'nerve point of the neck' (Erb's point) along its posterior border is the landmark for cervical plexus block; the internal jugular vein is accessed between its two heads for central venous cannulation."
+    }
+  },
+  "Scalenus anterior muscle": {
+    "pt": "Músculo escaleno anterior",
+    "en": "Anterior scalene muscle",
+    "la": "Musculus scalenus anterior",
+    "group": {
+      "pt": "Músculos vertebrais laterais do pescoço",
+      "en": "Lateral vertebral muscles of the neck"
+    },
+    "proximalInsertion": {
+      "pt": "Tubérculos anteriores dos processos transversos das vértebras C3–C6",
+      "en": "Anterior tubercles of the transverse processes of C3–C6 vertebrae"
+    },
+    "distalInsertion": {
+      "pt": "Tubérculo do músculo escaleno anterior na face superior da 1ª costela",
+      "en": "Scalene tubercle on the superior surface of the 1st rib"
+    },
+    "innervation": {
+      "pt": "Ramos anteriores dos nervos espinais cervicais C4–C6 (C5–C8)",
+      "en": "Anterior rami of cervical spinal nerves C4–C6 (C5–C8)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria cervical ascendente (do tronco tireocervical)",
+      "en": "Ascending cervical artery (from the thyrocervical trunk)"
+    },
+    "actions": {
+      "pt": "Flexiona lateralmente o pescoço e eleva a 1ª costela na inspiração forçada",
+      "en": "Laterally flexes the neck and elevates the 1st rib during forced inspiration"
+    },
+    "relations": {
+      "pt": "Marco anatômico vital da raiz do pescoço: o nervo frênico desce sobre sua face anterior; a veia subclávia passa anteriormente a ele; a artéria subclávia e os troncos do plexo braquial passam posteriormente (fenda interescalênica)",
+      "en": "Vital anatomical landmark of the root of the neck: the phrenic nerve descends on its anterior surface; the subclavian vein passes anterior to it; the subclavian artery and trunks of the brachial plexus pass posterior to it (interscalene gap)"
+    },
+    "clinical": {
+      "pt": "Hipertrofia, espasmo ou costela cervical estreitam o espaço interescalênico, comprimindo plexo braquial e artéria subclávia (síndrome do desfiladeiro torácico); referência para bloqueio interescalênico do plexo braquial.",
+      "en": "Hypertrophy, spasm, or a cervical rib narrows the interscalene space, compressing the brachial plexus and subclavian artery (thoracic outlet syndrome); key landmark for interscalene brachial plexus block."
+    }
+  },
+  "Scalenus medius muscle": {
+    "pt": "Músculo escaleno médio",
+    "en": "Middle scalene muscle",
+    "la": "Musculus scalenus medius",
+    "group": {
+      "pt": "Músculos vertebrais laterais do pescoço",
+      "en": "Lateral vertebral muscles of the neck"
+    },
+    "proximalInsertion": {
+      "pt": "Tubérculos posteriores dos processos transversos das vértebras C2–C7",
+      "en": "Posterior tubercles of the transverse processes of C2–C7 vertebrae"
+    },
+    "distalInsertion": {
+      "pt": "Face superior da 1ª costela, posteriormente ao sulco da artéria subclávia",
+      "en": "Superior surface of the 1st rib, posterior to the groove for the subclavian artery"
+    },
+    "innervation": {
+      "pt": "Ramos anteriores dos nervos espinais cervicais C3–C8",
+      "en": "Anterior rami of cervical spinal nerves C3–C8"
+    },
+    "bloodSupply": {
+      "pt": "Artéria cervical ascendente",
+      "en": "Ascending cervical artery"
+    },
+    "actions": {
+      "pt": "Inclina lateralmente o pescoço e eleva a 1ª costela na inspiração",
+      "en": "Laterally flexes the neck and elevates the 1st rib during inspiration"
+    },
+    "relations": {
+      "pt": "Maior dos escalenos; forma o limite posterior da fenda interescalênica e é perfurado pelo nervo dorsal da escápula e parte do nervo torácico longo",
+      "en": "Largest of the scalene muscles; forms the posterior boundary of the interscalene gap and is pierced by the dorsal scapular nerve and part of the long thoracic nerve"
+    },
+    "clinical": {
+      "pt": "Participa da delimitação anatômica do desfiladeiro torácico junto ao escaleno anterior e à 1ª costela.",
+      "en": "Contributes to the anatomical boundaries of the thoracic outlet along with the anterior scalene and 1st rib."
+    }
+  },
+  "Scalenus posterior muscle": {
+    "pt": "Músculo escaleno posterior",
+    "en": "Posterior scalene muscle",
+    "la": "Musculus scalenus posterior",
+    "group": {
+      "pt": "Músculos vertebrais laterais do pescoço",
+      "en": "Lateral vertebral muscles of the neck"
+    },
+    "proximalInsertion": {
+      "pt": "Tubérculos posteriores dos processos transversos das vértebras C4–C6",
+      "en": "Posterior tubercles of the transverse processes of C4–C6 vertebrae"
+    },
+    "distalInsertion": {
+      "pt": "Face externa da 2ª costela",
+      "en": "External surface of the 2nd rib"
+    },
+    "innervation": {
+      "pt": "Ramos anteriores dos nervos espinais cervicais C6–C8",
+      "en": "Anterior rami of cervical spinal nerves C6–C8"
+    },
+    "bloodSupply": {
+      "pt": "Artéria cervical ascendente e artéria cervical transversa",
+      "en": "Ascending cervical artery and transverse cervical artery"
+    },
+    "actions": {
+      "pt": "Inclina lateralmente a porção inferior do pescoço e eleva a 2ª costela",
+      "en": "Laterally flexes the lower neck and elevates the 2nd rib"
+    },
+    "relations": {
+      "pt": "Menor e mais posterior dos três escalenos, situado atrás do escaleno médio",
+      "en": "Smallest and most posterior of the three scalene muscles, lying posterior to the middle scalene"
+    },
+    "clinical": {
+      "pt": "Atua como músculo acessório da inspiração em quadros de dispneia intensa.",
+      "en": "Acts as an accessory muscle of inspiration during severe dyspnea."
+    }
+  },
+  "Longus colli muscle": {
+    "pt": "Músculo longo do pescoço",
+    "en": "Longus colli muscle",
+    "la": "Musculus longus colli",
+    "group": {
+      "pt": "Músculos pré-vertebrais",
+      "en": "Prevertebral muscles"
+    },
+    "proximalInsertion": {
+      "pt": "Corpos vertebrais de C5–T3 e processos transversos de C3–C5 (porções vertical e oblíquas)",
+      "en": "Vertebral bodies of C5–T3 and transverse processes of C3–C5 (vertical and oblique parts)"
+    },
+    "distalInsertion": {
+      "pt": "Tubérculo anterior do atlas (C1), corpos de C2–C4 e processos transversos de C5–C6",
+      "en": "Anterior tubercle of the atlas (C1), vertebral bodies of C2–C4, and transverse processes of C5–C6"
+    },
+    "innervation": {
+      "pt": "Ramos anteriores dos nervos espinais cervicais C2–C6",
+      "en": "Anterior rami of cervical spinal nerves C2–C6"
+    },
+    "bloodSupply": {
+      "pt": "Artéria cervical ascendente, artéria vertebral e artéria faríngea ascendente",
+      "en": "Ascending cervical, vertebral, and ascending pharyngeal arteries"
+    },
+    "actions": {
+      "pt": "Flexiona o pescoço com leve rotação contralateral (bilateralmente) e inclina lateralmente a coluna cervical (unilateralmente)",
+      "en": "Flexes the neck with slight contralateral rotation (bilaterally) and laterally flexes the cervical spine (unilaterally)"
+    },
+    "relations": {
+      "pt": "Repousa diretamente sobre a face anterior dos corpos vertebrais cervicais sob a lâmina pré-vertebral da fáscia cervical",
+      "en": "Rests directly on the anterior aspect of the cervical vertebral bodies deep to the prevertebral layer of deep cervical fascia"
+    },
+    "clinical": {
+      "pt": "O tronco simpático cervical repousa sobre sua face anterior; tendinite calcária aguda do longo do pescoço simula abscesso retrofaríngeo em exames de imagem.",
+      "en": "The cervical sympathetic trunk lies on its anterior surface; acute calcific tendinitis of the longus colli can mimic a retropharyngeal abscess on imaging."
+    }
+  },
+  "Longus capitis muscle": {
+    "pt": "Músculo longo da cabeça",
+    "en": "Longus capitis muscle",
+    "la": "Musculus longus capitis",
+    "group": {
+      "pt": "Músculos pré-vertebrais",
+      "en": "Prevertebral muscles"
+    },
+    "proximalInsertion": {
+      "pt": "Tubérculos anteriores dos processos transversos das vértebras C3–C6",
+      "en": "Anterior tubercles of the transverse processes of C3–C6 vertebrae"
+    },
+    "distalInsertion": {
+      "pt": "Face inferior da parte basilar do osso occipital",
+      "en": "Inferior surface of the basilar part of the occipital bone"
+    },
+    "innervation": {
+      "pt": "Ramos anteriores dos nervos espinais cervicais C1–C3",
+      "en": "Anterior rami of cervical spinal nerves C1–C3"
+    },
+    "bloodSupply": {
+      "pt": "Artéria cervical ascendente, artéria faríngea ascendente e artéria vertebral",
+      "en": "Ascending cervical, ascending pharyngeal, and vertebral arteries"
+    },
+    "actions": {
+      "pt": "Flexiona a cabeça na articulação atlantoccipital",
+      "en": "Flexes the head at the atlanto-occipital joint"
+    },
+    "relations": {
+      "pt": "Situa-se anterolateralmente à porção superior do longo do pescoço, atrás da faringe",
+      "en": "Lies anterolateral to the superior portion of the longus colli, posterior to the pharynx"
+    },
+    "clinical": {
+      "pt": "Atua na estabilização cervical profunda e frequentemente sofre distensão em traumas em chicote (whiplash).",
+      "en": "Provides deep cervical stabilization and is frequently strained in whiplash injuries."
+    }
+  },
+  "Rectus anterior capitis muscle": {
+    "pt": "Músculo reto anterior da cabeça",
+    "en": "Rectus capitis anterior muscle",
+    "la": "Musculus rectus capitis anterior",
+    "group": {
+      "pt": "Músculos pré-vertebrais",
+      "en": "Prevertebral muscles"
+    },
+    "proximalInsertion": {
+      "pt": "Face anterior da massa lateral e processo transverso do atlas (C1)",
+      "en": "Anterior surface of the lateral mass and transverse process of the atlas (C1)"
+    },
+    "distalInsertion": {
+      "pt": "Parte basilar do osso occipital, imediatamente anterior ao côndilo occipital",
+      "en": "Basilar part of the occipital bone, immediately anterior to the occipital condyle"
+    },
+    "innervation": {
+      "pt": "Ramos anteriores dos nervos espinais C1–C2",
+      "en": "Anterior rami of spinal nerves C1–C2"
+    },
+    "bloodSupply": {
+      "pt": "Artéria vertebral e artéria faríngea ascendente",
+      "en": "Vertebral and ascending pharyngeal arteries"
+    },
+    "actions": {
+      "pt": "Flexiona e estabiliza a cabeça na articulação atlantoccipital",
+      "en": "Flexes and stabilizes the head at the atlanto-occipital joint"
+    },
+    "relations": {
+      "pt": "Pequeno músculo curto localizado imediatamente atrás da porção superior do longo da cabeça",
+      "en": "Small short muscle located immediately posterior to the superior portion of the longus capitis"
+    },
+    "clinical": {
+      "pt": "Atua como estabilizador proprioceptivo fino da junção craniocervical.",
+      "en": "Acts as a fine proprioceptive stabilizer of the craniocervical junction."
+    }
+  },
+  "Rectus lateralis capitis muscle": {
+    "pt": "Músculo reto lateral da cabeça",
+    "en": "Rectus capitis lateralis muscle",
+    "la": "Musculus rectus capitis lateralis",
+    "group": {
+      "pt": "Músculos pré-vertebrais",
+      "en": "Prevertebral muscles"
+    },
+    "proximalInsertion": {
+      "pt": "Face superior do processo transverso do atlas (C1)",
+      "en": "Superior surface of the transverse process of the atlas (C1)"
+    },
+    "distalInsertion": {
+      "pt": "Face inferior do processo jugular do osso occipital",
+      "en": "Inferior surface of the jugular process of the occipital bone"
+    },
+    "innervation": {
+      "pt": "Ramos anteriores dos nervos espinais C1–C2",
+      "en": "Anterior rami of spinal nerves C1–C2"
+    },
+    "bloodSupply": {
+      "pt": "Artérias vertebral, occipital e faríngea ascendente",
+      "en": "Vertebral, occipital, and ascending pharyngeal arteries"
+    },
+    "actions": {
+      "pt": "Inclina lateralmente a cabeça para o mesmo lado e estabiliza a articulação atlantoccipital",
+      "en": "Laterally flexes the head to the same side and stabilizes the atlanto-occipital joint"
+    },
+    "relations": {
+      "pt": "Relaciona-se anteriormente com a veia jugular interna logo abaixo do forame jugular",
+      "en": "Related anteriorly to the internal jugular vein just inferior to the jugular foramen"
+    },
+    "clinical": {
+      "pt": "Marco anatômico em abordagens cirúrgicas laterais à base do crânio e ao forame jugular.",
+      "en": "Anatomical landmark in lateral skull base surgical approaches and exposure of the jugular foramen."
+    }
+  },
+  "Superior pharyngeal constrictor": {
+    "pt": "Músculo constritor superior da faringe",
+    "en": "Superior pharyngeal constrictor",
+    "la": "Musculus constrictor pharyngis superior",
+    "group": {
+      "pt": "Músculos constritores da faringe",
+      "en": "Pharyngeal constrictor muscles"
+    },
+    "proximalInsertion": {
+      "pt": "Hâmulo pterigóideo, rafe pterigomandibular, extremidade posterior da linha milo-hióidea e lateral da língua",
+      "en": "Pterygoid hamulus, pterygomandibular raphe, posterior end of the mylohyoid line, and side of the tongue"
+    },
+    "distalInsertion": {
+      "pt": "Rafe mediana da faringe e tubérculo faríngeo do osso occipital",
+      "en": "Median pharyngeal raphe and pharyngeal tubercle of the occipital bone"
+    },
+    "innervation": {
+      "pt": "Nervo vago (NC X) via plexo faríngeo",
+      "en": "Vagus nerve (CN X) via the pharyngeal plexus"
+    },
+    "bloodSupply": {
+      "pt": "Artéria faríngea ascendente, artéria palatina ascendente e ramos das artérias facial e lingual",
+      "en": "Ascending pharyngeal artery, ascending palatine artery, and branches of the facial and lingual arteries"
+    },
+    "actions": {
+      "pt": "Promove constrição da porção superior da faringe impulsionando o bolo alimentar inferiormente na deglutição",
+      "en": "Constricts the upper pharynx, propelling the food bolus inferiorly during swallowing"
+    },
+    "relations": {
+      "pt": "Acima de sua margem superior passa a tuba auditiva e o músculo levantador do véu palatino (seio de Morgagni); forma o leito muscular da fossa tonsilar",
+      "en": "Superior to its upper border pass the auditory (Eustachian) tube and levator veli palatini (sinus of Morgagni); forms the muscular bed of the tonsillar fossa"
+    },
+    "clinical": {
+      "pt": "Envolvido na fase faríngea involuntária da deglutição; disfunção do plexo faríngeo provoca disfagia e regurgitação nasal.",
+      "en": "Involved in the involuntary pharyngeal phase of swallowing; pharyngeal plexus dysfunction causes dysphagia and nasal regurgitation."
+    }
+  },
+  "Middle pharyngeal constrictor": {
+    "pt": "Músculo constritor médio da faringe",
+    "en": "Middle pharyngeal constrictor",
+    "la": "Musculus constrictor pharyngis medius",
+    "group": {
+      "pt": "Músculos constritores da faringe",
+      "en": "Pharyngeal constrictor muscles"
+    },
+    "proximalInsertion": {
+      "pt": "Ligamento estilo-hióideo e cornos maior e menor do osso hioide",
+      "en": "Stylohyoid ligament and greater and lesser horns of the hyoid bone"
+    },
+    "distalInsertion": {
+      "pt": "Rafe mediana da faringe",
+      "en": "Median pharyngeal raphe"
+    },
+    "innervation": {
+      "pt": "Nervo vago (NC X) via plexo faríngeo",
+      "en": "Vagus nerve (CN X) via the pharyngeal plexus"
+    },
+    "bloodSupply": {
+      "pt": "Artéria faríngea ascendente, artéria palatina ascendente e ramos tonsilares/linguais",
+      "en": "Ascending pharyngeal artery, ascending palatine artery, and tonsillar/lingual branches"
+    },
+    "actions": {
+      "pt": "Comprime a parede da orofaringe/laringofaringe na sequência peristáltica da deglutição",
+      "en": "Constricts the wall of the oropharynx/laryngopharynx in the peristaltic sequence of swallowing"
+    },
+    "relations": {
+      "pt": "Entre os constritores superior e médio passam o músculo estilofaríngeo e o nervo glossofaríngeo (NC IX); abaixo dele (na membrana tireo-hióidea) passam o ramo interno do laríngeo superior e vasos laríngeos superiores",
+      "en": "Between the superior and middle constrictors pass the stylopharyngeus muscle and glossopharyngeal nerve (CN IX); inferior to it (through the thyrohyoid membrane) pass the internal laryngeal nerve and superior laryngeal vessels"
+    },
+    "clinical": {
+      "pt": "Os intervalos entre os músculos constritores servem de portas de entrada para nervos, vasos e músculos longitudinais da faringe.",
+      "en": "The gaps between the pharyngeal constrictors serve as entry portals for nerves, vessels, and longitudinal pharyngeal muscles."
+    }
+  },
+  "Inferior pharyngeal constrictor": {
+    "pt": "Músculo constritor inferior da faringe",
+    "en": "Inferior pharyngeal constrictor",
+    "la": "Musculus constrictor pharyngis inferior",
+    "group": {
+      "pt": "Músculos constritores da faringe",
+      "en": "Pharyngeal constrictor muscles"
+    },
+    "proximalInsertion": {
+      "pt": "Parte tireofaríngea: linha oblíqua da cartilagem tireóidea; Parte cricofaríngea: face lateral da cartilagem cricóidea",
+      "en": "Thyropharyngeal part: oblique line of the thyroid cartilage; Cricopharyngeal part: lateral aspect of the cricoid cartilage"
+    },
+    "distalInsertion": {
+      "pt": "Rafe mediana da faringe (fibras cricofaríngeas formam anel contínuo ao redor da junção faringoesofágica)",
+      "en": "Median pharyngeal raphe (cricopharyngeal fibers form a continuous ring around the pharyngoesophageal junction)"
+    },
+    "innervation": {
+      "pt": "Nervo vago (NC X) via plexo faríngeo, além de ramos do nervo laríngeo recorrente e laríngeo externo",
+      "en": "Vagus nerve (CN X) via the pharyngeal plexus, plus branches from the recurrent and external laryngeal nerves"
+    },
+    "bloodSupply": {
+      "pt": "Artéria faríngea ascendente e artérias tireóideas superior e inferior",
+      "en": "Ascending pharyngeal artery and superior and inferior thyroid arteries"
+    },
+    "actions": {
+      "pt": "Impulsiona o bolo alimentar para o esôfago; a parte cricofaríngea atua como principal componente do esfíncter esofágico superior",
+      "en": "Propels the food bolus into the esophagus; the cricopharyngeal part forms the main component of the upper esophageal sphincter"
+    },
+    "relations": {
+      "pt": "Entre as fibras oblíquas tireofaríngeas e horizontais cricofaríngeas forma-se uma área triangular de fragilidade posterior (triângulo de Killian)",
+      "en": "Between the oblique thyropharyngeal and horizontal cricopharyngeal fibers lies a triangular posterior area of weakness (Killian's dehiscence / triangle)"
+    },
+    "clinical": {
+      "pt": "A herniação da mucosa faríngea através do triângulo de Killian (acima do cricofaríngeo) origina o divertículo de Zenker (disfagia, halitose e regurgitação de alimentos não digeridos).",
+      "en": "Herniation of pharyngeal mucosa through Killian's triangle (above the cricopharyngeus) produces a Zenker's diverticulum (dysphagia, halitosis, and regurgitation of undigested food)."
+    }
+  },
+  "Palatopharyngeus muscle": {
+    "pt": "Músculo palatofaríngeo",
+    "en": "Palatopharyngeus muscle",
+    "la": "Musculus palatopharyngeus",
+    "group": {
+      "pt": "Músculos longitudinais da faringe e palato",
+      "en": "Longitudinal muscles of the pharynx and palate"
+    },
+    "proximalInsertion": {
+      "pt": "Palato duro e aponeurose palatina",
+      "en": "Hard palate and palatine aponeurosis"
+    },
+    "distalInsertion": {
+      "pt": "Parede lateral da faringe e margem posterior da lâmina da cartilagem tireóidea",
+      "en": "Lateral wall of the pharynx and posterior border of the thyroid cartilage lamina"
+    },
+    "innervation": {
+      "pt": "Nervo vago (NC X) via plexo faríngeo",
+      "en": "Vagus nerve (CN X) via the pharyngeal plexus"
+    },
+    "bloodSupply": {
+      "pt": "Artéria palatina ascendente (facial) e artéria palatina descendente (maxilar)",
+      "en": "Ascending palatine artery (facial) and descending palatine artery (maxillary)"
+    },
+    "actions": {
+      "pt": "Tensiona o palato mole e traciona as paredes da faringe superior, anterior e medialmente durante a deglutição",
+      "en": "Tenses the soft palate and draws the pharyngeal walls superiorly, anteriorly, and medially during swallowing"
+    },
+    "relations": {
+      "pt": "Revestido por mucosa, forma o arco palatofaríngeo (pilar posterior da fossa tonsilar)",
+      "en": "Covered by mucosa, it forms the palatopharyngeal arch (posterior tonsillar pillar)"
+    },
+    "clinical": {
+      "pt": "Junto ao arco palatoglosso delimita a fossa tonsilar onde se aloja a tonsila palatina.",
+      "en": "Together with the palatoglossal arch, it borders the tonsillar fossa housing the palatine tonsil."
+    }
+  },
+  "Stylopharyngeus muscle": {
+    "pt": "Músculo estilofaríngeo",
+    "en": "Stylopharyngeus muscle",
+    "la": "Musculus stylopharyngeus",
+    "group": {
+      "pt": "Músculos longitudinais da faringe",
+      "en": "Longitudinal muscles of the pharynx"
+    },
+    "proximalInsertion": {
+      "pt": "Face medial da base do processo estiloide do osso temporal",
+      "en": "Medial aspect of the base of the styloid process of the temporal bone"
+    },
+    "distalInsertion": {
+      "pt": "Parede lateral da faringe e margem posterior da cartilagem tireóidea",
+      "en": "Lateral pharyngeal wall and posterior border of the thyroid cartilage"
+    },
+    "innervation": {
+      "pt": "Nervo glossofaríngeo (NC IX)",
+      "en": "Glossopharyngeal nerve (CN IX)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria faríngea ascendente e ramos faríngeos das artérias facial e lingual",
+      "en": "Ascending pharyngeal artery and pharyngeal branches of the facial and lingual arteries"
+    },
+    "actions": {
+      "pt": "Eleva e dilata a faringe e a laringe durante a deglutição e a fonação",
+      "en": "Elevates and widens the pharynx and larynx during swallowing and phonation"
+    },
+    "relations": {
+      "pt": "Penetra na parede faríngea entre os constritores superior e médio, acompanhado diretamente pelo nervo glossofaríngeo",
+      "en": "Enters the pharyngeal wall between the superior and middle constrictors, accompanied directly by the glossopharyngeal nerve"
+    },
+    "clinical": {
+      "pt": "Exceção obrigatória de prova: ÚNICO músculo do corpo humano inervado pelo nervo glossofaríngeo (NC IX), derivado do 3º arco faríngeo.",
+      "en": "Must-know exam exception: the ONLY muscle in the human body innervated by the glossopharyngeal nerve (CN IX), derived from the 3rd pharyngeal arch."
+    }
+  },
+  "Straight part of cricothyroid muscle": {
+    "pt": "Músculo cricotireóideo (parte reta)",
+    "en": "Cricothyroid muscle (straight part)",
+    "la": "Musculus cricothyroideus (pars recta)",
+    "group": {
+      "pt": "Músculos intrínsecos da laringe",
+      "en": "Intrinsic muscles of the larynx"
+    },
+    "proximalInsertion": {
+      "pt": "Face anterolateral do arco da cartilagem cricóidea",
+      "en": "Anterolateral aspect of the arch of the cricoid cartilage"
+    },
+    "distalInsertion": {
+      "pt": "Margem inferior da lâmina da cartilagem tireóidea",
+      "en": "Inferior border of the lamina of the thyroid cartilage"
+    },
+    "innervation": {
+      "pt": "Ramo externo do nervo laríngeo superior (NC X)",
+      "en": "External branch of the superior laryngeal nerve (CN X)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias tireóideas superior (ramo cricotireóideo) e inferior",
+      "en": "Superior thyroid artery (cricothyroid branch) and inferior thyroid artery"
+    },
+    "actions": {
+      "pt": "Inclina anteriormente a cartilagem tireóidea, alongando e tensionando os ligamentos vocais para produzir sons mais agudos",
+      "en": "Tilts the thyroid cartilage anteriorly, lengthening and tensing the vocal ligaments to raise vocal pitch"
+    },
+    "relations": {
+      "pt": "Músculo visível na face externa anterolateral da laringe, ladeando o ligamento cricotireóideo mediano",
+      "en": "Visible on the external anterolateral surface of the larynx, flanking the median cricothyroid ligament"
+    },
+    "clinical": {
+      "pt": "Exceção clássica de prova: único músculo intrínseco da laringe inervado pelo ramo externo do laríngeo superior (e não pelo recorrente); sua lesão na tireoidectomia dificulta atingir notas agudas e causa fadiga vocal.",
+      "en": "Classic exam exception: the only intrinsic laryngeal muscle innervated by the external branch of the superior laryngeal nerve (rather than the recurrent laryngeal nerve); injury during thyroidectomy impairs high-pitched phonation and causes vocal fatigue."
+    }
+  },
+  "Oblique part of cricothyroid muscle": {
+    "pt": "Músculo cricotireóideo (parte oblíqua)",
+    "en": "Cricothyroid muscle (oblique part)",
+    "la": "Musculus cricothyroideus (pars obliqua)",
+    "group": {
+      "pt": "Músculos intrínsecos da laringe",
+      "en": "Intrinsic muscles of the larynx"
+    },
+    "proximalInsertion": {
+      "pt": "Arco da cartilagem cricóidea",
+      "en": "Arch of the cricoid cartilage"
+    },
+    "distalInsertion": {
+      "pt": "Margem anterior do corno inferior da cartilagem tireóidea",
+      "en": "Anterior margin of the inferior horn of the thyroid cartilage"
+    },
+    "innervation": {
+      "pt": "Ramo externo do nervo laríngeo superior (NC X)",
+      "en": "External branch of the superior laryngeal nerve (CN X)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias tireóideas superior e inferior",
+      "en": "Superior and inferior thyroid arteries"
+    },
+    "actions": {
+      "pt": "Traciona anteriormente a cartilagem tireóidea, aumentando a tensão das pregas vocais",
+      "en": "Draws the thyroid cartilage anteriorly, increasing tension on the vocal folds"
+    },
+    "relations": {
+      "pt": "Situa-se lateral e posteriormente à parte reta, próximo ao trajeto da artéria tireóidea superior",
+      "en": "Lies lateral and posterior to the straight part, close to the course of the superior thyroid artery"
+    },
+    "clinical": {
+      "pt": "O ramo externo do nervo laríngeo superior corre junto à artéria tireóidea superior, devendo ser preservado na ligadura do polo superior da tireoide.",
+      "en": "The external branch of the superior laryngeal nerve runs alongside the superior thyroid artery and must be preserved when ligating the superior thyroid pole."
+    }
+  },
+  "Posterior crico-arytenoid muscle": {
+    "pt": "Músculo cricoaritenóideo posterior",
+    "en": "Posterior cricoarytenoid muscle",
+    "la": "Musculus cricoarytenoideus posterior",
+    "group": {
+      "pt": "Músculos intrínsecos da laringe",
+      "en": "Intrinsic muscles of the larynx"
+    },
+    "proximalInsertion": {
+      "pt": "Face posterior da lâmina da cartilagem cricóidea",
+      "en": "Posterior surface of the lamina of the cricoid cartilage"
+    },
+    "distalInsertion": {
+      "pt": "Processo muscular da cartilagem aritenóidea",
+      "en": "Muscular process of the arytenoid cartilage"
+    },
+    "innervation": {
+      "pt": "Nervo laríngeo recorrente (NC X)",
+      "en": "Recurrent laryngeal nerve (CN X)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias laríngeas inferior e superior",
+      "en": "Inferior and superior laryngeal arteries"
+    },
+    "actions": {
+      "pt": "Roda lateralmente as cartilagens aritenóideas, sendo o ÚNICO abdutor das pregas vocais (abre a rima da glote)",
+      "en": "Laterally rotates the arytenoid cartilages, serving as the SOLE abductor of the vocal folds (opens the rima glottidis)"
+    },
+    "relations": {
+      "pt": "Repousa na face posterior da laringe, sob a mucosa da laringofaringe",
+      "en": "Rests on the posterior surface of the larynx deep to the laryngopharyngeal mucosa"
+    },
+    "clinical": {
+      "pt": "Músculo vital da via aérea: na lesão bilateral do nervo laríngeo recorrente, a perda de sua ação abdutora mantém as pregas vocais fechadas na linha média, causando estridor e asfixia.",
+      "en": "Vital airway muscle: in bilateral recurrent laryngeal nerve injury, loss of its abducting action leaves the vocal folds adducted in the midline, causing stridor and asphyxiation."
+    }
+  },
+  "Lateral crico-arytenoid muscle": {
+    "pt": "Músculo cricoaritenóideo lateral",
+    "en": "Lateral cricoarytenoid muscle",
+    "la": "Musculus cricoarytenoideus lateralis",
+    "group": {
+      "pt": "Músculos intrínsecos da laringe",
+      "en": "Intrinsic muscles of the larynx"
+    },
+    "proximalInsertion": {
+      "pt": "Margem superior lateral do arco da cartilagem cricóidea",
+      "en": "Superior lateral border of the arch of the cricoid cartilage"
+    },
+    "distalInsertion": {
+      "pt": "Processo muscular da cartilagem aritenóidea",
+      "en": "Muscular process of the arytenoid cartilage"
+    },
+    "innervation": {
+      "pt": "Nervo laríngeo recorrente (NC X)",
+      "en": "Recurrent laryngeal nerve (CN X)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias laríngeas inferior e superior",
+      "en": "Inferior and superior laryngeal arteries"
+    },
+    "actions": {
+      "pt": "Roda medialmente as cartilagens aritenóideas, aduzindo (fechando) a porção intermembranácea das pregas vocais",
+      "en": "Medially rotates the arytenoid cartilages, adducting (closing) the intermembranous part of the vocal folds"
+    },
+    "relations": {
+      "pt": "Situa-se profundamente à lâmina da cartilagem tireóidea, antagonista direto do cricoaritenóideo posterior",
+      "en": "Lies deep to the lamina of the thyroid cartilage, acting as the direct antagonist of the posterior cricoarytenoid"
+    },
+    "clinical": {
+      "pt": "Essencial para o fechamento glótico na fonação e na tosse eficaz.",
+      "en": "Essential for glottic closure during phonation and effective coughing."
+    }
+  },
+  "External part of thyro-arytenoid muscle": {
+    "pt": "Músculo tireoaritenóideo",
+    "en": "Thyroarytenoid muscle (external part)",
+    "la": "Musculus thyroarytenoideus",
+    "group": {
+      "pt": "Músculos intrínsecos da laringe",
+      "en": "Intrinsic muscles of the larynx"
+    },
+    "proximalInsertion": {
+      "pt": "Metade inferior da face posterior do ângulo da cartilagem tireóidea",
+      "en": "Inferior half of the posterior surface of the thyroid cartilage angle"
+    },
+    "distalInsertion": {
+      "pt": "Face anterolateral da cartilagem aritenóidea",
+      "en": "Anterolateral surface of the arytenoid cartilage"
+    },
+    "innervation": {
+      "pt": "Nervo laríngeo recorrente (NC X)",
+      "en": "Recurrent laryngeal nerve (CN X)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias laríngeas superior e inferior",
+      "en": "Superior and inferior laryngeal arteries"
+    },
+    "actions": {
+      "pt": "Aproxima as aritenóideas da tireóidea, encurtando e relaxando as pregas vocais (tons mais graves); suas fibras mediais formam o músculo vocal",
+      "en": "Draws the arytenoid cartilages toward the thyroid cartilage, shortening and relaxing the vocal folds (lowering pitch); its medial fibers form the vocalis muscle"
+    },
+    "relations": {
+      "pt": "Situa-se lateralmente ao ligamento vocal e à prega vocal",
+      "en": "Lies lateral to the vocal ligament and vocal fold"
+    },
+    "clinical": {
+      "pt": "Atua no ajuste fino da massa e tensão das pregas vocais durante a fala e o canto.",
+      "en": "Fine-tunes the mass and tension of the vocal folds during speech and singing."
+    }
+  },
+  "Thyro-epiglottic part of thyro-arytenoid muscle": {
+    "pt": "Músculo tireoepiglótico (parte do tireoaritenóideo)",
+    "en": "Thyroepiglottic part of thyroarytenoid muscle",
+    "la": "Musculus thyroarytenoideus (pars thyroepiglottica)",
+    "group": {
+      "pt": "Músculos intrínsecos da laringe",
+      "en": "Intrinsic muscles of the larynx"
+    },
+    "proximalInsertion": {
+      "pt": "Face interna da cartilagem tireóidea (contínuo com fibras superiores do tireoaritenóideo)",
+      "en": "Internal surface of the thyroid cartilage (continuous with superior fibers of the thyroarytenoid)"
+    },
+    "distalInsertion": {
+      "pt": "Margem lateral da epiglote e membrana quadrangular",
+      "en": "Lateral margin of the epiglottis and quadrangular membrane"
+    },
+    "innervation": {
+      "pt": "Nervo laríngeo recorrente (NC X)",
+      "en": "Recurrent laryngeal nerve (CN X)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria laríngea superior",
+      "en": "Superior laryngeal artery"
+    },
+    "actions": {
+      "pt": "Alarga o ádito da laringe e auxilia no controle da epiglote durante a respiração e deglutição",
+      "en": "Widens the laryngeal inlet and assists in controlling the epiglottis during breathing and swallowing"
+    },
+    "relations": {
+      "pt": "Fibras superiores que se estendem em direção à prega ariepiglótica",
+      "en": "Superior fibers extending toward the aryepiglottic fold"
+    },
+    "clinical": {
+      "pt": "Contribui para o mecanismo esfincteriano do vestíbulo laríngeo.",
+      "en": "Contributes to the sphincteric mechanism of the laryngeal vestibule."
+    }
+  },
+  "Transverse arytenoid muscle": {
+    "pt": "Músculo aritenóideo transverso",
+    "en": "Transverse arytenoid muscle",
+    "la": "Musculus arytenoideus transversus",
+    "group": {
+      "pt": "Músculos intrínsecos da laringe",
+      "en": "Intrinsic muscles of the larynx"
+    },
+    "proximalInsertion": {
+      "pt": "Face posterior e margem lateral de uma cartilagem aritenóidea",
+      "en": "Posterior surface and lateral border of one arytenoid cartilage"
+    },
+    "distalInsertion": {
+      "pt": "Face posterior e margem lateral da cartilagem aritenóidea contralateral",
+      "en": "Posterior surface and lateral border of the contralateral arytenoid cartilage"
+    },
+    "innervation": {
+      "pt": "Nervos laríngeos recorrentes bilateralmente (NC X)",
+      "en": "Bilateral recurrent laryngeal nerves (CN X)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias laríngeas superior e inferior",
+      "en": "Superior and inferior laryngeal arteries"
+    },
+    "actions": {
+      "pt": "Aproxima diretamente as duas cartilagens aritenóideas, fechando a parte posterior (intercartilagínea) da rima da glote",
+      "en": "Directly approximates both arytenoid cartilages, closing the posterior (intercartilaginous) part of the rima glottidis"
+    },
+    "relations": {
+      "pt": "Único músculo intrínseco ímpar (mediano) da laringe, situado profundamente aos aritenóideos oblíquos",
+      "en": "Only unpaired (midline) intrinsic laryngeal muscle, situated deep to the oblique arytenoid muscles"
+    },
+    "clinical": {
+      "pt": "Por receber inervação bilateral, mantém certo tônus mesmo em lesões unilaterais do laríngeo recorrente.",
+      "en": "Because it receives bilateral innervation, it retains some tone even in unilateral recurrent laryngeal nerve injury."
+    }
+  },
+  "Ary-epiglottic part of oblique arytenoid muscle": {
+    "pt": "Músculo ariepiglótico (parte do aritenóideo oblíquo)",
+    "en": "Aryepiglottic part of oblique arytenoid muscle",
+    "la": "Musculus arytenoideus obliquus (pars aryepiglottica)",
+    "group": {
+      "pt": "Músculos intrínsecos da laringe",
+      "en": "Intrinsic muscles of the larynx"
+    },
+    "proximalInsertion": {
+      "pt": "Continuação das fibras do músculo aritenóideo oblíquo a partir do ápice da cartilagem aritenóidea",
+      "en": "Continuation of oblique arytenoid fibers from the apex of the arytenoid cartilage"
+    },
+    "distalInsertion": {
+      "pt": "Margem lateral da cartilagem epiglótica (dentro da prega ariepiglótica)",
+      "en": "Lateral margin of the epiglottic cartilage (within the aryepiglottic fold)"
+    },
+    "innervation": {
+      "pt": "Nervo laríngeo recorrente (NC X)",
+      "en": "Recurrent laryngeal nerve (CN X)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria laríngea superior",
+      "en": "Superior laryngeal artery"
+    },
+    "actions": {
+      "pt": "Atua como esfíncter estreitando o ádito da laringe durante a deglutição para evitar aspiração",
+      "en": "Acts as a sphincter narrowing the laryngeal inlet during swallowing to prevent aspiration"
+    },
+    "relations": {
+      "pt": "Forma o componente muscular da prega ariepiglótica na entrada da laringe",
+      "en": "Forms the muscular core of the aryepiglottic fold at the laryngeal inlet"
+    },
+    "clinical": {
+      "pt": "Protege as vias aéreas inferiores durante a passagem de líquidos e sólidos pela laringofaringe.",
+      "en": "Protects the lower airway during the passage of liquids and solids through the laryngopharynx."
+    }
+  },
+  "Masseteric fascia": {
+    "pt": "Fáscia massetérica",
+    "en": "Masseteric fascia",
+    "la": "Fascia masseterica",
+    "group": {
+      "pt": "Fáscias da face e pescoço",
+      "en": "Fasciae of the face and neck"
+    },
+    "proximalInsertion": {
+      "pt": "Arco zigomático (contínua posteriormente com a fáscia parotídea)",
+      "en": "Zygomatic arch (continuous posteriorly with the parotid fascia)"
+    },
+    "distalInsertion": {
+      "pt": "Margem inferior da mandíbula, fundindo-se à lâmina superficial da fáscia cervical",
+      "en": "Inferior border of the mandible, blending with the investing layer of deep cervical fascia"
+    },
+    "innervation": {
+      "pt": "Ramos sensitivos cutâneos do nervo auriculotemporal e grande auricular",
+      "en": "Cutaneous sensory branches of the auriculotemporal and great auricular nerves"
+    },
+    "bloodSupply": {
+      "pt": "Ramos da artéria facial transversa e massetérica",
+      "en": "Branches of the transverse facial and masseteric arteries"
+    },
+    "actions": {
+      "pt": "Envolve firmemente o músculo masseter e delimita o espaço mastigatório",
+      "en": "Tightly invests the masseter muscle and defines the masticator space"
+    },
+    "relations": {
+      "pt": "O ducto parotídeo e ramos do nervo facial correm sobre sua superfície externa",
+      "en": "The parotid duct and branches of the facial nerve course across its external surface"
+    },
+    "clinical": {
+      "pt": "Infecções odontogênicas dos molares inferiores podem se disseminar para o espaço submassetérico sob esta fáscia, produzindo trismo intenso.",
+      "en": "Odontogenic infections of the lower molars may spread into the submasseteric space deep to this fascia, causing severe trismus."
+    }
+  },
+  "Superficial layer of temporal fascia": {
+    "pt": "Fáscia temporal (lâmina superficial)",
+    "en": "Temporal fascia (superficial layer)",
+    "la": "Fascia temporalis (lamina superficialis)",
+    "group": {
+      "pt": "Fáscias da cabeça",
+      "en": "Fasciae of the head"
+    },
+    "proximalInsertion": {
+      "pt": "Linha temporal superior do crânio",
+      "en": "Superior temporal line of the skull"
+    },
+    "distalInsertion": {
+      "pt": "Margem lateral do arco zigomático (dividindo-se inferiormente em lâminas superficial e profunda com coxim adiposo entre elas)",
+      "en": "Lateral margin of the zygomatic arch (splitting inferiorly into superficial and deep layers enclosing a fat pad)"
+    },
+    "innervation": {
+      "pt": "Nervos auriculotemporal e zigomaticotemporal",
+      "en": "Auriculotemporal and zygomaticotemporal nerves"
+    },
+    "bloodSupply": {
+      "pt": "Artéria temporal média",
+      "en": "Middle temporal artery"
+    },
+    "actions": {
+      "pt": "Lâmina fibrosa espessa que recobre e fornece inserção adicional ao músculo temporal",
+      "en": "Dense fibrous sheet that covers and provides additional attachment for the temporalis muscle"
+    },
+    "relations": {
+      "pt": "O ramo frontal/temporal do nervo facial corre superficialmente a ela na fáscia temporoparietal",
+      "en": "The frontal/temporal branch of the facial nerve runs superficial to it within the temporoparietal fascia"
+    },
+    "clinical": {
+      "pt": "Referência cirúrgica vital em acessos neurocirúrgicos (craniotomia pterional) e de ATM para evitar lesão do ramo frontal do nervo facial.",
+      "en": "Vital surgical landmark in neurosurgical approaches (pterional craniotomy) and TMJ surgery to avoid injury to the frontal branch of the facial nerve."
+    }
+  },
+  "Superficial investing cervical fascia": {
+    "pt": "Lâmina superficial da fáscia cervical",
+    "en": "Investing layer of deep cervical fascia",
+    "la": "Lamina superficialis fasciae cervicalis",
+    "group": {
+      "pt": "Fáscias do pescoço",
+      "en": "Fasciae of the neck"
+    },
+    "proximalInsertion": {
+      "pt": "Linha nucal superior, processo mastoide, arco zigomático e margem inferior da mandíbula",
+      "en": "Superior nuchal line, mastoid process, zygomatic arch, and inferior border of the mandible"
+    },
+    "distalInsertion": {
+      "pt": "Manúbrio do esterno (dividindo-se para formar o espaço supraesternal de Burns), clavícula, acrômio e espinha da escápula",
+      "en": "Manubrium of the sternum (splitting to enclose the suprasternal space of Burns), clavicle, acromion, and spine of the scapula"
+    },
+    "innervation": {
+      "pt": "Nervos cutâneos do plexo cervical (C2–C4)",
+      "en": "Cutaneous nerves of the cervical plexus (C2–C4)"
+    },
+    "bloodSupply": {
+      "pt": "Rede vascular cervical superficial",
+      "en": "Superficial cervical vascular network"
+    },
+    "actions": {
+      "pt": "Envolve todo o pescoço como um colar fibroso, desdobrando-se para encapsular os músculos trapézio e esternocleidomastóideo e as glândulas parótida e submandibular",
+      "en": "Surrounds the entire neck like a fibrous collar, splitting to encapsulate the trapezius and sternocleidomastoid muscles as well as the parotid and submandibular glands"
+    },
+    "relations": {
+      "pt": "Camada mais externa da fáscia cervical profunda, situada logo abaixo do platisma e da tela subcutânea",
+      "en": "Outermost layer of the deep cervical fascia, lying directly deep to the platysma and subcutaneous tissue"
+    },
+    "clinical": {
+      "pt": "Define os planos de dissecção cervical e orienta a contenção ou propagação de abscessos cervicais profundos.",
+      "en": "Defines cervical dissection planes and guides the containment or spread of deep neck abscesses."
+    }
+  }
+}

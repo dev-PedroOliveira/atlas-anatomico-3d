@@ -1,0 +1,2222 @@
+{
+  "Clavicular head of pectoralis major muscle": {
+    "pt": "Músculo peitoral maior (parte clavicular)",
+    "en": "Pectoralis major muscle (clavicular head)",
+    "la": "Musculus pectoralis major (pars clavicularis)",
+    "group": {
+      "pt": "Região peitoral e axila",
+      "en": "Pectoral region and axilla"
+    },
+    "proximalInsertion": {
+      "pt": "Metade medial (esternal) da face anterior da clavícula",
+      "en": "Medial (sternal) half of the anterior surface of the clavicle"
+    },
+    "distalInsertion": {
+      "pt": "Crista do tubérculo maior (lábio lateral do sulco intertubercular) do úmero",
+      "en": "Crest of the greater tubercle (lateral lip of the intertubercular sulcus) of the humerus"
+    },
+    "innervation": {
+      "pt": "Nervo peitoral lateral (C5–C7)",
+      "en": "Lateral pectoral nerve (C5–C7)"
+    },
+    "bloodSupply": {
+      "pt": "Ramo peitoral da artéria toracoacromial e ramos perfurantes da artéria torácica interna",
+      "en": "Pectoral branch of the thoracoacromial artery and perforating branches of the internal thoracic artery"
+    },
+    "actions": {
+      "pt": "Flexiona, aduz e roda medialmente o braço na articulação glenoumeral",
+      "en": "Flexes, adducts, and medially rotates the arm at the glenohumeral joint"
+    },
+    "relations": {
+      "pt": "Forma a margem anterior da axila e delimita o sulco deltopeitoral junto ao deltoide (onde corre a veia cefálica)",
+      "en": "Forms the anterior border of the axilla and borders the deltopectoral groove with the deltoid (housing the cephalic vein)"
+    },
+    "clinical": {
+      "pt": "Fixação tumoral da glândula mamária à fáscia peitoral sugere invasão do espaço retromamário.",
+      "en": "Fixation of a breast tumor to the pectoral fascia suggests invasion of the retromammary space."
+    }
+  },
+  "Sternocostal head of pectoralis major muscle": {
+    "pt": "Músculo peitoral maior (parte esternocostal)",
+    "en": "Pectoralis major muscle (sternocostal head)",
+    "la": "Musculus pectoralis major (pars sternocostalis)",
+    "group": {
+      "pt": "Região peitoral e axila",
+      "en": "Pectoral region and axilla"
+    },
+    "proximalInsertion": {
+      "pt": "Face anterior do esterno e 1ª a 6ª/7ª cartilagens costais",
+      "en": "Anterior surface of the sternum and 1st to 6th/7th costal cartilages"
+    },
+    "distalInsertion": {
+      "pt": "Crista do tubérculo maior (lábio lateral do sulco intertubercular) do úmero",
+      "en": "Crest of the greater tubercle (lateral lip of the intertubercular sulcus) of the humerus"
+    },
+    "innervation": {
+      "pt": "Nervos peitorais lateral e medial (C6–T1)",
+      "en": "Lateral and medial pectoral nerves (C6–T1)"
+    },
+    "bloodSupply": {
+      "pt": "Ramo peitoral da artéria toracoacromial e ramos perfurantes da artéria torácica interna",
+      "en": "Pectoral branch of the thoracoacromial artery and perforating branches of the internal thoracic artery"
+    },
+    "actions": {
+      "pt": "Aduz, roda medialmente e estende o braço a partir da posição fletida",
+      "en": "Adducts, medially rotates, and extends the arm from a flexed position"
+    },
+    "relations": {
+      "pt": "Recobre o músculo peitoral menor e compõe a parede anterior da cavidade axilar",
+      "en": "Overlies the pectoralis minor and forms the anterior wall of the axillary cavity"
+    },
+    "clinical": {
+      "pt": "A ruptura do tendão distal no úmero ocorre classicamente em esforço excêntrico intenso (ex.: supino), causando perda da prega axilar anterior.",
+      "en": "Rupture of the distal humeral tendon classically occurs during forceful eccentric loading (e.g., bench press), causing loss of the anterior axillary fold."
+    }
+  },
+  "(Abdominal part of pectoralis major muscle)": {
+    "pt": "Músculo peitoral maior (parte abdominal)",
+    "en": "Pectoralis major muscle (abdominal part)",
+    "la": "Musculus pectoralis major (pars abdominalis)",
+    "group": {
+      "pt": "Região peitoral e axila",
+      "en": "Pectoral region and axilla"
+    },
+    "proximalInsertion": {
+      "pt": "Folheto anterior da bainha do reto e aponeurose do músculo oblíquo externo do abdome",
+      "en": "Anterior layer of the rectus sheath and aponeurosis of the external abdominal oblique muscle"
+    },
+    "distalInsertion": {
+      "pt": "Crista do tubérculo maior do úmero (fibras mais superiores da inserção bilaminar)",
+      "en": "Crest of the greater tubercle of the humerus (most superior fibers of the bilaminar insertion)"
+    },
+    "innervation": {
+      "pt": "Nervo peitoral medial (C8–T1)",
+      "en": "Medial pectoral nerve (C8–T1)"
+    },
+    "bloodSupply": {
+      "pt": "Ramos da artéria toracoacromial e artérias intercostais anteriores",
+      "en": "Branches of the thoracoacromial artery and anterior intercostal arteries"
+    },
+    "actions": {
+      "pt": "Auxilia na adução, depressão do ombro e extensão do braço fletido",
+      "en": "Assists in adduction, shoulder depression, and extension of the flexed arm"
+    },
+    "relations": {
+      "pt": "Porção mais inferior e variável do peitoral maior",
+      "en": "Most inferior and variable portion of the pectoralis major"
+    },
+    "clinical": {
+      "pt": "Ausência congênita das porções esternocostal/abdominal do peitoral maior caracteriza a síndrome de Poland.",
+      "en": "Congenital absence of the sternocostal/abdominal portions of the pectoralis major characterizes Poland syndrome."
+    }
+  },
+  "Pectoralis minor muscle": {
+    "pt": "Músculo peitoral menor",
+    "en": "Pectoralis minor muscle",
+    "la": "Musculus pectoralis minor",
+    "group": {
+      "pt": "Região peitoral e axila",
+      "en": "Pectoral region and axilla"
+    },
+    "proximalInsertion": {
+      "pt": "Faces externas das 3ª a 5ª costelas próximo às cartilagens costais",
+      "en": "External surfaces of the 3rd–5th ribs near their costal cartilages"
+    },
+    "distalInsertion": {
+      "pt": "Margem medial e face superior do processo coracoide da escápula",
+      "en": "Medial border and superior surface of the coracoid process of the scapula"
+    },
+    "innervation": {
+      "pt": "Nervo peitoral medial (C8–T1)",
+      "en": "Medial pectoral nerve (C8–T1)"
+    },
+    "bloodSupply": {
+      "pt": "Ramo peitoral da artéria toracoacromial, artéria torácica lateral e ramos intercostais",
+      "en": "Pectoral branch of the thoracoacromial artery, lateral thoracic artery, and intercostal branches"
+    },
+    "actions": {
+      "pt": "Estabiliza, deprime o ângulo lateral e faz protrusão da escápula contra a parede torácica",
+      "en": "Stabilizes, depresses the lateral angle of, and protracts the scapula against the thoracic wall"
+    },
+    "relations": {
+      "pt": "Marco cirúrgico que divide a artéria axilar em três partes; recoberto pela fáscia clavipeitoral",
+      "en": "Surgical landmark dividing the axillary artery into three parts; covered by the clavipectoral fascia"
+    },
+    "clinical": {
+      "pt": "Hipertrofia ou encurtamento pode comprimir o feixe neurovascular axilar abaixo do processo coracoide (síndrome do desfiladeiro torácico).",
+      "en": "Hypertrophy or shortening can compress the axillary neurovascular bundle beneath the coracoid process (thoracic outlet syndrome)."
+    }
+  },
+  "Subclavius muscle": {
+    "pt": "Músculo subclávio",
+    "en": "Subclavius muscle",
+    "la": "Musculus subclavius",
+    "group": {
+      "pt": "Cíngulo do membro superior",
+      "en": "Pectoral girdle"
+    },
+    "proximalInsertion": {
+      "pt": "Face superior da 1ª costela e sua cartilagem costal",
+      "en": "Superior surface of the 1st rib and its costal cartilage"
+    },
+    "distalInsertion": {
+      "pt": "Face inferior do terço médio da clavícula (sulco do m. subclávio)",
+      "en": "Inferior surface of the middle third of the clavicle (subclavian groove)"
+    },
+    "innervation": {
+      "pt": "Nervo subclávio (C5–C6)",
+      "en": "Nerve to subclavius (C5–C6)"
+    },
+    "bloodSupply": {
+      "pt": "Ramo clavicular da artéria toracoacromial",
+      "en": "Clavicular branch of the thoracoacromial artery"
+    },
+    "actions": {
+      "pt": "Fixa e deprime a clavícula, estabilizando a articulação esternoclavicular",
+      "en": "Anchors and depresses the clavicle, stabilizing the sternoclavicular joint"
+    },
+    "relations": {
+      "pt": "Interpõe-se entre a clavícula e os vasos subclávios / troncos do plexo braquial",
+      "en": "Interposed between the clavicle and the subclavian vessels / trunks of the brachial plexus"
+    },
+    "clinical": {
+      "pt": "Atua como proteção mecânica aos vasos subclávios em fraturas do terço médio da clavícula.",
+      "en": "Provides mechanical protection to the subclavian vessels in midshaft clavicular fractures."
+    }
+  },
+  "Serratus anterior muscle": {
+    "pt": "Músculo serrátil anterior",
+    "en": "Serratus anterior muscle",
+    "la": "Musculus serratus anterior",
+    "group": {
+      "pt": "Parede medial da axila e cíngulo escapular",
+      "en": "Medial wall of the axilla and pectoral girdle"
+    },
+    "proximalInsertion": {
+      "pt": "Faces externas das 8ª ou 9ª primeiras costelas",
+      "en": "External surfaces of the first 8 or 9 ribs"
+    },
+    "distalInsertion": {
+      "pt": "Face costal (anterior) da margem medial da escápula, concentrando-se no ângulo inferior",
+      "en": "Costal (anterior) surface of the medial border of the scapula, concentrating at the inferior angle"
+    },
+    "innervation": {
+      "pt": "Nervo torácico longo (C5–C7)",
+      "en": "Long thoracic nerve (C5–C7)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria torácica lateral",
+      "en": "Lateral thoracic artery"
+    },
+    "actions": {
+      "pt": "Realiza protrusão e rotação superior da escápula (essencial para abdução do braço acima de 90°) e a mantém aplicada ao tórax",
+      "en": "Protracts and upwardly rotates the scapula (essential for arm abduction above 90°) and holds it against the thoracic wall"
+    },
+    "relations": {
+      "pt": "Forma a parede medial da axila; o nervo torácico longo desce sobre sua superfície externa",
+      "en": "Forms the medial wall of the axilla; the long thoracic nerve descends along its superficial surface"
+    },
+    "clinical": {
+      "pt": "Lesão do nervo torácico longo (ex.: esvaziamento axilar ou drenagem torácica) causa escápula alada ao empurrar contra uma parede.",
+      "en": "Injury to the long thoracic nerve (e.g., during axillary lymph node dissection or chest tube insertion) causes winging of the scapula when pushing against a wall."
+    }
+  },
+  "Clavicular part of deltoid muscle": {
+    "pt": "Músculo deltoide (parte clavicular / anterior)",
+    "en": "Deltoid muscle (clavicular part)",
+    "la": "Musculus deltoideus (pars clavicularis)",
+    "group": {
+      "pt": "Ombro",
+      "en": "Shoulder"
+    },
+    "proximalInsertion": {
+      "pt": "Terço lateral da borda anterior e face superior da clavícula",
+      "en": "Lateral third of the anterior border and superior surface of the clavicle"
+    },
+    "distalInsertion": {
+      "pt": "Tuberosidade para o músculo deltoide do úmero",
+      "en": "Deltoid tuberosity of the humerus"
+    },
+    "innervation": {
+      "pt": "Nervo axilar (C5–C6)",
+      "en": "Axillary nerve (C5–C6)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria circunflexa posterior do úmero e ramo deltóideo da artéria toracoacromial",
+      "en": "Posterior circumflex humeral artery and deltoid branch of the thoracoacromial artery"
+    },
+    "actions": {
+      "pt": "Flexiona e roda medialmente o braço na articulação do ombro",
+      "en": "Flexes and medially rotates the arm at the shoulder joint"
+    },
+    "relations": {
+      "pt": "Separa-se do peitoral maior pelo sulco deltopeitoral",
+      "en": "Separated from the pectoralis major by the deltopectoral groove"
+    },
+    "clinical": {
+      "pt": "Lesão do nervo axilar (fratura do colo cirúrgico do úmero ou luxação glenoumeral) provoca atrofia do deltoide e hipoestesia lateral do ombro.",
+      "en": "Axillary nerve injury (surgical neck fracture of the humerus or glenohumeral dislocation) causes deltoid atrophy and sensory loss over the lateral shoulder."
+    }
+  },
+  "Acromial part of deltoid muscle": {
+    "pt": "Músculo deltoide (parte acromial / média)",
+    "en": "Deltoid muscle (acromial part)",
+    "la": "Musculus deltoideus (pars acromialis)",
+    "group": {
+      "pt": "Ombro",
+      "en": "Shoulder"
+    },
+    "proximalInsertion": {
+      "pt": "Margem lateral e face superior do acrômio da escápula",
+      "en": "Lateral margin and superior surface of the acromion of the scapula"
+    },
+    "distalInsertion": {
+      "pt": "Tuberosidade para o músculo deltoide do úmero",
+      "en": "Deltoid tuberosity of the humerus"
+    },
+    "innervation": {
+      "pt": "Nervo axilar (C5–C6)",
+      "en": "Axillary nerve (C5–C6)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria circunflexa posterior do úmero e ramo deltóideo da artéria toracoacromial",
+      "en": "Posterior circumflex humeral artery and deltoid branch of the thoracoacromial artery"
+    },
+    "actions": {
+      "pt": "Principal abdutor do braço a partir dos 15° iniciais (após o início pelo m. supraespinal)",
+      "en": "Chief abductor of the arm beyond the initial 15° (after initiation by the supraspinatus)"
+    },
+    "relations": {
+      "pt": "Recobre a bolsa subdeltóidea/subacromial e o tendão do supraespinal",
+      "en": "Overlies the subdeltoid/subacromial bursa and the supraspinatus tendon"
+    },
+    "clinical": {
+      "pt": "Local clássico de injeção intramuscular no terço médio (evitando a porção inferior pelo risco ao nervo axilar).",
+      "en": "Classic site for intramuscular injection in its middle third (avoiding the inferior portion to protect the axillary nerve)."
+    }
+  },
+  "Scapular spinal part of deltoid muscle": {
+    "pt": "Músculo deltoide (parte espinal / posterior)",
+    "en": "Deltoid muscle (spinal part)",
+    "la": "Musculus deltoideus (pars spinalis)",
+    "group": {
+      "pt": "Ombro",
+      "en": "Shoulder"
+    },
+    "proximalInsertion": {
+      "pt": "Margem inferior da espinha da escápula",
+      "en": "Inferior lip of the spine of the scapula"
+    },
+    "distalInsertion": {
+      "pt": "Tuberosidade para o músculo deltoide do úmero",
+      "en": "Deltoid tuberosity of the humerus"
+    },
+    "innervation": {
+      "pt": "Nervo axilar (C5–C6)",
+      "en": "Axillary nerve (C5–C6)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria circunflexa posterior do úmero",
+      "en": "Posterior circumflex humeral artery"
+    },
+    "actions": {
+      "pt": "Estende e roda lateralmente o braço na articulação do ombro",
+      "en": "Extends and laterally rotates the arm at the shoulder joint"
+    },
+    "relations": {
+      "pt": "Recobre os músculos infraespinal, redondo menor e o espaço quadrangular (passagem do n. axilar)",
+      "en": "Overlies the infraspinatus, teres minor, and quadrangular space (transmitting the axillary nerve)"
+    },
+    "clinical": {
+      "pt": "Perda de contorno arredondado do ombro ('ombro em dragona') ocorre na luxação anterior do úmero ou paralisia do nervo axilar.",
+      "en": "Loss of the rounded shoulder contour ('squared-off shoulder') occurs in anterior humeral dislocation or axillary nerve palsy."
+    }
+  },
+  "Supraspinatus muscle": {
+    "pt": "Músculo supraespinal",
+    "en": "Supraspinatus muscle",
+    "la": "Musculus supraspinatus",
+    "group": {
+      "pt": "Manguito rotador (ombro)",
+      "en": "Rotator cuff (shoulder)"
+    },
+    "proximalInsertion": {
+      "pt": "Fossa supraespinal da escápula e fáscia supraespinal",
+      "en": "Supraspinous fossa of the scapula and supraspinatus fascia"
+    },
+    "distalInsertion": {
+      "pt": "Faceta superior do tubérculo maior do úmero",
+      "en": "Superior facet of the greater tubercle of the humerus"
+    },
+    "innervation": {
+      "pt": "Nervo supraescapular (C5–C6)",
+      "en": "Suprascapular nerve (C5–C6)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria supraescapular",
+      "en": "Suprascapular artery"
+    },
+    "actions": {
+      "pt": "Inicia os primeiros 15° de abdução do braço e comprime a cabeça umeral na cavidade glenoidal",
+      "en": "Initiates the first 15° of arm abduction and compresses the humeral head into the glenoid cavity"
+    },
+    "relations": {
+      "pt": "Seu tendão passa sob o arco coracoacromial, separado do acrômio pela bolsa subacromial",
+      "en": "Its tendon passes beneath the coracoacromial arch, separated from the acromion by the subacromial bursa"
+    },
+    "clinical": {
+      "pt": "É o tendão mais frequentemente lesionado no manguito rotador (síndrome do impacto subacromial); avaliado clinicamente pelo teste de Jobe.",
+      "en": "Most frequently injured tendon of the rotator cuff (subacromial impingement syndrome); evaluated clinically by the Jobe (empty can) test."
+    }
+  },
+  "Infraspinatus muscle": {
+    "pt": "Músculo infraespinal",
+    "en": "Infraspinatus muscle",
+    "la": "Musculus infraspinatus",
+    "group": {
+      "pt": "Manguito rotador (ombro)",
+      "en": "Rotator cuff (shoulder)"
+    },
+    "proximalInsertion": {
+      "pt": "Fossa infraespinal da escápula",
+      "en": "Infraspinous fossa of the scapula"
+    },
+    "distalInsertion": {
+      "pt": "Faceta média (posterossuperior) do tubérculo maior do úmero",
+      "en": "Middle (posterosuperior) facet of the greater tubercle of the humerus"
+    },
+    "innervation": {
+      "pt": "Nervo supraescapular (C5–C6)",
+      "en": "Suprascapular nerve (C5–C6)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria supraescapular e artéria circunflexa da escápula",
+      "en": "Suprascapular artery and circumflex scapular artery"
+    },
+    "actions": {
+      "pt": "Principal rotador lateral do braço e estabilizador posterior da articulação glenoumeral",
+      "en": "Chief lateral rotator of the arm and posterior stabilizer of the glenohumeral joint"
+    },
+    "relations": {
+      "pt": "Situa-se abaixo da espinha da escápula e acima do redondo menor",
+      "en": "Lies inferior to the spine of the scapula and superior to the teres minor"
+    },
+    "clinical": {
+      "pt": "Compressão do nervo supraescapular na incisura espinoglenoidal (ex.: cisto paralabral) causa fraqueza isolada da rotação lateral.",
+      "en": "Compression of the suprascapular nerve at the spinoglenoid notch (e.g., by a paralabral cyst) causes isolated weakness of lateral rotation."
+    }
+  },
+  "Teres minor muscle": {
+    "pt": "Músculo redondo menor",
+    "en": "Teres minor muscle",
+    "la": "Musculus teres minor",
+    "group": {
+      "pt": "Manguito rotador (ombro)",
+      "en": "Rotator cuff (shoulder)"
+    },
+    "proximalInsertion": {
+      "pt": "Dois terços superiores da face posterior da margem lateral da escápula",
+      "en": "Superior two-thirds of the posterior surface of the lateral border of the scapula"
+    },
+    "distalInsertion": {
+      "pt": "Faceta inferior do tubérculo maior do úmero",
+      "en": "Inferior facet of the greater tubercle of the humerus"
+    },
+    "innervation": {
+      "pt": "Nervo axilar (C5–C6)",
+      "en": "Axillary nerve (C5–C6)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria circunflexa da escápula e artéria circunflexa posterior do úmero",
+      "en": "Circumflex scapular artery and posterior circumflex humeral artery"
+    },
+    "actions": {
+      "pt": "Roda lateralmente e estabiliza a cabeça do úmero na cavidade glenoidal",
+      "en": "Laterally rotates and stabilizes the humeral head within the glenoid cavity"
+    },
+    "relations": {
+      "pt": "Forma o limite superior do espaço quadrangular e do espaço triangular na parede posterior da axila",
+      "en": "Forms the superior border of the quadrangular space and triangular space in the posterior axillary wall"
+    },
+    "clinical": {
+      "pt": "Por compartilhar a inervação axilar com o deltoide, sofre atrofia conjunta em lesões do espaço quadrangular.",
+      "en": "Because it shares axillary nerve innervation with the deltoid, both muscles atrophy together in quadrangular space lesions."
+    }
+  },
+  "Subscapularis muscle": {
+    "pt": "Músculo subescapular",
+    "en": "Subscapularis muscle",
+    "la": "Musculus subscapularis",
+    "group": {
+      "pt": "Manguito rotador (ombro)",
+      "en": "Rotator cuff (shoulder)"
+    },
+    "proximalInsertion": {
+      "pt": "Fossa subescapular (face costal da escápula)",
+      "en": "Subscapular fossa (costal surface of the scapula)"
+    },
+    "distalInsertion": {
+      "pt": "Tubérculo menor do úmero",
+      "en": "Lesser tubercle of the humerus"
+    },
+    "innervation": {
+      "pt": "Nervos subescapulares superior e inferior (C5–C6)",
+      "en": "Upper and lower subscapular nerves (C5–C6)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria subescapular e artéria torácica lateral",
+      "en": "Subscapular artery and lateral thoracic artery"
+    },
+    "actions": {
+      "pt": "Principal rotador medial do braço, auxilia na adução e estabiliza anteriormente a cabeça umeral",
+      "en": "Chief medial rotator of the arm, assists in adduction, and anteriorly stabilizes the humeral head"
+    },
+    "relations": {
+      "pt": "Compõe a parede posterior da axila; relaciona-se anteriormente com o plexo braquial e vasos axilares",
+      "en": "Forms the posterior wall of the axilla; related anteriorly to the brachial plexus and axillary vessels"
+    },
+    "clinical": {
+      "pt": "Único músculo do manguito rotador inserido no tubérculo menor; sua integridade é avaliada pelos testes de Gerber (lift-off) e belly-press.",
+      "en": "Only rotator cuff muscle inserting onto the lesser tubercle; its integrity is assessed by the Gerber (lift-off) and belly-press tests."
+    }
+  },
+  "Teres major muscle": {
+    "pt": "Músculo redondo maior",
+    "en": "Teres major muscle",
+    "la": "Musculus teres major",
+    "group": {
+      "pt": "Ombro",
+      "en": "Shoulder"
+    },
+    "proximalInsertion": {
+      "pt": "Face posterior do ângulo inferior da escápula",
+      "en": "Posterior surface of the inferior angle of the scapula"
+    },
+    "distalInsertion": {
+      "pt": "Crista do tubérculo menor (lábio medial do sulco intertubercular) do úmero",
+      "en": "Crest of the lesser tubercle (medial lip of the intertubercular sulcus) of the humerus"
+    },
+    "innervation": {
+      "pt": "Nervo subescapular inferior (C5–C6)",
+      "en": "Lower subscapular nerve (C5–C6)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria circunflexa da escápula (da artéria subescapular)",
+      "en": "Circumflex scapular artery (from the subscapular artery)"
+    },
+    "actions": {
+      "pt": "Aduz, estende e roda medialmente o braço (sinergista do latíssimo do dorso)",
+      "en": "Adducts, extends, and medially rotates the arm (synergist of the latissimus dorsi)"
+    },
+    "relations": {
+      "pt": "Forma o limite inferior do espaço quadrangular e do espaço triangular; não faz parte do manguito rotador",
+      "en": "Forms the inferior border of the quadrangular and triangular spaces; not part of the rotator cuff"
+    },
+    "clinical": {
+      "pt": "Junto ao latíssimo do dorso forma a prega axilar posterior.",
+      "en": "Together with the latissimus dorsi, forms the posterior axillary fold."
+    }
+  },
+  "Long head of biceps brachii": {
+    "pt": "Músculo bíceps braquial (cabeça longa)",
+    "en": "Biceps brachii muscle (long head)",
+    "la": "Musculus biceps brachii (caput longum)",
+    "group": {
+      "pt": "Compartimento anterior do braço",
+      "en": "Anterior compartment of the arm"
+    },
+    "proximalInsertion": {
+      "pt": "Tubérculo supraglenoidal da escápula",
+      "en": "Supraglenoid tubercle of the scapula"
+    },
+    "distalInsertion": {
+      "pt": "Tuberosidade do rádio e fáscia do antebraço via aponeurose bicipital",
+      "en": "Radial tuberosity and deep fascia of the forearm via the bicipital aponeurosis"
+    },
+    "innervation": {
+      "pt": "Nervo musculocutâneo (C5–C6)",
+      "en": "Musculocutaneous nerve (C5–C6)"
+    },
+    "bloodSupply": {
+      "pt": "Ramos musculares da artéria braquial",
+      "en": "Muscular branches of the brachial artery"
+    },
+    "actions": {
+      "pt": "Supina o antebraço fletido, flexiona o cotovelo e auxilia na flexão e estabilização superior da cabeça umeral",
+      "en": "Supinates the flexed forearm, flexes the elbow, and assists in shoulder flexion and superior stabilization of the humeral head"
+    },
+    "relations": {
+      "pt": "Tendão proximal atravessa a cápsula articular glenoumeral e desce pelo sulco intertubercular sob o ligamento transverso do úmero",
+      "en": "Its proximal tendon traverses the glenohumeral joint capsule and descends through the intertubercular sulcus beneath the transverse humeral ligament"
+    },
+    "clinical": {
+      "pt": "Ruptura proximal do tendão provoca retração distal do ventre muscular, gerando a deformidade de Popeye; tendão distal testa o reflexo bicipital (C5–C6).",
+      "en": "Proximal tendon rupture causes distal retraction of the muscle belly, producing the 'Popeye' deformity; the distal tendon tests the biceps reflex (C5–C6)."
+    }
+  },
+  "Short head of biceps brachii": {
+    "pt": "Músculo bíceps braquial (cabeça curta)",
+    "en": "Biceps brachii muscle (short head)",
+    "la": "Musculus biceps brachii (caput breve)",
+    "group": {
+      "pt": "Compartimento anterior do braço",
+      "en": "Anterior compartment of the arm"
+    },
+    "proximalInsertion": {
+      "pt": "Ápice do processo coracoide da escápula (em tendão conjunto com o coracobraquial)",
+      "en": "Apex of the coracoid process of the scapula (via a conjoint tendon with the coracobrachialis)"
+    },
+    "distalInsertion": {
+      "pt": "Tuberosidade do rádio e fáscia do antebraço via aponeurose bicipital",
+      "en": "Radial tuberosity and deep fascia of the forearm via the bicipital aponeurosis"
+    },
+    "innervation": {
+      "pt": "Nervo musculocutâneo (C5–C6)",
+      "en": "Musculocutaneous nerve (C5–C6)"
+    },
+    "bloodSupply": {
+      "pt": "Ramos musculares da artéria braquial",
+      "en": "Muscular branches of the brachial artery"
+    },
+    "actions": {
+      "pt": "Supina o antebraço, flexiona o cotovelo e auxilia na flexão do ombro",
+      "en": "Supinates the forearm, flexes the elbow, and assists in shoulder flexion"
+    },
+    "relations": {
+      "pt": "Situa-se medialmente à cabeça longa; a aponeurose bicipital protege a artéria braquial e o nervo mediano na fossa cubital",
+      "en": "Lies medial to the long head; the bicipital aponeurosis protects the brachial artery and median nerve in the cubital fossa"
+    },
+    "clinical": {
+      "pt": "A artéria braquial é palpada medialmente ao tendão distal do bíceps na fossa cubital antes da aferição de pressão arterial.",
+      "en": "The brachial artery is palpated medial to the distal biceps tendon in the cubital fossa prior to blood pressure measurement."
+    }
+  },
+  "Brachialis muscle": {
+    "pt": "Músculo braquial",
+    "en": "Brachialis muscle",
+    "la": "Musculus brachialis",
+    "group": {
+      "pt": "Compartimento anterior do braço",
+      "en": "Anterior compartment of the arm"
+    },
+    "proximalInsertion": {
+      "pt": "Metade distal da face anterior do úmero",
+      "en": "Distal half of the anterior surface of the humerus"
+    },
+    "distalInsertion": {
+      "pt": "Processo coronoide e tuberosidade da ulna",
+      "en": "Coronoid process and tuberosity of the ulna"
+    },
+    "innervation": {
+      "pt": "Nervo musculocutâneo (principal) e contribuição lateral do nervo radial (C7)",
+      "en": "Musculocutaneous nerve (primarily) with a lateral contribution from the radial nerve (C7)"
+    },
+    "bloodSupply": {
+      "pt": "Ramos musculares da artéria braquial e artéria recorrente radial",
+      "en": "Muscular branches of the brachial artery and radial recurrent artery"
+    },
+    "actions": {
+      "pt": "Principal flexor do antebraço no cotovelo em todas as posições (pronação ou supinação)",
+      "en": "Chief flexor of the forearm at the elbow in all positions (pronated or supinated)"
+    },
+    "relations": {
+      "pt": "Situa-se profundamente ao bíceps braquial e forma o assoalho da fossa cubital",
+      "en": "Lies deep to the biceps brachii and forms the floor of the cubital fossa"
+    },
+    "clinical": {
+      "pt": "Por ter dupla inervação parcial, mantém força residual em lesões incompletas, embora perca grande parte da potência na lesão do musculocutâneo.",
+      "en": "Because of its partial dual innervation, it retains residual strength in incomplete injuries, though it loses most power in musculocutaneous nerve lesions."
+    }
+  },
+  "Coracobrachialis muscle": {
+    "pt": "Músculo coracobraquial",
+    "en": "Coracobrachialis muscle",
+    "la": "Musculus coracobrachialis",
+    "group": {
+      "pt": "Compartimento anterior do braço",
+      "en": "Anterior compartment of the arm"
+    },
+    "proximalInsertion": {
+      "pt": "Ápice do processo coracoide da escápula",
+      "en": "Apex of the coracoid process of the scapula"
+    },
+    "distalInsertion": {
+      "pt": "Terço médio da face medial do corpo do úmero",
+      "en": "Middle third of the medial surface of the humeral shaft"
+    },
+    "innervation": {
+      "pt": "Nervo musculocutâneo (C5–C7)",
+      "en": "Musculocutaneous nerve (C5–C7)"
+    },
+    "bloodSupply": {
+      "pt": "Ramos musculares da artéria braquial",
+      "en": "Muscular branches of the brachial artery"
+    },
+    "actions": {
+      "pt": "Flexiona e aduz o braço na articulação glenoumeral",
+      "en": "Flexes and adducts the arm at the glenohumeral joint"
+    },
+    "relations": {
+      "pt": "Marco anatômico clássico: é perfurado pelo nervo musculocutâneo em seu trajeto para o braço",
+      "en": "Classic anatomical landmark: pierced by the musculocutaneous nerve as it enters the arm"
+    },
+    "clinical": {
+      "pt": "Referência cirúrgica para localizar o nervo musculocutâneo e proteger o plexo braquial na abordagem anterior do ombro.",
+      "en": "Surgical landmark for locating the musculocutaneous nerve and protecting the brachial plexus during anterior shoulder approaches."
+    }
+  },
+  "Long head of triceps brachii": {
+    "pt": "Músculo tríceps braquial (cabeça longa)",
+    "en": "Triceps brachii muscle (long head)",
+    "la": "Musculus triceps brachii (caput longum)",
+    "group": {
+      "pt": "Compartimento posterior do braço",
+      "en": "Posterior compartment of the arm"
+    },
+    "proximalInsertion": {
+      "pt": "Tubérculo infraglenoidal da escápula",
+      "en": "Infraglenoid tubercle of the scapula"
+    },
+    "distalInsertion": {
+      "pt": "Face posterior do olécrano da ulna",
+      "en": "Posterior surface of the olecranon of the ulna"
+    },
+    "innervation": {
+      "pt": "Nervo radial (C6–C8)",
+      "en": "Radial nerve (C6–C8)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria braquial profunda",
+      "en": "Profunda brachii (deep brachial) artery"
+    },
+    "actions": {
+      "pt": "Estende o antebraço no cotovelo; estende e aduz o braço e estabiliza inferiormente a cabeça umeral abduzida",
+      "en": "Extends the forearm at the elbow; extends and adducts the arm and inferiorly stabilizes the abducted humeral head"
+    },
+    "relations": {
+      "pt": "Divide o espaço entre os músculos redondos em espaço quadrangular (lateral) e espaço triangular (medial)",
+      "en": "Divides the space between the teres muscles into the quadrangular space (lateral) and triangular space (medial)"
+    },
+    "clinical": {
+      "pt": "Por receber ramos proximais do nervo radial antes do sulco radial, costuma ser preservado nas fraturas da diáfise média do úmero.",
+      "en": "Because it receives proximal radial nerve branches above the radial groove, it is typically spared in midshaft humeral fractures."
+    }
+  },
+  "Lateral head of triceps brachii": {
+    "pt": "Músculo tríceps braquial (cabeça lateral)",
+    "en": "Triceps brachii muscle (lateral head)",
+    "la": "Musculus triceps brachii (caput laterale)",
+    "group": {
+      "pt": "Compartimento posterior do braço",
+      "en": "Posterior compartment of the arm"
+    },
+    "proximalInsertion": {
+      "pt": "Face posterior do úmero superiormente ao sulco do nervo radial",
+      "en": "Posterior surface of the humerus superior to the radial groove"
+    },
+    "distalInsertion": {
+      "pt": "Face posterior do olécrano da ulna",
+      "en": "Posterior surface of the olecranon of the ulna"
+    },
+    "innervation": {
+      "pt": "Nervo radial (C6–C8)",
+      "en": "Radial nerve (C6–C8)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria braquial profunda",
+      "en": "Profunda brachii artery"
+    },
+    "actions": {
+      "pt": "Estende o antebraço na articulação do cotovelo (recrutada especialmente contra resistência)",
+      "en": "Extends the forearm at the elbow joint (recruited especially against resistance)"
+    },
+    "relations": {
+      "pt": "Forma o teto sobre o sulco do nervo radial onde correm o nervo radial e a artéria braquial profunda",
+      "en": "Forms the roof over the radial groove containing the radial nerve and profunda brachii artery"
+    },
+    "clinical": {
+      "pt": "O reflexo tricipital (percussão do tendão acima do olécrano) avalia principalmente a raiz C7.",
+      "en": "The triceps reflex (percussion of the tendon above the olecranon) primarily evaluates the C7 nerve root."
+    }
+  },
+  "Medial head of triceps brachii": {
+    "pt": "Músculo tríceps braquial (cabeça medial)",
+    "en": "Triceps brachii muscle (medial head)",
+    "la": "Musculus triceps brachii (caput mediale)",
+    "group": {
+      "pt": "Compartimento posterior do braço",
+      "en": "Posterior compartment of the arm"
+    },
+    "proximalInsertion": {
+      "pt": "Face posterior do úmero inferiormente ao sulco do nervo radial",
+      "en": "Posterior surface of the humerus inferior to the radial groove"
+    },
+    "distalInsertion": {
+      "pt": "Face posterior do olécrano da ulna",
+      "en": "Posterior surface of the olecranon of the ulna"
+    },
+    "innervation": {
+      "pt": "Nervo radial (C6–C8)",
+      "en": "Radial nerve (C6–C8)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria braquial profunda e artéria colateral ulnar superior",
+      "en": "Profunda brachii artery and superior ulnar collateral artery"
+    },
+    "actions": {
+      "pt": "Principal cabeça ativa na extensão contínua do antebraço no cotovelo",
+      "en": "Primary head active during continuous extension of the forearm at the elbow"
+    },
+    "relations": {
+      "pt": "Situa-se profundamente às cabeças longa e lateral, em contato direto com a diáfise distal do úmero",
+      "en": "Lies deep to the long and lateral heads, in direct contact with the distal humeral shaft"
+    },
+    "clinical": {
+      "pt": "A relação íntima do sulco radial com a diáfise umeral expõe o nervo radial a lesão em fraturas médias do úmero (gerando mão caída).",
+      "en": "The intimate relationship between the radial groove and the humeral shaft exposes the radial nerve to injury in midshaft humeral fractures (producing wrist drop)."
+    }
+  },
+  "Anconeus muscle": {
+    "pt": "Músculo ancôneo",
+    "en": "Anconeus muscle",
+    "la": "Musculus anconeus",
+    "group": {
+      "pt": "Compartimento posterior do braço e cotovelo",
+      "en": "Posterior compartment of the arm and elbow"
+    },
+    "proximalInsertion": {
+      "pt": "Face posterior do epicôndilo lateral do úmero",
+      "en": "Posterior surface of the lateral epicondyle of the humerus"
+    },
+    "distalInsertion": {
+      "pt": "Face lateral do olécrano e porção proximal posterior da ulna",
+      "en": "Lateral surface of the olecranon and proximal posterior ulna"
+    },
+    "innervation": {
+      "pt": "Nervo radial (C7–C8)",
+      "en": "Radial nerve (C7–C8)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria braquial profunda e artéria interóssea recorrente",
+      "en": "Profunda brachii artery and recurrent interosseous artery"
+    },
+    "actions": {
+      "pt": "Auxilia o tríceps na extensão do cotovelo, estabiliza a articulação e abduz a ulna durante a pronação",
+      "en": "Assists the triceps in elbow extension, stabilizes the joint, and abducts the ulna during pronation"
+    },
+    "relations": {
+      "pt": "Pequeno músculo triangular contínuo inferiormente com a cabeça medial do tríceps",
+      "en": "Small triangular muscle continuous inferiorly with the medial head of the triceps"
+    },
+    "clinical": {
+      "pt": "Referência anatômica na abordagem posterolateral do cotovelo (via de Kocher).",
+      "en": "Anatomical landmark in the posterolateral surgical approach to the elbow (Kocher interval)."
+    }
+  },
+  "Superficial head of pronator teres": {
+    "pt": "Músculo pronador redondo (cabeça umeral)",
+    "en": "Pronator teres muscle (humeral head)",
+    "la": "Musculus pronator teres (caput humerale)",
+    "group": {
+      "pt": "Compartimento anterior do antebraço (camada superficial)",
+      "en": "Anterior compartment of the forearm (superficial layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Epicôndilo medial do úmero (tendão comum dos flexores)",
+      "en": "Medial epicondyle of the humerus (common flexor tendon)"
+    },
+    "distalInsertion": {
+      "pt": "Terço médio da face lateral do rádio",
+      "en": "Middle third of the lateral surface of the radius"
+    },
+    "innervation": {
+      "pt": "Nervo mediano (C6–C7)",
+      "en": "Median nerve (C6–C7)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria recorrente ulnar anterior",
+      "en": "Anterior ulnar recurrent artery"
+    },
+    "actions": {
+      "pt": "Pronação do antebraço e auxílio na flexão do cotovelo",
+      "en": "Pronates the forearm and assists in elbow flexion"
+    },
+    "relations": {
+      "pt": "Forma o limite medial da fossa cubital; o nervo mediano passa entre suas duas cabeças",
+      "en": "Forms the medial border of the cubital fossa; the median nerve passes between its two heads"
+    },
+    "clinical": {
+      "pt": "Sobrecarga do tendão comum dos flexores no epicôndilo medial associa-se à epicondilite medial ('cotovelo de golfista').",
+      "en": "Overuse of the common flexor tendon at the medial epicondyle is associated with medial epicondylitis ('golfer's elbow')."
+    }
+  },
+  "Deep head of pronator teres": {
+    "pt": "Músculo pronador redondo (cabeça ulnar)",
+    "en": "Pronator teres muscle (ulnar head)",
+    "la": "Musculus pronator teres (caput ulnare)",
+    "group": {
+      "pt": "Compartimento anterior do antebraço (camada superficial)",
+      "en": "Anterior compartment of the forearm (superficial layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Processo coronoide da ulna",
+      "en": "Coronoid process of the ulna"
+    },
+    "distalInsertion": {
+      "pt": "Terço médio da face lateral do rádio",
+      "en": "Middle third of the lateral surface of the radius"
+    },
+    "innervation": {
+      "pt": "Nervo mediano (C6–C7)",
+      "en": "Median nerve (C6–C7)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria recorrente ulnar anterior",
+      "en": "Anterior ulnar recurrent artery"
+    },
+    "actions": {
+      "pt": "Pronação do antebraço",
+      "en": "Pronates the forearm"
+    },
+    "relations": {
+      "pt": "Separa o nervo mediano (que passa entre as duas cabeças) da artéria ulnar (que corre profundamente à cabeça ulnar)",
+      "en": "Separates the median nerve (passing between the two heads) from the ulnar artery (running deep to the ulnar head)"
+    },
+    "clinical": {
+      "pt": "Compressão do nervo mediano entre as cabeças umeral e ulnar provoca a síndrome do pronador redondo (diferenciada da síndrome do túnel do carpo por alterar também a sensibilidade palmar).",
+      "en": "Compression of the median nerve between the humeral and ulnar heads causes pronator teres syndrome (distinguished from carpal tunnel syndrome by also impairing palmar sensation)."
+    }
+  },
+  "Flexor carpi radialis": {
+    "pt": "Músculo flexor radial do carpo",
+    "en": "Flexor carpi radialis",
+    "la": "Musculus flexor carpi radialis",
+    "group": {
+      "pt": "Compartimento anterior do antebraço (camada superficial)",
+      "en": "Anterior compartment of the forearm (superficial layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Epicôndilo medial do úmero",
+      "en": "Medial epicondyle of the humerus"
+    },
+    "distalInsertion": {
+      "pt": "Face palmar da base do 2º osso metacarpal",
+      "en": "Palmar surface of the base of the 2nd metacarpal"
+    },
+    "innervation": {
+      "pt": "Nervo mediano (C6–C7)",
+      "en": "Median nerve (C6–C7)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria radial",
+      "en": "Radial artery"
+    },
+    "actions": {
+      "pt": "Flexiona e abduz (desvio radial) a mão no punho",
+      "en": "Flexes and abducts (radially deviates) the hand at the wrist"
+    },
+    "relations": {
+      "pt": "Seu tendão distal corre em túnel próprio no retináculo dos flexores, imediatamente medial à artéria radial no punho",
+      "en": "Its distal tendon runs in its own tunnel within the flexor retinaculum, immediately medial to the radial artery at the wrist"
+    },
+    "clinical": {
+      "pt": "Ponto de referência de superfície para palpar o pulso radial (imediatamente lateral ao tendão do flexor radial do carpo).",
+      "en": "Surface landmark for palpating the radial pulse (immediately lateral to the flexor carpi radialis tendon)."
+    }
+  },
+  "Palmaris longus muscle": {
+    "pt": "Músculo palmar longo",
+    "en": "Palmaris longus muscle",
+    "la": "Musculus palmaris longus",
+    "group": {
+      "pt": "Compartimento anterior do antebraço (camada superficial)",
+      "en": "Anterior compartment of the forearm (superficial layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Epicôndilo medial do úmero",
+      "en": "Medial epicondyle of the humerus"
+    },
+    "distalInsertion": {
+      "pt": "Metade distal do retináculo dos flexores e ápice da aponeurose palmar",
+      "en": "Distal half of the flexor retinaculum and apex of the palmar aponeurosis"
+    },
+    "innervation": {
+      "pt": "Nervo mediano (C7–C8)",
+      "en": "Median nerve (C7–C8)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria recorrente ulnar posterior",
+      "en": "Posterior ulnar recurrent artery"
+    },
+    "actions": {
+      "pt": "Flexiona fracamente o punho e tensiona a aponeurose palmar",
+      "en": "Weakly flexes the wrist and tenses the palmar aponeurosis"
+    },
+    "relations": {
+      "pt": "Passa superficialmente ao retináculo dos flexores, diretamente anterior ao nervo mediano no punho",
+      "en": "Passes superficial to the flexor retinaculum, directly anterior to the median nerve at the wrist"
+    },
+    "clinical": {
+      "pt": "Ausente em ~10–15% da população sem déficit funcional; frequentemente usado como enxerto tendíneo em cirurgias reconstrutivas.",
+      "en": "Absent in ~10–15% of the population without functional deficit; frequently harvested as a tendon graft in reconstructive surgery."
+    }
+  },
+  "Humeral head of flexor carpi ulnaris": {
+    "pt": "Músculo flexor ulnar do carpo (cabeça umeral)",
+    "en": "Flexor carpi ulnaris (humeral head)",
+    "la": "Musculus flexor carpi ulnaris (caput humerale)",
+    "group": {
+      "pt": "Compartimento anterior do antebraço (camada superficial)",
+      "en": "Anterior compartment of the forearm (superficial layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Epicôndilo medial do úmero",
+      "en": "Medial epicondyle of the humerus"
+    },
+    "distalInsertion": {
+      "pt": "Osso pisiforme, hâmulo do hamato e base do 5º metacarpal (via ligamentos pisohamato e pisometacarpal)",
+      "en": "Pisiform bone, hook of the hamate, and base of the 5th metacarpal (via pisohamate and pisometacarpal ligaments)"
+    },
+    "innervation": {
+      "pt": "Nervo ulnar (C7–C8)",
+      "en": "Ulnar nerve (C7–C8)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria recorrente ulnar posterior",
+      "en": "Posterior ulnar recurrent artery"
+    },
+    "actions": {
+      "pt": "Flexiona e aduz (desvio ulnar) a mão na articulação radiocarpal",
+      "en": "Flexes and adducts (ulnarly deviates) the hand at the radiocarpal joint"
+    },
+    "relations": {
+      "pt": "Unida à cabeça ulnar por um arco tendíneo sob o qual passa o nervo ulnar (túnel cubital)",
+      "en": "Joined to the ulnar head by a tendinous arch beneath which the ulnar nerve passes (cubital tunnel)"
+    },
+    "clinical": {
+      "pt": "Único músculo superficial anterior do antebraço inervado pelo nervo ulnar; seu arco fibroso é local comum de compressão ulnar no cotovelo.",
+      "en": "Only superficial anterior forearm muscle innervated by the ulnar nerve; its fibrous arch is a common site of ulnar nerve entrapment at the elbow."
+    }
+  },
+  "Ulnar head of flexor carpi ulnaris": {
+    "pt": "Músculo flexor ulnar do carpo (cabeça ulnar)",
+    "en": "Flexor carpi ulnaris (ulnar head)",
+    "la": "Musculus flexor carpi ulnaris (caput ulnare)",
+    "group": {
+      "pt": "Compartimento anterior do antebraço (camada superficial)",
+      "en": "Anterior compartment of the forearm (superficial layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Olécrano e dois terços proximais da margem posterior da ulna",
+      "en": "Olecranon and proximal two-thirds of the posterior border of the ulna"
+    },
+    "distalInsertion": {
+      "pt": "Osso pisiforme, hâmulo do hamato e base do 5º metacarpal",
+      "en": "Pisiform bone, hook of the hamate, and base of the 5th metacarpal"
+    },
+    "innervation": {
+      "pt": "Nervo ulnar (C7–C8)",
+      "en": "Ulnar nerve (C7–C8)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria recorrente ulnar posterior",
+      "en": "Posterior ulnar recurrent artery"
+    },
+    "actions": {
+      "pt": "Flexiona e aduz a mão no punho",
+      "en": "Flexes and adducts the hand at the wrist"
+    },
+    "relations": {
+      "pt": "Seu tendão distal serve de guia para o nervo e artéria ulnares na borda medial do punho",
+      "en": "Its distal tendon serves as a guide to the ulnar nerve and artery along the medial border of the wrist"
+    },
+    "clinical": {
+      "pt": "A artéria e o nervo ulnares situam-se imediatamente laterais ao tendão do flexor ulnar do carpo antes de entrarem no canal de Guyon.",
+      "en": "The ulnar artery and nerve lie immediately lateral to the flexor carpi ulnaris tendon before entering Guyon's canal."
+    }
+  },
+  "Humero-ulnar head of flexor digitorum superficialis": {
+    "pt": "Músculo flexor superficial dos dedos (cabeça umeroulnar)",
+    "en": "Flexor digitorum superficialis (humeroulnar head)",
+    "la": "Musculus flexor digitorum superficialis (caput humeroulnare)",
+    "group": {
+      "pt": "Compartimento anterior do antebraço (camada intermédia)",
+      "en": "Anterior compartment of the forearm (intermediate layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Epicôndilo medial do úmero e processo coronoide da ulna",
+      "en": "Medial epicondyle of the humerus and coronoid process of the ulna"
+    },
+    "distalInsertion": {
+      "pt": "Faces palmares das falanges médias dos 2º ao 5º dedos (por tendões bifurcados)",
+      "en": "Palmar surfaces of the middle phalanges of the 2nd–5th digits (via split tendons)"
+    },
+    "innervation": {
+      "pt": "Nervo mediano (C7–T1)",
+      "en": "Median nerve (C7–T1)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias ulnar e radial",
+      "en": "Ulnar and radial arteries"
+    },
+    "actions": {
+      "pt": "Flexiona as articulações interfalângicas proximais e metacarpofalângicas dos 4 dedos mediais e auxilia a flexão do punho",
+      "en": "Flexes the proximal interphalangeal and metacarpophalangeal joints of the medial four digits and assists in wrist flexion"
+    },
+    "relations": {
+      "pt": "Atravessa o túnel do carpo com quatro tendões (os do 3º e 4º dedos ficam anteriores aos do 2º e 5º)",
+      "en": "Traverses the carpal tunnel as four tendons (those for the 3rd and 4th digits lie anterior to those for the 2nd and 5th)"
+    },
+    "clinical": {
+      "pt": "Testado isoladamente imobilizando os demais dedos em extensão e solicitando flexão da interfalângica proximal.",
+      "en": "Tested in isolation by holding the remaining fingers in extension and asking the patient to flex the proximal interphalangeal joint."
+    }
+  },
+  "Radial head of flexor digitorum superficialis": {
+    "pt": "Músculo flexor superficial dos dedos (cabeça radial)",
+    "en": "Flexor digitorum superficialis (radial head)",
+    "la": "Musculus flexor digitorum superficialis (caput radiale)",
+    "group": {
+      "pt": "Compartimento anterior do antebraço (camada intermédia)",
+      "en": "Anterior compartment of the forearm (intermediate layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Metade proximal da margem anterior (linha oblíqua) do rádio",
+      "en": "Proximal half of the anterior border (oblique line) of the radius"
+    },
+    "distalInsertion": {
+      "pt": "Falanges médias dos quatro dedos mediais (tendão perfurado pelos tendões do flexor profundo)",
+      "en": "Middle phalanges of the medial four digits (tendons pierced by the flexor digitorum profundus tendons)"
+    },
+    "innervation": {
+      "pt": "Nervo mediano (C7–T1)",
+      "en": "Median nerve (C7–T1)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias radial e ulnar",
+      "en": "Radial and ulnar arteries"
+    },
+    "actions": {
+      "pt": "Flexiona as falanges médias e proximais dos 2º ao 5º dedos",
+      "en": "Flexes the middle and proximal phalanges of the 2nd–5th digits"
+    },
+    "relations": {
+      "pt": "O nervo mediano e a artéria ulnar descem profundamente ao arco fibroso entre as cabeças umeroulnar e radial",
+      "en": "The median nerve and ulnar artery descend deep to the fibrous arch connecting the humeroulnar and radial heads"
+    },
+    "clinical": {
+      "pt": "O nervo mediano corre aderido à face profunda deste músculo no antebraço.",
+      "en": "The median nerve courses adhered to the deep surface of this muscle in the forearm."
+    }
+  },
+  "Flexor digitorum profundus": {
+    "pt": "Músculo flexor profundo dos dedos",
+    "en": "Flexor digitorum profundus",
+    "la": "Musculus flexor digitorum profundus",
+    "group": {
+      "pt": "Compartimento anterior do antebraço (camada profunda)",
+      "en": "Anterior compartment of the forearm (deep layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Três quartos proximais das faces medial e anterior da ulna e membrana interóssea",
+      "en": "Proximal three-quarters of the medial and anterior surfaces of the ulna and interosseous membrane"
+    },
+    "distalInsertion": {
+      "pt": "Face palmar da base das falanges distais dos 2º ao 5º dedos",
+      "en": "Palmar surface of the base of the distal phalanges of the 2nd–5th digits"
+    },
+    "innervation": {
+      "pt": "Parte lateral (2º e 3º dedos): nervo mediano (nervo interósseo anterior); Parte medial (4º e 5º dedos): nervo ulnar",
+      "en": "Lateral part (2nd and 3rd digits): median nerve (anterior interosseous nerve); Medial part (4th and 5th digits): ulnar nerve"
+    },
+    "bloodSupply": {
+      "pt": "Artéria interóssea anterior e ramos musculares da artéria ulnar",
+      "en": "Anterior interosseous artery and muscular branches of the ulnar artery"
+    },
+    "actions": {
+      "pt": "Único flexor das articulações interfalângicas distais dos quatro dedos mediais; auxilia a flexão do punho",
+      "en": "Sole flexor of the distal interphalangeal joints of the medial four digits; assists in wrist flexion"
+    },
+    "relations": {
+      "pt": "Seus tendões atravessam o túnel do carpo e perfuram os tendões do flexor superficial (quiasma de Camper); originam os músculos lumbricais",
+      "en": "Its tendons traverse the carpal tunnel and pierce the flexor digitorum superficialis tendons (Camper's chiasm); give origin to the lumbrical muscles"
+    },
+    "clinical": {
+      "pt": "Clássico de prova por sua dupla inervação; lesão do nervo interósseo anterior impede formar o sinal do 'OK' (perda da flexão da falange distal do indicador e polegar).",
+      "en": "Classic exam topic for its dual innervation; anterior interosseous nerve palsy prevents making the 'OK' sign (loss of distal phalanx flexion of the index finger and thumb)."
+    }
+  },
+  "Flexor pollicis longus": {
+    "pt": "Músculo flexor longo do polegar",
+    "en": "Flexor pollicis longus",
+    "la": "Musculus flexor pollicis longus",
+    "group": {
+      "pt": "Compartimento anterior do antebraço (camada profunda)",
+      "en": "Anterior compartment of the forearm (deep layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Face anterior do rádio e metade adjacente da membrana interóssea",
+      "en": "Anterior surface of the radius and adjacent half of the interosseous membrane"
+    },
+    "distalInsertion": {
+      "pt": "Face palmar da base da falange distal do polegar",
+      "en": "Palmar surface of the base of the distal phalanx of the thumb"
+    },
+    "innervation": {
+      "pt": "Nervo mediano via nervo interósseo anterior do antebraço (C8–T1)",
+      "en": "Median nerve via the anterior interosseous nerve of the forearm (C8–T1)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria interóssea anterior",
+      "en": "Anterior interosseous artery"
+    },
+    "actions": {
+      "pt": "Flexiona as falanges do polegar (principalmente a articulação interfalângica)",
+      "en": "Flexes the phalanges of the thumb (primarily the interphalangeal joint)"
+    },
+    "relations": {
+      "pt": "Atravessa a porção mais lateral do túnel do carpo envolto por bainha sinovial própria (bolsa radial)",
+      "en": "Traverses the most lateral part of the carpal tunnel enclosed in its own synovial sheath (radial bursa)"
+    },
+    "clinical": {
+      "pt": "Avaliado junto ao flexor profundo do indicador na pesquisa da síndrome do nervo interósseo anterior (sinal da pinça).",
+      "en": "Evaluated together with the index finger flexor digitorum profundus when testing for anterior interosseous nerve syndrome (pinch sign)."
+    }
+  },
+  "Pronator quadratus": {
+    "pt": "Músculo pronador quadrado",
+    "en": "Pronator quadratus",
+    "la": "Musculus pronator quadratus",
+    "group": {
+      "pt": "Compartimento anterior do antebraço (camada profunda)",
+      "en": "Anterior compartment of the forearm (deep layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Face anterior do quarto distal da ulna",
+      "en": "Anterior surface of the distal quarter of the ulna"
+    },
+    "distalInsertion": {
+      "pt": "Face anterior do quarto distal do rádio",
+      "en": "Anterior surface of the distal quarter of the radius"
+    },
+    "innervation": {
+      "pt": "Nervo mediano via nervo interósseo anterior do antebraço (C8–T1)",
+      "en": "Median nerve via the anterior interosseous nerve of the forearm (C8–T1)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria interóssea anterior",
+      "en": "Anterior interosseous artery"
+    },
+    "actions": {
+      "pt": "Principal iniciador e executor da pronação do antebraço; mantém unidos os extremos distais do rádio e ulna",
+      "en": "Prime initiator and driver of forearm pronation; holds the distal ends of the radius and ulna together"
+    },
+    "relations": {
+      "pt": "Músculo mais profundo da porção distal do antebraço, logo abaixo dos tendões flexores profundos",
+      "en": "Deepest muscle of the distal forearm, lying directly beneath the deep flexor tendons"
+    },
+    "clinical": {
+      "pt": "Afastado ou incisado na fixação volar com placa de fraturas do rádio distal.",
+      "en": "Retracted or incised during volar plate fixation of distal radius fractures."
+    }
+  },
+  "Brachioradialis muscle": {
+    "pt": "Músculo braquiorradial",
+    "en": "Brachioradialis muscle",
+    "la": "Musculus brachioradialis",
+    "group": {
+      "pt": "Compartimento posterior do antebraço (camada superficial)",
+      "en": "Posterior compartment of the forearm (superficial layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Dois terços proximais da crista supraepicondilar lateral do úmero",
+      "en": "Proximal two-thirds of the lateral supraepicondylar ridge of the humerus"
+    },
+    "distalInsertion": {
+      "pt": "Face lateral da extremidade distal do rádio (proximal ao processo estiloide)",
+      "en": "Lateral surface of the distal end of the radius (proximal to the styloid process)"
+    },
+    "innervation": {
+      "pt": "Nervo radial (C5–C6)",
+      "en": "Radial nerve (C5–C6)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria recorrente radial",
+      "en": "Radial recurrent artery"
+    },
+    "actions": {
+      "pt": "Flexiona o antebraço no cotovelo, especialmente em posição semipronada (neutra)",
+      "en": "Flexes the forearm at the elbow, especially in the midpronated (neutral) position"
+    },
+    "relations": {
+      "pt": "Forma o limite lateral da fossa cubital e recobre o ramo superficial do nervo radial e a artéria radial no terço proximal",
+      "en": "Forms the lateral border of the cubital fossa and overlies the superficial branch of the radial nerve and the radial artery proximally"
+    },
+    "clinical": {
+      "pt": "Exceção funcional clássica: inervado pelo nervo radial, porém atua como flexor do cotovelo; seu tendão distal participa do reflexo estilorradial (C5–C6).",
+      "en": "Classic functional exception: innervated by the radial nerve yet acts as an elbow flexor; its distal tendon mediates the brachioradialis reflex (C5–C6)."
+    }
+  },
+  "Extensor carpi radialis longus": {
+    "pt": "Músculo extensor radial longo do carpo",
+    "en": "Extensor carpi radialis longus",
+    "la": "Musculus extensor carpi radialis longus",
+    "group": {
+      "pt": "Compartimento posterior do antebraço (camada superficial)",
+      "en": "Posterior compartment of the forearm (superficial layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Terço distal da crista supraepicondilar lateral do úmero",
+      "en": "Distal third of the lateral supraepicondylar ridge of the humerus"
+    },
+    "distalInsertion": {
+      "pt": "Face dorsal da base do 2º osso metacarpal",
+      "en": "Dorsal surface of the base of the 2nd metacarpal"
+    },
+    "innervation": {
+      "pt": "Nervo radial (C6–C7)",
+      "en": "Radial nerve (C6–C7)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria radial e artéria recorrente radial",
+      "en": "Radial artery and radial recurrent artery"
+    },
+    "actions": {
+      "pt": "Estende e abduz (desvio radial) a mão no punho; estabiliza o punho durante o fechamento da mão",
+      "en": "Extends and abducts (radially deviates) the hand at the wrist; stabilizes the wrist during fist clenching"
+    },
+    "relations": {
+      "pt": "Passa pelo 2º compartimento extensor sob o retináculo dos extensores",
+      "en": "Passes through the 2nd extensor compartment beneath the extensor retinaculum"
+    },
+    "clinical": {
+      "pt": "Por receber inervação do tronco principal do nervo radial antes do túnel do supinador, costuma ser preservado na síndrome do nervo interósseo posterior.",
+      "en": "Because it is innervated by the main radial nerve trunk proximal to the supinator tunnel, it is typically spared in posterior interosseous nerve syndrome."
+    }
+  },
+  "Extensor carpi radialis brevis": {
+    "pt": "Músculo extensor radial curto do carpo",
+    "en": "Extensor carpi radialis brevis",
+    "la": "Musculus extensor carpi radialis brevis",
+    "group": {
+      "pt": "Compartimento posterior do antebraço (camada superficial)",
+      "en": "Posterior compartment of the forearm (superficial layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Epicôndilo lateral do úmero (tendão comum dos extensores)",
+      "en": "Lateral epicondyle of the humerus (common extensor tendon)"
+    },
+    "distalInsertion": {
+      "pt": "Face dorsal da base do 3º osso metacarpal",
+      "en": "Dorsal surface of the base of the 3rd metacarpal"
+    },
+    "innervation": {
+      "pt": "Ramo profundo do nervo radial (C7–C8)",
+      "en": "Deep branch of the radial nerve (C7–C8)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria radial e artéria recorrente radial",
+      "en": "Radial artery and radial recurrent artery"
+    },
+    "actions": {
+      "pt": "Estende e abduz a mão na articulação radiocarpal",
+      "en": "Extends and abducts the hand at the radiocarpal joint"
+    },
+    "relations": {
+      "pt": "Compartilha o 2º compartimento extensor do punho com o extensor radial longo do carpo",
+      "en": "Shares the 2nd dorsal extensor compartment of the wrist with the extensor carpi radialis longus"
+    },
+    "clinical": {
+      "pt": "Sua origem no epicôndilo lateral é o tendão mais acometido na epicondilite lateral ('cotovelo de tenista').",
+      "en": "Its origin at the lateral epicondyle is the tendon most commonly affected in lateral epicondylitis ('tennis elbow')."
+    }
+  },
+  "Extensor digitorum": {
+    "pt": "Músculo extensor dos dedos",
+    "en": "Extensor digitorum",
+    "la": "Musculus extensor digitorum",
+    "group": {
+      "pt": "Compartimento posterior do antebraço (camada superficial)",
+      "en": "Posterior compartment of the forearm (superficial layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Epicôndilo lateral do úmero",
+      "en": "Lateral epicondyle of the humerus"
+    },
+    "distalInsertion": {
+      "pt": "Expansões extensoras (aponeurose dorsal) dos 2º ao 5º dedos",
+      "en": "Extensor expansions (dorsal aponeurosis) of the 2nd–5th digits"
+    },
+    "innervation": {
+      "pt": "Nervo interósseo posterior do antebraço (ramo do nervo radial, C7–C8)",
+      "en": "Posterior interosseous nerve of the forearm (branch of the radial nerve, C7–C8)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria interóssea posterior",
+      "en": "Posterior interosseous artery"
+    },
+    "actions": {
+      "pt": "Estende os quatro dedos mediais principalmente nas articulações metacarpofalângicas e auxilia na extensão do punho",
+      "en": "Extends the medial four digits primarily at the metacarpophalangeal joints and assists in wrist extension"
+    },
+    "relations": {
+      "pt": "Seus tendões atravessam o 4º compartimento extensor unidos no dorso da mão por conexões intertendíneas",
+      "en": "Its tendons traverse the 4th extensor compartment and are linked on the dorsum of the hand by intertendinous connections"
+    },
+    "clinical": {
+      "pt": "Paralisia na lesão do nervo radial ou interósseo posterior impede a extensão ativa dos dedos (mão/dedos caídos).",
+      "en": "Paralysis in radial or posterior interosseous nerve injury prevents active finger extension (wrist/finger drop)."
+    }
+  },
+  "Extensor digiti minimi": {
+    "pt": "Músculo extensor do dedo mínimo",
+    "en": "Extensor digiti minimi",
+    "la": "Musculus extensor digiti minimi",
+    "group": {
+      "pt": "Compartimento posterior do antebraço (camada superficial)",
+      "en": "Posterior compartment of the forearm (superficial layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Epicôndilo lateral do úmero",
+      "en": "Lateral epicondyle of the humerus"
+    },
+    "distalInsertion": {
+      "pt": "Expansão extensora do 5º dedo (dedo mínimo)",
+      "en": "Extensor expansion of the 5th digit (little finger)"
+    },
+    "innervation": {
+      "pt": "Nervo interósseo posterior do antebraço (nervo radial, C7–C8)",
+      "en": "Posterior interosseous nerve of the forearm (radial nerve, C7–C8)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria interóssea posterior",
+      "en": "Posterior interosseous artery"
+    },
+    "actions": {
+      "pt": "Estende o 5º dedo de forma independente",
+      "en": "Independently extends the 5th digit"
+    },
+    "relations": {
+      "pt": "Atravessa exclusivamente o 5º compartimento extensor sob o retináculo dos extensores",
+      "en": "Traverses the 5th extensor compartment exclusively beneath the extensor retinaculum"
+    },
+    "clinical": {
+      "pt": "Permite estender o dedo mínimo mesmo com os demais dedos fletidos.",
+      "en": "Allows independent extension of the little finger while the other fingers remain flexed."
+    }
+  },
+  "Humeral head of extensor carpi ulnaris": {
+    "pt": "Músculo extensor ulnar do carpo (cabeça umeral)",
+    "en": "Extensor carpi ulnaris (humeral head)",
+    "la": "Musculus extensor carpi ulnaris (caput humerale)",
+    "group": {
+      "pt": "Compartimento posterior do antebraço (camada superficial)",
+      "en": "Posterior compartment of the forearm (superficial layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Epicôndilo lateral do úmero",
+      "en": "Lateral epicondyle of the humerus"
+    },
+    "distalInsertion": {
+      "pt": "Face dorsal da base do 5º osso metacarpal",
+      "en": "Dorsal surface of the base of the 5th metacarpal"
+    },
+    "innervation": {
+      "pt": "Nervo interósseo posterior do antebraço (nervo radial, C7–C8)",
+      "en": "Posterior interosseous nerve of the forearm (radial nerve, C7–C8)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria interóssea posterior",
+      "en": "Posterior interosseous artery"
+    },
+    "actions": {
+      "pt": "Estende e aduz (desvio ulnar) a mão na articulação radiocarpal",
+      "en": "Extends and adducts (ulnarly deviates) the hand at the radiocarpal joint"
+    },
+    "relations": {
+      "pt": "Atravessa o 6º compartimento extensor em sulco próprio na cabeça da ulna",
+      "en": "Traverses the 6th extensor compartment in its own groove on the ulnar head"
+    },
+    "clinical": {
+      "pt": "Subluxação do tendão no 6º compartimento é causa frequente de dor ulnar no punho em atletas de raquete.",
+      "en": "Tendon subluxation within the 6th compartment is a common cause of ulnar-sided wrist pain in racquet-sport athletes."
+    }
+  },
+  "Ulnar head of extensor carpi ulnaris": {
+    "pt": "Músculo extensor ulnar do carpo (cabeça ulnar)",
+    "en": "Extensor carpi ulnaris (ulnar head)",
+    "la": "Musculus extensor carpi ulnaris (caput ulnare)",
+    "group": {
+      "pt": "Compartimento posterior do antebraço (camada superficial)",
+      "en": "Posterior compartment of the forearm (superficial layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Margem posterior da ulna via aponeurose comum",
+      "en": "Posterior border of the ulna via a shared aponeurosis"
+    },
+    "distalInsertion": {
+      "pt": "Base do 5º osso metacarpal",
+      "en": "Base of the 5th metacarpal"
+    },
+    "innervation": {
+      "pt": "Nervo interósseo posterior do antebraço (nervo radial, C7–C8)",
+      "en": "Posterior interosseous nerve of the forearm (radial nerve, C7–C8)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria interóssea posterior",
+      "en": "Posterior interosseous artery"
+    },
+    "actions": {
+      "pt": "Estende e aduz a mão no punho",
+      "en": "Extends and adducts the hand at the wrist"
+    },
+    "relations": {
+      "pt": "Atua como estabilizador dinâmico da articulação radioulnar distal",
+      "en": "Acts as a dynamic stabilizer of the distal radioulnar joint"
+    },
+    "clinical": {
+      "pt": "Na paralisia do nervo interósseo posterior, o punho ainda estende pelo extensor radial longo, mas com desvio radial por falência do extensor ulnar do carpo.",
+      "en": "In posterior interosseous nerve palsy, wrist extension persists via the extensor carpi radialis longus, but with radial deviation due to loss of the extensor carpi ulnaris."
+    }
+  },
+  "Supinator": {
+    "pt": "Músculo supinador",
+    "en": "Supinator",
+    "la": "Musculus supinator",
+    "group": {
+      "pt": "Compartimento posterior do antebraço (camada profunda)",
+      "en": "Posterior compartment of the forearm (deep layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Epicôndilo lateral do úmero, ligamentos colateral radial e anular do rádio e crista do m. supinador na ulna",
+      "en": "Lateral epicondyle of the humerus, radial collateral and annular ligaments, and supinator crest of the ulna"
+    },
+    "distalInsertion": {
+      "pt": "Faces lateral, posterior e anterior do terço proximal do rádio",
+      "en": "Lateral, posterior, and anterior surfaces of the proximal third of the radius"
+    },
+    "innervation": {
+      "pt": "Ramo profundo do nervo radial (C6–C7)",
+      "en": "Deep branch of the radial nerve (C6–C7)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria recorrente radial e artéria interóssea posterior",
+      "en": "Radial recurrent artery and posterior interosseous artery"
+    },
+    "actions": {
+      "pt": "Supina o antebraço (principal supinador com o cotovelo estendido ou em baixa carga)",
+      "en": "Supinates the forearm (prime supinator with the elbow extended or under low load)"
+    },
+    "relations": {
+      "pt": "O ramo profundo do nervo radial perfura entre suas camadas superficial e profunda (arcada de Frohse) e emerge como nervo interósseo posterior",
+      "en": "The deep branch of the radial nerve passes between its superficial and deep layers (arcade of Frohse) to emerge as the posterior interosseous nerve"
+    },
+    "clinical": {
+      "pt": "Compressão nervosa na arcada de Frohse produz a síndrome do túnel radial ou síndrome do nervo interósseo posterior (fraqueza extensora sem déficit sensitivo).",
+      "en": "Nerve entrapment at the arcade of Frohse produces radial tunnel syndrome or posterior interosseous nerve syndrome (extensor weakness without sensory loss)."
+    }
+  },
+  "Abductor pollicis longus": {
+    "pt": "Músculo abdutor longo do polegar",
+    "en": "Abductor pollicis longus",
+    "la": "Musculus abductor pollicis longus",
+    "group": {
+      "pt": "Compartimento posterior do antebraço (camada profunda)",
+      "en": "Posterior compartment of the forearm (deep layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Faces posteriores da ulna, do rádio e da membrana interóssea",
+      "en": "Posterior surfaces of the ulna, radius, and interosseous membrane"
+    },
+    "distalInsertion": {
+      "pt": "Base do 1º osso metacarpal",
+      "en": "Base of the 1st metacarpal"
+    },
+    "innervation": {
+      "pt": "Nervo interósseo posterior do antebraço (nervo radial, C7–C8)",
+      "en": "Posterior interosseous nerve of the forearm (radial nerve, C7–C8)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria interóssea posterior",
+      "en": "Posterior interosseous artery"
+    },
+    "actions": {
+      "pt": "Abduz e estende o polegar na articulação carpometacarpal",
+      "en": "Abducts and extends the thumb at the carpometacarpal joint"
+    },
+    "relations": {
+      "pt": "Atravessa o 1º compartimento extensor junto ao extensor curto do polegar, formando a margem anterior (lateral) da tabaqueira anatômica",
+      "en": "Traverses the 1st extensor compartment with the extensor pollicis brevis, forming the anterior (lateral) border of the anatomical snuffbox"
+    },
+    "clinical": {
+      "pt": "Tenossinovite estenosante do 1º compartimento extensor (junto ao extensor curto do polegar) caracteriza a doença de De Quervain (teste de Finkelstein positivo).",
+      "en": "Stenosing tenosynovitis of the 1st extensor compartment (with extensor pollicis brevis) characterizes De Quervain's disease (positive Finkelstein test)."
+    }
+  },
+  "Extensor pollicis brevis": {
+    "pt": "Músculo extensor curto do polegar",
+    "en": "Extensor pollicis brevis",
+    "la": "Musculus extensor pollicis brevis",
+    "group": {
+      "pt": "Compartimento posterior do antebraço (camada profunda)",
+      "en": "Posterior compartment of the forearm (deep layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Face posterior do terço distal do rádio e membrana interóssea",
+      "en": "Posterior surface of the distal third of the radius and interosseous membrane"
+    },
+    "distalInsertion": {
+      "pt": "Face dorsal da base da falange proximal do polegar",
+      "en": "Dorsal surface of the base of the proximal phalanx of the thumb"
+    },
+    "innervation": {
+      "pt": "Nervo interósseo posterior do antebraço (nervo radial, C7–C8)",
+      "en": "Posterior interosseous nerve of the forearm (radial nerve, C7–C8)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria interóssea posterior",
+      "en": "Posterior interosseous artery"
+    },
+    "actions": {
+      "pt": "Estende a falange proximal do polegar na articulação metacarpofalângica",
+      "en": "Extends the proximal phalanx of the thumb at the metacarpophalangeal joint"
+    },
+    "relations": {
+      "pt": "Compartilha o 1º compartimento extensor e a borda anterior da tabaqueira anatômica com o abdutor longo do polegar",
+      "en": "Shares the 1st extensor compartment and anterior border of the anatomical snuffbox with the abductor pollicis longus"
+    },
+    "clinical": {
+      "pt": "Envolvido junto ao abdutor longo do polegar na tenossinovite de De Quervain; o escafoide e a artéria radial situam-se no assoalho da tabaqueira anatômica logo atrás de seu tendão.",
+      "en": "Involved alongside the abductor pollicis longus in De Quervain's tenosynovitis; the scaphoid and radial artery lie in the floor of the anatomical snuffbox just posterior to its tendon."
+    }
+  },
+  "Extensor pollicis longus": {
+    "pt": "Músculo extensor longo do polegar",
+    "en": "Extensor pollicis longus",
+    "la": "Musculus extensor pollicis longus",
+    "group": {
+      "pt": "Compartimento posterior do antebraço (camada profunda)",
+      "en": "Posterior compartment of the forearm (deep layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Face posterior do terço médio da ulna e membrana interóssea",
+      "en": "Posterior surface of the middle third of the ulna and interosseous membrane"
+    },
+    "distalInsertion": {
+      "pt": "Face dorsal da base da falange distal do polegar",
+      "en": "Dorsal surface of the base of the distal phalanx of the thumb"
+    },
+    "innervation": {
+      "pt": "Nervo interósseo posterior do antebraço (nervo radial, C7–C8)",
+      "en": "Posterior interosseous nerve of the forearm (radial nerve, C7–C8)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria interóssea posterior",
+      "en": "Posterior interosseous artery"
+    },
+    "actions": {
+      "pt": "Estende a falange distal do polegar (articulação interfalângica) e auxilia a retropulsão do polegar",
+      "en": "Extends the distal phalanx of the thumb (interphalangeal joint) and assists in thumb retropulsion"
+    },
+    "relations": {
+      "pt": "Atravessa o 3º compartimento extensor contornando o tubérculo dorsal do rádio (de Lister) e forma a margem posterior (medial) da tabaqueira anatômica",
+      "en": "Traverses the 3rd extensor compartment around the dorsal tubercle of the radius (Lister's tubercle) and forms the posterior (medial) border of the anatomical snuffbox"
+    },
+    "clinical": {
+      "pt": "Pode sofrer ruptura tardia por atrito sobre o tubérculo de Lister após fratura do rádio distal.",
+      "en": "May undergo delayed attrition rupture over Lister's tubercle following a distal radius fracture."
+    }
+  },
+  "Extensor indicis": {
+    "pt": "Músculo extensor do indicador",
+    "en": "Extensor indicis",
+    "la": "Musculus extensor indicis",
+    "group": {
+      "pt": "Compartimento posterior do antebraço (camada profunda)",
+      "en": "Posterior compartment of the forearm (deep layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Face posterior do terço distal da ulna e membrana interóssea",
+      "en": "Posterior surface of the distal third of the ulna and interosseous membrane"
+    },
+    "distalInsertion": {
+      "pt": "Expansão extensora do 2º dedo (indicador)",
+      "en": "Extensor expansion of the 2nd digit (index finger)"
+    },
+    "innervation": {
+      "pt": "Nervo interósseo posterior do antebraço (nervo radial, C7–C8)",
+      "en": "Posterior interosseous nerve of the forearm (radial nerve, C7–C8)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria interóssea posterior",
+      "en": "Posterior interosseous artery"
+    },
+    "actions": {
+      "pt": "Estende o 2º dedo de forma independente e auxilia na extensão do punho",
+      "en": "Independently extends the 2nd digit and assists in wrist extension"
+    },
+    "relations": {
+      "pt": "Atravessa o 4º compartimento extensor junto aos tendões do extensor dos dedos",
+      "en": "Traverses the 4th extensor compartment alongside the extensor digitorum tendons"
+    },
+    "clinical": {
+      "pt": "Frequentemente utilizado em transferências tendíneas para reconstruir rupturas do tendão extensor longo do polegar.",
+      "en": "Frequently used in tendon transfers to reconstruct ruptures of the extensor pollicis longus tendon."
+    }
+  },
+  "Abductor pollicis brevis": {
+    "pt": "Músculo abdutor curto do polegar",
+    "en": "Abductor pollicis brevis",
+    "la": "Musculus abductor pollicis brevis",
+    "group": {
+      "pt": "Região tenar (mão)",
+      "en": "Thenar eminence (hand)"
+    },
+    "proximalInsertion": {
+      "pt": "Retináculo dos flexores e tubérculos do escafoide e do trapézio",
+      "en": "Flexor retinaculum and tubercles of the scaphoid and trapezium"
+    },
+    "distalInsertion": {
+      "pt": "Lado lateral da base da falange proximal do polegar",
+      "en": "Lateral side of the base of the proximal phalanx of the thumb"
+    },
+    "innervation": {
+      "pt": "Ramo recorrente do nervo mediano (C8–T1)",
+      "en": "Recurrent branch of the median nerve (C8–T1)"
+    },
+    "bloodSupply": {
+      "pt": "Ramo palmar superficial da artéria radial",
+      "en": "Superficial palmar branch of the radial artery"
+    },
+    "actions": {
+      "pt": "Abduz o polegar perpendicularmente ao plano da palma e auxilia a oposição",
+      "en": "Abducts the thumb perpendicular to the plane of the palm and assists in opposition"
+    },
+    "relations": {
+      "pt": "Músculo mais superficial e lateral da eminência tenar",
+      "en": "Most superficial and lateral muscle of the thenar eminence"
+    },
+    "clinical": {
+      "pt": "Atrofia da eminência tenar e perda da abdução palmar do polegar são sinais clássicos de síndrome do túnel do carpo avançada ou laceração do ramo recorrente do mediano.",
+      "en": "Thenar atrophy and loss of palmar thumb abduction are classic signs of advanced carpal tunnel syndrome or laceration of the recurrent branch of the median nerve."
+    }
+  },
+  "Superficial head of flexor pollicis brevis": {
+    "pt": "Músculo flexor curto do polegar (cabeça superficial)",
+    "en": "Flexor pollicis brevis (superficial head)",
+    "la": "Musculus flexor pollicis brevis (caput superficiale)",
+    "group": {
+      "pt": "Região tenar (mão)",
+      "en": "Thenar eminence (hand)"
+    },
+    "proximalInsertion": {
+      "pt": "Retináculo dos flexores e tubérculo do trapézio",
+      "en": "Flexor retinaculum and tubercle of the trapezium"
+    },
+    "distalInsertion": {
+      "pt": "Lado lateral da base da falange proximal do polegar",
+      "en": "Lateral side of the base of the proximal phalanx of the thumb"
+    },
+    "innervation": {
+      "pt": "Ramo recorrente do nervo mediano (C8–T1)",
+      "en": "Recurrent branch of the median nerve (C8–T1)"
+    },
+    "bloodSupply": {
+      "pt": "Ramo palmar superficial da artéria radial",
+      "en": "Superficial palmar branch of the radial artery"
+    },
+    "actions": {
+      "pt": "Flexiona a articulação metacarpofalângica do polegar",
+      "en": "Flexes the metacarpophalangeal joint of the thumb"
+    },
+    "relations": {
+      "pt": "Situa-se medialmente ao abdutor curto do polegar; o tendão do flexor longo do polegar passa entre suas cabeças superficial e profunda",
+      "en": "Lies medial to the abductor pollicis brevis; the flexor pollicis longus tendon passes between its superficial and deep heads"
+    },
+    "clinical": {
+      "pt": "Participa da pinça fina; vulnerável em lesões do nervo mediano no punho.",
+      "en": "Contributes to fine pinch; vulnerable in median nerve injuries at the wrist."
+    }
+  },
+  "Deep head of flexor pollicis brevis": {
+    "pt": "Músculo flexor curto do polegar (cabeça profunda)",
+    "en": "Flexor pollicis brevis (deep head)",
+    "la": "Musculus flexor pollicis brevis (caput profundum)",
+    "group": {
+      "pt": "Região tenar (mão)",
+      "en": "Thenar eminence (hand)"
+    },
+    "proximalInsertion": {
+      "pt": "Ossos trapezoide e capitato",
+      "en": "Trapezoid and capitate bones"
+    },
+    "distalInsertion": {
+      "pt": "Lado lateral da base da falange proximal do polegar",
+      "en": "Lateral side of the base of the proximal phalanx of the thumb"
+    },
+    "innervation": {
+      "pt": "Ramo profundo do nervo ulnar (C8–T1)",
+      "en": "Deep branch of the ulnar nerve (C8–T1)"
+    },
+    "bloodSupply": {
+      "pt": "Arco palmar profundo",
+      "en": "Deep palmar arch"
+    },
+    "actions": {
+      "pt": "Flexiona e auxilia a adução do polegar",
+      "en": "Flexes and assists in adduction of the thumb"
+    },
+    "relations": {
+      "pt": "Localiza-se profundamente ao tendão do flexor longo do polegar",
+      "en": "Lies deep to the flexor pollicis longus tendon"
+    },
+    "clinical": {
+      "pt": "Por ter inervação ulnar (diferente da cabeça superficial, que é mediana), preserva parte da flexão do polegar em lesões do nervo mediano.",
+      "en": "Because it receives ulnar innervation (unlike the median-innervated superficial head), it preserves partial thumb flexion in median nerve injuries."
+    }
+  },
+  "Opponens pollicis muscle": {
+    "pt": "Músculo oponente do polegar",
+    "en": "Opponens pollicis muscle",
+    "la": "Musculus opponens pollicis",
+    "group": {
+      "pt": "Região tenar (mão)",
+      "en": "Thenar eminence (hand)"
+    },
+    "proximalInsertion": {
+      "pt": "Retináculo dos flexores e tubérculo do osso trapézio",
+      "en": "Flexor retinaculum and tubercle of the trapezium"
+    },
+    "distalInsertion": {
+      "pt": "Margem lateral de todo o 1º osso metacarpal",
+      "en": "Lateral border of the entire 1st metacarpal"
+    },
+    "innervation": {
+      "pt": "Ramo recorrente do nervo mediano (C8–T1)",
+      "en": "Recurrent branch of the median nerve (C8–T1)"
+    },
+    "bloodSupply": {
+      "pt": "Ramo palmar superficial da artéria radial",
+      "en": "Superficial palmar branch of the radial artery"
+    },
+    "actions": {
+      "pt": "Promove a oposição do polegar (traciona anteriormente e roda medialmente o 1º metacarpal contra os demais dedos)",
+      "en": "Produces thumb opposition (draws the 1st metacarpal anteriorly and medially rotates it against the other digits)"
+    },
+    "relations": {
+      "pt": "Situa-se profundamente ao abdutor curto do polegar",
+      "en": "Lies deep to the abductor pollicis brevis"
+    },
+    "clinical": {
+      "pt": "A perda da oposição ('mão simiesca') compromete drasticamente a destreza manual nas lesões do nervo mediano.",
+      "en": "Loss of opposition ('ape hand' deformity) severely impairs manual dexterity in median nerve lesions."
+    }
+  },
+  "Oblique head of adductor pollicis": {
+    "pt": "Músculo adutor do polegar (cabeça oblíqua)",
+    "en": "Adductor pollicis (oblique head)",
+    "la": "Musculus adductor pollicis (caput obliquum)",
+    "group": {
+      "pt": "Compartimento adutor da mão",
+      "en": "Adductor compartment of the hand"
+    },
+    "proximalInsertion": {
+      "pt": "Bases do 2º e 3º metacarpais, osso capitato e ligamentos carpais adjacentes",
+      "en": "Bases of the 2nd and 3rd metacarpals, capitate, and adjacent carpal ligaments"
+    },
+    "distalInsertion": {
+      "pt": "Lado medial da base da falange proximal do polegar (via osso sesamoide medial)",
+      "en": "Medial side of the base of the proximal phalanx of the thumb (via the medial sesamoid bone)"
+    },
+    "innervation": {
+      "pt": "Ramo profundo do nervo ulnar (C8–T1)",
+      "en": "Deep branch of the ulnar nerve (C8–T1)"
+    },
+    "bloodSupply": {
+      "pt": "Arco palmar profundo",
+      "en": "Deep palmar arch"
+    },
+    "actions": {
+      "pt": "Aduz vigorosamente o polegar em direção à borda lateral da palma",
+      "en": "Powerfully adducts the thumb toward the lateral border of the palm"
+    },
+    "relations": {
+      "pt": "A artéria radial penetra na palma passando entre as cabeças oblíqua e transversa para formar o arco palmar profundo",
+      "en": "The radial artery enters the palm between the oblique and transverse heads to form the deep palmar arch"
+    },
+    "clinical": {
+      "pt": "Na paralisia do nervo ulnar, o paciente flete a interfalângica do polegar (usando o flexor longo do polegar, inervado pelo mediano) para segurar um papel — sinal de Froment positivo.",
+      "en": "In ulnar nerve palsy, the patient flexes the thumb interphalangeal joint (using the median-innervated flexor pollicis longus) to grip a sheet of paper — positive Froment's sign."
+    }
+  },
+  "Transverse head of adductor pollicis": {
+    "pt": "Músculo adutor do polegar (cabeça transversa)",
+    "en": "Adductor pollicis (transverse head)",
+    "la": "Musculus adductor pollicis (caput transversum)",
+    "group": {
+      "pt": "Compartimento adutor da mão",
+      "en": "Adductor compartment of the hand"
+    },
+    "proximalInsertion": {
+      "pt": "Dois terços distais da face anterior do corpo do 3º osso metacarpal",
+      "en": "Distal two-thirds of the anterior surface of the shaft of the 3rd metacarpal"
+    },
+    "distalInsertion": {
+      "pt": "Lado medial da base da falange proximal do polegar",
+      "en": "Medial side of the base of the proximal phalanx of the thumb"
+    },
+    "innervation": {
+      "pt": "Ramo profundo do nervo ulnar (C8–T1)",
+      "en": "Deep branch of the ulnar nerve (C8–T1)"
+    },
+    "bloodSupply": {
+      "pt": "Arco palmar profundo",
+      "en": "Deep palmar arch"
+    },
+    "actions": {
+      "pt": "Aduz o polegar contra o indicador na pinça de força",
+      "en": "Adducts the thumb against the index finger during power pinch"
+    },
+    "relations": {
+      "pt": "Forma o assoalho muscular da primeira comissura interdigital",
+      "en": "Forms the muscular floor of the first web space"
+    },
+    "clinical": {
+      "pt": "Avaliada clinicamente pelo sinal de Froment nas neuropatias ulnares.",
+      "en": "Assessed clinically by Froment's sign in ulnar neuropathies."
+    }
+  },
+  "Abductor digiti minimi of hand": {
+    "pt": "Músculo abdutor do dedo mínimo",
+    "en": "Abductor digiti minimi of hand",
+    "la": "Musculus abductor digiti minimi manus",
+    "group": {
+      "pt": "Região hipotenar (mão)",
+      "en": "Hypothenar eminence (hand)"
+    },
+    "proximalInsertion": {
+      "pt": "Osso pisiforme e tendão do flexor ulnar do carpo",
+      "en": "Pisiform bone and flexor carpi ulnaris tendon"
+    },
+    "distalInsertion": {
+      "pt": "Face medial da base da falange proximal do 5º dedo",
+      "en": "Medial side of the base of the proximal phalanx of the 5th digit"
+    },
+    "innervation": {
+      "pt": "Ramo profundo do nervo ulnar (C8–T1)",
+      "en": "Deep branch of the ulnar nerve (C8–T1)"
+    },
+    "bloodSupply": {
+      "pt": "Ramo palmar profundo da artéria ulnar",
+      "en": "Deep palmar branch of the ulnar artery"
+    },
+    "actions": {
+      "pt": "Abduz o 5º dedo e auxilia a flexão da sua falange proximal",
+      "en": "Abducts the 5th digit and assists in flexing its proximal phalanx"
+    },
+    "relations": {
+      "pt": "Músculo mais superficial e medial da eminência hipotenar",
+      "en": "Most superficial and medial muscle of the hypothenar eminence"
+    },
+    "clinical": {
+      "pt": "Sofre atrofia nas compressões do nervo ulnar no cotovelo ou no canal de Guyon.",
+      "en": "Atrophies in ulnar nerve compression at the elbow or in Guyon's canal."
+    }
+  },
+  "Flexor digiti minimi of hand": {
+    "pt": "Músculo flexor curto do dedo mínimo",
+    "en": "Flexor digiti minimi brevis of hand",
+    "la": "Musculus flexor digiti minimi brevis manus",
+    "group": {
+      "pt": "Região hipotenar (mão)",
+      "en": "Hypothenar eminence (hand)"
+    },
+    "proximalInsertion": {
+      "pt": "Hâmulo do osso hamato e retináculo dos flexores",
+      "en": "Hook of the hamate and flexor retinaculum"
+    },
+    "distalInsertion": {
+      "pt": "Face medial da base da falange proximal do 5º dedo",
+      "en": "Medial side of the base of the proximal phalanx of the 5th digit"
+    },
+    "innervation": {
+      "pt": "Ramo profundo do nervo ulnar (C8–T1)",
+      "en": "Deep branch of the ulnar nerve (C8–T1)"
+    },
+    "bloodSupply": {
+      "pt": "Ramo palmar profundo da artéria ulnar",
+      "en": "Deep palmar branch of the ulnar artery"
+    },
+    "actions": {
+      "pt": "Flexiona a falange proximal do 5º dedo na articulação metacarpofalângica",
+      "en": "Flexes the proximal phalanx of the 5th digit at the metacarpophalangeal joint"
+    },
+    "relations": {
+      "pt": "O ramo profundo do nervo ulnar passa entre sua origem e o abdutor do dedo mínimo",
+      "en": "The deep branch of the ulnar nerve passes between its origin and the abductor digiti minimi"
+    },
+    "clinical": {
+      "pt": "Comprometido em lesões do canal de Guyon (ex.: trauma repetitivo em ciclistas ou fratura do hâmulo do hamato).",
+      "en": "Affected in Guyon's canal lesions (e.g., repetitive handlebar trauma in cyclists or hook of hamate fracture)."
+    }
+  },
+  "Opponens digiti minimi muscle of hand": {
+    "pt": "Músculo oponente do dedo mínimo",
+    "en": "Opponens digiti minimi of hand",
+    "la": "Musculus opponens digiti minimi manus",
+    "group": {
+      "pt": "Região hipotenar (mão)",
+      "en": "Hypothenar eminence (hand)"
+    },
+    "proximalInsertion": {
+      "pt": "Hâmulo do osso hamato e retináculo dos flexores",
+      "en": "Hook of the hamate and flexor retinaculum"
+    },
+    "distalInsertion": {
+      "pt": "Margem medial do 5º osso metacarpal",
+      "en": "Medial border of the 5th metacarpal"
+    },
+    "innervation": {
+      "pt": "Ramo profundo do nervo ulnar (C8–T1)",
+      "en": "Deep branch of the ulnar nerve (C8–T1)"
+    },
+    "bloodSupply": {
+      "pt": "Ramo palmar profundo da artéria ulnar",
+      "en": "Deep palmar branch of the ulnar artery"
+    },
+    "actions": {
+      "pt": "Traciona anteriormente e roda lateralmente o 5º metacarpal, aprofundando a concavidade palmar",
+      "en": "Draws the 5th metacarpal anteriorly and laterally rotates it, deepening the hollow of the palm"
+    },
+    "relations": {
+      "pt": "Camada profunda da região hipotenar, perfurado pelo ramo profundo do nervo ulnar",
+      "en": "Deep layer of the hypothenar region, pierced by the deep branch of the ulnar nerve"
+    },
+    "clinical": {
+      "pt": "Sua fraqueza reduz a capacidade de moldar a palma em concha na lesão ulnar.",
+      "en": "Weakness diminishes the ability to cup the palm in ulnar nerve injury."
+    }
+  },
+  "Lumbrical muscles of hand": {
+    "pt": "Músculos lumbricais da mão (1º ao 4º)",
+    "en": "Lumbrical muscles of hand",
+    "la": "Musculi lumbricales manus",
+    "group": {
+      "pt": "Músculos intrínsecos centrais da mão",
+      "en": "Central intrinsic muscles of the hand"
+    },
+    "proximalInsertion": {
+      "pt": "Tendões do músculo flexor profundo dos dedos na palma (1º e 2º unipenados; 3º e 4º bipenados)",
+      "en": "Tendons of the flexor digitorum profundus in the palm (1st and 2nd unipennate; 3rd and 4th bipennate)"
+    },
+    "distalInsertion": {
+      "pt": "Faces laterais das expansões extensoras dos 2º ao 5º dedos",
+      "en": "Lateral sides of the extensor expansions of the 2nd–5th digits"
+    },
+    "innervation": {
+      "pt": "1º e 2º lumbricais: nervo mediano (nervos digitais); 3º e 4º lumbricais: ramo profundo do nervo ulnar",
+      "en": "1st and 2nd lumbricals: median nerve (digital branches); 3rd and 4th lumbricals: deep branch of the ulnar nerve"
+    },
+    "bloodSupply": {
+      "pt": "Arcos palmares superficial e profundo",
+      "en": "Superficial and deep palmar arches"
+    },
+    "actions": {
+      "pt": "Flexionam as articulações metacarpofalângicas e estendem as articulações interfalângicas dos 2º ao 5º dedos",
+      "en": "Flex the metacarpophalangeal joints and extend the interphalangeal joints of the 2nd–5th digits"
+    },
+    "relations": {
+      "pt": "Únicos músculos do corpo que se originam de um tendão e se inserem em outro tendão/aponeurose, sem fixação óssea direta",
+      "en": "Only muscles in the body that originate from one tendon and insert into another tendon/aponeurosis without direct bony attachment"
+    },
+    "clinical": {
+      "pt": "Paralisia do 3º e 4º lumbricais na lesão do nervo ulnar contribui para a deformidade em 'mão em garra ulnar' (4º e 5º dedos).",
+      "en": "Paralysis of the 3rd and 4th lumbricals in ulnar nerve injury contributes to the 'ulnar claw hand' deformity (4th and 5th digits)."
+    }
+  },
+  "Dorsal interossei muscles of hand": {
+    "pt": "Músculos interósseos dorsais da mão (1º ao 4º)",
+    "en": "Dorsal interossei muscles of hand",
+    "la": "Musculi interossei dorsales manus",
+    "group": {
+      "pt": "Músculos intrínsecos da mão",
+      "en": "Intrinsic muscles of the hand"
+    },
+    "proximalInsertion": {
+      "pt": "Faces adjacentes de dois ossos metacarpais vizinhos (músculos bipenados)",
+      "en": "Adjacent sides of two neighboring metacarpals (bipennate muscles)"
+    },
+    "distalInsertion": {
+      "pt": "Bases das falanges proximais e expansões extensoras dos 2º ao 4º dedos",
+      "en": "Bases of the proximal phalanges and extensor expansions of the 2nd–4th digits"
+    },
+    "innervation": {
+      "pt": "Ramo profundo do nervo ulnar (C8–T1)",
+      "en": "Deep branch of the ulnar nerve (C8–T1)"
+    },
+    "bloodSupply": {
+      "pt": "Arco palmar profundo e artérias metacarpais dorsais",
+      "en": "Deep palmar arch and dorsal metacarpal arteries"
+    },
+    "actions": {
+      "pt": "Abduzem os dedos em relação ao eixo do 3º dedo (mnemônico DAB); flexionam as metacarpofalângicas e estendem as interfalângicas",
+      "en": "Abduct the fingers away from the axis of the 3rd digit (mnemonic DAB); flex the metacarpophalangeal joints and extend the interphalangeal joints"
+    },
+    "relations": {
+      "pt": "O 1º interósseo dorsal forma a massa muscular palpável no dorso entre polegar e indicador",
+      "en": "The 1st dorsal interosseous forms the palpable muscular bulk on the dorsum between the thumb and index finger"
+    },
+    "clinical": {
+      "pt": "Atrofia visível do 1º interósseo dorsal e perda da abdução dos dedos contra resistência são sinais precoces e confiáveis de neuropatia ulnar.",
+      "en": "Visible wasting of the 1st dorsal interosseous and weakness of resisted finger abduction are early, reliable signs of ulnar neuropathy."
+    }
+  },
+  "Palmar interossei muscles": {
+    "pt": "Músculos interósseos palmares (1º ao 3º)",
+    "en": "Palmar interossei muscles",
+    "la": "Musculi interossei palmares",
+    "group": {
+      "pt": "Músculos intrínsecos da mão",
+      "en": "Intrinsic muscles of the hand"
+    },
+    "proximalInsertion": {
+      "pt": "Faces palmares dos 2º, 4º e 5º ossos metacarpais (unipenados)",
+      "en": "Palmar surfaces of the 2nd, 4th, and 5th metacarpals (unipennate)"
+    },
+    "distalInsertion": {
+      "pt": "Bases das falanges proximais e expansões extensoras dos 2º, 4º e 5º dedos",
+      "en": "Bases of the proximal phalanges and extensor expansions of the 2nd, 4th, and 5th digits"
+    },
+    "innervation": {
+      "pt": "Ramo profundo do nervo ulnar (C8–T1)",
+      "en": "Deep branch of the ulnar nerve (C8–T1)"
+    },
+    "bloodSupply": {
+      "pt": "Arco palmar profundo",
+      "en": "Deep palmar arch"
+    },
+    "actions": {
+      "pt": "Aduzem os dedos em direção ao eixo do 3º dedo (mnemônico PAD); auxiliam a flexão metacarpofalângica e extensão interfalângica",
+      "en": "Adduct the fingers toward the axis of the 3rd digit (mnemonic PAD); assist in metacarpophalangeal flexion and interphalangeal extension"
+    },
+    "relations": {
+      "pt": "Situam-se anteriormente aos interósseos dorsais nos espaços intermetacarpais",
+      "en": "Lie anterior to the dorsal interossei within the intermetacarpal spaces"
+    },
+    "clinical": {
+      "pt": "Testados pedindo ao paciente que segure uma folha de papel entre dedos adjacentes estendidos; incapacidade de aduzir o 5º dedo produz o sinal de Wartenberg.",
+      "en": "Tested by asking the patient to hold a sheet of paper between extended adjacent fingers; inability to adduct the 5th digit produces Wartenberg's sign."
+    }
+  },
+  "Flexor retinaculum of wrist": {
+    "pt": "Retináculo dos músculos flexores (ligamento transverso do carpo)",
+    "en": "Flexor retinaculum of wrist",
+    "la": "Retinaculum musculorum flexorum",
+    "group": {
+      "pt": "Fáscias e túneis do punho",
+      "en": "Fasciae and tunnels of the wrist"
+    },
+    "proximalInsertion": {
+      "pt": "Medialmente no osso pisiforme e hâmulo do hamato",
+      "en": "Medially to the pisiform and hook of the hamate"
+    },
+    "distalInsertion": {
+      "pt": "Lateralmente nos tubérculos do escafoide e do trapézio",
+      "en": "Laterally to the tubercles of the scaphoid and trapezium"
+    },
+    "innervation": {
+      "pt": "Ramos articulares sensitivos dos nervos mediano e ulnar",
+      "en": "Articular sensory branches of the median and ulnar nerves"
+    },
+    "bloodSupply": {
+      "pt": "Arcos carpais palmar e dorsal",
+      "en": "Palmar and dorsal carpal arches"
+    },
+    "actions": {
+      "pt": "Mantém os tendões flexores junto ao carpo evitando o efeito corda de arco e forma o teto do túnel do carpo",
+      "en": "Holds the flexor tendons close to the carpus to prevent bowstringing and forms the roof of the carpal tunnel"
+    },
+    "relations": {
+      "pt": "Abaixo dele passam 9 tendões (4 flexores superficiais, 4 flexores profundos, 1 flexor longo do polegar) + nervo mediano; sobre ele passam o tendão do palmar longo e o canal de Guyon (nervo e artéria ulnares)",
+      "en": "Beneath it pass 9 tendons (4 flexor digitorum superficialis, 4 flexor digitorum profundus, 1 flexor pollicis longus) + median nerve; superficial to it pass the palmaris longus tendon and Guyon's canal (ulnar nerve and artery)"
+    },
+    "clinical": {
+      "pt": "A compressão do nervo mediano sob este retináculo causa a síndrome do túnel do carpo (dor e parestesia nos 3,5 dedos laterais); sua secção cirúrgica descomprime o túnel.",
+      "en": "Compression of the median nerve beneath this retinaculum causes carpal tunnel syndrome (pain and paresthesia in the lateral 3.5 digits); surgical division decompresses the tunnel."
+    }
+  },
+  "Extensor retinaculum of wrist": {
+    "pt": "Retináculo dos músculos extensores",
+    "en": "Extensor retinaculum of wrist",
+    "la": "Retinaculum musculorum extensorum",
+    "group": {
+      "pt": "Fáscias e túneis do punho",
+      "en": "Fasciae and tunnels of the wrist"
+    },
+    "proximalInsertion": {
+      "pt": "Margem anterior distal do rádio (lateralmente)",
+      "en": "Distal anterior border of the radius (laterally)"
+    },
+    "distalInsertion": {
+      "pt": "Ossos piramidal, pisiforme e processo estiloide da ulna (medialmente)",
+      "en": "Triquetrum, pisiform, and styloid process of the ulna (medially)"
+    },
+    "innervation": {
+      "pt": "Ramos sensitivos dos nervos radial e ulnar",
+      "en": "Sensory branches of the radial and ulnar nerves"
+    },
+    "bloodSupply": {
+      "pt": "Arco carpal dorsal",
+      "en": "Dorsal carpal arch"
+    },
+    "actions": {
+      "pt": "Retém os tendões extensores no dorso do punho, dividindo-os em 6 compartimentos osteofibrosos",
+      "en": "Retains the extensor tendons on the dorsum of the wrist, dividing them into 6 fibro-osseous compartments"
+    },
+    "relations": {
+      "pt": "Os 6 túneis dorsais organizam os tendões do 1º (De Quervain) ao 6º (extensor ulnar do carpo)",
+      "en": "The 6 dorsal tunnels organize the tendons from the 1st (De Quervain) to the 6th (extensor carpi ulnaris)"
+    },
+    "clinical": {
+      "pt": "A anatomia dos 6 compartimentos dorsais orienta o diagnóstico de tenossinovites e acessos cirúrgicos dorsais do punho.",
+      "en": "Knowledge of the 6 dorsal compartments guides diagnosis of tenosynovitis and dorsal surgical approaches to the wrist."
+    }
+  },
+  "Palmar aponeurosis": {
+    "pt": "Aponeurose palmar",
+    "en": "Palmar aponeurosis",
+    "la": "Aponeurosis palmaris",
+    "group": {
+      "pt": "Fáscia palmar superficial",
+      "en": "Superficial palmar fascia"
+    },
+    "proximalInsertion": {
+      "pt": "Ápice contínuo com o retináculo dos flexores e tendão do músculo palmar longo",
+      "en": "Apex continuous with the flexor retinaculum and palmaris longus tendon"
+    },
+    "distalInsertion": {
+      "pt": "Quatro faixas longitudinais fixadas às bainhas fibrosas dos dedos e à pele palmar",
+      "en": "Four longitudinal bands attaching to the fibrous digital sheaths and palmar skin"
+    },
+    "innervation": {
+      "pt": "Ramo palmar cutâneo do nervo mediano e ramos cutâneos ulnares",
+      "en": "Palmar cutaneous branch of the median nerve and ulnar cutaneous branches"
+    },
+    "bloodSupply": {
+      "pt": "Arco palmar superficial",
+      "en": "Superficial palmar arch"
+    },
+    "actions": {
+      "pt": "Protege tendões, vasos e nervos profundos da palma e aumenta a firmeza da preensão cutânea",
+      "en": "Protects deep palmar tendons, vessels, and nerves and improves cutaneous grip stability"
+    },
+    "relations": {
+      "pt": "Situa-se diretamente acima do arco palmar superficial e dos tendões flexores",
+      "en": "Lies directly superficial to the superficial palmar arch and flexor tendons"
+    },
+    "clinical": {
+      "pt": "Fibrose e retração progressiva da aponeurose palmar originam a contratura de Dupuytren (flexão fixa principalmente do 4º e 5º dedos).",
+      "en": "Progressive fibrosis and contracture of the palmar aponeurosis produces Dupuytren's contracture (fixed flexion deformity primarily of the 4th and 5th digits)."
+    }
+  }
+}

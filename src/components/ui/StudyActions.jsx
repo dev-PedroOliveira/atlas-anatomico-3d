@@ -2,7 +2,7 @@ import { BookOpen, Bot, Target } from 'lucide-react';
 import { translations } from '../../i18n/translations';
 
 export function StudyActions({
-  language = 'pt',
+  uiLanguage = 'pt',
   studyDockOpen,
   tutorOpen,
   quizActive,
@@ -11,7 +11,7 @@ export function StudyActions({
   onToggleTutor,
   onToggleQuiz,
 }) {
-  const t = language === 'en' ? translations.en : translations.pt;
+  const t = translations[uiLanguage] ?? translations.pt;
   const hideOnMobile = studyDockOpen || tutorOpen;
 
   return (
@@ -62,7 +62,7 @@ export function StudyActions({
         }`}
       >
         <BookOpen className="h-4 w-4 shrink-0" />
-        <span>{t.studyStructureTab ?? 'Estrutura'}</span>
+        <span>{t.studyStructureTab}</span>
       </button>
     </div>
   );

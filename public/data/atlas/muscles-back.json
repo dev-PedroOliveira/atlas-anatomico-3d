@@ -1,0 +1,1482 @@
+{
+  "Descending part of trapezius muscle": {
+    "pt": "Músculo trapézio (parte descendente / fibras superiores)",
+    "en": "Trapezius muscle (descending part)",
+    "la": "Musculus trapezius (pars descendens)",
+    "group": {
+      "pt": "Músculos superficiais do dorso (extrínsecos)",
+      "en": "Superficial back muscles (extrinsic)"
+    },
+    "proximalInsertion": {
+      "pt": "Terço medial da linha nucal superior, protuberância occipital externa e ligamento nucal",
+      "en": "Medial third of the superior nuchal line, external occipital protuberance, and nuchal ligament"
+    },
+    "distalInsertion": {
+      "pt": "Margem posterior do terço lateral da clavícula",
+      "en": "Posterior border of the lateral third of the clavicle"
+    },
+    "innervation": {
+      "pt": "Nervo acessório (NC XI — motor) e ramos anteriores de C3–C4 (propriocepção)",
+      "en": "Accessory nerve (CN XI — motor) and anterior rami of C3–C4 (proprioception)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria cervical transversa (ramo superficial) e ramos da artéria occipital",
+      "en": "Transverse cervical artery (superficial branch) and branches of the occipital artery"
+    },
+    "actions": {
+      "pt": "Eleva a escápula (sustenta o peso do membro superior contra a gravidade) e auxilia na rotação superior da cavidade glenoidal; estende e inclina a cabeça com a escápula fixa",
+      "en": "Elevates the scapula (supports the weight of the upper limb against gravity) and assists in upward rotation of the glenoid cavity; extends and laterally flexes the head when the scapula is fixed"
+    },
+    "relations": {
+      "pt": "Forma a margem posterior do trígono cervical posterior (região cervical lateral), onde o nervo acessório cruza superficialmente antes de penetrá-lo",
+      "en": "Forms the posterior border of the posterior cervical triangle (lateral cervical region), where the accessory nerve courses superficially before entering it"
+    },
+    "clinical": {
+      "pt": "Lesão do nervo acessório (ex.: biópsia de linfonodo no trígono cervical posterior) provoca queda do ombro afetado e incapacidade de elevá-lo contra resistência.",
+      "en": "Injury to the accessory nerve (e.g., during lymph node biopsy in the posterior cervical triangle) causes drooping of the affected shoulder and inability to shrug it against resistance."
+    }
+  },
+  "Transverse part of trapezius muscle": {
+    "pt": "Músculo trapézio (parte transversa / fibras médias)",
+    "en": "Trapezius muscle (transverse part)",
+    "la": "Musculus trapezius (pars transversa)",
+    "group": {
+      "pt": "Músculos superficiais do dorso (extrínsecos)",
+      "en": "Superficial back muscles (extrinsic)"
+    },
+    "proximalInsertion": {
+      "pt": "Processos espinhosos e ligamento supraespinal das vértebras C7 a T3",
+      "en": "Spinous processes and supraspinous ligament of C7–T3 vertebrae"
+    },
+    "distalInsertion": {
+      "pt": "Margem medial do acrômio e lábio superior da espinha da escápula",
+      "en": "Medial margin of the acromion and superior lip of the spine of the scapula"
+    },
+    "innervation": {
+      "pt": "Nervo acessório (NC XI) e ramos anteriores de C3–C4 (propriocepção)",
+      "en": "Accessory nerve (CN XI) and anterior rami of C3–C4 (proprioception)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria cervical transversa e ramos perfurantes dorsais das artérias intercostais posteriores",
+      "en": "Transverse cervical artery and dorsal perforating branches of the posterior intercostal arteries"
+    },
+    "actions": {
+      "pt": "Retrai (aduz) a escápula em direção à coluna vertebral",
+      "en": "Retracts (adducts) the scapula toward the vertebral column"
+    },
+    "relations": {
+      "pt": "Recobre diretamente os músculos romboides maior e menor",
+      "en": "Directly overlies the rhomboid major and minor muscles"
+    },
+    "clinical": {
+      "pt": "Fraqueza das fibras médias e inferiores favorece a protração escapular e a discinese escapular em pacientes com dor no ombro.",
+      "en": "Weakness of the middle and lower fibers promotes scapular protraction and scapular dyskinesis in patients with shoulder pain."
+    }
+  },
+  "Ascending part of trapezius muscle": {
+    "pt": "Músculo trapézio (parte ascendente / fibras inferiores)",
+    "en": "Trapezius muscle (ascending part)",
+    "la": "Musculus trapezius (pars ascendens)",
+    "group": {
+      "pt": "Músculos superficiais do dorso (extrínsecos)",
+      "en": "Superficial back muscles (extrinsic)"
+    },
+    "proximalInsertion": {
+      "pt": "Processos espinhosos e ligamento supraespinal das vértebras T4 a T12",
+      "en": "Spinous processes and supraspinous ligament of T4–T12 vertebrae"
+    },
+    "distalInsertion": {
+      "pt": "Tubérculo na extremidade medial da espinha da escápula",
+      "en": "Tubercle at the medial end of the spine of the scapula"
+    },
+    "innervation": {
+      "pt": "Nervo acessório (NC XI) e ramos anteriores de C3–C4 (propriocepção)",
+      "en": "Accessory nerve (CN XI) and anterior rami of C3–C4 (proprioception)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria cervical transversa e ramos dorsais das artérias intercostais posteriores",
+      "en": "Transverse cervical artery and dorsal branches of the posterior intercostal arteries"
+    },
+    "actions": {
+      "pt": "Abaixa (deprime) a escápula e coopera com as fibras superiores e o serrátil anterior na rotação superior da cavidade glenoidal (abdução acima de 90°)",
+      "en": "Depresses the scapula and works with the upper fibers and serratus anterior to upwardly rotate the glenoid cavity (abduction above 90°)"
+    },
+    "relations": {
+      "pt": "Forma o limite superomedial do trígono da ausculta (junto ao latíssimo do dorso e à margem medial da escápula)",
+      "en": "Forms the superomedial border of the triangle of auscultation (together with the latissimus dorsi and the medial border of the scapula)"
+    },
+    "clinical": {
+      "pt": "O trígono da ausculta, logo abaixo de sua borda lateral, oferece a menor espessura muscular do dorso para ausculta pulmonar dos lobos inferiores.",
+      "en": "The triangle of auscultation, just inferior to its lateral border, provides the thinnest muscular covering on the back for pulmonary auscultation of the lower lobes."
+    }
+  },
+  "Latissimus dorsi muscle": {
+    "pt": "Músculo latíssimo do dorso",
+    "en": "Latissimus dorsi muscle",
+    "la": "Musculus latissimus dorsi",
+    "group": {
+      "pt": "Músculos superficiais do dorso (extrínsecos)",
+      "en": "Superficial back muscles (extrinsic)"
+    },
+    "proximalInsertion": {
+      "pt": "Processos espinhosos de T7–L5, fáscia toracolombar, terço posterior da crista ilíaca e 3 ou 4 últimas costelas",
+      "en": "Spinous processes of T7–L5, thoracolumbar fascia, posterior third of the iliac crest, and inferior 3–4 ribs"
+    },
+    "distalInsertion": {
+      "pt": "Assoalho do sulco intertubercular do úmero",
+      "en": "Floor of the intertubercular sulcus of the humerus"
+    },
+    "innervation": {
+      "pt": "Nervo toracodorsal (C6–C8)",
+      "en": "Thoracodorsal nerve (C6–C8)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria toracodorsal e ramos perfurantes das intercostais posteriores (9ª–11ª), subcostal e lombares",
+      "en": "Thoracodorsal artery and perforating branches of the 9th–11th posterior intercostal, subcostal, and lumbar arteries"
+    },
+    "actions": {
+      "pt": "Estende, aduz e roda medialmente o braço (músculo da escalada e natação); eleva o tronco sobre os braços fixos",
+      "en": "Extends, adducts, and medially rotates the humerus (climbing and swimming muscle); raises the trunk toward fixed arms"
+    },
+    "relations": {
+      "pt": "Forma a prega axilar posterior junto ao redondo maior e delimita posteriormente o trígono lombar inferior (de Petit)",
+      "en": "Forms the posterior axillary fold with the teres major and forms the posterior border of the inferior lumbar triangle (of Petit)"
+    },
+    "clinical": {
+      "pt": "Muito utilizado como retalho miocutâneo pediculado em reconstrução mamária; a lesão do nervo toracodorsal em cirurgia axilar enfraquece a adução/extensão do ombro.",
+      "en": "Frequently used as a pedicled myocutaneous flap in breast reconstruction; injury to the thoracodorsal nerve during axillary surgery weakens shoulder adduction and extension."
+    }
+  },
+  "Levator scapulae": {
+    "pt": "Músculo levantador da escápula",
+    "en": "Levator scapulae muscle",
+    "la": "Musculus levator scapulae",
+    "group": {
+      "pt": "Músculos superficiais do dorso (extrínsecos)",
+      "en": "Superficial back muscles (extrinsic)"
+    },
+    "proximalInsertion": {
+      "pt": "Tubérculos posteriores dos processos transversos das vértebras C1–C4",
+      "en": "Posterior tubercles of the transverse processes of C1–C4 vertebrae"
+    },
+    "distalInsertion": {
+      "pt": "Margem medial da escápula, do ângulo superior até a raiz da espinha da escápula",
+      "en": "Medial border of the scapula from the superior angle to the root of the scapular spine"
+    },
+    "innervation": {
+      "pt": "Nervo dorsal da escápula (C5) e ramos anteriores de C3–C4",
+      "en": "Dorsal scapular nerve (C5) and anterior rami of C3–C4"
+    },
+    "bloodSupply": {
+      "pt": "Artéria dorsal da escápula, artéria cervical transversa e artéria cervical ascendente",
+      "en": "Dorsal scapular, transverse cervical, and ascending cervical arteries"
+    },
+    "actions": {
+      "pt": "Eleva a escápula e roda inferiormente a cavidade glenoidal; inclina lateralmente o pescoço com a escápula fixa",
+      "en": "Elevates the scapula and downwardly rotates the glenoid cavity; laterally flexes the neck when the scapula is fixed"
+    },
+    "relations": {
+      "pt": "Compõe o assoalho do trígono cervical posterior, logo abaixo do trapézio e do esternocleidomastóideo",
+      "en": "Forms part of the floor of the posterior cervical triangle, deep to the trapezius and sternocleidomastoid"
+    },
+    "clinical": {
+      "pt": "Local extremamente comum de pontos-gatilho miofasciais e rigidez cervical ('torcicolo') por sobrecarga postural.",
+      "en": "Extremely common site of myofascial trigger points and cervical stiffness ('stiff neck') due to postural overload."
+    }
+  },
+  "Rhomboid major muscle": {
+    "pt": "Músculo romboide maior",
+    "en": "Rhomboid major muscle",
+    "la": "Musculus rhomboideus major",
+    "group": {
+      "pt": "Músculos superficiais do dorso (extrínsecos)",
+      "en": "Superficial back muscles (extrinsic)"
+    },
+    "proximalInsertion": {
+      "pt": "Processos espinhosos das vértebras T2–T5 e ligamento supraespinal",
+      "en": "Spinous processes of T2–T5 vertebrae and supraspinous ligament"
+    },
+    "distalInsertion": {
+      "pt": "Margem medial da escápula, abaixo da raiz da espinha até o ângulo inferior",
+      "en": "Medial border of the scapula from the root of the spine to the inferior angle"
+    },
+    "innervation": {
+      "pt": "Nervo dorsal da escápula (C4–C5)",
+      "en": "Dorsal scapular nerve (C4–C5)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria dorsal da escápula e ramos dorsais das intercostais posteriores superiores",
+      "en": "Dorsal scapular artery and dorsal branches of the upper posterior intercostal arteries"
+    },
+    "actions": {
+      "pt": "Retrai, eleva discretamente e roda inferiormente a escápula, mantendo-a aplicada à parede torácica",
+      "en": "Retracts, slightly elevates, and downwardly rotates the scapula, keeping it applied to the thoracic wall"
+    },
+    "relations": {
+      "pt": "Situa-se profundamente ao trapézio e superficialmente ao serrátil posterior superior; o nervo e artéria dorsais da escápula descem em sua face profunda",
+      "en": "Lies deep to the trapezius and superficial to the serratus posterior superior; the dorsal scapular nerve and artery descend along its deep surface"
+    },
+    "clinical": {
+      "pt": "Sua paralisia por lesão do nervo dorsal da escápula causa deslocamento lateral da escápula e leve alamento escapular.",
+      "en": "Paralysis from dorsal scapular nerve injury causes lateral displacement of the scapula and mild scapular winging."
+    }
+  },
+  "Rhomboid minor muscle": {
+    "pt": "Músculo romboide menor",
+    "en": "Rhomboid minor muscle",
+    "la": "Musculus rhomboideus minor",
+    "group": {
+      "pt": "Músculos superficiais do dorso (extrínsecos)",
+      "en": "Superficial back muscles (extrinsic)"
+    },
+    "proximalInsertion": {
+      "pt": "Parte inferior do ligamento nucal e processos espinhosos das vértebras C7 e T1",
+      "en": "Inferior part of the nuchal ligament and spinous processes of C7 and T1 vertebrae"
+    },
+    "distalInsertion": {
+      "pt": "Margem medial da escápula ao nível da raiz da espinha da escápula",
+      "en": "Medial border of the scapula at the level of the root of the scapular spine"
+    },
+    "innervation": {
+      "pt": "Nervo dorsal da escápula (C4–C5)",
+      "en": "Dorsal scapular nerve (C4–C5)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria dorsal da escápula",
+      "en": "Dorsal scapular artery"
+    },
+    "actions": {
+      "pt": "Retrai, fixa e roda inferiormente a escápula (mesma ação do romboide maior)",
+      "en": "Retracts, stabilizes, and downwardly rotates the scapula (same actions as the rhomboid major)"
+    },
+    "relations": {
+      "pt": "Situa-se imediatamente superior e paralelo ao romboide maior, abaixo do levantador da escápula",
+      "en": "Lies immediately superior and parallel to the rhomboid major, inferior to the levator scapulae"
+    },
+    "clinical": {
+      "pt": "Atua em conjunto com o romboide maior como antagonista dinâmico do serrátil anterior na retração escapular.",
+      "en": "Works together with the rhomboid major as a dynamic antagonist to the serratus anterior during scapular retraction."
+    }
+  },
+  "Serratus posterior superior muscle": {
+    "pt": "Músculo serrátil posterior superior",
+    "en": "Serratus posterior superior muscle",
+    "la": "Musculus serratus posterior superior",
+    "group": {
+      "pt": "Músculos intermediários do dorso (extrínsecos)",
+      "en": "Intermediate back muscles (extrinsic)"
+    },
+    "proximalInsertion": {
+      "pt": "Parte inferior do ligamento nucal e processos espinhosos de C7–T3",
+      "en": "Inferior part of the nuchal ligament and spinous processes of C7–T3"
+    },
+    "distalInsertion": {
+      "pt": "Margens superiores da 2ª à 5ª costelas, lateralmente aos seus ângulos",
+      "en": "Superior borders of the 2nd–5th ribs, lateral to their angles"
+    },
+    "innervation": {
+      "pt": "Ramos anteriores dos 2º ao 5º nervos torácicos (nervos intercostais)",
+      "en": "Anterior rami of the 2nd–5th thoracic spinal nerves (intercostal nerves)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias intercostais posteriores",
+      "en": "Posterior intercostal arteries"
+    },
+    "actions": {
+      "pt": "Eleva discretamente as costelas superiores e atua sobretudo na propriocepção da parede torácica",
+      "en": "Slightly elevates the upper ribs and serves primarily in thoracic wall proprioception"
+    },
+    "relations": {
+      "pt": "Situa-se profundamente aos romboides e superficialmente à fáscia dos músculos intrínsecos do dorso",
+      "en": "Lies deep to the rhomboids and superficial to the fascia covering the intrinsic back muscles"
+    },
+    "clinical": {
+      "pt": "Diferente dos músculos intrínsecos do dorso abaixo dele, é inervado por ramos anteriores (intercostais) por ter origem embrionária hipaxial.",
+      "en": "Unlike the intrinsic back muscles deep to it, it is innervated by anterior rami (intercostal nerves) due to its hypaxial embryological origin."
+    }
+  },
+  "Serratus posterior inferior muscle": {
+    "pt": "Músculo serrátil posterior inferior",
+    "en": "Serratus posterior inferior muscle",
+    "la": "Musculus serratus posterior inferior",
+    "group": {
+      "pt": "Músculos intermediários do dorso (extrínsecos)",
+      "en": "Intermediate back muscles (extrinsic)"
+    },
+    "proximalInsertion": {
+      "pt": "Processos espinhosos de T11–L2 e fáscia toracolombar",
+      "en": "Spinous processes of T11–L2 and thoracolumbar fascia"
+    },
+    "distalInsertion": {
+      "pt": "Margens inferiores das 9ª a 12ª costelas, próximo aos seus ângulos",
+      "en": "Inferior borders of the 9th–12th ribs near their angles"
+    },
+    "innervation": {
+      "pt": "Ramos anteriores dos nervos torácicos inferiores (T9–T12 — intercostais e subcostal)",
+      "en": "Anterior rami of the lower thoracic nerves (T9–T12 — intercostal and subcostal nerves)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias intercostais posteriores inferiores e subcostal",
+      "en": "Lower posterior intercostal and subcostal arteries"
+    },
+    "actions": {
+      "pt": "Abaixa e estabiliza as quatro últimas costelas contra a tração superior do diafragma e auxilia na propriocepção",
+      "en": "Depresses and stabilizes the lower four ribs against the upward pull of the diaphragm and aids in proprioception"
+    },
+    "relations": {
+      "pt": "Situa-se profundamente ao latíssimo do dorso na transição toracolombar",
+      "en": "Lies deep to the latissimus dorsi at the thoracolumbar junction"
+    },
+    "clinical": {
+      "pt": "Pode ser fonte de dor miofascial referida na transição toracolombar, frequentemente confundida com dor lombar ou renal.",
+      "en": "Can be a source of referred myofascial pain at the thoracolumbar junction, frequently mistaken for lumbar or renal pain."
+    }
+  },
+  "Splenius capitis muscle": {
+    "pt": "Músculo esplênio da cabeça",
+    "en": "Splenius capitis muscle",
+    "la": "Musculus splenius capitis",
+    "group": {
+      "pt": "Músculos intrínsecos do dorso (camada superficial — espinotransverso)",
+      "en": "Intrinsic back muscles (superficial layer — spinotransversales)"
+    },
+    "proximalInsertion": {
+      "pt": "Metade inferior do ligamento nucal e processos espinhosos das vértebras C7–T3 (ou T4)",
+      "en": "Inferior half of the nuchal ligament and spinous processes of C7–T3 (or T4) vertebrae"
+    },
+    "distalInsertion": {
+      "pt": "Processo mastoide do osso temporal e terço lateral da linha nucal superior",
+      "en": "Mastoid process of the temporal bone and lateral third of the superior nuchal line"
+    },
+    "innervation": {
+      "pt": "Ramos posteriores dos nervos espinais cervicais médios (C3–C5)",
+      "en": "Posterior rami of middle cervical spinal nerves (C3–C5)"
+    },
+    "bloodSupply": {
+      "pt": "Ramo descendente da artéria occipital e artéria cervical profunda",
+      "en": "Descending branch of the occipital artery and deep cervical artery"
+    },
+    "actions": {
+      "pt": "Bilateralmente: estende a cabeça e o pescoço; Unilateralmente: inclina lateralmente e roda a face para o MESMO lado",
+      "en": "Bilaterally: extends the head and neck; Unilaterally: laterally flexes and rotates the face to the SAME side"
+    },
+    "relations": {
+      "pt": "Recobre o semiespinal e os músculos suboccipitais; atua em sinergia contralateral com o esternocleidomastóideo",
+      "en": "Overlies the semispinalis and suboccipital muscles; acts synergistically with the contralateral sternocleidomastoid"
+    },
+    "clinical": {
+      "pt": "Diferente do esternocleidomastóideo (que roda a face para o lado oposto), o esplênio roda a cabeça para o mesmo lado; alvo frequente de contraturas cervicais e distonia cervical.",
+      "en": "Unlike the sternocleidomastoid (which rotates the face to the opposite side), the splenius rotates the head to the same side; commonly involved in cervical muscle spasm and cervical dystonia."
+    }
+  },
+  "Splenius colli muscle": {
+    "pt": "Músculo esplênio do pescoço",
+    "en": "Splenius cervicis muscle",
+    "la": "Musculus splenius cervicis",
+    "group": {
+      "pt": "Músculos intrínsecos do dorso (camada superficial — espinotransverso)",
+      "en": "Intrinsic back muscles (superficial layer — spinotransversales)"
+    },
+    "proximalInsertion": {
+      "pt": "Processos espinhosos das vértebras T3–T6",
+      "en": "Spinous processes of T3–T6 vertebrae"
+    },
+    "distalInsertion": {
+      "pt": "Tubérculos posteriores dos processos transversos das vértebras C1–C3",
+      "en": "Posterior tubercles of the transverse processes of C1–C3 vertebrae"
+    },
+    "innervation": {
+      "pt": "Ramos posteriores dos nervos espinais cervicais inferiores (C5–C7)",
+      "en": "Posterior rami of lower cervical spinal nerves (C5–C7)"
+    },
+    "bloodSupply": {
+      "pt": "Ramo descendente da artéria occipital e artéria cervical profunda",
+      "en": "Descending branch of the occipital artery and deep cervical artery"
+    },
+    "actions": {
+      "pt": "Bilateralmente: estende a coluna cervical; Unilateralmente: flexiona lateralmente e roda o pescoço para o mesmo lado",
+      "en": "Bilaterally: extends the cervical spine; Unilaterally: laterally flexes and rotates the neck to the same side"
+    },
+    "relations": {
+      "pt": "Situa-se inferolateralmente ao esplênio da cabeça",
+      "en": "Lies inferolateral to the splenius capitis"
+    },
+    "clinical": {
+      "pt": "Participa da estabilização cervical posterior e frequentemente apresenta tensão associada a cefaleia cervicogênica.",
+      "en": "Contributes to posterior cervical stabilization and frequently exhibits tension associated with cervicogenic headache."
+    }
+  },
+  "Iliocostalis lumborum muscle": {
+    "pt": "Músculo iliocostal do lombo",
+    "en": "Iliocostalis lumborum muscle",
+    "la": "Musculus iliocostalis lumborum",
+    "group": {
+      "pt": "Músculos intrínsecos do dorso (eretor da espinha — coluna lateral)",
+      "en": "Intrinsic back muscles (erector spinae — lateral column)"
+    },
+    "proximalInsertion": {
+      "pt": "Tendão comum do eretor da espinha (crista ilíaca, face dorsal do sacro, processos espinhosos lombares e fáscia toracolombar)",
+      "en": "Common erector spinae tendon (iliac crest, dorsal surface of the sacrum, lumbar spinous processes, and thoracolumbar fascia)"
+    },
+    "distalInsertion": {
+      "pt": "Ângulos das 6 ou 7 últimas costelas (6ª–12ª costelas)",
+      "en": "Angles of the lower 6 or 7 ribs (6th–12th ribs)"
+    },
+    "innervation": {
+      "pt": "Ramos posteriores dos nervos espinais torácicos inferiores e lombares",
+      "en": "Posterior rami of lower thoracic and lumbar spinal nerves"
+    },
+    "bloodSupply": {
+      "pt": "Ramos posteriores das artérias intercostais posteriores, subcostal e lombares",
+      "en": "Posterior branches of the posterior intercostal, subcostal, and lumbar arteries"
+    },
+    "actions": {
+      "pt": "Estende (bilateralmente) e inclina lateralmente (unilateralmente) a coluna lombar e torácica inferior; controla excentricamente a flexão do tronco",
+      "en": "Extends (bilaterally) and laterally flexes (unilaterally) the lumbar and lower thoracic spine; eccentrically controls trunk flexion"
+    },
+    "relations": {
+      "pt": "Coluna mais lateral do grupo eretor da espinha na região lombar",
+      "en": "Most lateral column of the erector spinae group in the lumbar region"
+    },
+    "clinical": {
+      "pt": "Estiramentos microscópicos deste músculo e dos demais eretores da espinha estão entre as causas mais comuns de lombalgia mecânica aguda.",
+      "en": "Microscopic strains of this muscle and other erector spinae muscles are among the most common causes of acute mechanical low back pain."
+    }
+  },
+  "Iliocostalis thoracis muscle": {
+    "pt": "Músculo iliocostal do tórax",
+    "en": "Iliocostalis thoracis muscle",
+    "la": "Musculus iliocostalis thoracis",
+    "group": {
+      "pt": "Músculos intrínsecos do dorso (eretor da espinha — coluna lateral)",
+      "en": "Intrinsic back muscles (erector spinae — lateral column)"
+    },
+    "proximalInsertion": {
+      "pt": "Margens superiores dos ângulos das 6 últimas costelas (7ª–12ª), medialmente à inserção do iliocostal lombar",
+      "en": "Superior borders of the angles of the lower 6 ribs (7th–12th), medial to the insertion of the iliocostalis lumborum"
+    },
+    "distalInsertion": {
+      "pt": "Ângulos das 6 primeiras costelas e processo transverso de C7",
+      "en": "Angles of the upper 6 ribs and transverse process of C7"
+    },
+    "innervation": {
+      "pt": "Ramos posteriores dos nervos espinais torácicos",
+      "en": "Posterior rami of thoracic spinal nerves"
+    },
+    "bloodSupply": {
+      "pt": "Ramos posteriores das artérias intercostais posteriores",
+      "en": "Posterior branches of the posterior intercostal arteries"
+    },
+    "actions": {
+      "pt": "Estende e inclina lateralmente a coluna torácica e mantém o alinhamento postural da caixa torácica",
+      "en": "Extends and laterally flexes the thoracic spine and maintains postural alignment of the thoracic cage"
+    },
+    "relations": {
+      "pt": "Continuação torácica da coluna lateral do eretor da espinha",
+      "en": "Thoracic continuation of the lateral column of the erector spinae"
+    },
+    "clinical": {
+      "pt": "Sua fadiga postural prolongada contribui para dor dorsotorácica miofascial.",
+      "en": "Prolonged postural fatigue contributes to myofascial thoracic back pain."
+    }
+  },
+  "Iliocostalis colli muscle": {
+    "pt": "Músculo iliocostal do pescoço",
+    "en": "Iliocostalis cervicis muscle",
+    "la": "Musculus iliocostalis cervicis",
+    "group": {
+      "pt": "Músculos intrínsecos do dorso (eretor da espinha — coluna lateral)",
+      "en": "Intrinsic back muscles (erector spinae — lateral column)"
+    },
+    "proximalInsertion": {
+      "pt": "Ângulos das 3ª a 6ª costelas",
+      "en": "Angles of the 3rd–6th ribs"
+    },
+    "distalInsertion": {
+      "pt": "Tubérculos posteriores dos processos transversos das vértebras C4–C6",
+      "en": "Posterior tubercles of the transverse processes of C4–C6 vertebrae"
+    },
+    "innervation": {
+      "pt": "Ramos posteriores dos nervos espinais cervicais inferiores e torácicos superiores",
+      "en": "Posterior rami of lower cervical and upper thoracic spinal nerves"
+    },
+    "bloodSupply": {
+      "pt": "Artéria cervical profunda, artéria vertebral e intercostais superiores",
+      "en": "Deep cervical, vertebral, and upper posterior intercostal arteries"
+    },
+    "actions": {
+      "pt": "Estende e inclina lateralmente a coluna cervical",
+      "en": "Extends and laterally flexes the cervical spine"
+    },
+    "relations": {
+      "pt": "Porção superior mais estreita da coluna lateral do eretor da espinha",
+      "en": "Narrower superior portion of the lateral column of the erector spinae"
+    },
+    "clinical": {
+      "pt": "Auxilia na manutenção da lordose cervical fisiológica.",
+      "en": "Assists in maintaining physiological cervical lordosis."
+    }
+  },
+  "Longissimus thoracis muscle": {
+    "pt": "Músculo longuíssimo do tórax",
+    "en": "Longissimus thoracis muscle",
+    "la": "Musculus longissimus thoracis",
+    "group": {
+      "pt": "Músculos intrínsecos do dorso (eretor da espinha — coluna intermédia)",
+      "en": "Intrinsic back muscles (erector spinae — intermediate column)"
+    },
+    "proximalInsertion": {
+      "pt": "Tendão comum do eretor da espinha (sacro, crista ilíaca e processos espinhosos/transversos lombares)",
+      "en": "Common erector spinae tendon (sacrum, iliac crest, and lumbar spinous and transverse processes)"
+    },
+    "distalInsertion": {
+      "pt": "Processos transversos de todas as vértebras torácicas e faces posteriores das 3ª a 12ª costelas (entre tubérculo e ângulo)",
+      "en": "Transverse processes of all thoracic vertebrae and posterior surfaces of the 3rd–12th ribs (between the tubercle and angle)"
+    },
+    "innervation": {
+      "pt": "Ramos posteriores dos nervos espinais torácicos e lombares",
+      "en": "Posterior rami of thoracic and lumbar spinal nerves"
+    },
+    "bloodSupply": {
+      "pt": "Ramos posteriores das artérias intercostais posteriores, subcostal e lombares",
+      "en": "Posterior branches of the posterior intercostal, subcostal, and lumbar arteries"
+    },
+    "actions": {
+      "pt": "Principal extensor e inclinador lateral da coluna toracolombar",
+      "en": "Primary extensor and lateral flexor of the thoracolumbar spine"
+    },
+    "relations": {
+      "pt": "Maior e mais longo componente do grupo eretor da espinha, situado entre o iliocostal (lateral) e o espinal (medial)",
+      "en": "Largest and longest component of the erector spinae group, lying between the iliocostalis (lateral) and spinalis (medial)"
+    },
+    "clinical": {
+      "pt": "Forma grande parte da proeminência muscular paravertebral palpável ao lado dos processos espinhosos lombares e torácicos.",
+      "en": "Forms much of the palpable paravertebral muscular prominence alongside the lumbar and thoracic spinous processes."
+    }
+  },
+  "Longissimus colli muscle": {
+    "pt": "Músculo longuíssimo do pescoço",
+    "en": "Longissimus cervicis muscle",
+    "la": "Musculus longissimus cervicis",
+    "group": {
+      "pt": "Músculos intrínsecos do dorso (eretor da espinha — coluna intermédia)",
+      "en": "Intrinsic back muscles (erector spinae — intermediate column)"
+    },
+    "proximalInsertion": {
+      "pt": "Processos transversos das vértebras T1–T5",
+      "en": "Transverse processes of T1–T5 vertebrae"
+    },
+    "distalInsertion": {
+      "pt": "Tubérculos posteriores dos processos transversos das vértebras C2–C6",
+      "en": "Posterior tubercles of the transverse processes of C2–C6 vertebrae"
+    },
+    "innervation": {
+      "pt": "Ramos posteriores dos nervos espinais cervicais inferiores e torácicos superiores",
+      "en": "Posterior rami of lower cervical and upper thoracic spinal nerves"
+    },
+    "bloodSupply": {
+      "pt": "Artéria cervical profunda e ramos dorsais das intercostais superiores",
+      "en": "Deep cervical artery and dorsal branches of the upper posterior intercostal arteries"
+    },
+    "actions": {
+      "pt": "Estende e inclina lateralmente a coluna cervical",
+      "en": "Extends and laterally flexes the cervical spine"
+    },
+    "relations": {
+      "pt": "Posiciona-se medialmente ao iliocostal do pescoço e lateralmente ao longuíssimo da cabeça",
+      "en": "Lies medial to the iliocostalis cervicis and lateral to the longissimus capitis"
+    },
+    "clinical": {
+      "pt": "Atua na estabilização dinâmica dos segmentos cervicais médios.",
+      "en": "Participates in dynamic stabilization of the mid-cervical segments."
+    }
+  },
+  "Longissimus capitis muscle": {
+    "pt": "Músculo longuíssimo da cabeça",
+    "en": "Longissimus capitis muscle",
+    "la": "Musculus longissimus capitis",
+    "group": {
+      "pt": "Músculos intrínsecos do dorso (eretor da espinha — coluna intermédia)",
+      "en": "Intrinsic back muscles (erector spinae — intermediate column)"
+    },
+    "proximalInsertion": {
+      "pt": "Processos transversos de T1–T5 e processos articulares de C4–C7",
+      "en": "Transverse processes of T1–T5 and articular processes of C4–C7"
+    },
+    "distalInsertion": {
+      "pt": "Margem posterior do processo mastoide do osso temporal",
+      "en": "Posterior margin of the mastoid process of the temporal bone"
+    },
+    "innervation": {
+      "pt": "Ramos posteriores dos nervos espinais cervicais médios e inferiores",
+      "en": "Posterior rami of middle and lower cervical spinal nerves"
+    },
+    "bloodSupply": {
+      "pt": "Artéria occipital, artéria cervical profunda e artéria vertebral",
+      "en": "Occipital, deep cervical, and vertebral arteries"
+    },
+    "actions": {
+      "pt": "Estende a cabeça (bilateralmente) e inclina/roda a cabeça para o mesmo lado (unilateralmente)",
+      "en": "Extends the head (bilaterally) and laterally flexes and rotates the head to the same side (unilaterally)"
+    },
+    "relations": {
+      "pt": "Situa-se profundamente ao esplênio da cabeça e lateralmente ao semiespinal da cabeça",
+      "en": "Lies deep to the splenius capitis and lateral to the semispinalis capitis"
+    },
+    "clinical": {
+      "pt": "Contribui para a estabilização craniocervical durante movimentos rápidos da cabeça.",
+      "en": "Contributes to craniocervical stabilization during rapid head movements."
+    }
+  },
+  "Spinalis thoracis muscle": {
+    "pt": "Músculo espinal do tórax",
+    "en": "Spinalis thoracis muscle",
+    "la": "Musculus spinalis thoracis",
+    "group": {
+      "pt": "Músculos intrínsecos do dorso (eretor da espinha — coluna medial)",
+      "en": "Intrinsic back muscles (erector spinae — medial column)"
+    },
+    "proximalInsertion": {
+      "pt": "Processos espinhosos das vértebras T11–L2",
+      "en": "Spinous processes of T11–L2 vertebrae"
+    },
+    "distalInsertion": {
+      "pt": "Processos espinhosos das vértebras torácicas superiores (T4–T8)",
+      "en": "Spinous processes of upper thoracic vertebrae (T4–T8)"
+    },
+    "innervation": {
+      "pt": "Ramos posteriores dos nervos espinais torácicos",
+      "en": "Posterior rami of thoracic spinal nerves"
+    },
+    "bloodSupply": {
+      "pt": "Ramos posteriores das artérias intercostais posteriores",
+      "en": "Posterior branches of the posterior intercostal arteries"
+    },
+    "actions": {
+      "pt": "Estende a coluna vertebral torácica",
+      "en": "Extends the thoracic vertebral column"
+    },
+    "relations": {
+      "pt": "Coluna mais medial e estreita do grupo eretor da espinha, frequentemente fundida medialmente ao longuíssimo do tórax",
+      "en": "Most medial and narrowest column of the erector spinae group, frequently blended medially with the longissimus thoracis"
+    },
+    "clinical": {
+      "pt": "Ajuda a controlar a cifose torácica durante a postura ereta.",
+      "en": "Helps control thoracic kyphosis during upright posture."
+    }
+  },
+  "Spinalis colli muscle": {
+    "pt": "Músculo espinal do pescoço",
+    "en": "Spinalis cervicis muscle",
+    "la": "Musculus spinalis cervicis",
+    "group": {
+      "pt": "Músculos intrínsecos do dorso (eretor da espinha — coluna medial)",
+      "en": "Intrinsic back muscles (erector spinae — medial column)"
+    },
+    "proximalInsertion": {
+      "pt": "Parte inferior do ligamento nucal e processos espinhosos de C7–T2",
+      "en": "Inferior part of the nuchal ligament and spinous processes of C7–T2"
+    },
+    "distalInsertion": {
+      "pt": "Processo espinhoso do áxis (C2) e, ocasionalmente, C3–C4",
+      "en": "Spinous process of the axis (C2) and occasionally C3–C4"
+    },
+    "innervation": {
+      "pt": "Ramos posteriores dos nervos espinais cervicais inferiores",
+      "en": "Posterior rami of lower cervical spinal nerves"
+    },
+    "bloodSupply": {
+      "pt": "Artéria cervical profunda e artéria vertebral",
+      "en": "Deep cervical and vertebral arteries"
+    },
+    "actions": {
+      "pt": "Auxilia na extensão da coluna cervical",
+      "en": "Assists in extending the cervical spine"
+    },
+    "relations": {
+      "pt": "Componente inconstante e delgado da coluna medial do eretor da espinha",
+      "en": "Inconstant, slender component of the medial column of the erector spinae"
+    },
+    "clinical": {
+      "pt": "Frequentementre pouco desenvolvido ou parcialmente fusionado ao semiespinal do pescoço.",
+      "en": "Frequently poorly developed or partially fused with the semispinalis cervicis."
+    }
+  },
+  "Spinalis capitis muscle": {
+    "pt": "Músculo espinal da cabeça",
+    "en": "Spinalis capitis muscle",
+    "la": "Musculus spinalis capitis",
+    "group": {
+      "pt": "Músculos intrínsecos do dorso (eretor da espinha — coluna medial)",
+      "en": "Intrinsic back muscles (erector spinae — medial column)"
+    },
+    "proximalInsertion": {
+      "pt": "Processos espinhosos ou transversos das vértebras cervicais inferiores e torácicas superiores (geralmente fundido ao semiespinal da cabeça)",
+      "en": "Spinous or transverse processes of lower cervical and upper thoracic vertebrae (usually blended with the semispinalis capitis)"
+    },
+    "distalInsertion": {
+      "pt": "Osso occipital entre as linhas nucais superior e inferior",
+      "en": "Occipital bone between the superior and inferior nuchal lines"
+    },
+    "innervation": {
+      "pt": "Ramos posteriores dos nervos espinais cervicais",
+      "en": "Posterior rami of cervical spinal nerves"
+    },
+    "bloodSupply": {
+      "pt": "Artéria occipital e artéria cervical profunda",
+      "en": "Occipital and deep cervical arteries"
+    },
+    "actions": {
+      "pt": "Auxilia na extensão da cabeça e coluna cervical superior",
+      "en": "Assists in extending the head and upper cervical spine"
+    },
+    "relations": {
+      "pt": "Normalmente indissociável da porção medial do músculo semiespinal da cabeça",
+      "en": "Typically inseparable from the medial portion of the semispinalis capitis muscle"
+    },
+    "clinical": {
+      "pt": "Junto ao semiespinal da cabeça, é atravessado pelo nervo occipital maior (C2), podendo participar da neuralgia occipital.",
+      "en": "Together with the semispinalis capitis, it is pierced by the greater occipital nerve (C2) and may contribute to occipital neuralgia."
+    }
+  },
+  "Semispinalis thoracis muscle": {
+    "pt": "Músculo semiespinal do tórax",
+    "en": "Semispinalis thoracis muscle",
+    "la": "Musculus semispinalis thoracis",
+    "group": {
+      "pt": "Músculos intrínsecos do dorso (camada profunda — transversoespinais)",
+      "en": "Intrinsic back muscles (deep layer — transversospinales)"
+    },
+    "proximalInsertion": {
+      "pt": "Processos transversos das vértebras T6–T10",
+      "en": "Transverse processes of T6–T10 vertebrae"
+    },
+    "distalInsertion": {
+      "pt": "Processos espinhosos das vértebras C6–T4 (saltando 4 a 6 segmentos)",
+      "en": "Spinous processes of C6–T4 vertebrae (spanning 4–6 segments)"
+    },
+    "innervation": {
+      "pt": "Ramos posteriores dos nervos espinais torácicos",
+      "en": "Posterior rami of thoracic spinal nerves"
+    },
+    "bloodSupply": {
+      "pt": "Ramos posteriores das artérias intercostais posteriores",
+      "en": "Posterior branches of the posterior intercostal arteries"
+    },
+    "actions": {
+      "pt": "Estende a coluna torácica e cervical inferior e roda o tronco para o lado OPOSTO (contralateral)",
+      "en": "Extends the thoracic and lower cervical spine and rotates the trunk to the OPPOSITE (contralateral) side"
+    },
+    "relations": {
+      "pt": "Camada mais superficial do grupo transversoespinal (profundo ao eretor da espinha)",
+      "en": "Most superficial layer of the transversospinalis group (deep to the erector spinae)"
+    },
+    "clinical": {
+      "pt": "Os músculos transversoespinais (semiespinal, multífidos e rotadores) possuem fibras oblíquas superomediais que geram rotação contralateral.",
+      "en": "The transversospinales muscles (semispinalis, multifidus, and rotatores) have superomedially oriented oblique fibers that produce contralateral rotation."
+    }
+  },
+  "Semispinalis colli muscle": {
+    "pt": "Músculo semiespinal do pescoço",
+    "en": "Semispinalis cervicis muscle",
+    "la": "Musculus semispinalis cervicis",
+    "group": {
+      "pt": "Músculos intrínsecos do dorso (camada profunda — transversoespinais)",
+      "en": "Intrinsic back muscles (deep layer — transversospinales)"
+    },
+    "proximalInsertion": {
+      "pt": "Processos transversos das vértebras T1–T6",
+      "en": "Transverse processes of T1–T6 vertebrae"
+    },
+    "distalInsertion": {
+      "pt": "Processos espinhosos das vértebras C2–C5 (com inserção proeminente no processo espinhoso do áxis)",
+      "en": "Spinous processes of C2–C5 vertebrae (with a prominent insertion on the spinous process of the axis)"
+    },
+    "innervation": {
+      "pt": "Ramos posteriores dos nervos espinais cervicais",
+      "en": "Posterior rami of cervical spinal nerves"
+    },
+    "bloodSupply": {
+      "pt": "Artéria cervical profunda, artéria occipital e artéria vertebral",
+      "en": "Deep cervical, occipital, and vertebral arteries"
+    },
+    "actions": {
+      "pt": "Estende o pescoço e roda a coluna cervical para o lado oposto",
+      "en": "Extends the neck and rotates the cervical spine to the opposite side"
+    },
+    "relations": {
+      "pt": "Situa-se profundamente ao semiespinal da cabeça e superficialmente aos multífidos cervicais",
+      "en": "Lies deep to the semispinalis capitis and superficial to the cervical multifidus"
+    },
+    "clinical": {
+      "pt": "Principal estabilizador extensor cervical profundo; sua preservação em cirurgias cervicais posteriores (preservando a inserção em C2) reduz o risco de cifose pós-laminectomia.",
+      "en": "Primary deep cervical extensor stabilizer; preserving its insertion on C2 during posterior cervical surgery reduces the risk of post-laminectomy kyphosis."
+    }
+  },
+  "Multifidus lumborum muscle": {
+    "pt": "Músculo multífido do lombo",
+    "en": "Multifidus lumborum muscle",
+    "la": "Musculus multifidus lumborum",
+    "group": {
+      "pt": "Músculos intrínsecos do dorso (camada profunda — transversoespinais)",
+      "en": "Intrinsic back muscles (deep layer — transversospinales)"
+    },
+    "proximalInsertion": {
+      "pt": "Face dorsal do sacro, espinha ilíaca posterossuperior, ligamentos sacroilíacos posteriores e processos mamilares lombares",
+      "en": "Dorsal surface of the sacrum, posterior superior iliac spine, posterior sacroiliac ligaments, and lumbar mammillary processes"
+    },
+    "distalInsertion": {
+      "pt": "Processos espinhosos das vértebras 2 a 4 segmentos acima",
+      "en": "Spinous processes of vertebrae 2–4 segments superiorly"
+    },
+    "innervation": {
+      "pt": "Ramos mediais dos ramos posteriores dos nervos espinais lombares e sacrais",
+      "en": "Medial branches of the posterior rami of lumbar and sacral spinal nerves"
+    },
+    "bloodSupply": {
+      "pt": "Ramos posteriores das artérias lombares e sacrais laterais",
+      "en": "Posterior branches of the lumbar and lateral sacral arteries"
+    },
+    "actions": {
+      "pt": "Principal estabilizador segmentar da coluna lombar; auxilia na extensão e rotação contralateral",
+      "en": "Primary segmental stabilizer of the lumbar spine; assists in extension and contralateral rotation"
+    },
+    "relations": {
+      "pt": "Região onde os multífidos são mais espessos e desenvolvidos, preenchendo o sulco entre processos espinhosos e transversos",
+      "en": "Region where the multifidus is thickest and best developed, filling the groove between the spinous and transverse processes"
+    },
+    "clinical": {
+      "pt": "Atrofia seletiva e infiltração gordurosa dos multífidos lombares na ressonância magnética correlacionam-se fortemente com lombalgia crônica e compressão radicular.",
+      "en": "Selective atrophy and fatty infiltration of the lumbar multifidus on MRI correlate strongly with chronic low back pain and nerve root compression."
+    }
+  },
+  "Multifidus thoracis muscle": {
+    "pt": "Músculo multífido do tórax",
+    "en": "Multifidus thoracis muscle",
+    "la": "Musculus multifidus thoracis",
+    "group": {
+      "pt": "Músculos intrínsecos do dorso (camada profunda — transversoespinais)",
+      "en": "Intrinsic back muscles (deep layer — transversospinales)"
+    },
+    "proximalInsertion": {
+      "pt": "Processos transversos de todas as vértebras torácicas (T1–T12)",
+      "en": "Transverse processes of all thoracic vertebrae (T1–T12)"
+    },
+    "distalInsertion": {
+      "pt": "Processos espinhosos das vértebras situadas 2 a 4 níveis acima",
+      "en": "Spinous processes of vertebrae 2–4 levels superiorly"
+    },
+    "innervation": {
+      "pt": "Ramos posteriores dos nervos espinais torácicos",
+      "en": "Posterior rami of thoracic spinal nerves"
+    },
+    "bloodSupply": {
+      "pt": "Ramos posteriores das artérias intercostais posteriores",
+      "en": "Posterior branches of the posterior intercostal arteries"
+    },
+    "actions": {
+      "pt": "Estabiliza os segmentos intervertebrais torácicos e auxilia na extensão e rotação contralateral",
+      "en": "Stabilizes the thoracic intervertebral segments and assists in extension and contralateral rotation"
+    },
+    "relations": {
+      "pt": "Situa-se profundamente aos semiespinais e superficialmente aos rotadores",
+      "en": "Lies deep to the semispinalis and superficial to the rotatores"
+    },
+    "clinical": {
+      "pt": "Afastado lateralmente durante abordagens posteriores à coluna vertebral (laminectomias e artrodeses).",
+      "en": "Retracted laterally during posterior surgical approaches to the vertebral column (laminectomies and spinal fusions)."
+    }
+  },
+  "Multifidus colli muscle": {
+    "pt": "Músculo multífido do pescoço",
+    "en": "Multifidus cervicis muscle",
+    "la": "Musculus multifidus cervicis",
+    "group": {
+      "pt": "Músculos intrínsecos do dorso (camada profunda — transversoespinais)",
+      "en": "Intrinsic back muscles (deep layer — transversospinales)"
+    },
+    "proximalInsertion": {
+      "pt": "Processos articulares das vértebras C4–C7",
+      "en": "Articular processes of C4–C7 vertebrae"
+    },
+    "distalInsertion": {
+      "pt": "Processos espinhosos das vértebras situadas 2 a 4 segmentos acima (até C2)",
+      "en": "Spinous processes of vertebrae 2–4 segments superiorly (up to C2)"
+    },
+    "innervation": {
+      "pt": "Ramos posteriores dos nervos espinais cervicais",
+      "en": "Posterior rami of cervical spinal nerves"
+    },
+    "bloodSupply": {
+      "pt": "Artéria cervical profunda e artéria vertebral",
+      "en": "Deep cervical and vertebral arteries"
+    },
+    "actions": {
+      "pt": "Estabiliza as vértebras cervicais durante movimentos locais, estende e auxilia na rotação contralateral",
+      "en": "Stabilizes the cervical vertebrae during local movements, extends, and assists in contralateral rotation"
+    },
+    "relations": {
+      "pt": "Aderido intimamente às cápsulas das articulações zigapofisárias (facetárias) cervicais",
+      "en": "Closely adherent to the capsules of the cervical zygapophysial (facet) joints"
+    },
+    "clinical": {
+      "pt": "Inervado pelos mesmos ramos mediais que suprem as articulações facetárias — alvo de bloqueios diagnósticos em dor cervical facetária.",
+      "en": "Innervated by the same medial branches supplying the facet joints — a target for diagnostic nerve blocks in cervical facetogenic pain."
+    }
+  },
+  "Rotatores": {
+    "pt": "Músculos rotadores (curtos e longos)",
+    "en": "Rotatores muscles",
+    "la": "Musculi rotatores",
+    "group": {
+      "pt": "Músculos intrínsecos do dorso (camada profunda — transversoespinais)",
+      "en": "Intrinsic back muscles (deep layer — transversospinales)"
+    },
+    "proximalInsertion": {
+      "pt": "Processos transversos das vértebras (mais bem desenvolvidos na região torácica)",
+      "en": "Transverse processes of vertebrae (best developed in the thoracic region)"
+    },
+    "distalInsertion": {
+      "pt": "Lâmina e base do processo espinhoso da vértebra imediatamente acima (curtos, 1 nível) ou dois níveis acima (longos)",
+      "en": "Lamina and base of the spinous process of the vertebra immediately superior (breves, 1 level) or two levels superior (longi)"
+    },
+    "innervation": {
+      "pt": "Ramos posteriores dos nervos espinais",
+      "en": "Posterior rami of spinal nerves"
+    },
+    "bloodSupply": {
+      "pt": "Ramos posteriores das artérias segmentares (intercostais posteriores)",
+      "en": "Posterior branches of segmental arteries (posterior intercostal arteries)"
+    },
+    "actions": {
+      "pt": "Ricos em fusos musculares: atuam primariamente como sensores proprioceptivos e estabilizadores finos, além de auxiliar a rotação contralateral e extensão",
+      "en": "Rich in muscle spindles: function primarily as proprioceptive sensors and fine stabilizers, while assisting in contralateral rotation and extension"
+    },
+    "relations": {
+      "pt": "Camada mais profunda do grupo transversoespinal, diretamente sobre as lâminas vertebrais",
+      "en": "Deepest layer of the transversospinalis group, lying directly over the vertebral laminae"
+    },
+    "clinical": {
+      "pt": "Por sua altíssima densidade de fusos neuromusculares, fornecem feedback postural contínuo sobre a posição de cada vértebra.",
+      "en": "Because of their very high density of neuromuscular spindles, they provide continuous postural feedback on the position of each vertebra."
+    }
+  },
+  "Interspinales colli muscles": {
+    "pt": "Músculos interespinais do pescoço",
+    "en": "Interspinales cervicis muscles",
+    "la": "Musculi interspinales cervicis",
+    "group": {
+      "pt": "Músculos intrínsecos do dorso (camada profunda segmentar)",
+      "en": "Intrinsic back muscles (deep segmental layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Face superior do processo espinhoso de uma vértebra cervical (pares ladeando o ligamento interespinal)",
+      "en": "Superior surface of the spinous process of a cervical vertebra (paired on either side of the interspinous ligament)"
+    },
+    "distalInsertion": {
+      "pt": "Face inferior do processo espinhoso da vértebra imediatamente superior",
+      "en": "Inferior surface of the spinous process of the vertebra immediately above"
+    },
+    "innervation": {
+      "pt": "Ramos posteriores dos nervos espinais cervicais",
+      "en": "Posterior rami of cervical spinal nerves"
+    },
+    "bloodSupply": {
+      "pt": "Artéria cervical profunda, artéria occipital e artéria vertebral",
+      "en": "Deep cervical, occipital, and vertebral arteries"
+    },
+    "actions": {
+      "pt": "Auxiliam na extensão e fornecem feedback proprioceptivo segmentar da coluna cervical",
+      "en": "Assist in extension and provide segmental proprioceptive feedback for the cervical spine"
+    },
+    "relations": {
+      "pt": "Bem desenvolvidos na região cervical graças aos processos espinhosos bífidos",
+      "en": "Well developed in the cervical region owing to the bifid spinous processes"
+    },
+    "clinical": {
+      "pt": "Atuam no controle fino e na estabilização dos segmentos móveis cervicais.",
+      "en": "Contribute to fine motor control and stabilization of the mobile cervical segments."
+    }
+  },
+  "Interspinales thoracis muscles": {
+    "pt": "Músculos interespinais do tórax",
+    "en": "Interspinales thoracis muscles",
+    "la": "Musculi interspinales thoracis",
+    "group": {
+      "pt": "Músculos intrínsecos do dorso (camada profunda segmentar)",
+      "en": "Intrinsic back muscles (deep segmental layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Processo espinhoso da vértebra torácica inferior (mais comuns nos extremos T1–T2 e T11–T12)",
+      "en": "Spinous process of the lower thoracic vertebra (most consistent at the T1–T2 and T11–T12 transitions)"
+    },
+    "distalInsertion": {
+      "pt": "Processo espinhoso da vértebra torácica imediatamente superior",
+      "en": "Spinous process of the thoracic vertebra immediately above"
+    },
+    "innervation": {
+      "pt": "Ramos posteriores dos nervos espinais torácicos",
+      "en": "Posterior rami of thoracic spinal nerves"
+    },
+    "bloodSupply": {
+      "pt": "Ramos posteriores das artérias intercostais posteriores",
+      "en": "Posterior branches of the posterior intercostal arteries"
+    },
+    "actions": {
+      "pt": "Estabilização segmentar e auxílio discreto na extensão torácica",
+      "en": "Segmental stabilization and slight assistance in thoracic extension"
+    },
+    "relations": {
+      "pt": "Frequentemente rudimentares ou ausentes na região torácica média devido à menor mobilidade sagital",
+      "en": "Often rudimentary or absent in the mid-thoracic region due to limited sagittal mobility"
+    },
+    "clinical": {
+      "pt": "Contribuem para a propriocepção nas transições cervicotorácica e toracolombar.",
+      "en": "Contribute to proprioception at the cervicothoracic and thoracolumbar junctions."
+    }
+  },
+  "Interspinales lumborum muscles": {
+    "pt": "Músculos interespinais do lombo",
+    "en": "Interspinales lumborum muscles",
+    "la": "Musculi interspinales lumborum",
+    "group": {
+      "pt": "Músculos intrínsecos do dorso (camada profunda segmentar)",
+      "en": "Intrinsic back muscles (deep segmental layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Margem superior do processo espinhoso lombar (em pares laterais ao ligamento interespinal)",
+      "en": "Superior border of a lumbar spinous process (paired lateral to the interspinous ligament)"
+    },
+    "distalInsertion": {
+      "pt": "Margem inferior do processo espinhoso da vértebra lombar imediatamente acima",
+      "en": "Inferior border of the spinous process of the lumbar vertebra immediately above"
+    },
+    "innervation": {
+      "pt": "Ramos posteriores dos nervos espinais lombares",
+      "en": "Posterior rami of lumbar spinal nerves"
+    },
+    "bloodSupply": {
+      "pt": "Ramos posteriores das artérias lombares",
+      "en": "Posterior branches of the lumbar arteries"
+    },
+    "actions": {
+      "pt": "Auxiliam na extensão e na estabilidade proprioceptiva entre vértebras lombares adjacentes",
+      "en": "Assist in extension and proprioceptive stability between adjacent lumbar vertebrae"
+    },
+    "relations": {
+      "pt": "Situam-se imediatamente laterais aos ligamentos interespinais lombares",
+      "en": "Lie immediately lateral to the lumbar interspinous ligaments"
+    },
+    "clinical": {
+      "pt": "Atravessados apenas indiretamente (evitados na linha mediana) durante punção lombar e anestesia raquidiana.",
+      "en": "Avoided in the midline (traversed only with paramedian approaches) during lumbar puncture and spinal anesthesia."
+    }
+  },
+  "Dorsal parts of lateral intertransversarii lumborum muscles": {
+    "pt": "Músculos intertransversários laterais do lombo (parte dorsal)",
+    "en": "Lateral intertransversarii lumborum (dorsal parts)",
+    "la": "Musculi intertransversarii laterales lumborum (partes dorsales)",
+    "group": {
+      "pt": "Músculos intrínsecos do dorso (camada profunda segmentar)",
+      "en": "Intrinsic back muscles (deep segmental layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Processo acessório / costiforme de uma vértebra lombar",
+      "en": "Accessory / costal (transverse) process of a lumbar vertebra"
+    },
+    "distalInsertion": {
+      "pt": "Processo costiforme da vértebra lombar adjacente",
+      "en": "Costal (transverse) process of the adjacent lumbar vertebra"
+    },
+    "innervation": {
+      "pt": "Ramos anteriores dos nervos espinais lombares (os intertransversários mediais recebem ramos posteriores)",
+      "en": "Anterior rami of lumbar spinal nerves (the medial intertransversarii receive posterior rami)"
+    },
+    "bloodSupply": {
+      "pt": "Ramos posteriores das artérias lombares",
+      "en": "Posterior branches of the lumbar arteries"
+    },
+    "actions": {
+      "pt": "Auxiliam na flexão lateral e na estabilização proprioceptiva da coluna lombar",
+      "en": "Assist in lateral flexion and proprioceptive stabilization of the lumbar spine"
+    },
+    "relations": {
+      "pt": "Estendem-se entre processos transversos (costiformes) lombares adjacentes",
+      "en": "Extend between adjacent lumbar transverse (costal) processes"
+    },
+    "clinical": {
+      "pt": "Alta concentração de fusos musculares com papel sensorial fino no equilíbrio lombar.",
+      "en": "High concentration of muscle spindles providing fine sensory feedback for lumbar balance."
+    }
+  },
+  "Ventral parts of lateral intertransversarii lumborum muscles": {
+    "pt": "Músculos intertransversários laterais do lombo (parte ventral)",
+    "en": "Lateral intertransversarii lumborum (ventral parts)",
+    "la": "Musculi intertransversarii laterales lumborum (partes ventrales)",
+    "group": {
+      "pt": "Músculos intrínsecos do dorso (camada profunda segmentar)",
+      "en": "Intrinsic back muscles (deep segmental layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Face anterior do processo costiforme de uma vértebra lombar",
+      "en": "Anterior surface of the costal (transverse) process of a lumbar vertebra"
+    },
+    "distalInsertion": {
+      "pt": "Face anterior do processo costiforme da vértebra lombar adjacente",
+      "en": "Anterior surface of the costal (transverse) process of the adjacent lumbar vertebra"
+    },
+    "innervation": {
+      "pt": "Ramos anteriores dos nervos espinais lombares",
+      "en": "Anterior rami of lumbar spinal nerves"
+    },
+    "bloodSupply": {
+      "pt": "Ramos das artérias lombares",
+      "en": "Branches of the lumbar arteries"
+    },
+    "actions": {
+      "pt": "Auxiliam na inclinação lateral e estabilizam os segmentos intervertebrais lombares",
+      "en": "Assist in lateral flexion and stabilize the lumbar intervertebral segments"
+    },
+    "relations": {
+      "pt": "Situam-se anteriormente às partes dorsais, próximos à margem medial do músculo quadrado do lombo",
+      "en": "Lie anterior to the dorsal parts, near the medial border of the quadratus lumborum muscle"
+    },
+    "clinical": {
+      "pt": "Homólogos embriológicos dos músculos intercostais na região lombar.",
+      "en": "Embryological homologues of the intercostal muscles in the lumbar region."
+    }
+  },
+  "Levatores breves costarum": {
+    "pt": "Músculos levantadores curtos das costelas",
+    "en": "Levatores costarum breves",
+    "la": "Musculi levatores costarum breves",
+    "group": {
+      "pt": "Músculos profundos do dorso e parede torácica",
+      "en": "Deep back and thoracic wall muscles"
+    },
+    "proximalInsertion": {
+      "pt": "Extremidades dos processos transversos das vértebras C7 a T11",
+      "en": "Tips of the transverse processes of C7–T11 vertebrae"
+    },
+    "distalInsertion": {
+      "pt": "Face externa da costela imediatamente subjacente, entre o tubérculo e o ângulo costal",
+      "en": "External surface of the rib immediately below, between the tubercle and costal angle"
+    },
+    "innervation": {
+      "pt": "Ramos posteriores dos nervos espinais torácicos (C8–T11)",
+      "en": "Posterior rami of thoracic spinal nerves (C8–T11)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias intercostais posteriores",
+      "en": "Posterior intercostal arteries"
+    },
+    "actions": {
+      "pt": "Elevam as costelas (auxílio inspiratório), auxiliam na flexão lateral e rotação da coluna torácica",
+      "en": "Elevate the ribs (inspiratory assistance) and assist in lateral flexion and rotation of the thoracic spine"
+    },
+    "relations": {
+      "pt": "Doze pares de pequenos músculos triangulares sob o iliocostal e longuíssimo",
+      "en": "Twelve pairs of small triangular muscles deep to the iliocostalis and longissimus"
+    },
+    "clinical": {
+      "pt": "Atuam principalmente na estabilização costovertebral e na propriocepção torácica posterior.",
+      "en": "Function primarily in costovertebral stabilization and posterior thoracic proprioception."
+    }
+  },
+  "Levatores longi costarum": {
+    "pt": "Músculos levantadores longos das costelas",
+    "en": "Levatores costarum longi",
+    "la": "Musculi levatores costarum longi",
+    "group": {
+      "pt": "Músculos profundos do dorso e parede torácica",
+      "en": "Deep back and thoracic wall muscles"
+    },
+    "proximalInsertion": {
+      "pt": "Processos transversos das vértebras torácicas inferiores (geralmente T7–T10)",
+      "en": "Transverse processes of lower thoracic vertebrae (typically T7–T10)"
+    },
+    "distalInsertion": {
+      "pt": "Face externa da segunda costela abaixo (saltando uma costela), próximo ao ângulo costal",
+      "en": "External surface of the second rib below (skipping one rib), near the costal angle"
+    },
+    "innervation": {
+      "pt": "Ramos posteriores dos nervos espinais torácicos inferiores",
+      "en": "Posterior rami of lower thoracic spinal nerves"
+    },
+    "bloodSupply": {
+      "pt": "Artérias intercostais posteriores",
+      "en": "Posterior intercostal arteries"
+    },
+    "actions": {
+      "pt": "Elevam as costelas inferiores e auxiliam na extensão e flexão lateral da coluna torácica",
+      "en": "Elevate the lower ribs and assist in extension and lateral flexion of the thoracic spine"
+    },
+    "relations": {
+      "pt": "Presentes principalmente na porção torácica inferior, correndo paralelamente aos levantadores curtos",
+      "en": "Present primarily in the lower thoracic region, running parallel to the levatores costarum breves"
+    },
+    "clinical": {
+      "pt": "Integram a musculatura profunda que sustenta a mobilidade das costelas inferiores.",
+      "en": "Part of the deep musculature supporting mobility of the lower ribs."
+    }
+  },
+  "Rectus posterior major capitis muscle": {
+    "pt": "Músculo reto posterior maior da cabeça",
+    "en": "Rectus capitis posterior major muscle",
+    "la": "Musculus rectus capitis posterior major",
+    "group": {
+      "pt": "Músculos suboccipitais",
+      "en": "Suboccipital muscles"
+    },
+    "proximalInsertion": {
+      "pt": "Processo espinhoso do áxis (C2)",
+      "en": "Spinous process of the axis (C2)"
+    },
+    "distalInsertion": {
+      "pt": "Parte lateral da linha nucal inferior do osso occipital",
+      "en": "Lateral part of the inferior nuchal line of the occipital bone"
+    },
+    "innervation": {
+      "pt": "Nervo suboccipital (ramo posterior do nervo espinal C1)",
+      "en": "Suboccipital nerve (posterior ramus of C1 spinal nerve)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria vertebral e ramo descendente da artéria occipital",
+      "en": "Vertebral artery and descending branch of the occipital artery"
+    },
+    "actions": {
+      "pt": "Estende a cabeça e roda a cabeça para o MESMO lado",
+      "en": "Extends the head and rotates the head to the SAME side"
+    },
+    "relations": {
+      "pt": "Forma o limite superomedial do trígono suboccipital (onde passam a artéria vertebral e o nervo suboccipital)",
+      "en": "Forms the superomedial border of the suboccipital triangle (which contains the vertebral artery and suboccipital nerve)"
+    },
+    "clinical": {
+      "pt": "Possui conexões fibrosas ('ponte miodural') com a dura-máter cervical posterior; sua tensão está implicada em cefaleias cervicogênicas.",
+      "en": "Has fibrous connections (myodural bridge) to the posterior cervical dura mater; tension in this muscle is implicated in cervicogenic headaches."
+    }
+  },
+  "Rectus posterior minor capitis muscle": {
+    "pt": "Músculo reto posterior menor da cabeça",
+    "en": "Rectus capitis posterior minor muscle",
+    "la": "Musculus rectus capitis posterior minor",
+    "group": {
+      "pt": "Músculos suboccipitais",
+      "en": "Suboccipital muscles"
+    },
+    "proximalInsertion": {
+      "pt": "Tubérculo posterior do arco posterior do atlas (C1)",
+      "en": "Posterior tubercle of the posterior arch of the atlas (C1)"
+    },
+    "distalInsertion": {
+      "pt": "Parte medial da linha nucal inferior do osso occipital",
+      "en": "Medial part of the inferior nuchal line of the occipital bone"
+    },
+    "innervation": {
+      "pt": "Nervo suboccipital (ramo posterior de C1)",
+      "en": "Suboccipital nerve (posterior ramus of C1)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria vertebral e ramo descendente da artéria occipital",
+      "en": "Vertebral artery and descending branch of the occipital artery"
+    },
+    "actions": {
+      "pt": "Estende a cabeça e atua como importante estabilizador proprioceptivo da articulação atlantoccipital",
+      "en": "Extends the head and acts as an important proprioceptive stabilizer of the atlanto-occipital joint"
+    },
+    "relations": {
+      "pt": "Situa-se medial e profundamente ao reto posterior maior (NÃO forma as bordas do trígono suboccipital); liga-se à membrana atlantoccipital posterior e dura-máter",
+      "en": "Lies medial and deep to the rectus capitis posterior major (does NOT form a border of the suboccipital triangle); attaches to the posterior atlanto-occipital membrane and dura mater"
+    },
+    "clinical": {
+      "pt": "Sua ponte miodural com a dura-máter ajuda a evitar o pregueamento dural na extensão cervical e é estudada na fisiopatologia da cefaleia tensional e cervicogênica.",
+      "en": "Its myodural bridge to the dura mater helps prevent dural infolding during cervical extension and is studied in the pathophysiology of tension-type and cervicogenic headaches."
+    }
+  },
+  "Obliquus superior capitis muscle": {
+    "pt": "Músculo oblíquo superior da cabeça",
+    "en": "Obliquus capitis superior muscle",
+    "la": "Musculus obliquus capitis superior",
+    "group": {
+      "pt": "Músculos suboccipitais",
+      "en": "Suboccipital muscles"
+    },
+    "proximalInsertion": {
+      "pt": "Processo transverso do atlas (C1)",
+      "en": "Transverse process of the atlas (C1)"
+    },
+    "distalInsertion": {
+      "pt": "Osso occipital entre as linhas nucais superior e inferior (lateral ao semiespinal)",
+      "en": "Occipital bone between the superior and inferior nuchal lines (lateral to the semispinalis)"
+    },
+    "innervation": {
+      "pt": "Nervo suboccipital (ramo posterior de C1)",
+      "en": "Suboccipital nerve (posterior ramus of C1)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria vertebral e ramo descendente da artéria occipital",
+      "en": "Vertebral artery and descending branch of the occipital artery"
+    },
+    "actions": {
+      "pt": "Estende e inclina lateralmente a cabeça na articulação atlantoccipital",
+      "en": "Extends and laterally flexes the head at the atlanto-occipital joint"
+    },
+    "relations": {
+      "pt": "Forma o limite superolateral do trígono suboccipital",
+      "en": "Forms the superolateral border of the suboccipital triangle"
+    },
+    "clinical": {
+      "pt": "Junto aos demais suboccipitais, tem densidade recorde de fusos musculares para coordenar postura cefálica e movimentos oculares.",
+      "en": "Along with the other suboccipital muscles, it has an exceptionally high density of muscle spindles to coordinate head posture and eye movements."
+    }
+  },
+  "Obliquus inferior capitis muscle": {
+    "pt": "Músculo oblíquo inferior da cabeça",
+    "en": "Obliquus capitis inferior muscle",
+    "la": "Musculus obliquus capitis inferior",
+    "group": {
+      "pt": "Músculos suboccipitais",
+      "en": "Suboccipital muscles"
+    },
+    "proximalInsertion": {
+      "pt": "Processo espinhoso do áxis (C2)",
+      "en": "Spinous process of the axis (C2)"
+    },
+    "distalInsertion": {
+      "pt": "Processo transverso do atlas (C1)",
+      "en": "Transverse process of the atlas (C1)"
+    },
+    "innervation": {
+      "pt": "Nervo suboccipital (ramo posterior de C1)",
+      "en": "Suboccipital nerve (posterior ramus of C1)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria vertebral e ramo descendente da artéria occipital",
+      "en": "Vertebral artery and descending branch of the occipital artery"
+    },
+    "actions": {
+      "pt": "Roda a cabeça (via atlas sobre o dente do áxis) para o MESMO lado — único suboccipital que não se insere no crânio",
+      "en": "Rotates the head (via the atlas around the dens of the axis) to the SAME side — the only suboccipital muscle with no cranial attachment"
+    },
+    "relations": {
+      "pt": "Forma o limite inferolateral do trígono suboccipital; o nervo occipital maior (C2) contorna sua margem inferior ascendendo para o couro cabeludo",
+      "en": "Forms the inferolateral border of the suboccipital triangle; the greater occipital nerve (C2) winds around its inferior border as it ascends to the scalp"
+    },
+    "clinical": {
+      "pt": "Marco anatômico de referência para localizar o nervo occipital maior (C2) em bloqueios terapêuticos para neuralgia occipital.",
+      "en": "Key anatomical landmark for locating the greater occipital nerve (C2) during therapeutic nerve blocks for occipital neuralgia."
+    }
+  },
+  "Anterior layer of thoracolumbar fascia": {
+    "pt": "Fáscia toracolombar (lâmina anterior)",
+    "en": "Thoracolumbar fascia (anterior layer)",
+    "la": "Fascia thoracolumbalis (lamina anterior)",
+    "group": {
+      "pt": "Fáscias do dorso e parede abdominal posterior",
+      "en": "Fasciae of the back and posterior abdominal wall"
+    },
+    "proximalInsertion": {
+      "pt": "Face anterior dos processos transversos (costiformes) das vértebras lombares, 12ª costela e crista ilíaca",
+      "en": "Anterior surface of the lumbar transverse (costal) processes, 12th rib, and iliac crest"
+    },
+    "distalInsertion": {
+      "pt": "Continua-se lateralmente com a fáscia transversalis e funde-se às lâminas média e posterior na origem do transverso do abdome",
+      "en": "Continuous laterally with the transversalis fascia and fuses with the middle and posterior layers at the origin of the transversus abdominis"
+    },
+    "innervation": {
+      "pt": "Ramos sensitivos dos nervos lombares",
+      "en": "Sensory branches of lumbar spinal nerves"
+    },
+    "bloodSupply": {
+      "pt": "Ramos das artérias lombares",
+      "en": "Branches of the lumbar arteries"
+    },
+    "actions": {
+      "pt": "Recobre anteriormente o músculo quadrado do lombo (também chamada fáscia do quadrado do lombo) e forma o ligamento arqueado lateral do diafragma",
+      "en": "Covers the anterior surface of the quadratus lumborum (also called quadratus lumborum fascia) and forms the lateral arcuate ligament of the diaphragm"
+    },
+    "relations": {
+      "pt": "Separa o quadrado do lombo do espaço retroperitoneal (rins, gordura pararrenal e nervos subcostal, ílio-hipogástrico e ilioinguinal)",
+      "en": "Separates the quadratus lumborum from the retroperitoneal space (kidneys, pararenal fat, and subcostal, iliohypogastric, and ilioinguinal nerves)"
+    },
+    "clinical": {
+      "pt": "Referência fascial em cirurgias renais (nefrectomia por via lombar) e no bloqueio do plano do quadrado lombar para analgesia abdominal.",
+      "en": "Fascial landmark in renal surgery (lumbar nephrectomy) and in the quadratus lumborum (QL) block for abdominal analgesia."
+    }
+  },
+  "Middle layer of thoracolumbar fascia": {
+    "pt": "Fáscia toracolombar (lâmina média)",
+    "en": "Thoracolumbar fascia (middle layer)",
+    "la": "Fascia thoracolumbalis (lamina media)",
+    "group": {
+      "pt": "Fáscias do dorso",
+      "en": "Fasciae of the back"
+    },
+    "proximalInsertion": {
+      "pt": "Extremidades dos processos transversos lombares, ligamento iliolombar e margem inferior da 12ª costela",
+      "en": "Tips of the lumbar transverse processes, iliolumbar ligament, and inferior border of the 12th rib"
+    },
+    "distalInsertion": {
+      "pt": "Funde-se lateralmente às lâminas anterior e posterior, dando origem aponeurótica aos músculos transverso e oblíquo interno do abdome",
+      "en": "Fuses laterally with the anterior and posterior layers, providing an aponeurotic origin for the transversus abdominis and internal abdominal oblique muscles"
+    },
+    "innervation": {
+      "pt": "Ramos posteriores e anteriores dos nervos espinais lombares",
+      "en": "Posterior and anterior rami of lumbar spinal nerves"
+    },
+    "bloodSupply": {
+      "pt": "Ramos das artérias lombares",
+      "en": "Branches of the lumbar arteries"
+    },
+    "actions": {
+      "pt": "Separa o compartimento posterior (eretor da espinha) do compartimento anterior (quadrado do lombo) e transfere tensão abdominal para a estabilidade lombar",
+      "en": "Separates the posterior compartment (erector spinae) from the anterior compartment (quadratus lumborum) and transfers abdominal wall tension for lumbar stability"
+    },
+    "relations": {
+      "pt": "Interpõe-se diretamente entre o músculo quadrado do lombo (anteriormente) e os músculos eretores da espinha (posteriormente)",
+      "en": "Interposed directly between the quadratus lumborum (anteriorly) and the erector spinae muscles (posteriorly)"
+    },
+    "clinical": {
+      "pt": "A contração do transverso do abdome tensiona esta lâmina e cria estabilidade segmentar lombar ('cinta fisiológica').",
+      "en": "Contraction of the transversus abdominis tensions this layer, creating segmental lumbar stability ('physiological corset')."
+    }
+  },
+  "Posterior layer of thoracolumbar fascia": {
+    "pt": "Fáscia toracolombar (lâmina posterior)",
+    "en": "Thoracolumbar fascia (posterior layer)",
+    "la": "Fascia thoracolumbalis (lamina posterior)",
+    "group": {
+      "pt": "Fáscias do dorso",
+      "en": "Fasciae of the back"
+    },
+    "proximalInsertion": {
+      "pt": "Processos espinhosos torácicos/lombares, ligamento supraespinal, crista sacral mediana e crista ilíaca",
+      "en": "Thoracic and lumbar spinous processes, supraspinous ligament, median sacral crest, and iliac crest"
+    },
+    "distalInsertion": {
+      "pt": "Recobre os eretores da espinha e funde-se lateralmente às demais lâminas, servindo de origem ao latíssimo do dorso e serrátil posterior inferior",
+      "en": "Covers the erector spinae and fuses laterally with the other layers, serving as an origin for the latissimus dorsi and serratus posterior inferior"
+    },
+    "innervation": {
+      "pt": "Ramos cutâneos dorsais dos nervos espinais torácicos e lombares (rica em nociceptores)",
+      "en": "Dorsal cutaneous branches of thoracic and lumbar spinal nerves (rich in nociceptors)"
+    },
+    "bloodSupply": {
+      "pt": "Ramos perfurantes dorsais das artérias intercostais e lombares",
+      "en": "Dorsal perforating branches of the intercostal and lumbar arteries"
+    },
+    "actions": {
+      "pt": "Retém os músculos paravertebrais em seu compartimento osteofibroso e transmite forças entre membros inferiores, pelve e membros superiores (via glúteo máximo e latíssimo do dorso)",
+      "en": "Retains the paravertebral muscles within their osteofibrous compartment and transmits forces between the lower limbs, pelvis, and upper limbs (via the gluteus maximus and latissimus dorsi)"
+    },
+    "relations": {
+      "pt": "Lâmina espessa e nacarada visível imediatamente sob a tela subcutânea na região lombossacral",
+      "en": "Thick, pearly-white aponeurotic sheet visible immediately deep to the subcutaneous tissue in the lumbosacral region"
+    },
+    "clinical": {
+      "pt": "A rica inervação nociceptiva dessa aponeurose faz dela uma fonte reconhecida de dor lombar inespecífica; incisada longitudinalmente em acessos cirúrgicos à coluna lombar.",
+      "en": "Its rich nociceptive innervation makes this aponeurosis a recognized source of nonspecific low back pain; incised longitudinally during surgical approaches to the lumbar spine."
+    }
+  }
+}

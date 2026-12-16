@@ -9,8 +9,8 @@ const LICENSE_LINKS = {
   'CC BY-NC-SA 4.0': 'https://creativecommons.org/licenses/by-nc-sa/4.0/',
 };
 
-export function InfoModal({ open, language = 'pt', onClose }) {
-  const t = translations[language] ?? translations.pt;
+export function InfoModal({ open, uiLanguage = 'pt', onClose }) {
+  const t = translations[uiLanguage] ?? translations.pt;
   const controlItems = t.controlsItems ?? translations.pt.controlsItems;
 
   return (
@@ -30,9 +30,7 @@ export function InfoModal({ open, language = 'pt', onClose }) {
         <div className="flex items-center justify-between border-b border-white/10 px-5 py-3.5">
           <div className="flex items-center gap-2">
             <Scale className="h-4 w-4 text-zinc-400" />
-            <h2 className="text-sm font-semibold text-zinc-100">
-              Créditos, Licenças &amp; Controles
-            </h2>
+            <h2 className="text-sm font-semibold text-zinc-100">{t.infoModalTitle}</h2>
           </div>
           <button
             type="button"
@@ -48,15 +46,15 @@ export function InfoModal({ open, language = 'pt', onClose }) {
           {/* Projeto e Licença do Código */}
           <div>
             <h3 className="text-[11px] font-semibold uppercase tracking-wider text-zinc-400">
-              Código-Fonte &amp; Licença
+              {t.infoSourceCodeSection}
             </h3>
             <div className="mt-2 space-y-2 rounded-xl border border-white/8 bg-zinc-950/60 p-3 leading-relaxed text-zinc-400">
               <p>
-                <strong className="text-zinc-100">Morfos 3D</strong> — Copyright © 2026{' '}
+                <strong className="text-zinc-100">{t.appTitle}</strong> — Copyright © 2026{' '}
                 <span className="text-zinc-200">[PEDRO OLIVEIRA]</span>.
               </p>
               <p>
-                Código-fonte aberto sob{' '}
+                {t.infoOpenSourcePrefix}{' '}
                 <a
                   href="https://www.gnu.org/licenses/agpl-3.0.html"
                   target="_blank"
@@ -65,7 +63,7 @@ export function InfoModal({ open, language = 'pt', onClose }) {
                 >
                   GNU AGPL-3.0
                 </a>
-                . Os modelos 3D abaixo seguem licenças próprias de seus autores.
+                {t.infoOpenSourceSuffix}
               </p>
               <a
                 href="https://github.com/dev-PedroOliveira/atlas-anatomico-3d"
@@ -73,7 +71,7 @@ export function InfoModal({ open, language = 'pt', onClose }) {
                 rel="noreferrer"
                 className="inline-flex items-center gap-1 text-[11px] font-medium text-zinc-300 underline decoration-white/25 transition hover:text-white"
               >
-                <span>Repositório no GitHub</span>
+                <span>{t.infoGithubRepo}</span>
                 <ExternalLink className="h-3 w-3" />
               </a>
             </div>
@@ -82,12 +80,12 @@ export function InfoModal({ open, language = 'pt', onClose }) {
           {/* Créditos dos Modelos 3D */}
           <div>
             <h3 className="text-[11px] font-semibold uppercase tracking-wider text-zinc-400">
-              {t.creditsSectionTitle} (Modelos 3D)
+              {t.creditsSectionTitle} ({t.infoModelsSuffix})
             </h3>
             <div className="mt-2 space-y-2 rounded-xl border border-white/8 bg-zinc-950/60 p-3 leading-relaxed text-zinc-400">
               <p>
-                <strong className="text-zinc-200">Z-Anatomy</strong> (Corpo Inteiro — 5 camadas) —
-                licenciado sob{' '}
+                <strong className="text-zinc-200">Z-Anatomy</strong> ({t.infoWholeBodyLayers}) —{' '}
+                {t.infoLicensedUnder}{' '}
                 <a
                   href="https://creativecommons.org/licenses/by-sa/4.0/"
                   target="_blank"
@@ -99,8 +97,8 @@ export function InfoModal({ open, language = 'pt', onClose }) {
                 .
               </p>
               <p>
-                <strong className="text-zinc-200">BodyParts3D</strong>, © DBCLS — base anatômica
-                licenciada sob{' '}
+                <strong className="text-zinc-200">BodyParts3D</strong>, © DBCLS —{' '}
+                {t.infoBodyPartsBase}{' '}
                 <a
                   href="https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en"
                   target="_blank"
@@ -162,8 +160,7 @@ export function InfoModal({ open, language = 'pt', onClose }) {
           </div>
 
           <p className="border-t border-white/8 pt-3 text-[10px] leading-relaxed text-zinc-500">
-            Uso estritamente educacional. Este atlas e o Tutor IA não substituem avaliação clínica,
-            diagnóstico ou prescrição médica para pacientes reais.
+            {t.infoEducationalDisclaimer}
           </p>
         </div>
       </div>

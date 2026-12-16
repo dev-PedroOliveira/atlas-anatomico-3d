@@ -1,0 +1,261 @@
+{
+  "Pubococcygeus muscle": {
+    "pt": "Músculo pubococcígeo (parte do levantador do ânus)",
+    "en": "Pubococcygeus muscle",
+    "la": "Musculus pubococcygeus",
+    "group": {
+      "pt": "Diafragma da pelve (assoalho pélvico)",
+      "en": "Pelvic diaphragm (pelvic floor)"
+    },
+    "proximalInsertion": {
+      "pt": "Face posterior do corpo do púbis e parte anterior do arco tendíneo do músculo levantador do ânus",
+      "en": "Posterior surface of the body of the pubis and anterior part of the tendinous arch of the levator ani"
+    },
+    "distalInsertion": {
+      "pt": "Corpo do períneo, corpo (ligamento) anococcígeo e cóccix (com feixes viscerais para próstata/vagina, uretra e reto)",
+      "en": "Perineal body, anococcygeal body (ligament), and coccyx (with visceral slips to the prostate/vagina, urethra, and rectum)"
+    },
+    "innervation": {
+      "pt": "Nervo para o levantador do ânus (ramos anteriores de S3–S4) e ramos do nervo pudendo",
+      "en": "Nerve to levator ani (anterior rami of S3–S4) and branches of the pudendal nerve"
+    },
+    "bloodSupply": {
+      "pt": "Artéria glútea inferior e artéria pudenda interna (ramos perineal e retal inferior)",
+      "en": "Inferior gluteal artery and internal pudendal artery (perineal and inferior rectal branches)"
+    },
+    "actions": {
+      "pt": "Principal componente sustentador do diafragma pélvico: eleva o assoalho pélvico, sustenta as vísceras pélvicas (bexiga, útero/próstata, reto) e auxilia na continência urinária e fecal",
+      "en": "Primary supporting component of the pelvic diaphragm: elevates the pelvic floor, supports the pelvic viscera (bladder, uterus/prostate, rectum), and aids urinary and fecal continence"
+    },
+    "relations": {
+      "pt": "Parte medial e mais robusta do músculo levantador do ânus; delimita o hiato urogenital por onde passam uretra e vagina",
+      "en": "Medial and most robust part of the levator ani muscle; bounds the urogenital hiatus through which the urethra and vagina pass"
+    },
+    "clinical": {
+      "pt": "Distensão ou laceração obstétrica das fibras do levantador do ânus durante o parto vaginal é fator de risco clássico para incontinência urinária de esforço e prolapso de órgãos pélvicos.",
+      "en": "Obstetric stretching or avulsion of the levator ani fibers during vaginal delivery is a classic risk factor for stress urinary incontinence and pelvic organ prolapse."
+    }
+  },
+  "Pubo-analis muscle": {
+    "pt": "Músculo puboanal / puborretal (parte do levantador do ânus)",
+    "en": "Puboanalis / Puborectalis part of levator ani",
+    "la": "Musculus puboanalis / Musculus puborectalis",
+    "group": {
+      "pt": "Diafragma da pelve (assoalho pélvico)",
+      "en": "Pelvic diaphragm (pelvic floor)"
+    },
+    "proximalInsertion": {
+      "pt": "Face posterior do corpo do púbis (porção mais medial e espessa do levantador do ânus)",
+      "en": "Posterior surface of the body of the pubis (most medial and thickest portion of the levator ani)"
+    },
+    "distalInsertion": {
+      "pt": "Forma uma alça muscular em 'U' ao redor da junção anorretal (puborretal) e envia fibras longitudinais à parede do canal anal (puboanal)",
+      "en": "Forms a U-shaped muscular sling around the anorectal junction (puborectalis) and sends longitudinal fibers to the wall of the anal canal (puboanalis)"
+    },
+    "innervation": {
+      "pt": "Ramos anteriores de S3–S4 e nervo retal inferior (ramo do pudendo)",
+      "en": "Anterior rami of S3–S4 and inferior rectal nerve (branch of the pudendal nerve)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria pudenda interna (artéria retal inferior) e artéria glútea inferior",
+      "en": "Internal pudendal artery (inferior rectal artery) and inferior gluteal artery"
+    },
+    "actions": {
+      "pt": "Traciona anteriormente a junção anorretal criando a flexura perineal (~90°), mecanismo fundamental da continência fecal em repouso; relaxa durante a evacuação",
+      "en": "Pulls the anorectal junction anteriorly to create the anorectal (perineal) flexure (~90°), a key mechanism of resting fecal continence; relaxes during defecation"
+    },
+    "relations": {
+      "pt": "Funde-se à porção profunda do esfíncter externo do ânus formando o anel anorretal palpável ao toque retal",
+      "en": "Blends with the deep part of the external anal sphincter to form the anorectal ring, palpable on digital rectal examination"
+    },
+    "clinical": {
+      "pt": "A secção cirúrgica acidental do anel anorretal (puborretal) no tratamento de fístulas perianais altas resulta em incontinência fecal grave.",
+      "en": "Accidental surgical division of the anorectal ring (puborectalis) during treatment of high perianal fistulas results in severe fecal incontinence."
+    }
+  },
+  "Iliococcygeus muscle": {
+    "pt": "Músculo iliococcígeo (parte do levantador do ânus)",
+    "en": "Iliococcygeus muscle",
+    "la": "Musculus iliococcygeus",
+    "group": {
+      "pt": "Diafragma da pelve (assoalho pélvico)",
+      "en": "Pelvic diaphragm (pelvic floor)"
+    },
+    "proximalInsertion": {
+      "pt": "Porção posterior do arco tendíneo do músculo levantador do ânus e espinha isquiática",
+      "en": "Posterior part of the tendinous arch of the levator ani and ischial spine"
+    },
+    "distalInsertion": {
+      "pt": "Corpo (ligamento) anococcígeo e dois últimos segmentos do cóccix",
+      "en": "Anococcygeal body (ligament) and the last two segments of the coccyx"
+    },
+    "innervation": {
+      "pt": "Nervo para o levantador do ânus (ramos anteriores de S3–S4)",
+      "en": "Nerve to levator ani (anterior rami of S3–S4)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria glútea inferior e artéria pudenda interna",
+      "en": "Inferior gluteal artery and internal pudendal artery"
+    },
+    "actions": {
+      "pt": "Forma a porção posterolateral em funil do diafragma pélvico, sustentando as vísceras pélvicas contra aumentos da pressão intra-abdominal",
+      "en": "Forms the posterolateral funnel-shaped portion of the pelvic diaphragm, supporting the pelvic viscera against increases in intra-abdominal pressure"
+    },
+    "relations": {
+      "pt": "Lâmina muscular mais delgada e posterior do levantador do ânus, situada anteriormente ao músculo coccígeo",
+      "en": "Thinner, posterior muscular sheet of the levator ani, located anterior to the coccygeus muscle"
+    },
+    "clinical": {
+      "pt": "Atua como assoalho dinâmico da cavidade pélvica e teto medial da fossa isquioanal.",
+      "en": "Acts as a dynamic floor of the pelvic cavity and the medial roof of the ischioanal fossa."
+    }
+  },
+  "Coccygeus muscle": {
+    "pt": "Músculo coccígeo (isquiococcígeo)",
+    "en": "Coccygeus muscle (ischiococcygeus)",
+    "la": "Musculus coccygeus (ischiococcygeus)",
+    "group": {
+      "pt": "Diafragma da pelve (assoalho pélvico)",
+      "en": "Pelvic diaphragm (pelvic floor)"
+    },
+    "proximalInsertion": {
+      "pt": "Espinha isquiática e face interna do ligamento sacroespinal",
+      "en": "Ischial spine and internal surface of the sacrospinous ligament"
+    },
+    "distalInsertion": {
+      "pt": "Margens laterais da porção inferior do sacro (S5) e do cóccix",
+      "en": "Lateral margins of the inferior sacrum (S5) and coccyx"
+    },
+    "innervation": {
+      "pt": "Ramos anteriores dos nervos espinais sacrais S4–S5",
+      "en": "Anterior rami of sacral spinal nerves S4–S5"
+    },
+    "bloodSupply": {
+      "pt": "Artéria glútea inferior",
+      "en": "Inferior gluteal artery"
+    },
+    "actions": {
+      "pt": "Completa posteriormente o diafragma pélvico, sustenta as vísceras pélvicas e traciona anteriormente o cóccix após a defecação ou parto",
+      "en": "Completes the pelvic diaphragm posteriorly, supports the pelvic viscera, and pulls the coccyx anteriorly after defecation or parturition"
+    },
+    "relations": {
+      "pt": "Repousa diretamente sobre a face pélvica do ligamento sacroespinal, entre o iliococcígeo (anterior) e o piriforme (posterior)",
+      "en": "Lies directly on the pelvic surface of the sacrospinous ligament, between the iliococcygeus (anterior) and piriformis (posterior)"
+    },
+    "clinical": {
+      "pt": "A espinha isquiática onde se origina é ponto de referência palpável por via vaginal para o bloqueio do nervo pudendo.",
+      "en": "The ischial spine at its origin is a palpable transvaginal landmark for performing a pudendal nerve block."
+    }
+  },
+  "External anal sphincter": {
+    "pt": "Músculo esfíncter externo do ânus",
+    "en": "External anal sphincter",
+    "la": "Musculus sphincter ani externus",
+    "group": {
+      "pt": "Trígono anal (períneo)",
+      "en": "Anal triangle (perineum)"
+    },
+    "proximalInsertion": {
+      "pt": "Ápice do cóccix e corpo (ligamento) anococcígeo (dividido nas partes subcutânea, superficial e profunda)",
+      "en": "Apex of the coccyx and anococcygeal body (ligament) (divided into subcutaneous, superficial, and deep parts)"
+    },
+    "distalInsertion": {
+      "pt": "Circunda os dois terços inferiores do canal anal inserindo-se anteriormente no corpo do períneo",
+      "en": "Surrounds the inferior two-thirds of the anal canal, inserting anteriorly into the perineal body"
+    },
+    "innervation": {
+      "pt": "Nervo anal (retal) inferior (ramo do nervo pudendo, S2–S4) e ramo perineal de S4",
+      "en": "Inferior anal (rectal) nerve (branch of the pudendal nerve, S2–S4) and perineal branch of S4"
+    },
+    "bloodSupply": {
+      "pt": "Artéria retal inferior (ramo da pudenda interna)",
+      "en": "Inferior rectal artery (branch of the internal pudendal artery)"
+    },
+    "actions": {
+      "pt": "Controle VOLUNTÁRIO do fechamento do canal anal (contração tônica basal e fechamento adicional consciente para continência fecal)",
+      "en": "VOLUNTARY control of anal canal closure (basal tonic contraction and conscious additional squeeze for fecal continence)"
+    },
+    "relations": {
+      "pt": "Circunda o esfíncter interno liso (involuntário); sua parte profunda funde-se ao músculo puborretal; ladeado pelas fossas isquioanais",
+      "en": "Surrounds the smooth (involuntary) internal anal sphincter; its deep part blends with the puborectalis muscle; flanked by the ischioanal fossae"
+    },
+    "clinical": {
+      "pt": "Diferente do esfíncter interno (inervação autonômica), é músculo esquelético sob controle somático pelo nervo pudendo; lesões obstétricas de 3º/4º grau exigem reparo primário para preservar a continência.",
+      "en": "Unlike the internal sphincter (autonomic innervation), it is skeletal muscle under somatic control via the pudendal nerve; third- and fourth-degree obstetric tears require primary repair to preserve continence."
+    }
+  },
+  "Tendinous arch of levator ani": {
+    "pt": "Arco tendíneo do músculo levantador do ânus",
+    "en": "Tendinous arch of levator ani",
+    "la": "Arcus tendineus musculi levatoris ani",
+    "group": {
+      "pt": "Fáscias e fixações da pelve",
+      "en": "Pelvic fasciae and attachments"
+    },
+    "proximalInsertion": {
+      "pt": "Face posterior do corpo do púbis",
+      "en": "Posterior surface of the body of the pubis"
+    },
+    "distalInsertion": {
+      "pt": "Espinha isquiática (espessamento linear da fáscia do músculo obturador interno)",
+      "en": "Ischial spine (linear thickening of the obturator internus fascia)"
+    },
+    "innervation": {
+      "pt": "Ramos sensitivos pélvicos",
+      "en": "Pelvic sensory branches"
+    },
+    "bloodSupply": {
+      "pt": "Ramos das artérias obturatória e pudenda interna",
+      "en": "Branches of the obturator and internal pudendal arteries"
+    },
+    "actions": {
+      "pt": "Linha fibrosa de suspensão lateral que fornece origem estável às porções pubococcígea e iliococcígea do levantador do ânus",
+      "en": "Fibrous lateral suspension line providing a stable origin for the pubococcygeus and iliococcygeus parts of the levator ani"
+    },
+    "relations": {
+      "pt": "Cruza a parede lateral da pelve menor sobre o músculo obturador interno; o canal do pudendo (de Alcock) situa-se inferiormente a ele na parede lateral da fossa isquioanal",
+      "en": "Crosses the lateral wall of the lesser pelvis over the obturator internus muscle; the pudendal (Alcock) canal lies inferior to it on the lateral wall of the ischioanal fossa"
+    },
+    "clinical": {
+      "pt": "O descolamento (avulsão) da fáscia paravaginal deste arco tendíneo contribui para defeitos laterais da parede vaginal anterior (cistocele).",
+      "en": "Detachment (avulsion) of the paravaginal fascia from this tendinous arch contributes to lateral defects of the anterior vaginal wall (cystocele)."
+    }
+  },
+  "Piriformis fascia": {
+    "pt": "Fáscia do músculo piriforme",
+    "en": "Piriformis fascia",
+    "la": "Fascia musculi piriformis",
+    "group": {
+      "pt": "Fáscias da parede posterior da pelve",
+      "en": "Fasciae of the posterior pelvic wall"
+    },
+    "proximalInsertion": {
+      "pt": "Fáscia parietal da pelve revestindo a face anterior (pélvica) do músculo piriforme e fixada ao periósteo do sacro medialmente aos forames sacrais",
+      "en": "Parietal pelvic fascia lining the anterior (pelvic) surface of the piriformis muscle and attaching to the sacral periosteum medial to the sacral foramina"
+    },
+    "distalInsertion": {
+      "pt": "Continua-se lateralmente através do forame isquiático maior e inferiormente com a fáscia do coccígeo e do obturador interno",
+      "en": "Continuous laterally through the greater sciatic foramen and inferiorly with the coccygeus and obturator internus fasciae"
+    },
+    "innervation": {
+      "pt": "Ramos sensitivos do plexo sacral",
+      "en": "Sensory branches of the sacral plexus"
+    },
+    "bloodSupply": {
+      "pt": "Ramos das artérias sacrais laterais e glúteas",
+      "en": "Branches of the lateral sacral and gluteal arteries"
+    },
+    "actions": {
+      "pt": "Separa o músculo piriforme dos nervos do plexo sacral e dos vasos ilíacos internos na parede posterolateral da pelve",
+      "en": "Separates the piriformis muscle from the nerves of the sacral plexus and internal iliac vessels on the posterolateral pelvic wall"
+    },
+    "relations": {
+      "pt": "Os ramos do plexo sacral situam-se diretamente atrás/embutidos nesta fáscia, enquanto os ramos da artéria ilíaca interna correm anteriormente a ela",
+      "en": "Branches of the sacral plexus lie directly posterior to or embedded within this fascia, whereas branches of the internal iliac artery course anterior to it"
+    },
+    "clinical": {
+      "pt": "Serve de plano de proteção cirúrgica para o plexo sacral durante dissecções pélvicas profundas e cirurgias oncológicas retais.",
+      "en": "Serves as a protective surgical plane for the sacral plexus during deep pelvic dissections and rectal cancer surgeries."
+    }
+  }
+}

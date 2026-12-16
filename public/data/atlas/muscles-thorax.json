@@ -1,0 +1,298 @@
+{
+  "Diaphragm": {
+    "pt": "Músculo diafragma",
+    "en": "Diaphragm",
+    "la": "Diaphragma",
+    "group": {
+      "pt": "Parede torácica e divisão toracoabdominal",
+      "en": "Thoracic wall and thoracoabdominal partition"
+    },
+    "proximalInsertion": {
+      "pt": "Parte esternal (face posterior do processo xifoide), parte costal (faces internas das 6 últimas cartilagens costais e costelas) e parte lombar (pilares direito L1–L3 e esquerdo L1–L2 e ligamentos arqueados)",
+      "en": "Sternal part (posterior surface of the xiphoid process), costal part (internal surfaces of the lower 6 costal cartilages and ribs), and lumbar part (right crus L1–L3, left crus L1–L2, and arcuate ligaments)"
+    },
+    "distalInsertion": {
+      "pt": "Todas as fibras musculares convergem para o centro tendíneo do diafragma (folíolos anterior, direito e esquerdo)",
+      "en": "All muscular fibers converge onto the central tendon of the diaphragm (anterior, right, and left leaflets)"
+    },
+    "innervation": {
+      "pt": "Nervos frênicos direito e esquerdo (C3–C5 — motor e sensibilidade central); 6 últimos nervos intercostais e subcostal (sensibilidade periférica)",
+      "en": "Right and left phrenic nerves (C3–C5 — motor and central sensory); lower 6 intercostal and subcostal nerves (peripheral sensory)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias frênicas superiores e inferiores, pericardicofrênicas e musculofrênicas",
+      "en": "Superior and inferior phrenic, pericardiacophrenic, and musculophrenic arteries"
+    },
+    "actions": {
+      "pt": "Principal músculo da inspiração (ao contrair, abaixa o centro tendíneo, aumenta o volume torácico e cria pressão intratorácica negativa); auxilia no aumento da pressão intra-abdominal",
+      "en": "Primary muscle of inspiration (contraction depresses the central tendon, increases thoracic volume, and generates negative intrathoracic pressure); assists in raising intra-abdominal pressure"
+    },
+    "relations": {
+      "pt": "Três grandes aberturas clássicas: forame da veia cava (T8, no centro tendíneo), hiato esofágico (T10, no pilar direito, com troncos vagais) e hiato aórtico (T12, posterior ao ligamento arqueado mediano, com aorta e ducto torácico)",
+      "en": "Three major openings: caval opening (T8, in the central tendon), esophageal hiatus (T10, in the right crus, with vagal trunks), and aortic hiatus (T12, posterior to the median arcuate ligament, with the aorta and thoracic duct)"
+    },
+    "clinical": {
+      "pt": "Lesão do nervo frênico provoca paralisia e elevação do hemidiafragma ipsilateral; irritação diafragmática gera dor referida no ombro (dermátomos C3–C5); alargamento do hiato esofágico causa hérnia de hiato.",
+      "en": "Phrenic nerve injury causes paralysis and elevation of the ipsilateral hemidiaphragm; diaphragmatic irritation produces referred shoulder pain (C3–C5 dermatomes); widening of the esophageal hiatus leads to a hiatal hernia."
+    }
+  },
+  "Diaphragmatic fascia": {
+    "pt": "Fáscia diafragmática (frênico-pleural e endoabdominal)",
+    "en": "Diaphragmatic fascia",
+    "la": "Fascia diaphragmatica",
+    "group": {
+      "pt": "Fáscias da parede torácica",
+      "en": "Fasciae of the thoracic wall"
+    },
+    "proximalInsertion": {
+      "pt": "Reveste as faces torácica (contínua com a fáscia endotorácica) e abdominal (contínua com a fáscia transversalis) do músculo diafragma",
+      "en": "Lines the thoracic surface (continuous with the endothoracic fascia) and abdominal surface (continuous with the transversalis fascia) of the diaphragm"
+    },
+    "distalInsertion": {
+      "pt": "Fundida ao centro tendíneo e ao ligamento frenicoesofágico ao redor do hiato esofágico",
+      "en": "Fused with the central tendon and the phrenoesophageal ligament around the esophageal hiatus"
+    },
+    "innervation": {
+      "pt": "Fibras sensitivas dos nervos frênico (centro) e intercostais inferiores (periferia)",
+      "en": "Sensory fibers of the phrenic nerve (centrally) and lower intercostal nerves (peripherally)"
+    },
+    "bloodSupply": {
+      "pt": "Ramos das artérias frênicas superiores e inferiores",
+      "en": "Branches of the superior and inferior phrenic arteries"
+    },
+    "actions": {
+      "pt": "Conecta o diafragma à pleura parietal diafragmática, ao pericárdio fibroso e ao peritônio parietal",
+      "en": "Connects the diaphragm to the diaphragmatic parietal pleura, fibrous pericardium, and parietal peritoneum"
+    },
+    "relations": {
+      "pt": "Espessa-se ao redor do esôfago distal formando o ligamento frenicoesofágico, que estabiliza a junção esofagogástrica",
+      "en": "Thickens around the distal esophagus to form the phrenoesophageal ligament, stabilizing the esophagogastric junction"
+    },
+    "clinical": {
+      "pt": "A frouxidão do ligamento frenicoesofágico favorece o deslizamento do estômago para o mediastino (hérnia hiatal por deslizamento).",
+      "en": "Laxity of the phrenoesophageal ligament predisposes to upward sliding of the stomach into the mediastinum (sliding hiatal hernia)."
+    }
+  },
+  "External intercostal muscles": {
+    "pt": "Músculos intercostais externos",
+    "en": "External intercostal muscles",
+    "la": "Musculi intercostales externi",
+    "group": {
+      "pt": "Parede do tórax (camada externa)",
+      "en": "Thoracic wall (external layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Margem inferior de cada costela (1ª à 11ª), estendendo-se dos tubérculos costais até as junções costocondrais",
+      "en": "Inferior border of each rib (1st–11th), extending from the costal tubercles to the costochondral junctions"
+    },
+    "distalInsertion": {
+      "pt": "Margem superior da costela imediatamente inferior (fibras oblíquas anteroinferiormente — direção 'mãos nos bolsos'); continuam anteriormente como membrana intercostal externa",
+      "en": "Superior border of the rib immediately below (fibers run obliquely anteroinferiorly — 'hands in pockets' direction); continued anteriorly as the external intercostal membrane"
+    },
+    "innervation": {
+      "pt": "Nervos intercostais correspondentes (ramos anteriores de T1–T11)",
+      "en": "Corresponding intercostal nerves (anterior rami of T1–T11)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias intercostais posteriores e anteriores (da aorta torácica, torácica interna e musculofrênica)",
+      "en": "Posterior and anterior intercostal arteries (from the thoracic aorta, internal thoracic, and musculophrenic arteries)"
+    },
+    "actions": {
+      "pt": "Elevam as costelas durante a inspiração forçada e estabilizam os espaços intercostais contra retração inspiratória",
+      "en": "Elevate the ribs during forced inspiration and stabilize the intercostal spaces against inspiratory retraction"
+    },
+    "relations": {
+      "pt": "Camada mais superficial dos espaços intercostais; tornam-se membranosos anteriormente próximo ao esterno",
+      "en": "Most superficial layer of the intercostal spaces; become membranous anteriorly near the sternum"
+    },
+    "clinical": {
+      "pt": "Atravessados em procedimentos como drenagem torácica e toracocentese, sempre introduzindo o instrumento na margem SUPERIOR da costela inferior para evitar o feixe neurovascular no sulco costal.",
+      "en": "Traversed during procedures such as chest tube insertion and thoracentesis, always introducing the instrument along the SUPERIOR border of the lower rib to avoid the neurovascular bundle in the costal groove."
+    }
+  },
+  "Internal intercostal muscles": {
+    "pt": "Músculos intercostais internos",
+    "en": "Internal intercostal muscles",
+    "la": "Musculi intercostales interni",
+    "group": {
+      "pt": "Parede do tórax (camada intermédia)",
+      "en": "Thoracic wall (intermediate layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Assoalho do sulco costal e margem inferior das costelas e cartilagens costais (do esterno até os ângulos costais)",
+      "en": "Floor of the costal groove and inferior border of the ribs and costal cartilages (from the sternum to the costal angles)"
+    },
+    "distalInsertion": {
+      "pt": "Margem superior da costela imediatamente inferior (fibras oblíquas posteroinferiormente, perpendiculares às dos intercostais externos)",
+      "en": "Superior border of the rib immediately below (fibers run obliquely posteroinferiorly, perpendicular to those of the external intercostals)"
+    },
+    "innervation": {
+      "pt": "Nervos intercostais (T1–T11)",
+      "en": "Intercostal nerves (T1–T11)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias intercostais anteriores e posteriores e artéria musculofrênica",
+      "en": "Anterior and posterior intercostal arteries and musculophrenic artery"
+    },
+    "actions": {
+      "pt": "A parte interóssea abaixa as costelas na expiração forçada; a parte intercondral auxilia na elevação das costelas na inspiração; estabilizam os espaços intercostais",
+      "en": "The interosseous part depresses the ribs during forced expiration; the interchondral part assists in elevating the ribs during inspiration; stabilize the intercostal spaces"
+    },
+    "relations": {
+      "pt": "O feixe neurovascular intercostal (veia, artéria e nervo — VAN, de cima para baixo) corre entre os músculos intercostais internos e íntimos",
+      "en": "The intercostal neurovascular bundle (vein, artery, nerve — VAN, from superior to inferior) courses between the internal and innermost intercostal muscles"
+    },
+    "clinical": {
+      "pt": "O conhecimento da relação VAN no sulco costal entre intercostal interno e íntimo é obrigatório para evitar hemotórax ou lesão nervosa na toracostomia.",
+      "en": "Knowledge of the VAN arrangement in the costal groove between the internal and innermost intercostals is essential to avoid hemothorax or nerve injury during thoracostomy."
+    }
+  },
+  "Innermost intercostal muscles": {
+    "pt": "Músculos intercostais íntimos",
+    "en": "Innermost intercostal muscles",
+    "la": "Musculi intercostales intimi",
+    "group": {
+      "pt": "Parede do tórax (camada interna)",
+      "en": "Thoracic wall (internal layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Face interna (margem do sulco costal) das costelas médias e inferiores",
+      "en": "Internal surface (margin of the costal groove) of the middle and lower ribs"
+    },
+    "distalInsertion": {
+      "pt": "Face interna da margem superior da costela imediatamente inferior (mesma direção de fibras dos intercostais internos)",
+      "en": "Internal surface of the superior border of the rib immediately below (same fiber orientation as the internal intercostals)"
+    },
+    "innervation": {
+      "pt": "Nervos intercostais (T1–T11)",
+      "en": "Intercostal nerves (T1–T11)"
+    },
+    "bloodSupply": {
+      "pt": "Artérias intercostais posteriores e anteriores",
+      "en": "Posterior and anterior intercostal arteries"
+    },
+    "actions": {
+      "pt": "Atuam sinergicamente aos intercostais internos na estabilização dos espaços intercostais e mecânica respiratória",
+      "en": "Act synergistically with the internal intercostals to stabilize the intercostal spaces and assist respiratory mechanics"
+    },
+    "relations": {
+      "pt": "Camada mais profunda da parede torácica, separada da pleura parietal apenas pela fáscia endotorácica; situa-se profundamente ao feixe neurovascular intercostal",
+      "en": "Deepest muscular layer of the thoracic wall, separated from the parietal pleura only by the endothoracic fascia; lies deep to the intercostal neurovascular bundle"
+    },
+    "clinical": {
+      "pt": "Serve de plano interno imediato antes da fáscia endotorácica e da cavidade pleural durante acessos torácicos.",
+      "en": "Serves as the immediate internal plane preceding the endothoracic fascia and pleural cavity during thoracic surgical approaches."
+    }
+  },
+  "Transversus thoracis muscle": {
+    "pt": "Músculo transverso do tórax",
+    "en": "Transversus thoracis muscle",
+    "la": "Musculus transversus thoracis",
+    "group": {
+      "pt": "Parede do tórax (camada interna anterior)",
+      "en": "Thoracic wall (anterior internal layer)"
+    },
+    "proximalInsertion": {
+      "pt": "Face posterior do terço inferior do corpo do esterno, processo xifoide e cartilagens costais inferiores",
+      "en": "Posterior surface of the inferior third of the sternal body, xiphoid process, and lower costal cartilages"
+    },
+    "distalInsertion": {
+      "pt": "Faces internas da 2ª à 6ª cartilagens costais (feixes radiados em leque)",
+      "en": "Internal surfaces of the 2nd–6th costal cartilages (fan-shaped radiating slips)"
+    },
+    "innervation": {
+      "pt": "Nervos intercostais (T2–T6)",
+      "en": "Intercostal nerves (T2–T6)"
+    },
+    "bloodSupply": {
+      "pt": "Artéria torácica interna (ramos intercostais anteriores)",
+      "en": "Internal thoracic artery (anterior intercostal branches)"
+    },
+    "actions": {
+      "pt": "Abaixa fracamente as costelas e cartilagens costais (expiração) e atua na propriocepção torácica anterior",
+      "en": "Weakly depresses the ribs and costal cartilages (expiration) and contributes to anterior thoracic proprioception"
+    },
+    "relations": {
+      "pt": "Contínuo inferiormente com o músculo transverso do abdome; os vasos torácicos internos descem diretamente entre este músculo e as cartilagens costais",
+      "en": "Continuous inferiorly with the transversus abdominis muscle; the internal thoracic vessels descend directly between this muscle and the costal cartilages"
+    },
+    "clinical": {
+      "pt": "A artéria torácica interna (mamária interna), muito utilizada em pontes de revascularização miocárdica, é dissecada logo à frente deste músculo.",
+      "en": "The internal thoracic (internal mammary) artery, widely used as a conduit in coronary artery bypass grafting (CABG), is harvested immediately anterior to this muscle."
+    }
+  },
+  "Pectoral fascia": {
+    "pt": "Fáscia peitoral",
+    "en": "Pectoral fascia",
+    "la": "Fascia pectoralis",
+    "group": {
+      "pt": "Fáscias do tórax e região mamária",
+      "en": "Fasciae of the thorax and mammary region"
+    },
+    "proximalInsertion": {
+      "pt": "Clavícula e esterno (revestindo o músculo peitoral maior)",
+      "en": "Clavicle and sternum (investing the pectoralis major muscle)"
+    },
+    "distalInsertion": {
+      "pt": "Continua-se lateralmente com a fáscia axilar (assoalho da axila) e inferiormente com a fáscia da parede abdominal",
+      "en": "Continuous laterally with the axillary fascia (floor of the axilla) and inferiorly with the fascia of the abdominal wall"
+    },
+    "innervation": {
+      "pt": "Ramos cutâneos anteriores e laterais dos nervos intercostais e supraclaviculares",
+      "en": "Anterior and lateral cutaneous branches of the intercostal and supraclavicular nerves"
+    },
+    "bloodSupply": {
+      "pt": "Ramos perfurantes das artérias torácica interna e toracoacromial",
+      "en": "Perforating branches of the internal thoracic and thoracoacromial arteries"
+    },
+    "actions": {
+      "pt": "Envolve o músculo peitoral maior e oferece plano de deslizamento para a glândula mamária através do espaço retromamário",
+      "en": "Invests the pectoralis major muscle and provides a gliding plane for the mammary gland via the retromammary space"
+    },
+    "relations": {
+      "pt": "Separa a face posterior da mama (ligamentos suspensores de Cooper e espaço retromamário) das fibras do peitoral maior",
+      "en": "Separates the posterior surface of the breast (suspensory ligaments of Cooper and retromammary space) from the fibers of the pectoralis major"
+    },
+    "clinical": {
+      "pt": "A perda da mobilidade da mama sobre a fáscia peitoral durante a contração do peitoral maior indica invasão tumoral do espaço retromamário.",
+      "en": "Loss of breast mobility over the pectoral fascia during pectoralis major contraction indicates malignant invasion of the retromammary space."
+    }
+  },
+  "Clavipectoral fascia": {
+    "pt": "Fáscia clavipeitoral",
+    "en": "Clavipectoral fascia",
+    "la": "Fascia clavipectoralis",
+    "group": {
+      "pt": "Fáscias do tórax e axila",
+      "en": "Fasciae of the thorax and axilla"
+    },
+    "proximalInsertion": {
+      "pt": "Clavícula (envolvendo o músculo subclávio) e processo coracoide",
+      "en": "Clavicle (investing the subclavius muscle) and coracoid process"
+    },
+    "distalInsertion": {
+      "pt": "Envolve o músculo peitoral menor e continua inferiormente como ligamento suspensor da axila até a fáscia axilar",
+      "en": "Invests the pectoralis minor muscle and continues inferiorly as the suspensory ligament of the axilla to the axillary fascia"
+    },
+    "innervation": {
+      "pt": "Ramos sensitivos peitorais",
+      "en": "Pectoral sensory branches"
+    },
+    "bloodSupply": {
+      "pt": "Artéria toracoacromial",
+      "en": "Thoracoacromial artery"
+    },
+    "actions": {
+      "pt": "Protege o feixe neurovascular axilar e sustenta a concavidade da fossa axilar",
+      "en": "Protects the axillary neurovascular bundle and maintains the concavity of the axillary fossa"
+    },
+    "relations": {
+      "pt": "Sua porção superior (membrana costocoracóidea, entre subclávio e peitoral menor) é perfurada pela veia cefálica, artéria toracoacromial, nervo peitoral lateral e vasos linfáticos",
+      "en": "Its superior portion (costocoracoid membrane, between the subclavius and pectoralis minor) is pierced by the cephalic vein, thoracoacromial artery, lateral pectoral nerve, and lymphatic vessels"
+    },
+    "clinical": {
+      "pt": "Marco anatômico clássico em cirurgias axilares e bloqueios regionais do plexo braquial (via infraclavicular).",
+      "en": "Classic anatomical landmark in axillary surgery and regional brachial plexus blocks (infraclavicular approach)."
+    }
+  }
+}

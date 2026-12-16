@@ -1,0 +1,396 @@
+{
+  "specimenId": "brain_midsagittal",
+  "version": 2,
+  "groups": [
+    {
+      "id": "medial_cortex_vessels",
+      "title": {
+        "pt": "Irrigação & Córtex Medial",
+        "en": "Medial Cortex & Vessels",
+        "la": "Cortex Medialis et Vasa"
+      },
+      "items": [
+        {
+          "id": "sec:brain:aca",
+          "system": "vascular",
+          "pin2d": [
+            -0.14,
+            1.07
+          ],
+          "names": {
+            "pt": "Artéria Cerebral Anterior / Pericalosa",
+            "en": "Anterior Cerebral / Pericallosal Artery",
+            "la": "Arteria cerebri anterior"
+          },
+          "summary": {
+            "pt": "Contorna o joelho e o tronco do corpo caloso na face medial do hemisfério.",
+            "en": "Curves around the genu and body of the corpus callosum along the medial surface of the cerebral hemisphere."
+          },
+          "function": {
+            "pt": "Irriga a face medial dos lobos frontal e parietal, incluindo o córtex motor e sensitivo do membro inferior.",
+            "en": "Supplies the medial surfaces of the frontal and parietal lobes, including the primary motor and somatosensory cortices of the lower limb."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "AVC de ACA causa fraqueza e hipoestesia contralaterais predominando na perna e pé.",
+              "Pode gerar incontinência urinária e alterações de comportamento (abulia) por acometer o lóbulo paracentral e córtex frontal medial."
+            ],
+            "en": [
+              "ACA ischemic stroke causes contralateral weakness and sensory loss predominantly affecting the leg and foot.",
+              "May produce urinary incontinence and behavioral changes (abulia) due to involvement of the paracentral lobule and medial frontal cortex."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Acompanhe o trajeto da artéria pericalosa sobre o corpo caloso: qual membro perde força primeiro se esse vaso sofrer oclusão — e por que o rosto é poupado?",
+            "en": "Trace the course of the pericallosal artery over the corpus callosum: which limb loses strength first if this vessel is occluded — and why is the face spared?"
+          }
+        },
+        {
+          "id": "sec:brain:calcarine",
+          "system": "nervous",
+          "pin2d": [
+            0.24,
+            0.92
+          ],
+          "names": {
+            "pt": "Sulco Calcarino (Lobo Occipital)",
+            "en": "Calcarine Sulcus (Occipital Lobe)",
+            "la": "Sulcus calcarinus"
+          },
+          "summary": {
+            "pt": "Sulco horizontal profundo na face medial do lobo occipital, entre o cúneo (acima) e o giro lingual (abaixo).",
+            "en": "Deep horizontal sulcus on the medial surface of the occipital lobe, lying between the cuneus (superiorly) and the lingual gyrus (inferiorly)."
+          },
+          "function": {
+            "pt": "Abriga o córtex visual primário (área 17 de Brodmann), onde chegam as radiações ópticas.",
+            "en": "Houses the primary visual cortex (Brodmann area 17), where the optic radiations terminate."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Lesão unilateral provoca hemianopsia homônima contralateral com preservação macular.",
+              "Irrigado pela artéria cerebral posterior (ACP), frequentemente preservada em oclusões de ACM."
+            ],
+            "en": [
+              "Unilateral lesion causes contralateral homonymous hemianopia with macular sparing.",
+              "Supplied by the posterior cerebral artery (PCA), which is typically spared in MCA occlusions."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Observe a posição do sulco calcarino na parte posterior do corte: se apenas o lábio superior (cúneo) for lesado, qual quadrante do campo visual é afetado?",
+            "en": "Observe the position of the calcarine sulcus in the posterior part of the section: if only the superior bank (cuneus) is damaged, which quadrant of the visual field is affected?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "commissures_limbic",
+      "title": {
+        "pt": "Comissuras & Sistema Límbico",
+        "en": "Commissures & Limbic System",
+        "la": "Commissurae et Systema Limbicum"
+      },
+      "items": [
+        {
+          "id": "sec:brain:corpus_callosum",
+          "system": "nervous",
+          "pin2d": [
+            -0.04,
+            1.05
+          ],
+          "names": {
+            "pt": "Corpo Caloso",
+            "en": "Corpus Callosum",
+            "la": "Corpus callosum"
+          },
+          "summary": {
+            "pt": "Grande arco mediano de substância branca dividido em rostro, joelho, tronco e esplênio.",
+            "en": "Large midline arch of commissural white matter divided into the rostrum, genu, body (trunk), and splenium."
+          },
+          "function": {
+            "pt": "Conecta áreas corticais homólogas dos dois hemisférios para integração motora, sensitiva e cognitiva.",
+            "en": "Connects homologous cortical areas of both cerebral hemispheres for motor, sensory, and cognitive integration."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Lesão do esplênio (junto ao córtex visual esquerdo) causa alexia sem agrafia.",
+              "Calosotomia desconecta os hemisférios ('síndrome do cérebro dividido') em epilepsias refratárias."
+            ],
+            "en": [
+              "Lesion of the splenium (along with the left visual cortex) causes alexia without agraphia.",
+              "Corpus callosotomy disconnects the hemispheres ('split-brain syndrome') in refractory epilepsy."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Olhe o formato em arco do corpo caloso de frente para trás: quais regiões corticais cada porção (joelho, tronco e esplênio) conecta entre os dois hemisférios?",
+            "en": "Examine the arched shape of the corpus callosum from anterior to posterior: which cortical regions does each portion (genu, body, and splenium) interconnect between the two hemispheres?"
+          }
+        },
+        {
+          "id": "sec:brain:fornix",
+          "system": "nervous",
+          "pin2d": [
+            -0.02,
+            0.99
+          ],
+          "names": {
+            "pt": "Fórnix",
+            "en": "Fornix",
+            "la": "Fornix"
+          },
+          "summary": {
+            "pt": "Feixe arqueado de fibras imediatamente abaixo do corpo caloso e do septo pelúcido.",
+            "en": "Arched bundle of white matter fibers located immediately beneath the corpus callosum and septum pellucidum."
+          },
+          "function": {
+            "pt": "Principal via eferente do hipocampo até os corpos mamilares (circuito de Papez), essencial para consolidar memórias.",
+            "en": "Principal efferent pathway from the hippocampus to the mammillary bodies (Papez circuit), essential for memory consolidation."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Lesões bilaterais do fórnix produzem amnésia anterógrada marcante.",
+              "Forma o teto do 3º ventrículo e a borda anterior do forame interventricular (de Monro)."
+            ],
+            "en": [
+              "Bilateral lesions of the fornix produce marked anterograde amnesia.",
+              "Forms the roof of the third ventricle and the anterior boundary of the interventricular foramen (of Monro)."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Seguindo a curva do fórnix para baixo e para frente no corte mediano, a qual estrutura diencefálica ele leva as informações do hipocampo — e o que acontece com a memória se esse feixe for lesado?",
+            "en": "Following the curve of the fornix inferiorly and anteriorly in the midsagittal section, to which diencephalic structure does it carry hippocampal output — and what happens to memory if this tract is damaged?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "diencephalon_ventricles",
+      "title": {
+        "pt": "Diencéfalo & Ventrículos",
+        "en": "Diencephalon & Ventricles",
+        "la": "Diencephalon et Ventriculi"
+      },
+      "items": [
+        {
+          "id": "sec:brain:thalamus",
+          "system": "nervous",
+          "pin2d": [
+            -0.01,
+            0.93
+          ],
+          "names": {
+            "pt": "Tálamo e Aderência Intertalâmica",
+            "en": "Thalamus & Interthalamic Adhesion",
+            "la": "Thalamus"
+          },
+          "summary": {
+            "pt": "Massa ovoide central de substância cinzenta que forma a parede lateral do 3º ventrículo.",
+            "en": "Central ovoid mass of gray matter forming the lateral wall of the third ventricle."
+          },
+          "function": {
+            "pt": "Filtra e retransmite quase todas as vias sensitivas (exceto olfação) e circuitos motores ao córtex cerebral.",
+            "en": "Filters and relays nearly all sensory pathways (except olfaction) and motor circuits to the cerebral cortex."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "AVC talâmico causa perda hemissensitiva contralateral completa (todas as modalidades).",
+              "Pode evoluir para dor central intensa (síndrome de Déjerine-Roussy)."
+            ],
+            "en": [
+              "Thalamic stroke causes complete contralateral hemisensory loss (all modalities).",
+              "May progress to severe central post-stroke pain (Dejerine-Roussy syndrome)."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Note a posição central do tálamo logo abaixo do fórnix: qual é a única via sensitiva que alcança o córtex sem fazer sinapse obrigatória aqui antes?",
+            "en": "Note the central position of the thalamus just beneath the fornix: which is the only sensory pathway that reaches the cortex without an obligatory synapse here first?"
+          }
+        },
+        {
+          "id": "sec:brain:fourth_ventricle",
+          "system": "nervous",
+          "pin2d": [
+            0.05,
+            0.78
+          ],
+          "names": {
+            "pt": "Quarto Ventrículo",
+            "en": "Fourth Ventricle",
+            "la": "Ventriculus quartus"
+          },
+          "summary": {
+            "pt": "Cavidade em forma de tenda situada entre a ponte/bulbo (à frente) e o cerebelo (atrás).",
+            "en": "Tent-shaped cavity located between the pons and medulla oblongata (anteriorly) and the cerebellum (posteriorly)."
+          },
+          "function": {
+            "pt": "Recebe líquor do aqueduto cerebral e o drena ao espaço subaracnóideo pelas aberturas mediana (Magendie) e laterais (Luschka).",
+            "en": "Receives cerebrospinal fluid (CSF) from the cerebral aqueduct and drains it into the subarachnoid space via the median aperture (of Magendie) and lateral apertures (of Luschka)."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Obstrução de suas aberturas ou do aqueduto provoca hidrocefalia obstrutiva (não comunicante).",
+              "Tumores da fossa posterior (ex.: meduloblastoma) comprimem esta cavidade gerando hipertensão intracraniana precoce."
+            ],
+            "en": [
+              "Obstruction of its apertures or the cerebral aqueduct causes obstructive (non-communicating) hydrocephalus.",
+              "Posterior fossa tumors (e.g., medulloblastoma) compress this cavity, leading to early intracranial hypertension."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Observe a cavidade triangular entre a ponte e o cerebelo: por quais três aberturas o líquor sai deste ventrículo para banhar o encéfalo e a medula?",
+            "en": "Observe the triangular cavity between the pons and cerebellum: through which three apertures does CSF exit this ventricle to bathe the brain and spinal cord?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "brainstem_cerebellum",
+      "title": {
+        "pt": "Tronco Encefálico & Cerebelo",
+        "en": "Brainstem & Cerebellum",
+        "la": "Truncus Encephali et Cerebellum"
+      },
+      "items": [
+        {
+          "id": "sec:brain:midbrain",
+          "system": "nervous",
+          "pin2d": [
+            0.01,
+            0.85
+          ],
+          "names": {
+            "pt": "Mesencéfalo e Aqueduto Cerebral",
+            "en": "Midbrain & Cerebral Aqueduct",
+            "la": "Mesencephalon"
+          },
+          "summary": {
+            "pt": "Porção superior do tronco encefálico, atravessada pelo estreito aqueduto cerebral (de Sylvius) entre o tegmento e os colículos.",
+            "en": "Superior portion of the brainstem, traversed by the narrow cerebral aqueduct (of Sylvius) between the tegmentum and the colliculi."
+          },
+          "function": {
+            "pt": "Coordena reflexos visuais e auditivos (colículos), movimentos oculares (NC III e IV) e conduz líquor do 3º ao 4º ventrículo.",
+            "en": "Coordinates visual and auditory reflexes (colliculi), eye movements (CN III and CN IV), and conducts CSF from the third to the fourth ventricle."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Estenose do aqueduto cerebral é causa clássica de hidrocefalia obstrutiva congênita.",
+              "Compressão dos colículos superiores (ex.: tumor pineal) gera paralisia do olhar para cima (síndrome de Parinaud)."
+            ],
+            "en": [
+              "Aqueductal stenosis is a classic cause of congenital obstructive hydrocephalus.",
+              "Compression of the superior colliculi (e.g., by a pineal tumor) causes upward gaze palsy (Parinaud syndrome)."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Repare no canal estreito que cruza o mesencéfalo: por que o aqueduto cerebral é o ponto mais suscetível a obstrução na circulação do líquor?",
+            "en": "Notice the narrow channel traversing the midbrain: why is the cerebral aqueduct the site most susceptible to obstruction in CSF circulation?"
+          }
+        },
+        {
+          "id": "sec:brain:pons",
+          "system": "nervous",
+          "pin2d": [
+            -0.03,
+            0.77
+          ],
+          "names": {
+            "pt": "Ponte",
+            "en": "Pons",
+            "la": "Pons"
+          },
+          "summary": {
+            "pt": "Abaulamento anterior médio do tronco encefálico, entre o mesencéfalo (acima) e o bulbo (abaixo), à frente do 4º ventrículo.",
+            "en": "Prominent anterior middle segment of the brainstem between the midbrain (superiorly) and medulla oblongata (inferiorly), anterior to the fourth ventricle."
+          },
+          "function": {
+            "pt": "Conecta córtex e cerebelo, abriga núcleos dos nervos cranianos V a VIII e participa do ritmo respiratório.",
+            "en": "Connects the cerebral cortex and cerebellum, houses nuclei of cranial nerves V–VIII, and contributes to respiratory rhythm regulation."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Lesão extensa da base da ponte (trombose da artéria basilar) pode causar síndrome do encarceramento (locked-in).",
+              "Correção rápida demais de hiponatremia provoca mielinólise pontina central."
+            ],
+            "en": [
+              "Extensive injury to the basis pontis (basilar artery thrombosis) can cause locked-in syndrome.",
+              "Overly rapid correction of hyponatremia causes central pontine myelinolysis (osmotic demyelination syndrome)."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Compare o volume ventral proeminente da ponte com o mesencéfalo e o bulbo: que grande via de fibras cruza horizontalmente essa região e explica esse abaulamento?",
+            "en": "Compare the prominent ventral bulge of the pons with the midbrain and medulla: which major fiber pathway crosses horizontally through this region and accounts for this prominence?"
+          }
+        },
+        {
+          "id": "sec:brain:medulla",
+          "system": "nervous",
+          "pin2d": [
+            0.03,
+            0.65
+          ],
+          "names": {
+            "pt": "Bulbo (Medula Oblonga)",
+            "en": "Medulla Oblongata",
+            "la": "Medulla oblongata"
+          },
+          "summary": {
+            "pt": "Segmento inferior do tronco encefálico, contínuo com a medula espinal ao nível do forame magno.",
+            "en": "Inferior segment of the brainstem, continuous with the spinal cord at the level of the foramen magnum."
+          },
+          "function": {
+            "pt": "Controla frequência cardíaca, pressão arterial e respiração; sedia núcleos dos NC IX–XII e a decussação das pirâmides.",
+            "en": "Regulates heart rate, blood pressure, and respiration; houses the nuclei of CN IX–XII and the pyramidal decussation."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Herniação das tonsilas cerebelares no forame magno comprime o bulbo, causando parada cardiorrespiratória.",
+              "Oclusão da artéria cerebelar posteroinferior (PICA) gera síndrome bulbar lateral (de Wallenberg)."
+            ],
+            "en": [
+              "Cerebellar tonsillar herniation through the foramen magnum compresses the medulla, causing cardiorespiratory arrest.",
+              "Occlusion of the posterior inferior cerebellar artery (PICA) produces lateral medullary (Wallenberg) syndrome."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Observe a transição do bulbo em direção ao forame magno: por que uma lesão pequena aqui ameaça imediatamente a vida e provoca déficits motores cruzados?",
+            "en": "Observe the transition of the medulla toward the foramen magnum: why does even a small lesion here pose an immediate threat to life and produce crossed motor deficits?"
+          }
+        },
+        {
+          "id": "sec:brain:cerebellum",
+          "system": "nervous",
+          "pin2d": [
+            0.14,
+            0.75
+          ],
+          "names": {
+            "pt": "Cerebelo (Árvore da Vida)",
+            "en": "Cerebellum (Arbor Vitae)",
+            "la": "Cerebellum"
+          },
+          "summary": {
+            "pt": "Corte mediano do verme cerebelar na fossa posterior, evidenciando o padrão ramificado de substância branca ('arbor vitae').",
+            "en": "Midsagittal section of the cerebellar vermis in the posterior cranial fossa, displaying the branching pattern of white matter ('arbor vitae')."
+          },
+          "function": {
+            "pt": "Coordena equilíbrio postural, tônus muscular, precisão motora e aprendizagem de movimentos.",
+            "en": "Coordinates postural balance, muscle tone, motor precision, and motor learning."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Lesão do verme (linha média) causa ataxia de tronco e marcha ebriosa.",
+              "Lesão hemisférica provoca ataxia, dismetria e tremor de intenção IPSILATERAIS à lesão."
+            ],
+            "en": [
+              "Lesion of the vermis (midline) causes truncal ataxia and a wide-based, staggering gait.",
+              "Hemispheric lesion causes IPSILATERAL limb ataxia, dysmetria, and intention tremor."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Observe o corte do verme cerebelar atrás do 4º ventrículo: se houver uma lesão restrita a essa região mediana, que tipo de ataxia o paciente apresenta — de tronco ou de membros?",
+            "en": "Observe the section of the cerebellar vermis posterior to the fourth ventricle: if a lesion is confined to this midline region, what type of ataxia will the patient exhibit — truncal or limb ataxia?"
+          }
+        }
+      ]
+    }
+  ]
+}
