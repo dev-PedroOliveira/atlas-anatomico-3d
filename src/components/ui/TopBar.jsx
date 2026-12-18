@@ -12,6 +12,7 @@ import {
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { getAnatomyName } from '../../i18n/localeHelpers';
 import { translations } from '../../i18n/translations';
+import { ORGAN_SUBSYSTEMS } from '../../utils/organSubsystems';
 import { InstallButton } from './InstallButton';
 
 const SYSTEM_DOT_COLOR = {
@@ -45,6 +46,7 @@ export function TopBar({
   showLatinSubtitle,
   catalog,
   layers,
+  activeOrganSubsystem = 'all',
   visibleSystemsCount = 1,
   opacityMenuOpen = false,
   showFascia = false,
@@ -52,6 +54,7 @@ export function TopBar({
   onChangeAppMode,
   onToggleSystem,
   onIsolateSystem,
+  onSelectOrganSubsystem,
   onToggleOpacityMenu,
   onCloseOpacityMenu,
   onChangeLayerOpacity,
@@ -678,6 +681,41 @@ export function TopBar({
                 )}
               </div>
             )}
+          </div>
+        </div>
+      )}
+
+      {/* Sub-barra de sub-sistemas de Órgãos (apenas quando Órgãos está ativo no Corpo Inteiro) */}
+      {showWholeBodyControls && layers?.organs?.visible && onSelectOrganSubsystem && (
+        <div className="flex justify-center">
+          <div
+            role="group"
+            aria-label={t.organSubsystemsAria}
+            className="no-scrollbar pointer-events-auto flex max-w-full items-center gap-0.5 overflow-x-auto rounded-full border border-white/10 bg-zinc-900/92 p-0.5 shadow-lg"
+          >
+            {ORGAN_SUBSYSTEMS.map(({ id, dot }) => {
+              const isSelected = activeOrganSubsystem === id;
+              return (
+                <button
+                  key={id}
+                  type="button"
+                  aria-pressed={isSelected}
+                  onClick={() => onSelectOrganSubsystem(id)}
+                  className={`flex min-h-[26px] shrink-0 items-center gap-1.5 rounded-full border px-2.5 py-0.5 text-[11px] font-medium transition ${
+                    isSelected
+                      ? 'border-amber-300/40 bg-amber-300/18 text-amber-100'
+                      : 'border-transparent text-zinc-400 hover:bg-white/6 hover:text-zinc-200'
+                  }`}
+                >
+                  <span
+                    className={`h-1.5 w-1.5 rounded-full transition-opacity ${dot} ${
+                      isSelected ? 'opacity-100' : 'opacity-45'
+                    }`}
+                  />
+                  <span>{t.organSubsystems[id]}</span>
+                </button>
+              );
+            })}
           </div>
         </div>
       )}

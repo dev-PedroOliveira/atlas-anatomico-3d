@@ -6,6 +6,26 @@ export const DEFAULT_CAMERA_TARGET = [0, 0.96, 0];
 export const ORGANS_CAMERA_POS = [0, 1.2, 1.62];
 export const ORGANS_CAMERA_TARGET = [0, 1.15, 0];
 
+const ORGAN_SUBSYSTEM_CAMERAS = {
+  organ_respiratory: { position: [0, 1.38, 1.05], target: [0, 1.35, 0] },
+  organ_digestive: { position: [0, 1.12, 1.35], target: [0, 1.08, 0] },
+  organ_urinary: { position: [0, 1.04, 0.88], target: [0, 1.02, 0] },
+  organ_endocrine: { position: [0, 1.36, 1.15], target: [0, 1.34, 0] },
+  organ_reproductive: { position: [0, 0.88, 0.72], target: [0, 0.86, 0] },
+  organ_lymphoid: { position: [0, 1.18, 1.55], target: [0, 1.14, 0] },
+};
+
+export function getOrganSubsystemCamera(subsystemId) {
+  const preset = ORGAN_SUBSYSTEM_CAMERAS[subsystemId];
+  if (preset) {
+    return {
+      position: [...preset.position],
+      target: [...preset.target],
+    };
+  }
+  return getPresetCamera('front', { organsOnly: true });
+}
+
 export function isOrgansOnlyView(visibleSystems) {
   return Array.isArray(visibleSystems) && visibleSystems.length === 1 && visibleSystems[0] === 'organs';
 }

@@ -5,6 +5,7 @@ import { CameraBar } from './components/ui/CameraBar';
 import { CutPlanePanel } from './components/ui/CutPlanePanel';
 import { InfoModal } from './components/ui/InfoModal';
 import { LabCatalog } from './components/ui/LabCatalog';
+import { LabCalibrationBar } from './components/ui/LabCalibrationBar';
 import { LabViewer } from './components/ui/LabViewer';
 import { QuizPanel } from './components/ui/QuizPanel';
 import { StudyDock } from './components/ui/StudyDock';
@@ -36,6 +37,7 @@ import {
   getPresetCamera,
   getQuizHintCamera,
   getStructureCamera,
+  getOrganSubsystemCamera,
   isOrgansOnlyView,
   isPosteriorStructure,
 } from './utils/camera';
@@ -51,6 +53,14 @@ import {
   DEFAULT_EXPLODE_INTENSITY,
 } from './utils/explode';
 import { isFasciaOrBursa } from './utils/zAnatomyCatalog';
+import {
+  applyCalibrationOverrides,
+  canCaptureCalibration,
+  isLabCalibrationEnabled,
+  resolveCalibrationNumber,
+  toCanonicalPinCoords,
+} from './utils/labCalibration';
+import { isOrganPartInSubsystem } from './utils/organSubsystems';
 
 const INITIAL_SELECTION = { ids: [], activeId: null };
 
@@ -189,6 +199,7 @@ export function App() {
   } = useLocale();
   const [activeSection, setActiveSection] = useState('bones');
   const [layers, setLayers] = useState(SECTION_PRESETS.bones);
+  const [activeOrganSubsystem, setActiveOrganSubsystem] = useState('all');
   const [activatedSystems, setActivatedSystems] = useState({
     skeletal: true,
     muscular: false,
@@ -254,6 +265,14 @@ export function App() {
   const urlParams = useMemo(() => new URLSearchParams(window.location.search), []);
   const gridParam = urlParams.get('grid');
   const verifyParam = urlParams.get('verify');
+  // Calibrador de pins do Laboratório: somente em dev + `?calibrate=1`
+  const labCalibrateMode = useMemo(
+    () => isLabCalibrationEnabled(import.meta.env.DEV, window.location.search),
+    [],
+  );
+  const [labCalibrationCaptures, setLabCalibrationCaptures] = useState({});
+  const [labCalibrationWarning, setLabCalibrationWarning] = useState(null);
+  const dismissLabCalibrationWarning = useCallback(() => setLabCalibrationWarning(null), []);
   const [appMode, setAppMode] = useState(() => (gridParam || verifyParam ? 'lab' : 'whole_body'));
   const [activeLabSpecimenId, setActiveLabSpecimenId] = useState(
     () => gridParam || verifyParam || null,
@@ -278,6 +297,7 @@ export function App() {
   const muscularAutoDimmedRef = useRef(false);
   const skeletalAutoDimmedRef = useRef(false);
   const autoEnabledMuscularRef = useRef(false);
+  const skeletalGhostRestoreRef = useRef(null);
 
   const availableGlbs = useAvailableGlbSystems();
   const structureIndex = useStructureIndex(availableGlbs);
@@ -351,6 +371,55 @@ export function App() {
     }
     return activeLabSpecimen?.pins ?? [];
   }, [activeLabGuide, activeLabSpecimen]);
+  const activeLabCalibration = activeLabSpecimen
+    ? labCalibrationCaptures[activeLabSpecimen.id]
+    : null;
+  const sectionPreviewGuideItems = useMemo(
+    () =>
+      labCalibrateMode
+        ? applyCalibrationOverrides(activeLabGuideItems, activeLabCalibration)
+        : activeLabGuideItems,
+    [activeLabCalibration, activeLabGuideItems, labCalibrateMode],
+  );
+  const handleLabCalibrateCapture = useCallback(
+    (structureId, localPoint, modifiers) => {
+      if (!labCalibrateMode || !activeLabSpecimen) return;
+      const canonicalItem = activeLabGuideItems.find((item) => item.id === structureId);
+      if (!canonicalItem) return;
+      // Proteção: pins já validados só podem ser recapturados com Shift + Alt + Clique
+      if (!canCaptureCalibration(canonicalItem, modifiers)) {
+        setLabCalibrationWarning('Pin validado — use Shift + Alt + Clique para recapturar.');
+        return;
+      }
+      setLabCalibrationWarning(null);
+      const specimenId = activeLabSpecimen.id;
+      setLabCalibrationCaptures((prev) => {
+        const current = prev[specimenId] ?? {};
+        const number = resolveCalibrationNumber(activeLabGuideItems, current, structureId);
+        return {
+          ...prev,
+          [specimenId]: {
+            ...current,
+            [structureId]: { number, ...toCanonicalPinCoords(localPoint) },
+          },
+        };
+      });
+    },
+    [activeLabGuideItems, activeLabSpecimen, labCalibrateMode],
+  );
+  const handleLabCalibrateUndo = useCallback(
+    (structureId) => {
+      if (!activeLabSpecimen || !structureId) return;
+      const specimenId = activeLabSpecimen.id;
+      setLabCalibrationCaptures((prev) => {
+        if (!prev[specimenId]?.[structureId]) return prev;
+        const rest = { ...prev[specimenId] };
+        delete rest[structureId];
+        return { ...prev, [specimenId]: rest };
+      });
+    },
+    [activeLabSpecimen],
+  );
 
   // Carrega sob demanda o roteiro prático (public/data/lab/<specimenId>.json) ao abrir a peça
   useEffect(() => {
@@ -585,6 +654,7 @@ export function App() {
       muscularAutoDimmedRef.current = false;
       skeletalAutoDimmedRef.current = false;
       autoEnabledMuscularRef.current = false;
+      skeletalGhostRestoreRef.current = null;
       setActiveSection(sectionId);
       setLayers(nextLayers);
       // Mantém sistemas já carregados montados para permitir crossfade suave de opacidade
@@ -629,6 +699,13 @@ export function App() {
     ) {
       setShowFascia(true);
     }
+    if (
+      structure.system === 'organs' &&
+      activeOrganSubsystem !== 'all' &&
+      !isOrganPartInSubsystem(structure.id, activeOrganSubsystem)
+    ) {
+      setActiveOrganSubsystem('all');
+    }
     setLayers((prev) =>
       Object.fromEntries(
         Object.entries(prev).map(([system, state]) => [
@@ -644,7 +721,50 @@ export function App() {
     setActiveLandmarkId(null);
     setIsolatedId((prev) => (prev ? structure.id : null));
     focusCamera(structure);
-  }, [focusCamera, markSelectionSource, openStructureDock]);
+  }, [activeOrganSubsystem, focusCamera, markSelectionSource, openStructureDock]);
+
+  const handleSelectOrganSubsystem = useCallback(
+    (subsystemId) => {
+      const nextSubsystem = subsystemId === activeOrganSubsystem ? 'all' : subsystemId;
+      setActiveOrganSubsystem(nextSubsystem);
+
+      if (
+        nextSubsystem !== 'all' &&
+        selectedStructure?.system === 'organs' &&
+        !isOrganPartInSubsystem(selectedStructure.id, nextSubsystem)
+      ) {
+        setSelectedId(null);
+        setActiveLandmarkId(null);
+        setIsolatedId([]);
+      }
+
+      if (nextSubsystem !== 'all') {
+        if (!layers.skeletal?.visible && !skeletalGhostRestoreRef.current) {
+          skeletalGhostRestoreRef.current = {
+            prevVisible: false,
+            prevOpacity: layers.skeletal?.opacity ?? 1,
+          };
+          setActivatedSystems((prev) => (prev.skeletal ? prev : { ...prev, skeletal: true }));
+          setLayers((prev) => ({
+            ...prev,
+            skeletal: { ...prev.skeletal, visible: true, opacity: 0.14 },
+          }));
+        }
+      } else if (skeletalGhostRestoreRef.current) {
+        const { prevVisible, prevOpacity } = skeletalGhostRestoreRef.current;
+        skeletalGhostRestoreRef.current = null;
+        setLayers((prev) => ({
+          ...prev,
+          skeletal: { ...prev.skeletal, visible: prevVisible, opacity: prevOpacity },
+        }));
+      }
+
+      const cam = getOrganSubsystemCamera(nextSubsystem);
+      cameraSeq.current += 1;
+      setCameraCommand({ id: cameraSeq.current, ...cam });
+    },
+    [activeOrganSubsystem, layers.skeletal?.opacity, layers.skeletal?.visible, selectedStructure],
+  );
 
   const handleQuizCorrect = useCallback(() => {
     if (!quizTarget || quizAnswered) return;
@@ -912,6 +1032,13 @@ export function App() {
       ) {
         setShowFascia(true);
       }
+      if (
+        systemId === 'organs' &&
+        activeOrganSubsystem !== 'all' &&
+        !isOrganPartInSubsystem(structure.id, activeOrganSubsystem)
+      ) {
+        setActiveOrganSubsystem('all');
+      }
 
       setLayers((prev) => {
         const nextLayers = { ...prev };
@@ -981,7 +1108,15 @@ export function App() {
       const resolved = catalogById[structure.id] ?? structure;
       focusCamera(resolved);
     },
-    [anyGlbLoaded, availableGlbs, catalogById, focusCamera, markSelectionSource, t],
+    [
+      activeOrganSubsystem,
+      anyGlbLoaded,
+      availableGlbs,
+      catalogById,
+      focusCamera,
+      markSelectionSource,
+      t,
+    ],
   );
 
   // IA → 3D: foca pin do Laboratório
@@ -1707,6 +1842,21 @@ export function App() {
         [systemId]: { ...layers[systemId], visible: nextVisible },
       };
 
+      if (systemId === 'skeletal') {
+        skeletalGhostRestoreRef.current = null;
+      } else if (systemId === 'organs' && !nextVisible && skeletalGhostRestoreRef.current) {
+        const { prevVisible, prevOpacity } = skeletalGhostRestoreRef.current;
+        skeletalGhostRestoreRef.current = null;
+        const otherVisibleCount = QUIZ_SYSTEMS.filter(
+          (s) => s !== 'skeletal' && nextLayers[s]?.visible,
+        ).length;
+        nextLayers.skeletal = {
+          ...nextLayers.skeletal,
+          visible: otherVisibleCount > 0 ? prevVisible : true,
+          opacity: prevOpacity,
+        };
+      }
+
       // Transparência inteligente automática para Músculos ao combinar camadas internas
       if (
         nextVisible &&
@@ -1775,6 +1925,7 @@ export function App() {
       autoEnabledMuscularRef.current = false;
     } else if (systemId === 'skeletal') {
       skeletalAutoDimmedRef.current = false;
+      skeletalGhostRestoreRef.current = null;
     }
     setLayers((prev) => ({
       ...prev,
@@ -1789,6 +1940,8 @@ export function App() {
     muscularAutoDimmedRef.current = false;
     skeletalAutoDimmedRef.current = false;
     autoEnabledMuscularRef.current = false;
+    skeletalGhostRestoreRef.current = null;
+    setActiveOrganSubsystem('all');
     setLayers(SECTION_PRESETS.bones);
     setActiveSection('bones');
     setActivatedSystems((prev) => (prev.skeletal ? prev : { ...prev, skeletal: true }));
@@ -1923,6 +2076,7 @@ export function App() {
           showLatinSubtitle={showLatinSubtitle}
           catalog={allCatalog}
           layers={layers}
+          activeOrganSubsystem={activeOrganSubsystem}
           visibleSystemsCount={visibleSystemsCount}
           opacityMenuOpen={layersPanelOpen}
           showFascia={showFascia}
@@ -1930,6 +2084,7 @@ export function App() {
           onChangeAppMode={handleChangeAppMode}
           onToggleSystem={handleToggleLayer}
           onIsolateSystem={handleIsolateSystem}
+          onSelectOrganSubsystem={handleSelectOrganSubsystem}
           onToggleOpacityMenu={handleToggleLayersPanel}
           onCloseOpacityMenu={() => setLayersPanelOpen(false)}
           onChangeLayerOpacity={handleChangeLayerOpacity}
@@ -1965,6 +2120,7 @@ export function App() {
         layers={layers}
         activatedSystems={activatedSystems}
         showFascia={showFascia}
+        activeOrganSubsystem={activeOrganSubsystem}
         showLandmarks={showLandmarks}
         landmarks={activeLandmarks}
         activeLandmarkId={activeLandmarkId}
@@ -1988,12 +2144,14 @@ export function App() {
         detachedOffsetsById={detachedOffsetsById}
         cutState={cutState}
         activeSectionPiece={activeLabSpecimen}
-        sectionGuideItems={activeLabGuideItems}
+        sectionGuideItems={sectionPreviewGuideItems}
         sectionActiveGroupId={effectiveLabActiveGroupId}
         sectionPinVisibilityMode={labPinVisibilityMode}
         hideSectionPinNames={false}
         revealedSectionPinIds={null}
         sectionGridMode={sectionGridMode}
+        sectionCalibrateMode={labCalibrateMode}
+        onSectionCalibrateCapture={handleLabCalibrateCapture}
         onSelect={handleCanvasSelect}
         onSelectSectionStructure={handleSelectLabPin}
         onSelectLandmark={handleSelectLandmark}
@@ -2060,6 +2218,20 @@ export function App() {
           onCloseSelection={handleCloseLabSelection}
           onOpenTutor={handleOpenLabTutor}
           onResetCamera={handleResetLabCamera}
+        />
+      )}
+
+      {labCalibrateMode && activeLabSpecimen && !cleanCaptureMode && (
+        <LabCalibrationBar
+          specimenId={activeLabSpecimen.id}
+          items={activeLabGuideItems}
+          selectedId={selectedId}
+          anatomyLanguage={anatomyLanguage}
+          captures={labCalibrationCaptures}
+          warning={labCalibrationWarning}
+          onDismissWarning={dismissLabCalibrationWarning}
+          getCanonicalPins={(id) => getLabSpecimenById(id)?.pins ?? []}
+          onUndo={handleLabCalibrateUndo}
         />
       )}
 

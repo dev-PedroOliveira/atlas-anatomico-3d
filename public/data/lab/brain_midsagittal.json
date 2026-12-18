@@ -13,14 +13,15 @@
         {
           "id": "sec:brain:aca",
           "system": "vascular",
+          "number": 1,
           "pin2d": [
             -0.14,
-            1.07
+            1.11
           ],
           "names": {
-            "pt": "Artéria Cerebral Anterior / Pericalosa",
-            "en": "Anterior Cerebral / Pericallosal Artery",
-            "la": "Arteria cerebri anterior"
+            "pt": "Artéria Pericalosa (ramo da ACA)",
+            "en": "Pericallosal Artery (branch of ACA)",
+            "la": "Arteria pericallosa"
           },
           "summary": {
             "pt": "Contorna o joelho e o tronco do corpo caloso na face medial do hemisfério.",
@@ -48,6 +49,7 @@
         {
           "id": "sec:brain:calcarine",
           "system": "nervous",
+          "number": 2,
           "pin2d": [
             0.24,
             0.92
@@ -79,6 +81,150 @@
             "pt": "Observe a posição do sulco calcarino na parte posterior do corte: se apenas o lábio superior (cúneo) for lesado, qual quadrante do campo visual é afetado?",
             "en": "Observe the position of the calcarine sulcus in the posterior part of the section: if only the superior bank (cuneus) is damaged, which quadrant of the visual field is affected?"
           }
+        },
+        {
+          "id": "sec:brain:callosomarginal",
+          "system": "vascular",
+          "number": 11,
+          "pin2d": [
+            -0.14,
+            1.18
+          ],
+          "names": {
+            "pt": "Artéria Calosomarginal",
+            "en": "Callosomarginal Artery",
+            "la": "Arteria callosomarginalis"
+          },
+          "summary": {
+            "pt": "Principal ramo cortical da artéria cerebral anterior, percorrendo o sulco do cíngulo sobre o giro do cíngulo.",
+            "en": "Major cortical branch of the anterior cerebral artery coursing along the cingulate sulcus above the cingulate gyrus."
+          },
+          "function": {
+            "pt": "Irriga o giro do cíngulo e a porção medial dos giros frontais superiores (incluindo córtex motor suplementar).",
+            "en": "Supplies the cingulate gyrus and medial superior frontal cortex, including the supplementary motor area."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Oclusão seletiva pode causar paresia contralateral do membro inferior e apraxia/abulia frontal.",
+              "Serve de referência angiográfica para deslocamento de linha média (herniação subfalcina)."
+            ],
+            "en": [
+              "Selective occlusion can cause contralateral lower-limb paresis and frontal abulia/apraxia.",
+              "Serves as an angiographic landmark for midline shift (subfalcine herniation)."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Compare o trajeto da artéria calosomarginal no sulco do cíngulo com a pericalosa logo abaixo: o que um desvio dessa artéria na angiografia sugere?",
+            "en": "Compare the course of the callosomarginal artery in the cingulate sulcus with the pericallosal artery below: what does a shift of this vessel on angiography suggest?"
+          }
+        },
+        {
+          "id": "sec:brain:pca_calcarine",
+          "system": "vascular",
+          "number": 12,
+          "pin2d": [
+            0.29,
+            0.89
+          ],
+          "names": {
+            "pt": "Ramo Calcarino (Artéria Cerebral Posterior)",
+            "en": "Calcarine Branch (Posterior Cerebral Artery)",
+            "la": "Ramus calcarinus (Arteria cerebri posterior)"
+          },
+          "summary": {
+            "pt": "Ramo terminal posterior da artéria cerebral posterior (ACP) que percorre a profundidade do sulco calcarino.",
+            "en": "Posterior terminal branch of the posterior cerebral artery (PCA) coursing along the calcarine sulcus."
+          },
+          "function": {
+            "pt": "Irriga diretamente o córtex visual primário (área 17 de Brodmann) no cúneo e giro lingual.",
+            "en": "Directly supplies the primary visual cortex (Brodmann area 17) in the cuneus and lingual gyrus."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Infarto isolado produz hemianopsia homônima contralateral frequentemente com preservação macular.",
+              "A preservação macular ocorre por dupla irrigação do polo occipital via ramos da artéria cerebral média."
+            ],
+            "en": [
+              "Isolated infarction causes contralateral homonymous hemianopia, often with macular sparing.",
+              "Macular sparing occurs due to collateral supply of the occipital pole from the middle cerebral artery."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Por que a oclusão do ramo calcarino da ACP costuma poupar a visão central (mácula) mesmo provocando hemianopsia contralateral?",
+            "en": "Why does occlusion of the calcarine branch of the PCA often spare central (macular) vision despite causing contralateral hemianopia?"
+          }
+        },
+        {
+          "id": "sec:brain:cingulate_gyrus",
+          "system": "nervous",
+          "number": 13,
+          "pin2d": [
+            0.04,
+            1.12
+          ],
+          "names": {
+            "pt": "Giro do Cíngulo",
+            "en": "Cingulate Gyrus",
+            "la": "Gyrus cinguli"
+          },
+          "summary": {
+            "pt": "Giro cortical em forma de arco na face medial do hemisfério, contornando imediatamente o corpo caloso.",
+            "en": "Arch-shaped cortical gyrus on the medial hemisphere immediately encircling the corpus callosum."
+          },
+          "function": {
+            "pt": "Componente central do sistema límbico; integra emoção, dor afetiva, atenção executiva e consolidação de memória (circuito de Papez).",
+            "en": "Core component of the limbic system; integrates emotion, affective pain processing, executive attention, and memory (Papez circuit)."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Lesões do cíngulo anterior associam-se a mutismo acinético, apatia e abulia.",
+              "Na herniação subfalcina, o giro do cíngulo é comprimido sob a foice do cérebro, podendo comprimir a ACA."
+            ],
+            "en": [
+              "Anterior cingulate lesions are associated with akinetic mutism, apathy, and abulia.",
+              "In subfalcine herniation, the cingulate gyrus herniates beneath the falx cerebri and may compress the ACA."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Observe a proximidade do giro do cíngulo com a artéria pericalosa e a foice do cérebro: qual tipo de herniação cerebral comprime esta estrutura?",
+            "en": "Note the proximity of the cingulate gyrus to the pericallosal artery and falx cerebri: which type of brain herniation compresses this structure?"
+          }
+        },
+        {
+          "id": "sec:brain:parieto_occipital_sulcus",
+          "system": "nervous",
+          "number": 14,
+          "pin2d": [
+            0.19,
+            1.05
+          ],
+          "names": {
+            "pt": "Sulco Parieto-occipital",
+            "en": "Parieto-occipital Sulcus",
+            "la": "Sulcus parietooccipitalis"
+          },
+          "summary": {
+            "pt": "Sulco profundo e oblíquo na face medial posterior que separa o pré-cúneo (lobo parietal) do cúneo (lobo occipital).",
+            "en": "Deep oblique sulcus on the posterior medial surface separating the precuneus (parietal lobe) from the cuneus (occipital lobe)."
+          },
+          "function": {
+            "pt": "Marco anatômico fundamental de divisão entre os lobos parietal e occipital, convergindo inferiormente com o sulco calcarino.",
+            "en": "Key anatomical boundary dividing the parietal and occipital lobes, converging inferiorly with the calcarine sulcus."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Referência primária em ressonância magnética sagital para delimitar lesões parietais de occipitais.",
+              "Forma com o sulco calcarino um 'Y' deitado que emoldura o cúneo (campo visual inferior)."
+            ],
+            "en": [
+              "Primary landmark on sagittal MRI to distinguish parietal from occipital lesions.",
+              "Forms a horizontal 'Y' with the calcarine sulcus framing the cuneus (inferior visual field)."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Localize o encontro do sulco parieto-occipital com o sulco calcarino: qual região cortical triangular fica delimitada entre os dois?",
+            "en": "Locate where the parieto-occipital sulcus meets the calcarine sulcus: which triangular cortical region lies between them?"
+          }
         }
       ]
     },
@@ -93,9 +239,10 @@
         {
           "id": "sec:brain:corpus_callosum",
           "system": "nervous",
+          "number": 3,
           "pin2d": [
             -0.04,
-            1.05
+            1.07
           ],
           "names": {
             "pt": "Corpo Caloso",
@@ -128,6 +275,7 @@
         {
           "id": "sec:brain:fornix",
           "system": "nervous",
+          "number": 4,
           "pin2d": [
             -0.02,
             0.99
@@ -159,6 +307,78 @@
             "pt": "Seguindo a curva do fórnix para baixo e para frente no corte mediano, a qual estrutura diencefálica ele leva as informações do hipocampo — e o que acontece com a memória se esse feixe for lesado?",
             "en": "Following the curve of the fornix inferiorly and anteriorly in the midsagittal section, to which diencephalic structure does it carry hippocampal output — and what happens to memory if this tract is damaged?"
           }
+        },
+        {
+          "id": "sec:brain:septum_pellucidum",
+          "system": "nervous",
+          "number": 15,
+          "pin2d": [
+            -0.11,
+            1.02
+          ],
+          "names": {
+            "pt": "Septo Pelúcido",
+            "en": "Septum Pellucidum",
+            "la": "Septum pellucidum"
+          },
+          "summary": {
+            "pt": "Fina membrana vertical translúcida estendida entre o corpo caloso (acima) e o fórnix (abaixo).",
+            "en": "Thin vertical translucent membrane stretching between the corpus callosum (superiorly) and fornix (inferiorly)."
+          },
+          "function": {
+            "pt": "Separa os cornos anteriores (frontais) dos ventrículos laterais direito e esquerdo na linha média.",
+            "en": "Separates the anterior (frontal) horns of the right and left lateral ventricles in the midline."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "A ausência do septo pelúcido ocorre na displasia septo-óptica (síndrome de de Morsier) e na holoprosencefalia.",
+              "O cavum do septo pelúcido é uma variante anatômica frequente observada em exames de neuroimagem."
+            ],
+            "en": [
+              "Absence of the septum pellucidum occurs in septo-optic dysplasia (de Morsier syndrome) and holoprosencephaly.",
+              "Cavum septi pellucidi is a common anatomical variant seen on neuroimaging."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Quais duas cavidades ventriculares ficam separadas na linha média pelo septo pelúcido?",
+            "en": "Which two ventricular cavities are separated in the midline by the septum pellucidum?"
+          }
+        },
+        {
+          "id": "sec:brain:anterior_commissure",
+          "system": "nervous",
+          "number": 16,
+          "pin2d": [
+            -0.1,
+            0.95
+          ],
+          "names": {
+            "pt": "Comissura Anterior",
+            "en": "Anterior Commissure",
+            "la": "Commissura anterior"
+          },
+          "summary": {
+            "pt": "Feixe compacto de fibras comissurais em corte oval logo à frente das colunas do fórnix e acima da lâmina terminal.",
+            "en": "Compact oval bundle of commissural fibers located immediately anterior to the columns of the fornix and superior to the lamina terminalis."
+          },
+          "function": {
+            "pt": "Conecta estruturas olfatórias e regiões anteriores dos lobos temporais entre os dois hemisférios.",
+            "en": "Interconnects olfactory structures and anterior temporal lobe regions across both hemispheres."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "A linha bicomissural (AC-PC, entre comissura anterior e posterior) é a referência padrão em estereotaxia e neurocirurgia funcional.",
+              "Forma parte da parede anterior do 3º ventrículo."
+            ],
+            "en": [
+              "The AC-PC line (between anterior and posterior commissures) is the standard reference plane in stereotactic and functional neurosurgery.",
+              "Forms part of the anterior wall of the third ventricle."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Por que a linha traçada entre a comissura anterior e a comissura posterior (linha AC-PC) é tão usada em neurocirurgia estereotáxica?",
+            "en": "Why is the line drawn between the anterior and posterior commissures (AC-PC line) widely used in stereotactic neurosurgery?"
+          }
         }
       ]
     },
@@ -173,9 +393,10 @@
         {
           "id": "sec:brain:thalamus",
           "system": "nervous",
+          "number": 5,
           "pin2d": [
-            -0.01,
-            0.93
+            -0.03,
+            0.95
           ],
           "names": {
             "pt": "Tálamo e Aderência Intertalâmica",
@@ -208,6 +429,7 @@
         {
           "id": "sec:brain:fourth_ventricle",
           "system": "nervous",
+          "number": 6,
           "pin2d": [
             0.05,
             0.78
@@ -239,6 +461,150 @@
             "pt": "Observe a cavidade triangular entre a ponte e o cerebelo: por quais três aberturas o líquor sai deste ventrículo para banhar o encéfalo e a medula?",
             "en": "Observe the triangular cavity between the pons and cerebellum: through which three apertures does CSF exit this ventricle to bathe the brain and spinal cord?"
           }
+        },
+        {
+          "id": "sec:brain:hypothalamus",
+          "system": "nervous",
+          "number": 17,
+          "pin2d": [
+            -0.09,
+            0.91
+          ],
+          "names": {
+            "pt": "Hipotálamo",
+            "en": "Hypothalamus",
+            "la": "Hypothalamus"
+          },
+          "summary": {
+            "pt": "Região diencefálica inferior ao sulco hipotalâmico, formando a parede ântero-inferior e o assoalho do 3º ventrículo.",
+            "en": "Diencephalic region inferior to the hypothalamic sulcus forming the anteroinferior wall and floor of the third ventricle."
+          },
+          "function": {
+            "pt": "Centro integrador da homeostase: regula temperatura, fome, sede, ciclo circadiano, sistema nervoso autônomo e eixo hipotálamo-hipófise.",
+            "en": "Master homeostatic center regulating body temperature, hunger, thirst, circadian rhythms, autonomic output, and the hypothalamic-pituitary axis."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Lesões hipotalâmicas podem causar diabetes insípido central, distúrbios termorregulatórios e hiperfagia.",
+              "Conecta-se à hipófise pelo infundíbulo (haste hipofisária)."
+            ],
+            "en": [
+              "Hypothalamic lesions can cause central diabetes insipidus, thermoregulatory dysfunction, and hyperphagia.",
+              "Connects to the pituitary gland via the infundibulum (pituitary stalk)."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Observe a posição do hipotálamo logo abaixo do tálamo e acima da hipófise: por qual estrutura ele envia seus hormônios e sinais à glândula hipófise?",
+            "en": "Observe the hypothalamus just below the thalamus and above the pituitary: through which structure does it communicate with the pituitary gland?"
+          }
+        },
+        {
+          "id": "sec:brain:optic_chiasm",
+          "system": "nervous",
+          "number": 18,
+          "pin2d": [
+            -0.14,
+            0.88
+          ],
+          "names": {
+            "pt": "Quiasma Óptico",
+            "en": "Optic Chiasm",
+            "la": "Chiasma opticum"
+          },
+          "summary": {
+            "pt": "Estrutura branca em 'X' na base anterior do hipotálamo, imediatamente acima da sela turca e da hipófise.",
+            "en": "X-shaped white matter structure at the anterior base of the hypothalamus, directly superior to the sella turcica and pituitary gland."
+          },
+          "function": {
+            "pt": "Local de decussação parcial das fibras da via visual: cruzam as fibras das hemirretinas nasais, enquanto as temporais seguem ipsilaterais.",
+            "en": "Site of partial decussation of visual fibers: nasal hemiretinal fibers cross to the contralateral optic tract, while temporal fibers remain ipsilateral."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Compressão mediana por macroadenoma de hipófise provoca hemianopsia bitemporal (perda dos campos visuais temporais).",
+              "Localiza-se no assoalho anterior do 3º ventrículo (recesso óptico)."
+            ],
+            "en": [
+              "Midline compression by a pituitary macroadenoma causes bitemporal hemianopia (loss of both temporal visual fields).",
+              "Lies along the anterior floor of the third ventricle (optic recess)."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Como o quiasma óptico repousa logo acima da hipófise, qual déficit de campo visual clássico surge quando um tumor hipofisário cresce para cima?",
+            "en": "Since the optic chiasm rests directly above the pituitary gland, which classic visual field defect arises when a pituitary tumor expands superiorly?"
+          }
+        },
+        {
+          "id": "sec:brain:pituitary",
+          "system": "organs",
+          "number": 19,
+          "pin2d": [
+            -0.12,
+            0.8
+          ],
+          "names": {
+            "pt": "Hipófise (Glândula Pituitária)",
+            "en": "Pituitary Gland (Hypophysis)",
+            "la": "Hypophysis"
+          },
+          "summary": {
+            "pt": "Glândula endócrina arredondada alojada na sela turca do osso esfenoide, suspensa ao hipotálamo pelo infundíbulo.",
+            "en": "Rounded endocrine gland seated in the sella turcica of the sphenoid bone, suspended from the hypothalamus by the infundibulum."
+          },
+          "function": {
+            "pt": "Divide-se em adeno-hipófise (secreta GH, ACTH, TSH, FSH, LH, prolactina) e neuro-hipófise (libera ADH e ocitocina produzidos no hipotálamo).",
+            "en": "Divided into anterior pituitary (secretes GH, ACTH, TSH, FSH, LH, prolactin) and posterior pituitary (releases hypothalamic ADH and oxytocin)."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Adenomas hipofisários podem causar síndromes hormonais (ex.: acromegalia, Cushing, hiperprolactinemia) e compressão do quiasma óptico.",
+              "Abordada cirurgicamente pela via endoscópica transesfenoidal através do seio esfenoidal."
+            ],
+            "en": [
+              "Pituitary adenomas can cause endocrine syndromes (e.g., acromegaly, Cushing disease, hyperprolactinemia) and optic chiasm compression.",
+              "Surgically accessed via the endoscopic endonasal transsphenoidal route through the sphenoid sinus."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Diferencie a origem dos hormônios da adeno-hipófise e da neuro-hipófise: qual das duas apenas armazena e libera hormônios sintetizados no hipotálamo?",
+            "en": "Distinguish the origin of anterior vs. posterior pituitary hormones: which lobe merely stores and releases hormones synthesized in the hypothalamus?"
+          }
+        },
+        {
+          "id": "sec:brain:pineal",
+          "system": "organs",
+          "number": 20,
+          "pin2d": [
+            0.035,
+            0.925
+          ],
+          "names": {
+            "pt": "Glândula Pineal",
+            "en": "Pineal Gland",
+            "la": "Glandula pinealis"
+          },
+          "summary": {
+            "pt": "Pequeno corpo neuroendócrino mediano situado sob o esplênio do corpo caloso e imediatamente acima dos colículos superiores.",
+            "en": "Small midline neuroendocrine body located beneath the splenium of the corpus callosum and immediately superior to the superior colliculi."
+          },
+          "function": {
+            "pt": "Secreta melatonina em resposta à ausência de luz, sincronizando o ritmo circadiano e o ciclo sono-vigília.",
+            "en": "Secretes melatonin in response to darkness, synchronizing circadian rhythms and the sleep-wake cycle."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Calcificação fisiológica em adultos serve de marcador de linha média em tomografias de crânio.",
+              "Tumores pineais comprimem o aqueduto cerebral (hidrocefalia) e os colículos superiores (síndrome de Parinaud — paralisia do olhar para cima)."
+            ],
+            "en": [
+              "Physiological calcification in adults serves as a midline marker on head CT scans.",
+              "Pineal tumors compress the cerebral aqueduct (hydrocephalus) and superior colliculi (Parinaud syndrome — upward gaze palsy)."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Repare na vizinhança imediata da glândula pineal com o teto do mesencéfalo: por que tumores pineais causam dificuldade de olhar para cima?",
+            "en": "Note the immediate proximity of the pineal gland to the midbrain tectum: why do pineal tumors impair upward gaze?"
+          }
         }
       ]
     },
@@ -253,6 +619,7 @@
         {
           "id": "sec:brain:midbrain",
           "system": "nervous",
+          "number": 7,
           "pin2d": [
             0.01,
             0.85
@@ -288,6 +655,7 @@
         {
           "id": "sec:brain:pons",
           "system": "nervous",
+          "number": 8,
           "pin2d": [
             -0.03,
             0.77
@@ -323,6 +691,7 @@
         {
           "id": "sec:brain:medulla",
           "system": "nervous",
+          "number": 9,
           "pin2d": [
             0.03,
             0.65
@@ -358,6 +727,7 @@
         {
           "id": "sec:brain:cerebellum",
           "system": "nervous",
+          "number": 10,
           "pin2d": [
             0.14,
             0.75

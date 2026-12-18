@@ -1,0 +1,622 @@
+{
+  "specimenId": "heart_4chamber",
+  "version": 2,
+  "groups": [
+    {
+      "id": "chambers",
+      "title": {
+        "pt": "Câmaras Cardíacas",
+        "en": "Cardiac Chambers",
+        "la": "Camerae Cordis"
+      },
+      "items": [
+        {
+          "id": "sec:heart:ra",
+          "system": "vascular",
+          "number": 1,
+          "pin2d": [
+            -0.155,
+            0.945
+          ],
+          "names": {
+            "pt": "Átrio Direito",
+            "en": "Right Atrium",
+            "la": "Atrium dextrum"
+          },
+          "summary": {
+            "pt": "Câmara superior direita de parede fina, com aurícula trabeculada (músculos pectíneos) e seio venoso liso.",
+            "en": "Thin-walled right upper chamber featuring a trabeculated auricle (pectinate muscles) and smooth sinus venarum."
+          },
+          "function": {
+            "pt": "Recebe sangue venoso sistêmico das veias cavas superior e inferior e do seio coronário, direcionando-o ao ventrículo direito.",
+            "en": "Receives systemic venous blood from the superior and inferior venae cavae and coronary sinus, directing it to the right ventricle."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Dilatação atrial direita ocorre em hipertensão pulmonar, insuficiência tricúspide e sobrecarga de volume.",
+              "Abriga o nó sinoatrial (marcapasso natural) na junção com a veia cava superior."
+            ],
+            "en": [
+              "Right atrial enlargement occurs in pulmonary hypertension, tricuspid regurgitation, and volume overload.",
+              "Houses the sinoatrial (SA) node near the superior vena cava junction."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Quais três grandes fontes de retorno venoso desembocam diretamente no átrio direito?",
+            "en": "Which three major venous sources drain directly into the right atrium?"
+          }
+        },
+        {
+          "id": "sec:heart:rv",
+          "system": "vascular",
+          "number": 2,
+          "pin2d": [
+            0.052,
+            1.134
+          ],
+          "names": {
+            "pt": "Ventrículo Direito",
+            "en": "Right Ventricle",
+            "la": "Ventriculus dexter"
+          },
+          "summary": {
+            "pt": "Câmara em meia-lua de parede muscular relativamente fina, situada anteriormente e à direita do septo interventricular.",
+            "en": "Crescent-shaped chamber with a relatively thin muscular wall located anterior and right of the interventricular septum."
+          },
+          "function": {
+            "pt": "Bombeia sangue venoso à baixa pressão para a circulação pulmonar através da valva e tronco pulmonares.",
+            "en": "Pumps deoxygenated blood at low pressure into the pulmonary circulation via the pulmonary valve and trunk."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Sobrecarga aguda de pressão (ex.: tromboembolismo pulmonar maciço) causa dilatação do VD e abaulamento do septo para o VE.",
+              "Apresenta a trabécula septomarginal (banda moderadora), que conduz o ramo direito do feixe de His."
+            ],
+            "en": [
+              "Acute pressure overload (e.g., massive pulmonary embolism) causes RV dilation and septal flattening toward the LV.",
+              "Contains the septomarginal trabecula (moderator band), carrying the right bundle branch."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Por que a parede do ventrículo direito é cerca de três vezes mais fina que a do ventrículo esquerdo?",
+            "en": "Why is the right ventricular wall roughly three times thinner than the left ventricular wall?"
+          }
+        },
+        {
+          "id": "sec:heart:la",
+          "system": "vascular",
+          "number": 3,
+          "pin2d": [
+            -0.086,
+            0.739
+          ],
+          "names": {
+            "pt": "Átrio Esquerdo",
+            "en": "Left Atrium",
+            "la": "Atrium sinistrum"
+          },
+          "summary": {
+            "pt": "Câmara posterior de parede predominantemente lisa que forma a maior parte da base do coração.",
+            "en": "Posterior chamber with a predominantly smooth wall forming most of the base of the heart."
+          },
+          "function": {
+            "pt": "Recebe sangue oxigenado dos pulmões pelas quatro veias pulmonares e o impulsiona ao ventrículo esquerdo através da valva mitral.",
+            "en": "Receives oxygenated blood from the lungs via the four pulmonary veins and empties into the left ventricle through the mitral valve."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Na fibrilação atrial, a estase na aurícula esquerda é a principal fonte de trombos cardioembólicos (AVC).",
+              "Sua proximidade posterior com o esôfago explica disfagia em grandes dilatações atriais e viabiliza a ecocardiografia transesofágica."
+            ],
+            "en": [
+              "In atrial fibrillation, stasis in the left atrial appendage is the leading source of cardioembolic stroke.",
+              "Its posterior relationship with the esophagus explains dysphagia in severe dilation and enables transesophageal echocardiography."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Por que a ecocardiografia transesofágica oferece imagem tão nítida do átrio esquerdo e da valva mitral?",
+            "en": "Why does transesophageal echocardiography provide such a clear view of the left atrium and mitral valve?"
+          }
+        },
+        {
+          "id": "sec:heart:lv",
+          "system": "vascular",
+          "number": 4,
+          "pin2d": [
+            0.178,
+            0.977
+          ],
+          "names": {
+            "pt": "Ventrículo Esquerdo",
+            "en": "Left Ventricle",
+            "la": "Ventriculus sinister"
+          },
+          "summary": {
+            "pt": "Câmara cônica de parede muscular espessa e cavidade circular em corte transversal, formando o ápice cardíaco.",
+            "en": "Conical chamber with a thick muscular wall and circular cross-section forming the cardiac apex."
+          },
+          "function": {
+            "pt": "Bombeia sangue oxigenado em alta pressão para toda a circulação sistêmica através da valva aórtica e aorta.",
+            "en": "Pumps oxygenated blood at high pressure into the systemic circulation via the aortic valve and aorta."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Hipertensão arterial sistêmica e estenose aórtica induzem hipertrofia concêntrica do VE.",
+              "A fração de ejeção do VE (FEVE) é o principal parâmetro ecocardiográfico da função sistólica."
+            ],
+            "en": [
+              "Systemic hypertension and aortic stenosis induce concentric LV hypertrophy.",
+              "Left ventricular ejection fraction (LVEF) is the primary echocardiographic index of systolic function."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Observe o formato cônico e a espessura do ventrículo esquerdo: como sua sobrecarga crônica de pressão altera a espessura da parede?",
+            "en": "Observe the conical shape and wall thickness of the left ventricle: how does chronic pressure overload remodel its wall?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "septa_valves",
+      "title": {
+        "pt": "Septos & Valvas AV",
+        "en": "Septa & AV Valves",
+        "la": "Septa et Valvae Atrioventriculares"
+      },
+      "items": [
+        {
+          "id": "sec:heart:interventricular_septum",
+          "system": "vascular",
+          "number": 5,
+          "pin2d": [
+            0.082,
+            1.043
+          ],
+          "names": {
+            "pt": "Septo Interventricular",
+            "en": "Interventricular Septum",
+            "la": "Septum interventriculare"
+          },
+          "summary": {
+            "pt": "Parede oblíqua robusta (porção muscular espessa e porção membranosa superior fina) que separa os ventrículos direito e esquerdo.",
+            "en": "Robust oblique wall (thick muscular part and thin superior membranous part) separating the right and left ventricles."
+          },
+          "function": {
+            "pt": "Impede a mistura entre sangue venoso e arterial, participa da contração ventricular e abriga o feixe de His e seus ramos.",
+            "en": "Prevents mixing of venous and arterial blood, contributes to ventricular contraction, and houses the bundle of His and its branches."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "A comunicação interventricular (CIV) ocorre mais frequentemente na porção membranosa do septo.",
+              "Os 2/3 anteriores são irrigados pela artéria descendente anterior (ADA) e o 1/3 posterior pela descendente posterior."
+            ],
+            "en": [
+              "Ventricular septal defect (VSD) most commonly involves the membranous septum.",
+              "The anterior two-thirds are supplied by the LAD artery and the posterior one-third by the PDA."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Qual artéria coronária irriga a maior parte (2/3 anteriores) do septo interventricular?",
+            "en": "Which coronary artery supplies the anterior two-thirds of the interventricular septum?"
+          }
+        },
+        {
+          "id": "sec:heart:interatrial_septum",
+          "system": "vascular",
+          "number": 6,
+          "pin2d": [
+            -0.107,
+            0.879
+          ],
+          "names": {
+            "pt": "Septo Interatrial",
+            "en": "Interatrial Septum",
+            "la": "Septum interatriale"
+          },
+          "summary": {
+            "pt": "Fina parede muscular e fibrosa entre os átrios direito e esquerdo, contendo a fossa oval (remanescente do forame oval fetal).",
+            "en": "Thin fibromuscular wall separating the right and left atria, containing the fossa ovalis (remnant of the fetal foramen ovale)."
+          },
+          "function": {
+            "pt": "Separa as pressões e fluxos dos átrios direito e esquerdo após o fechamento fisiológico do forame oval ao nascimento.",
+            "en": "Separates right and left atrial pressures and flows after physiological closure of the foramen ovale at birth."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "A persistência do forame oval (FOP) pode permitir embolia paradoxal da circulação venosa para a arterial.",
+              "A comunicação interatrial (CIA) tipo ostium secundum localiza-se na região da fossa oval."
+            ],
+            "en": [
+              "A patent foramen ovale (PFO) can allow paradoxical embolism from the venous to the arterial circulation.",
+              "Ostium secundum atrial septal defect (ASD) occurs at the fossa ovalis."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Qual estrutura embrionária do septo interatrial permitia a passagem de sangue do átrio direito para o esquerdo na circulação fetal?",
+            "en": "Which embryological structure in the interatrial septum shunted blood from the right atrium to the left atrium in fetal life?"
+          }
+        },
+        {
+          "id": "sec:heart:tricuspid_valve",
+          "system": "vascular",
+          "number": 7,
+          "pin2d": [
+            -0.074,
+            1.023
+          ],
+          "names": {
+            "pt": "Valva Tricúspide",
+            "en": "Tricuspid Valve",
+            "la": "Valva atrioventricularis dextra"
+          },
+          "summary": {
+            "pt": "Valva atrioventricular direita formada por três cúspides (anterior, posterior e septal) ancoradas por cordas tendíneas ao VD.",
+            "en": "Right atrioventricular valve composed of three leaflets (anterior, posterior, and septal) tethered by chordae tendineae to the RV."
+          },
+          "function": {
+            "pt": "Abre na diástole para enchimento do VD e fecha na sístole impedindo refluxo de sangue ao átrio direito.",
+            "en": "Opens in diastole for RV filling and closes in systole to prevent regurgitation into the right atrium."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "A inserção septal da valva tricúspide é ligeiramente mais apical que a da valva mitral — marco clássico para identificar o VD no eco.",
+              "Endocardite infecciosa da valva tricúspide é classicamente associada ao uso de drogas intravenosas."
+            ],
+            "en": [
+              "The septal leaflet inserts slightly more apically than the mitral valve — a key echocardiographic landmark to identify the RV.",
+              "Tricuspid infective endocarditis is classically associated with intravenous drug use."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Como a posição de inserção septal das valvas tricúspide e mitral ajuda a diferenciar VD de VE na ecocardiografia?",
+            "en": "How does the septal insertion offset between the tricuspid and mitral valves help distinguish the RV from the LV on echocardiography?"
+          }
+        },
+        {
+          "id": "sec:heart:mitral_valve",
+          "system": "vascular",
+          "number": 8,
+          "pin2d": [
+            -0.008,
+            0.85
+          ],
+          "names": {
+            "pt": "Valva Mitral (Bicúspide)",
+            "en": "Mitral (Bicuspid) Valve",
+            "la": "Valva atrioventricularis sinistra"
+          },
+          "summary": {
+            "pt": "Valva atrioventricular esquerda composta por duas cúspides robustas (anterior e posterior) conectadas aos músculos papilares do VE.",
+            "en": "Left atrioventricular valve composed of two robust leaflets (anterior and posterior) tethered to the LV papillary muscles."
+          },
+          "function": {
+            "pt": "Permite o enchimento diastólico do VE e suporta altas pressões sistólicas sem regurgitação ao átrio esquerdo.",
+            "en": "Allows diastolic LV filling and withstands high systolic pressures without regurgitation into the left atrium."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "A febre reumática é a principal causa mundial de estenose mitral (fusão comissural).",
+              "O prolapso da valva mitral ou ruptura de corda tendínea causa insuficiência mitral com sopro holossistólico em foco mitral."
+            ],
+            "en": [
+              "Rheumatic fever is the leading global cause of mitral stenosis (commissural fusion).",
+              "Mitral valve prolapse or chordal rupture produces mitral regurgitation with a holosystolic murmur at the apex."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Em qual foco auscultatório do precórdio o sopro da valva mitral é melhor ouvido?",
+            "en": "At which precordial auscultation site is a mitral valve murmur best heard?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "myocardium_interior",
+      "title": {
+        "pt": "Miocárdio & Interior",
+        "en": "Myocardium & Interior",
+        "la": "Myocardium et Structurae Internae"
+      },
+      "items": [
+        {
+          "id": "sec:heart:lv_myocardium",
+          "system": "muscular",
+          "number": 9,
+          "pin2d": [
+            0.238,
+            0.87
+          ],
+          "names": {
+            "pt": "Miocárdio do Ventrículo Esquerdo",
+            "en": "Left Ventricular Myocardium",
+            "la": "Myocardium ventriculi sinistri"
+          },
+          "summary": {
+            "pt": "Camada muscular estriada cardíaca espessa (8–12 mm) que compõe a parede livre do ventrículo esquerdo.",
+            "en": "Thick cardiac striated muscle layer (8–12 mm) forming the free wall of the left ventricle."
+          },
+          "function": {
+            "pt": "Gera a força contrátil necessária para vencer a resistência vascular sistêmica e manter o débito cardíaco.",
+            "en": "Generates the contractile force required to overcome systemic vascular resistance and maintain cardiac output."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "A região subendocárdica é a mais vulnerável à isquemia no infarto agudo do miocárdio.",
+              "A perfusão coronariana do VE ocorre predominantemente durante a diástole."
+            ],
+            "en": [
+              "The subendocardium is the layer most vulnerable to ischemia during acute myocardial infarction.",
+              "Left ventricular coronary perfusion occurs predominantly during diastole."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Por que a camada subendocárdica do ventrículo esquerdo é a primeira a sofrer necrose quando há obstrução coronariana?",
+            "en": "Why is the subendocardial layer of the left ventricle the first to undergo necrosis during coronary occlusion?"
+          }
+        },
+        {
+          "id": "sec:heart:rv_wall",
+          "system": "muscular",
+          "number": 10,
+          "pin2d": [
+            0.037,
+            1.186
+          ],
+          "names": {
+            "pt": "Parede Livre do Ventrículo Direito",
+            "en": "Right Ventricular Free Wall",
+            "la": "Paries ventriculi dextri"
+          },
+          "summary": {
+            "pt": "Parede miocárdica anterior relativamente delgada (3–5 mm) que recobre a cavidade do ventrículo direito.",
+            "en": "Relatively thin anterior myocardial wall (3–5 mm) enclosing the right ventricular cavity."
+          },
+          "function": {
+            "pt": "Contrai-se de forma complacente contra a baixa resistência da circulação pulmonar.",
+            "en": "Contracts compliantly against the low resistance of the pulmonary circulation."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "No plano subcostal de 4 câmaras, a parede livre do VD fica imediatamente adjacente ao fígado e ao transdutor.",
+              "Infarto de VD (oclusão proximal da coronária direita) causa hipotensão sensível a volume e turgência jugular com pulmões limpos."
+            ],
+            "en": [
+              "In the subcostal 4-chamber view, the RV free wall lies immediately adjacent to the liver and transducer.",
+              "RV infarction (proximal RCA occlusion) presents with preload-dependent hypotension, JVD, and clear lungs."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Qual artéria coronária irriga predominantemente a parede livre do ventrículo direito?",
+            "en": "Which coronary artery predominantly supplies the right ventricular free wall?"
+          }
+        },
+        {
+          "id": "sec:heart:papillary_muscles",
+          "system": "muscular",
+          "number": 11,
+          "pin2d": [
+            0.201,
+            0.921
+          ],
+          "names": {
+            "pt": "Músculos Papilares (VE)",
+            "en": "Papillary Muscles (LV)",
+            "la": "Musculi papillares"
+          },
+          "summary": {
+            "pt": "Projeções musculares cônicas (anterolateral e posteromedial no VE) que se projetam da parede ventricular para a cavidade.",
+            "en": "Conical muscular projections (anterolateral and posteromedial in the LV) extending from the ventricular wall into the lumen."
+          },
+          "function": {
+            "pt": "Contraem-se no início da sístole para tensionar as cordas tendíneas e impedir a eversão (prolapso) das cúspides valvares para o átrio.",
+            "en": "Contract early in systole to tense the chordae tendineae and prevent eversion (prolapse) of the valve leaflets into the atrium."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "O músculo papilar posteromedial tem irrigação única (geralmente artéria descendente posterior), sendo muito mais propenso à ruptura pós-IAM que o anterolateral (dupla irrigação).",
+              "A ruptura de músculo papilar provoca insuficiência mitral aguda grave e edema agudo de pulmão."
+            ],
+            "en": [
+              "The posteromedial papillary muscle has a single blood supply (usually PDA), making it far more prone to post-MI rupture than the dual-supplied anterolateral muscle.",
+              "Papillary muscle rupture causes severe acute mitral regurgitation and flash pulmonary edema."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Por que o músculo papilar posteromedial rompe com muito mais frequência após um infarto do que o anterolateral?",
+            "en": "Why does the posteromedial papillary muscle rupture far more often after myocardial infarction than the anterolateral muscle?"
+          }
+        },
+        {
+          "id": "sec:heart:chordae_tendineae",
+          "system": "muscular",
+          "number": 12,
+          "pin2d": [
+            0.095,
+            0.877
+          ],
+          "names": {
+            "pt": "Cordas Tendíneas",
+            "en": "Chordae Tendineae",
+            "la": "Chordae tendineae"
+          },
+          "summary": {
+            "pt": "Cordões fibrosos colágenos esbranquiçados que conectam os ápices dos músculos papilares às margens livres das valvas AV.",
+            "en": "Whitish fibrous collagenous cords linking the tips of the papillary muscles to the free margins of the AV valve leaflets."
+          },
+          "function": {
+            "pt": "Atuam como cabos de sustentação que mantêm as cúspides coaptadas e fechadas durante a alta pressão da sístole ventricular.",
+            "en": "Act as tethering cords keeping the valve leaflets tightly coapted during high-pressure ventricular systole."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "A ruptura degenerativa ou isquêmica de cordas tendíneas gera 'flail leaflet' (cúspide solta) com regurgitação mitral aguda.",
+              "Não abrem nem fecham a valva ativamente — apenas impedem sua inversão para o átrio."
+            ],
+            "en": [
+              "Degenerative or ischemic rupture of chordae tendineae causes a flail leaflet with acute mitral regurgitation.",
+              "They do not actively open or close the valve — they solely prevent leaflet eversion into the atrium."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "O que acontece com a cúspide valvar durante a sístole se uma corda tendínea se romper?",
+            "en": "What happens to the valve leaflet during systole if a chorda tendinea ruptures?"
+          }
+        },
+        {
+          "id": "sec:heart:apex",
+          "system": "vascular",
+          "number": 13,
+          "pin2d": [
+            0.268,
+            1.111
+          ],
+          "names": {
+            "pt": "Ápice Cardíaco",
+            "en": "Cardiac Apex",
+            "la": "Apex cordis"
+          },
+          "summary": {
+            "pt": "Extremidade cônica inferolateral do coração formada exclusivamente pelo ventrículo esquerdo.",
+            "en": "Inferolateral conical tip of the heart formed exclusively by the left ventricle."
+          },
+          "function": {
+            "pt": "Marca o ponto de convergência das fibras miocárdicas helicoidais responsáveis pela torção sistólica do VE.",
+            "en": "Marks the convergence of helical myocardial fibers driving systolic left ventricular twist."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Projeta-se no 5º espaço intercostal esquerdo na linha hemiclavicular (ictus cordis).",
+              "Desvio lateral/inferior do ictus sugere cardiomegalia ou dilatação do ventrículo esquerdo."
+            ],
+            "en": [
+              "Projects to the 5th left intercostal space at the midclavicular line (point of maximal impulse / PMI).",
+              "Lateral or inferior displacement of the PMI suggests cardiomegaly or LV dilation."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Em qual espaço intercostal e linha anatômica palpamos normalmente o ictus cordis (ápice cardíaco) no exame físico?",
+            "en": "In which intercostal space and anatomical line is the normal point of maximal impulse (cardiac apex) palpated?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "associated_vessels",
+      "title": {
+        "pt": "Vasos no Plano",
+        "en": "Vessels in Plane",
+        "la": "Vasa in Plano"
+      },
+      "items": [
+        {
+          "id": "sec:heart:pulmonary_veins",
+          "system": "vascular",
+          "number": 14,
+          "pin2d": [
+            0.11,
+            0.691
+          ],
+          "names": {
+            "pt": "Veias Pulmonares (Desembocadura)",
+            "en": "Pulmonary Veins (Ostium)",
+            "la": "Venae pulmonales"
+          },
+          "summary": {
+            "pt": "Coto venoso na parede posterior do átrio esquerdo por onde chega o sangue arterializado proveniente dos pulmões.",
+            "en": "Venous inflow along the posterior left atrial wall carrying oxygenated blood from the lungs."
+          },
+          "function": {
+            "pt": "Conduzem sangue oxigenado dos capilares pulmonares diretamente ao átrio esquerdo (únicas veias adultas com sangue arterial).",
+            "en": "Conduct oxygenated blood from the pulmonary capillaries directly to the left atrium (the only adult veins carrying oxygenated blood)."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Focos ectópicos na junção das veias pulmonares com o AE são o principal gatilho da fibrilação atrial (alvo de ablação por cateter).",
+              "Não possuem valvas em sua entrada no átrio esquerdo."
+            ],
+            "en": [
+              "Ectopic foci at the pulmonary vein–left atrial junction are the primary trigger of atrial fibrillation (target of catheter ablation).",
+              "They lack valves at their entry into the left atrium."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Por que o isolamento elétrico dos óstios das veias pulmonares é o principal procedimento de ablação na fibrilação atrial?",
+            "en": "Why is electrical isolation of the pulmonary vein ostia the primary ablation procedure for atrial fibrillation?"
+          }
+        },
+        {
+          "id": "sec:heart:coronary_sinus",
+          "system": "vascular",
+          "number": 15,
+          "pin2d": [
+            0.117,
+            0.747
+          ],
+          "names": {
+            "pt": "Seio Coronário (Sulco AV Posterior)",
+            "en": "Coronary Sinus (Posterior AV Groove)",
+            "la": "Sinus coronarius"
+          },
+          "summary": {
+            "pt": "Principal coletor venoso do miocárdio visto em corte no sulco atrioventricular posterior, entre o átrio e o ventrículo esquerdos.",
+            "en": "Primary venous collector of the myocardium seen in cross-section within the posterior atrioventricular groove between the LA and LV."
+          },
+          "function": {
+            "pt": "Drena a maior parte do sangue venoso do miocárdio diretamente para o átrio direito.",
+            "en": "Drains most of the venous blood from the myocardium directly into the right atrium."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Dilatação do seio coronário no ecocardiograma sugere persistência da veia cava superior esquerda.",
+              "Serve de via de acesso para posicionamento de eletrodo ventricular esquerdo na terapia de ressincronização cardíaca."
+            ],
+            "en": [
+              "A dilated coronary sinus on echocardiography suggests a persistent left superior vena cava.",
+              "Provides venous access for left ventricular lead placement in cardiac resynchronization therapy."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Em qual câmara cardíaca o seio coronário desemboca para devolver o sangue venoso do próprio miocárdio?",
+            "en": "Into which cardiac chamber does the coronary sinus empty to return venous blood from the myocardium?"
+          }
+        },
+        {
+          "id": "sec:heart:descending_aorta",
+          "system": "vascular",
+          "number": 16,
+          "pin2d": [
+            -0.095,
+            0.628
+          ],
+          "names": {
+            "pt": "Aorta Torácica Descendente",
+            "en": "Descending Thoracic Aorta",
+            "la": "Aorta thoracica descendens"
+          },
+          "summary": {
+            "pt": "Grande vaso arterial seccionado imediatamente posterior ao átrio esquerdo no mediastino posterior.",
+            "en": "Large arterial vessel seen in cross-section immediately posterior to the left atrium in the posterior mediastinum."
+          },
+          "function": {
+            "pt": "Conduz sangue arterial do arco aórtico através do tórax para irrigar parede torácica, vísceras mediastinais e toda a metade inferior do corpo.",
+            "en": "Conducts arterial blood from the aortic arch through the thorax to supply the chest wall, mediastinal organs, and lower body."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Na ecocardiografia, a aorta descendente atrás do AE é o marco para diferenciar derrame pericárdico (anterior à aorta) de derrame pleural (posterior à aorta).",
+              "Sítio clássico de dissecção aórtica tipo B de Stanford."
+            ],
+            "en": [
+              "On echocardiography, the descending aorta posterior to the LA differentiates pericardial effusion (anterior to aorta) from pleural effusion (posterior to aorta).",
+              "Classic site of Stanford type B aortic dissection."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Na ecocardiografia, como a posição da aorta descendente atrás do átrio esquerdo ajuda a diferenciar derrame pericárdico de derrame pleural?",
+            "en": "On echocardiography, how does the descending aorta behind the left atrium help distinguish pericardial from pleural effusion?"
+          }
+        }
+      ]
+    }
+  ]
+}

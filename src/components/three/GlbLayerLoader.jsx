@@ -1,4 +1,4 @@
-import { Html, useGLTF } from '@react-three/drei';
+import { useGLTF } from '@react-three/drei';
 import { useFrame, useThree } from '@react-three/fiber';
 import { Component, Suspense, useCallback, useEffect, useMemo, useRef } from 'react';
 import * as THREE from 'three';
@@ -10,6 +10,7 @@ import {
 import { isPosteriorStructure } from '../../utils/camera';
 import { isPointClipped } from '../../utils/cutPlane';
 import { computeSystemExplodeOffsets } from '../../utils/explode';
+import { isOrganPartInSubsystem } from '../../utils/organSubsystems';
 import { isFasciaOrBursa, resolveDynamicAnatomyEntry } from '../../utils/zAnatomyCatalog';
 import { disposeMaterialPool } from '../../utils/webglLifecycle';
 import { sharedGltfCache } from './gltfCache';
@@ -90,6 +91,7 @@ function GlbScene({
   active = true,
   layer,
   showFascia,
+  activeOrganSubsystem = 'all',
   selectedId,
   selectedIds = [],
   isolatedIds = [],
@@ -505,8 +507,12 @@ function GlbScene({
         !showFascia &&
         isFasciaOrBursa(partId);
       const hiddenByUser = hiddenIds.includes(partId);
+      const hiddenBySubsystem =
+        system === 'organs' &&
+        activeOrganSubsystem !== 'all' &&
+        !isOrganPartInSubsystem(partId, activeOrganSubsystem);
       for (const mesh of meshes) {
-        const isHidden = hiddenFascia || hiddenByUser;
+        const isHidden = hiddenFascia || hiddenByUser || hiddenBySubsystem;
         mesh.visible = !isHidden;
         mesh.layers.set(isHidden ? 1 : 0);
         mesh.raycast = isHidden ? NOOP_RAYCAST : DEFAULT_RAYCAST;
@@ -515,6 +521,7 @@ function GlbScene({
 
     invalidate();
   }, [
+    activeOrganSubsystem,
     hiddenIds,
     invalidate,
     isolatedIds,
@@ -652,21 +659,10 @@ class GlbErrorBoundary extends Component {
   }
 }
 
-function LoadingIndicator() {
-  return (
-    <Html position={[0, 1.05, 0]} center>
-      <div className="flex items-center gap-2 whitespace-nowrap rounded-full border border-white/10 bg-zinc-900 px-4 py-2 text-xs font-medium text-zinc-200 shadow-2xl">
-        <span className="h-2 w-2 animate-ping rounded-full bg-amber-400" />
-        <span>Carregando camada 3D...</span>
-      </div>
-    </Html>
-  );
-}
-
 export function GlbLayerLoader(props) {
   return (
     <GlbErrorBoundary fallback={null}>
-      <Suspense fallback={<LoadingIndicator />}>
+      <Suspense fallback={null}>
         <GlbScene {...props} />
       </Suspense>
     </GlbErrorBoundary>

@@ -134,6 +134,8 @@ function SectionPieceInner({
   hidePinNames,
   revealedPinIds,
   showGrid = false,
+  calibrateMode = false,
+  onCalibrateCapture,
   onSelectStructure,
 }) {
   const modelUrl = piece.modelPath ?? piece.url;
@@ -234,7 +236,17 @@ function SectionPieceInner({
   const handleMeshClick = (event) => {
     if (!import.meta.env.DEV || !event.altKey) return;
     event.stopPropagation();
+    // Mesmo espaço dos pins canônicos: local do wrapper normalizado (onde `pin2d` é reprojetado)
     const localPoint = normalizedGroup.worldToLocal(event.point.clone());
+    if (calibrateMode) {
+      if (activeStructureId) {
+        onCalibrateCapture?.(activeStructureId, localPoint, {
+          altKey: event.altKey,
+          shiftKey: event.shiftKey,
+        });
+      }
+      return;
+    }
     const round4 = (v) => Number(v.toFixed(4));
     const pinCoord = [round4(localPoint.x), round4(localPoint.y), round4(localPoint.z)];
     const camPos = [
@@ -306,22 +318,16 @@ function SectionPieceInner({
                   onSelectStructure?.(item);
                 }}
                 title={isNameHidden ? `#${item.number}` : label}
-                className={`group relative flex items-center gap-1.5 whitespace-nowrap rounded-full border shadow-lg transition-all duration-150 ${
+                className={`relative flex h-6 min-w-6 items-center justify-center rounded-full border px-1.5 text-[10px] font-bold tabular-nums shadow-lg transition-all duration-150 ${
                   isSelected
-                    ? 'scale-105 border-amber-200 bg-amber-300 px-2.5 py-0.5 text-[11px] font-bold text-zinc-950'
-                    : 'h-6 min-w-6 justify-center border-white/50 bg-zinc-950/88 px-1.5 text-[10px] font-bold tabular-nums text-zinc-100 hover:border-amber-300 hover:bg-amber-300 hover:text-zinc-950'
+                    ? 'scale-110 border-amber-200 bg-amber-300 text-zinc-950'
+                    : 'border-white/50 bg-zinc-950/88 text-zinc-100 hover:border-amber-300 hover:bg-amber-300 hover:text-zinc-950'
                 }`}
               >
                 {isSelected && (
                   <span className="pointer-events-none absolute -inset-1 rounded-full border border-amber-300/60" />
                 )}
-                <span className="tabular-nums">{item.number}</span>
-                {isSelected && !isNameHidden && <span className="max-w-44 truncate font-semibold">{label}</span>}
-                {!isSelected && !isNameHidden && (
-                  <span className="hidden max-w-32 truncate text-[10px] font-medium group-hover:inline">
-                    {label}
-                  </span>
-                )}
+                <span>{item.number}</span>
               </button>
             </Html>
           );

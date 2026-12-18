@@ -1120,6 +1120,7 @@ export function resolveDynamicAnatomyEntry(meshName, system = 'skeletal') {
     id: meshName,
     system,
     region,
+    group,
     names: {
       pt: ptName,
       en: enName,

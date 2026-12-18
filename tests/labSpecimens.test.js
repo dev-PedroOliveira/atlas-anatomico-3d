@@ -73,25 +73,40 @@ test('paridade total de IDs, contagem, nomes (names:{pt,en,la}) e numeração en
       `IDs divergentes em ${specimen.id}`,
     );
 
-    // Sem números falsos ou duplicados em itens sem pin
+    // Sem números falsos ou duplicados; conjunto de números de pins deve ser contíguo (1..N)
     const seenNumbers = new Set();
-    let expectedPinNum = 0;
     for (const item of guideItems) {
       if (item.hasPin) {
-        expectedPinNum += 1;
-        assert.equal(item.number, expectedPinNum, `${specimen.id}:${item.id} número sequencial incorreto`);
+        assert.ok(
+          Number.isInteger(item.number) && item.number >= 1,
+          `${specimen.id}:${item.id} deve ter número inteiro >= 1`,
+        );
         assert.equal(seenNumbers.has(item.number), false, `Número duplicado ${item.number} em ${specimen.id}`);
         seenNumbers.add(item.number);
       } else {
         assert.equal(item.number, null, `${specimen.id}:${item.id} sem pin deve ter number: null`);
+        assert.equal(item.pin2d, null, `${specimen.id}:${item.id} sem pin não deve ter pin2d`);
       }
     }
+    const sortedNumbers = [...seenNumbers].sort((a, b) => a - b);
+    assert.deepEqual(
+      sortedNumbers,
+      Array.from({ length: sortedNumbers.length }, (_, idx) => idx + 1),
+      `Numeração de pins não contígua em ${specimen.id}`,
+    );
 
-    // Paridade de nomes e groupId
+    if (specimen.id === 'head_sagittal') {
+      assert.equal(seenNumbers.size, 25, 'head_sagittal deve ter 25 pins calibrados');
+      const theoreticalIds = guideItems.filter((item) => !item.hasPin).map((item) => item.id);
+      assert.deepEqual(theoreticalIds, ['septo-nasal', 'celulas-etmoidais', 'seio-maxilar']);
+    }
+
+    // Paridade de nomes, groupId, number e pin2d
     for (let i = 0; i < guideItems.length; i += 1) {
       assert.deepEqual(specimen.pins[i].names, guideItems[i].names);
       assert.equal(specimen.pins[i].groupId, guideItems[i].groupId);
       assert.equal(specimen.pins[i].number, guideItems[i].number);
+      assert.deepEqual(specimen.pins[i].pin2d ?? null, guideItems[i].pin2d ?? null);
     }
   }
 });
@@ -130,7 +145,11 @@ test('busca inteligente ignora acentos e filtra por região', () => {
   assert.equal(neuroOnly[0].specimen.id, 'brain_midsagittal');
 
   const thoraxOnly = searchLabSpecimens(LAB_SPECIMENS, { region: 'thorax_heart' });
-  assert.equal(thoraxOnly.length, 0);
+  assert.equal(thoraxOnly.length, 2);
+  assert.deepEqual(
+    thoraxOnly.map((r) => r.specimen.id),
+    ['heart_4chamber', 'heart_external'],
+  );
 });
 
 test('classificação de system por estrutura individual e conversão para Tutor IA', async () => {

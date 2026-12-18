@@ -13,11 +13,16 @@
         {
           "id": "vestibulo-nasal",
           "system": "organs",
+          "number": 10,
           "names": {
             "pt": "Vestíbulo nasal",
             "en": "Nasal vestibule",
             "la": "Vestibulum nasi"
           },
+          "pin2d": [
+            -0.25,
+            1.0
+          ],
           "pin": null,
           "camera": null,
           "summary": {
@@ -44,6 +49,7 @@
         {
           "id": "concha-nasal-superior",
           "system": "skeletal",
+          "number": 1,
           "names": {
             "pt": "Concha nasal superior",
             "en": "Superior nasal concha",
@@ -79,6 +85,7 @@
         {
           "id": "concha-nasal-media",
           "system": "skeletal",
+          "number": 2,
           "names": {
             "pt": "Concha nasal média",
             "en": "Middle nasal concha",
@@ -114,6 +121,7 @@
         {
           "id": "concha-nasal-inferior",
           "system": "skeletal",
+          "number": 3,
           "names": {
             "pt": "Concha nasal inferior",
             "en": "Inferior nasal concha",
@@ -149,11 +157,16 @@
         {
           "id": "recesso-esfenoetmoidal",
           "system": "organs",
+          "number": 11,
           "names": {
             "pt": "Recesso esfenoetmoidal",
             "en": "Sphenoethmoidal recess",
             "la": "Recessus sphenoethmoidalis"
           },
+          "pin2d": [
+            -0.1,
+            1.1
+          ],
           "pin": null,
           "camera": null,
           "summary": {
@@ -180,11 +193,16 @@
         {
           "id": "meato-nasal-superior",
           "system": "organs",
+          "number": 12,
           "names": {
             "pt": "Meato nasal superior",
             "en": "Superior nasal meatus",
             "la": "Meatus nasi superior"
           },
+          "pin2d": [
+            -0.11,
+            1.07
+          ],
           "pin": null,
           "camera": null,
           "summary": {
@@ -211,11 +229,16 @@
         {
           "id": "meato-nasal-medio",
           "system": "organs",
+          "number": 13,
           "names": {
             "pt": "Meato nasal médio e Hiato semilunar",
             "en": "Middle nasal meatus & Semilunar hiatus",
             "la": "Meatus nasi medius / Hiatus semilunaris"
           },
+          "pin2d": [
+            -0.115,
+            1.02
+          ],
           "pin": null,
           "camera": null,
           "summary": {
@@ -242,11 +265,16 @@
         {
           "id": "meato-nasal-inferior",
           "system": "organs",
+          "number": 14,
           "names": {
             "pt": "Meato nasal inferior",
             "en": "Inferior nasal meatus",
             "la": "Meatus nasi inferior"
           },
+          "pin2d": [
+            -0.16,
+            0.97
+          ],
           "pin": null,
           "camera": null,
           "summary": {
@@ -314,6 +342,7 @@
         {
           "id": "seio-frontal",
           "system": "organs",
+          "number": 4,
           "names": {
             "pt": "Seio frontal",
             "en": "Frontal sinus",
@@ -349,6 +378,7 @@
         {
           "id": "seio-esfenoidal",
           "system": "organs",
+          "number": 5,
           "names": {
             "pt": "Seio esfenoidal",
             "en": "Sphenoid sinus",
@@ -456,6 +486,7 @@
         {
           "id": "palato-duro",
           "system": "organs",
+          "number": 6,
           "names": {
             "pt": "Palato duro",
             "en": "Hard palate",
@@ -491,11 +522,16 @@
         {
           "id": "palato-mole-uvula",
           "system": "organs",
+          "number": 15,
           "names": {
             "pt": "Palato mole e Úvula palatina",
             "en": "Soft palate & Uvula",
             "la": "Palatum molle et Uvula palatina"
           },
+          "pin2d": [
+            -0.045,
+            0.93
+          ],
           "pin": null,
           "camera": null,
           "summary": {
@@ -522,6 +558,7 @@
         {
           "id": "lingua-corpo-base",
           "system": "organs",
+          "number": 7,
           "names": {
             "pt": "Língua (Ápice, Corpo, Base e Sulco terminal)",
             "en": "Tongue (Apex, Body, Root & Terminal sulcus)",
@@ -557,11 +594,16 @@
         {
           "id": "musculo-genioglosso",
           "system": "muscular",
+          "number": 16,
           "names": {
             "pt": "Músculo genioglosso",
             "en": "Genioglossus muscle",
             "la": "Musculus genioglossus"
           },
+          "pin2d": [
+            -0.18,
+            0.82
+          ],
           "pin": null,
           "camera": null,
           "summary": {
@@ -588,11 +630,16 @@
         {
           "id": "tonsila-palatina-fossa",
           "system": "organs",
+          "number": 17,
           "names": {
             "pt": "Tonsila palatina e Fossa tonsilar",
             "en": "Palatine tonsil & Tonsillar fossa",
             "la": "Tonsilla palatina et Fossa tonsillaris"
           },
+          "pin2d": [
+            -0.06,
+            0.85
+          ],
           "pin": null,
           "camera": null,
           "summary": {
@@ -629,6 +676,7 @@
         {
           "id": "nasofaringe-tonsila-faringea",
           "system": "organs",
+          "number": 8,
           "names": {
             "pt": "Nasofaringe e Tonsila faríngea",
             "en": "Nasopharynx & Pharyngeal tonsil",
@@ -664,6 +712,7 @@
         {
           "id": "ostio-tuba-auditiva-toro",
           "system": "organs",
+          "number": 9,
           "names": {
             "pt": "Óstio faríngeo da tuba auditiva e Toro tubário",
             "en": "Pharyngeal opening of auditory tube & Torus tubarius",
@@ -699,11 +748,16 @@
         {
           "id": "orofaringe",
           "system": "organs",
+          "number": 18,
           "names": {
             "pt": "Orofaringe",
             "en": "Oropharynx",
             "la": "Pars oralis pharyngis"
           },
+          "pin2d": [
+            -0.04,
+            0.82
+          ],
           "pin": null,
           "camera": null,
           "summary": {
@@ -730,11 +784,16 @@
         {
           "id": "laringofaringe-recesso-piriforme",
           "system": "organs",
+          "number": 19,
           "names": {
             "pt": "Laringofaringe e Recesso piriforme",
             "en": "Laryngopharynx & Piriform recess",
             "la": "Pars laryngea pharyngis / Recessus piriformis"
           },
+          "pin2d": [
+            -0.03,
+            0.69
+          ],
           "pin": null,
           "camera": null,
           "summary": {
@@ -771,11 +830,16 @@
         {
           "id": "osso-hioide",
           "system": "skeletal",
+          "number": 20,
           "names": {
             "pt": "Osso hioide",
             "en": "Hyoid bone",
             "la": "Os hyoideum"
           },
+          "pin2d": [
+            -0.16,
+            0.75
+          ],
           "pin": null,
           "camera": null,
           "summary": {
@@ -802,11 +866,16 @@
         {
           "id": "cartilagem-epiglote-valecula",
           "system": "skeletal",
+          "number": 21,
           "names": {
             "pt": "Cartilagem epiglótica e Valécula epiglótica",
             "en": "Epiglottis & Epiglottic vallecula",
             "la": "Cartilago epiglottica / Vallecula epiglottica"
           },
+          "pin2d": [
+            -0.08,
+            0.75
+          ],
           "pin": null,
           "camera": null,
           "summary": {
@@ -833,11 +902,16 @@
         {
           "id": "cartilagem-tireoidea",
           "system": "skeletal",
+          "number": 22,
           "names": {
             "pt": "Cartilagem tireóidea",
             "en": "Thyroid cartilage",
             "la": "Cartilago thyroidea"
           },
+          "pin2d": [
+            -0.165,
+            0.67
+          ],
           "pin": null,
           "camera": null,
           "summary": {
@@ -864,11 +938,16 @@
         {
           "id": "cartilagem-cricoidea",
           "system": "skeletal",
+          "number": 23,
           "names": {
             "pt": "Cartilagem cricóidea",
             "en": "Cricoid cartilage",
             "la": "Cartilago cricoidea"
           },
+          "pin2d": [
+            -0.04,
+            0.64
+          ],
           "pin": null,
           "camera": null,
           "summary": {
@@ -895,11 +974,16 @@
         {
           "id": "pregas-vestibulares-ventriculo",
           "system": "organs",
+          "number": 24,
           "names": {
             "pt": "Vestíbulo, Pregas vestibulares e Ventrículo da laringe",
             "en": "Laryngeal vestibule, Vestibular folds & Ventricle",
             "la": "Vestibulum laryngis, Plicae vestibulares et Ventriculus laryngis"
           },
+          "pin2d": [
+            -0.085,
+            0.702
+          ],
           "pin": null,
           "camera": null,
           "summary": {
@@ -926,11 +1010,16 @@
         {
           "id": "pregas-vocais",
           "system": "organs",
+          "number": 25,
           "names": {
             "pt": "Pregas vocais e Glote",
             "en": "Vocal folds & Glottis",
             "la": "Plicae vocales et Glottis"
           },
+          "pin2d": [
+            -0.125,
+            0.685
+          ],
           "pin": null,
           "camera": null,
           "summary": {

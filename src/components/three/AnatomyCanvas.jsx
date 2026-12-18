@@ -280,6 +280,7 @@ export function AnatomyCanvas({
   layers,
   activatedSystems,
   showFascia,
+  activeOrganSubsystem = 'all',
   showLandmarks,
   landmarks,
   activeLandmarkId,
@@ -309,6 +310,8 @@ export function AnatomyCanvas({
   hideSectionPinNames,
   revealedSectionPinIds,
   sectionGridMode = false,
+  sectionCalibrateMode = false,
+  onSectionCalibrateCapture,
   onSelect,
   onSelectSectionStructure,
   onSelectLandmark,
@@ -464,6 +467,8 @@ export function AnatomyCanvas({
             hidePinNames={hideSectionPinNames}
             revealedPinIds={revealedSectionPinIds}
             showGrid={sectionGridMode}
+            calibrateMode={sectionCalibrateMode}
+            onCalibrateCapture={onSectionCalibrateCapture}
             onSelectStructure={onSelectSectionStructure}
           />
         )}
@@ -479,6 +484,7 @@ export function AnatomyCanvas({
                   active={isAtlasMode}
                   layer={layers[system]}
                   showFascia={showFascia}
+                  activeOrganSubsystem={activeOrganSubsystem}
                   selectedId={selectedId}
                   selectedIds={selectedIds}
                   isolatedIds={isolatedIds}

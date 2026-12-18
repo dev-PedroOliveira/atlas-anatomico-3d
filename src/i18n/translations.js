@@ -91,6 +91,16 @@ export const translations = {
       nervous: 'Nervoso',
       organs: 'Órgãos',
     },
+    organSubsystemsAria: 'Filtrar sub-sistema de órgãos',
+    organSubsystems: {
+      all: 'Todos',
+      organ_respiratory: 'Respiratório',
+      organ_digestive: 'Digestório',
+      organ_urinary: 'Urinário',
+      organ_endocrine: 'Endócrino',
+      organ_reproductive: 'Reprodutor',
+      organ_lymphoid: 'Linfoide',
+    },
     regions: {
       head: 'Cabeça e Pescoço',
       trunk: 'Tronco',
@@ -306,8 +316,11 @@ export const translations = {
     labCloseCardAria: 'Fechar ficha',
     labWhereWhatHeader: 'Onde está / O que faz',
     labClinicalHeader: 'Correlação clínica',
-    labNoPinBadge: 'Sem pin 3D',
-    labNoPinNotice: 'Estrutura de referência teórica (sem marcador 3D calibrado neste corte).',
+    labNoPinBadge: 'Fora do plano',
+    labNoPinNotice:
+      'Não visível neste plano de corte — sem pin 3D na peça. Mantido aqui apenas como referência teórica.',
+    labExpandAllGroups: 'Abrir todos',
+    labCollapseAllGroups: 'Fechar todos',
     labAskTutorPoint: 'Perguntar ao Tutor IA sobre este ponto',
   },
   en: {
@@ -398,6 +411,16 @@ export const translations = {
       vascular: 'Vascular',
       nervous: 'Nervous',
       organs: 'Organs',
+    },
+    organSubsystemsAria: 'Filter organ subsystem',
+    organSubsystems: {
+      all: 'All',
+      organ_respiratory: 'Respiratory',
+      organ_digestive: 'Digestive',
+      organ_urinary: 'Urinary',
+      organ_endocrine: 'Endocrine',
+      organ_reproductive: 'Reproductive',
+      organ_lymphoid: 'Lymphoid',
     },
     regions: {
       head: 'Head & Neck',
@@ -614,8 +637,11 @@ export const translations = {
     labCloseCardAria: 'Close card',
     labWhereWhatHeader: 'Location / Function',
     labClinicalHeader: 'Clinical correlation',
-    labNoPinBadge: 'No 3D pin',
-    labNoPinNotice: 'Theoretical reference structure (no calibrated 3D marker on this section).',
+    labNoPinBadge: 'Out of plane',
+    labNoPinNotice:
+      'Not visible in this section plane — no 3D pin on the specimen. Kept here as theoretical reference only.',
+    labExpandAllGroups: 'Expand all',
+    labCollapseAllGroups: 'Collapse all',
     labAskTutorPoint: 'Ask AI Tutor about this structure',
   },
 };

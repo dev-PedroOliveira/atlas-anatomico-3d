@@ -80,7 +80,6 @@ export function LabViewer({
 }) {
   const t = translations[uiLanguage] ?? translations.pt;
   const [filterQuery, setFilterQuery] = useState('');
-  const [expandedGroups, setExpandedGroups] = useState(() => new Set());
   const [drawerCollapsed, setDrawerCollapsed] = useState(false);
 
   const groups = useMemo(() => {
@@ -98,6 +97,16 @@ export function LabViewer({
       },
     ];
   }, [guide, specimen.pins]);
+
+  const [expandedState, setExpandedState] = useState(() => ({
+    specimenId: specimen.id,
+    ids: new Set(groups[0]?.id ? [groups[0].id] : []),
+  }));
+
+  const expandedGroups = useMemo(() => {
+    if (expandedState.specimenId === specimen.id) return expandedState.ids;
+    return new Set(groups[0]?.id ? [groups[0].id] : []);
+  }, [expandedState, specimen.id, groups]);
 
   const allItems = useMemo(() => groups.flatMap((g) => g.items ?? []), [groups]);
   const title = getSpecimenTitle(specimen, uiLanguage);
@@ -138,22 +147,31 @@ export function LabViewer({
   const isGroupExpanded = (groupId) => {
     if (normalizedQuery) return true;
     if (!hasMultipleGroups) return true;
-    if (groupId === effectiveActiveGroupId) return true;
     return expandedGroups.has(groupId);
   };
 
-  const toggleGroup = (groupId) => {
-    setExpandedGroups((prev) => {
-      const base =
-        prev.size === 0 && effectiveActiveGroupId ? new Set([effectiveActiveGroupId]) : new Set(prev);
-      if (base.has(groupId)) {
-        base.delete(groupId);
-      } else {
-        base.add(groupId);
-        onChangeActiveGroup?.(groupId);
-      }
-      return base;
+  const allGroupsExpanded =
+    hasMultipleGroups && groups.every((group) => expandedGroups.has(group.id));
+
+  const toggleAllGroups = () => {
+    setExpandedState({
+      specimenId: specimen.id,
+      ids: allGroupsExpanded ? new Set() : new Set(groups.map((g) => g.id)),
     });
+  };
+
+  const toggleGroup = (groupId) => {
+    const next = new Set(expandedGroups);
+    const willExpand = !next.has(groupId);
+    if (willExpand) {
+      next.add(groupId);
+    } else {
+      next.delete(groupId);
+    }
+    setExpandedState({ specimenId: specimen.id, ids: next });
+    if (willExpand) {
+      onChangeActiveGroup?.(groupId);
+    }
   };
 
   const clinicalBullets = useMemo(
@@ -348,9 +366,18 @@ export function LabViewer({
                 </button>
               )}
             </div>
+            {hasMultipleGroups && !normalizedQuery && (
+              <div className="flex justify-end">
+                <button
+                  type="button"
+                  onClick={toggleAllGroups}
+                  className="text-[10px] font-medium text-zinc-400 transition hover:text-zinc-100"
+                >
+                  {allGroupsExpanded ? t.labCollapseAllGroups : t.labExpandAllGroups}
+                </button>
+              </div>
+            )}
           </div>
-
-          {/* Grupos do roteiro */}
           <div className="custom-scrollbar min-h-0 flex-1 space-y-1.5 overflow-y-auto pr-0.5">
             {filteredGroups.length === 0 ? (
               <p className="py-4 text-center text-[11px] text-zinc-500">
@@ -413,7 +440,9 @@ export function LabViewer({
                               className={`flex w-full items-center gap-2 rounded-lg px-2 py-1.5 text-left text-[11px] transition ${
                                 isSelected
                                   ? 'bg-amber-300/15 font-semibold text-amber-100 ring-1 ring-amber-300/35'
-                                  : 'text-zinc-200 hover:bg-white/[0.06] hover:text-white'
+                                  : item.hasPin
+                                    ? 'text-zinc-200 hover:bg-white/[0.06] hover:text-white'
+                                    : 'text-zinc-400 hover:bg-white/[0.04] hover:text-zinc-200'
                               }`}
                             >
                               {item.hasPin ? (
@@ -432,6 +461,11 @@ export function LabViewer({
                                 </span>
                               )}
                               <span className="min-w-0 flex-1 truncate">{label}</span>
+                              {!item.hasPin && (
+                                <span className="shrink-0 rounded border border-white/10 bg-white/[0.04] px-1.5 py-0.5 text-[9px] font-medium text-zinc-400">
+                                  {t.labNoPinBadge}
+                                </span>
+                              )}
                             </button>
                           );
                         })}
@@ -480,8 +514,8 @@ export function LabViewer({
                     #{selectedItem.number}
                   </span>
                 ) : (
-                  <span className="inline-flex items-center gap-1 rounded-full border border-white/15 bg-white/[0.06] px-2 py-0.5 text-[9px] font-semibold uppercase tracking-wide text-zinc-300">
-                    <FileText className="h-2.5 w-2.5 shrink-0 text-zinc-400" />
+                  <span className="inline-flex items-center gap-1 rounded-full border border-amber-400/30 bg-amber-400/10 px-2 py-0.5 text-[9px] font-semibold uppercase tracking-wide text-amber-200">
+                    <FileText className="h-2.5 w-2.5 shrink-0 text-amber-300" />
                     <span>{t.labNoPinBadge}</span>
                   </span>
                 )}
@@ -522,7 +556,7 @@ export function LabViewer({
           {/* Corpo enxuto com rolagem limpa */}
           <div className="custom-scrollbar min-h-0 flex-1 space-y-3 overflow-y-auto px-4 py-3 text-xs leading-relaxed">
             {!selectedItem.hasPin && (
-              <p className="rounded-xl border border-white/8 bg-white/[0.03] px-2.5 py-1.5 text-[11px] text-zinc-400">
+              <p className="rounded-xl border border-amber-400/25 bg-amber-400/10 px-2.5 py-2 text-[11px] leading-snug text-amber-100">
                 {t.labNoPinNotice}
               </p>
             )}

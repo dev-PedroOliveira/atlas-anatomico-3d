@@ -1,0 +1,612 @@
+{
+  "specimenId": "heart_external",
+  "version": 2,
+  "groups": [
+    {
+      "id": "great_vessels",
+      "title": {
+        "pt": "Grandes Vasos da Base",
+        "en": "Great Vessels of the Base",
+        "la": "Vasa Magna Baseos"
+      },
+      "items": [
+        {
+          "id": "sec:heart_ext:aortic_arch",
+          "system": "vascular",
+          "number": 1,
+          "pin2d": [
+            0.01,
+            1.15
+          ],
+          "names": {
+            "pt": "Arco da Aorta",
+            "en": "Aortic Arch",
+            "la": "Arcus aortae"
+          },
+          "summary": {
+            "pt": "Curvatura superior da aorta no mediastino superior, arqueando-se posteriormente sobre o tronco pulmonar e o brônquio principal esquerdo.",
+            "en": "Superior curvature of the aorta in the superior mediastinum arching posteriorly over the pulmonary trunk and left main bronchus."
+          },
+          "function": {
+            "pt": "Origina os três grandes ramos supra-aórticos que irrigam cabeça, pescoço e membros superiores.",
+            "en": "Gives rise to the three major supra-aortic trunks supplying the head, neck, and upper limbs."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "O nervo laríngeo recorrente esquerdo contorna inferiormente o arco da aorta junto ao ligamento arterioso — aneurismas aqui causam rouquidão (síndrome de Ortner).",
+              "A coarctação da aorta ocorre tipicamente logo após a origem da subclávia esquerda."
+            ],
+            "en": [
+              "The left recurrent laryngeal nerve loops beneath the aortic arch at the ligamentum arteriosum — aneurysms here cause hoarseness (Ortner syndrome).",
+              "Coarctation of the aorta classically occurs just distal to the left subclavian artery."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Quais são os três ramos principais que emergem da convexidade superior do arco da aorta, da direita para a esquerda?",
+            "en": "What are the three major branches arising from the superior convexity of the aortic arch, from right to left?"
+          }
+        },
+        {
+          "id": "sec:heart_ext:brachiocephalic_trunk",
+          "system": "vascular",
+          "number": 2,
+          "pin2d": [
+            -0.045,
+            1.22
+          ],
+          "names": {
+            "pt": "Tronco Braquiocefálico",
+            "en": "Brachiocephalic Trunk",
+            "la": "Truncus brachiocephalicus"
+          },
+          "summary": {
+            "pt": "Primeiro e maior ramo do arco da aorta, ascendendo obliquamente para a direita atrás da articulação esternoclavicular direita.",
+            "en": "First and largest branch of the aortic arch ascending obliquely to the right behind the right sternoclavicular joint."
+          },
+          "function": {
+            "pt": "Divide-se em artéria carótida comum direita e artéria subclávia direita para irrigar o lado direito da cabeça, pescoço e membro superior direito.",
+            "en": "Bifurcates into the right common carotid and right subclavian arteries to supply the right head, neck, and right upper limb."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Não há tronco braquiocefálico arterial à esquerda na anatomia habitual.",
+              "Sua compressão ou estenose reduz simultaneamente a perfusão cerebral direita e o pulso radial direito."
+            ],
+            "en": [
+              "There is no left arterial brachiocephalic trunk in typical anatomy.",
+              "Stenosis or compression simultaneously reduces right cerebral perfusion and right radial pulse."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Em quais duas grandes artérias o tronco braquiocefálico se divide atrás da articulação esternoclavicular direita?",
+            "en": "Into which two major arteries does the brachiocephalic trunk bifurcate behind the right sternoclavicular joint?"
+          }
+        },
+        {
+          "id": "sec:heart_ext:left_common_carotid",
+          "system": "vascular",
+          "number": 3,
+          "pin2d": [
+            0.01,
+            1.27
+          ],
+          "names": {
+            "pt": "Artéria Carótida Comum Esquerda",
+            "en": "Left Common Carotid Artery",
+            "la": "Arteria carotis communis sinistra"
+          },
+          "summary": {
+            "pt": "Segundo ramo do arco da aorta, ascendendo diretamente pelo mediastino superior até a região cervical esquerda.",
+            "en": "Second branch of the aortic arch ascending directly through the superior mediastinum into the left neck."
+          },
+          "function": {
+            "pt": "Conduz sangue arterial para o hemisfério cerebral esquerdo (via carótida interna) e face/pescoço esquerdos (via carótida externa).",
+            "en": "Conducts arterial blood to the left cerebral hemisphere (via internal carotid) and left face/neck (via external carotid)."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Bifurca-se no pescoço ao nível da borda superior da cartilagem tireóidea (C4), onde se situa o seio carotídeo (barorreceptor).",
+              "A estenose aterosclerótica na bifurcação carotídea é causa importante de AVC isquêmico."
+            ],
+            "en": [
+              "Bifurcates in the neck at the upper border of the thyroid cartilage (C4), where the carotid sinus baroreceptor lies.",
+              "Atherosclerotic stenosis at the carotid bifurcation is a major cause of ischemic stroke."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Em que nível cervical a artéria carótida comum se bifurca em carótida interna e externa?",
+            "en": "At what cervical level does the common carotid artery bifurcate into the internal and external carotid arteries?"
+          }
+        },
+        {
+          "id": "sec:heart_ext:left_subclavian",
+          "system": "vascular",
+          "number": 4,
+          "pin2d": [
+            0.06,
+            1.24
+          ],
+          "names": {
+            "pt": "Artéria Subclávia Esquerda",
+            "en": "Left Subclavian Artery",
+            "la": "Arteria subclavia sinistra"
+          },
+          "summary": {
+            "pt": "Terceiro ramo do arco da aorta, ascendendo posteriormente à carótida comum esquerda em direção ao membro superior esquerdo.",
+            "en": "Third branch of the aortic arch ascending posterior to the left common carotid toward the left upper limb."
+          },
+          "function": {
+            "pt": "Irriga o membro superior esquerdo e origina a artéria vertebral esquerda (circulação cerebral posterior) e a artéria torácica interna esquerda.",
+            "en": "Supplies the left upper limb and gives off the left vertebral artery (posterior cerebral circulation) and left internal thoracic artery."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Na síndrome do roubo da subclávia, estenose proximal à artéria vertebral causa fluxo retrógrado vertebral durante esforço do braço.",
+              "A artéria torácica interna esquerda (mamária) é o enxerto padrão-ouro na revascularização da ADA."
+            ],
+            "en": [
+              "In subclavian steal syndrome, stenosis proximal to the vertebral artery causes retrograde vertebral flow during arm exercise.",
+              "The left internal thoracic (mammary) artery is the gold-standard conduit for LAD bypass grafting."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Qual ramo da artéria subclávia esquerda é usado como enxerto padrão-ouro na cirurgia de ponte de safena/mamária para a ADA?",
+            "en": "Which branch of the left subclavian artery serves as the gold-standard graft in coronary bypass to the LAD?"
+          }
+        },
+        {
+          "id": "sec:heart_ext:ascending_aorta",
+          "system": "vascular",
+          "number": 5,
+          "pin2d": [
+            -0.055,
+            0.988
+          ],
+          "names": {
+            "pt": "Aorta Ascendente",
+            "en": "Ascending Aorta",
+            "la": "Aorta ascendens"
+          },
+          "summary": {
+            "pt": "Segmento inicial intrapericárdico da aorta que emerge da base do ventrículo esquerdo, à direita e posteriormente ao tronco pulmonar.",
+            "en": "Initial intrapericardial segment of the aorta emerging from the left ventricular base, right and posterior to the pulmonary trunk."
+          },
+          "function": {
+            "pt": "Recebe o débito sistólico do VE e origina as artérias coronárias direita e esquerda a partir dos seios aórticos (de Valsalva).",
+            "en": "Receives left ventricular systolic output and gives rise to the right and left coronary arteries from the aortic sinuses (of Valsalva)."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Dissecção aguda da aorta ascendente (Stanford tipo A) é emergência cirúrgica pelo risco de tamponamento cardíaco e insuficiência aórtica.",
+              "Os únicos ramos da aorta ascendente são as artérias coronárias direita e esquerda."
+            ],
+            "en": [
+              "Acute dissection of the ascending aorta (Stanford type A) is a surgical emergency due to risk of cardiac tamponade and aortic regurgitation.",
+              "The sole branches of the ascending aorta are the right and left coronary arteries."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Quais são os únicos dois ramos arteriais que nascem diretamente da aorta ascendente?",
+            "en": "What are the only two arterial branches arising directly from the ascending aorta?"
+          }
+        },
+        {
+          "id": "sec:heart_ext:superior_vena_cava",
+          "system": "vascular",
+          "number": 6,
+          "pin2d": [
+            -0.155,
+            1.1
+          ],
+          "names": {
+            "pt": "Veia Cava Superior",
+            "en": "Superior Vena Cava",
+            "la": "Vena cava superior"
+          },
+          "summary": {
+            "pt": "Grande tronco venoso vertical à direita da aorta ascendente, formado pela confluência das veias braquiocefálicas direita e esquerda.",
+            "en": "Large vertical venous trunk to the right of the ascending aorta, formed by the union of the right and left brachiocephalic veins."
+          },
+          "function": {
+            "pt": "Drena todo o retorno venoso da cabeça, pescoço, membros superiores e parede torácica (via veia ázigos) para o átrio direito.",
+            "en": "Drains venous return from the head, neck, upper limbs, and thoracic wall (via the azygos vein) into the right atrium."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Compressão por tumores mediastinais (ex.: câncer de pulmão) produz síndrome da veia cava superior (edema em pelerine e turgência jugular).",
+              "A junção cavo-atrial superior é a posição alvo ideal para ponta de cateter venoso central."
+            ],
+            "en": [
+              "Compression by mediastinal masses (e.g., lung cancer) causes superior vena cava syndrome (facial/upper-body edema and JVD).",
+              "The cavoatrial junction is the target tip position for central venous catheters."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Quais sinais clínicos clássicos aparecem quando um tumor mediastinal comprime a veia cava superior?",
+            "en": "Which classic clinical signs appear when a mediastinal tumor compresses the superior vena cava?"
+          }
+        },
+        {
+          "id": "sec:heart_ext:pulmonary_trunk",
+          "system": "vascular",
+          "number": 7,
+          "pin2d": [
+            0.039,
+            0.975
+          ],
+          "names": {
+            "pt": "Tronco Pulmonar",
+            "en": "Pulmonary Trunk",
+            "la": "Truncus pulmonalis"
+          },
+          "summary": {
+            "pt": "Grande vaso arterial anterior que parte do cone arterial (infundíbulo) do ventrículo direito, cruzando à frente da aorta ascendente.",
+            "en": "Large anterior arterial trunk arising from the conus arteriosus of the right ventricle, crossing anterior to the ascending aorta."
+          },
+          "function": {
+            "pt": "Conduz sangue venoso do ventrículo direito e bifurca-se sob o arco da aorta em artérias pulmonares direita e esquerda.",
+            "en": "Carries deoxygenated blood from the right ventricle and bifurcates beneath the aortic arch into the right and left pulmonary arteries."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Embolia pulmonar em sela obstrui exatamente a bifurcação do tronco pulmonar, causando choque obstrutivo agudo.",
+              "Conecta-se ao arco aórtico pelo ligamento arterioso (remanescente do ducto arterioso fetal)."
+            ],
+            "en": [
+              "A saddle pulmonary embolism lodges at the pulmonary trunk bifurcation, causing acute obstructive shock.",
+              "Connected to the aortic arch by the ligamentum arteriosum (remnant of the fetal ductus arteriosus)."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Que estrutura embrionária conectava o tronco pulmonar ao arco da aorta na vida fetal para desviar sangue dos pulmões?",
+            "en": "Which embryological structure connected the pulmonary trunk to the aortic arch in fetal life to bypass the lungs?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sternocostal_chambers",
+      "title": {
+        "pt": "Face Esternocostal & Câmaras",
+        "en": "Sternocostal Surface & Chambers",
+        "la": "Facies Sternocostalis et Camerae"
+      },
+      "items": [
+        {
+          "id": "sec:heart_ext:right_auricle",
+          "system": "vascular",
+          "number": 8,
+          "pin2d": [
+            -0.073,
+            0.891
+          ],
+          "names": {
+            "pt": "Aurícula Direita",
+            "en": "Right Auricle",
+            "la": "Auricula dextra"
+          },
+          "summary": {
+            "pt": "Projeção muscular cônica de parede trabeculada do átrio direito que recobre parcialmente a base da aorta ascendente.",
+            "en": "Conical trabeculated muscular pouch of the right atrium overlapping the base of the ascending aorta."
+          },
+          "function": {
+            "pt": "Aumenta a capacidade de reservatório do átrio direito e secreta peptídeo natriurético atrial (ANP) sob distensão.",
+            "en": "Increases right atrial reservoir capacity and secretes atrial natriuretic peptide (ANP) in response to stretch."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Sítio habitual de ancoragem de eletrodo atrial de marcapasso definitivo.",
+              "Internamente revestida pelos músculos pectíneos."
+            ],
+            "en": [
+              "Standard anchoring site for permanent right atrial pacemaker leads.",
+              "Internally lined by pectinate muscles."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Qual hormônio vasodilatador e natriurético é liberado pelas aurículas quando há estiramento atrial?",
+            "en": "Which vasodilatory and natriuretic hormone is released by the auricles in response to atrial stretch?"
+          }
+        },
+        {
+          "id": "sec:heart_ext:right_atrium",
+          "system": "vascular",
+          "number": 9,
+          "pin2d": [
+            -0.2,
+            0.82
+          ],
+          "names": {
+            "pt": "Átrio Direito",
+            "en": "Right Atrium",
+            "la": "Atrium dextrum"
+          },
+          "summary": {
+            "pt": "Câmara que forma toda a margem direita (borda lateral direita) da silhueta cardíaca na radiografia de tórax.",
+            "en": "Chamber forming the entire right lateral border of the cardiac silhouette on chest radiography."
+          },
+          "function": {
+            "pt": "Recebe o retorno venoso sistêmico pelas veias cavas superior/inferior e seio coronário, encaminhando-o ao ventrículo direito.",
+            "en": "Receives systemic venous return from the superior/inferior venae cavae and coronary sinus, directing it to the right ventricle."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "O sulco terminal externo na parede do AD corresponde internamente à crista terminal e marca a posição do nó sinoatrial.",
+              "Abaulamento da borda direita na radiografia PA de tórax sugere aumento do átrio direito."
+            ],
+            "en": [
+              "The external sulcus terminalis corresponds internally to the crista terminalis and marks the sinoatrial node location.",
+              "Bulging of the right heart border on PA chest X-ray suggests right atrial enlargement."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Qual estrutura elétrica cardíaca está situada na parede superior do átrio direito, junto à entrada da veia cava superior?",
+            "en": "Which electrical pacemaker structure sits in the upper right atrial wall near the superior vena cava opening?"
+          }
+        },
+        {
+          "id": "sec:heart_ext:left_auricle",
+          "system": "vascular",
+          "number": 10,
+          "pin2d": [
+            0.215,
+            0.875
+          ],
+          "names": {
+            "pt": "Aurícula Esquerda",
+            "en": "Left Auricle (Left Atrial Appendage)",
+            "la": "Auricula sinistra"
+          },
+          "summary": {
+            "pt": "Pequena projeção tubular recortada do átrio esquerdo visível na face anterior logo abaixo do tronco pulmonar.",
+            "en": "Small scalloped tubular projection of the left atrium visible anteriorly just inferior to the pulmonary trunk."
+          },
+          "function": {
+            "pt": "Atua como câmara de reserva complacente do átrio esquerdo (única porção do AE visível na face esternocostal anterior).",
+            "en": "Serves as a compliant reservoir of the left atrium (the only part of the LA visible on the anterior sternocostal surface)."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Principal local de formação de trombos na fibrilação atrial (>90% dos trombos em FA não valvar).",
+              "Alvo de oclusão percutânea em pacientes com FA e contraindicação à anticoagulação."
+            ],
+            "en": [
+              "Primary site of thrombus formation in atrial fibrillation (>90% of thrombi in non-valvular AF).",
+              "Target for percutaneous occlusion in AF patients with contraindications to anticoagulation."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Por que a aurícula esquerda é o principal foco de formação de trombos na fibrilação atrial?",
+            "en": "Why is the left atrial appendage the primary site of thrombus formation in atrial fibrillation?"
+          }
+        },
+        {
+          "id": "sec:heart_ext:right_ventricle",
+          "system": "muscular",
+          "number": 11,
+          "pin2d": [
+            0.015,
+            0.79
+          ],
+          "names": {
+            "pt": "Ventrículo Direito",
+            "en": "Right Ventricle",
+            "la": "Ventriculus dexter"
+          },
+          "summary": {
+            "pt": "Câmara mais anterior do coração, ocupando a maior parte da face esternocostal logo atrás do esterno.",
+            "en": "Most anterior cardiac chamber, occupying the majority of the sternocostal surface directly behind the sternum."
+          },
+          "function": {
+            "pt": "Ejeta sangue venoso para o tronco pulmonar em baixa pressão (~25 mmHg sistólica).",
+            "en": "Ejects deoxygenated blood into the pulmonary trunk at low pressure (~25 mmHg systolic)."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Por ser a câmara mais anterior, é a mais frequentemente atingida em ferimentos penetrantes precordiais.",
+              "Afina-se superiormente no cone arterial (infundíbulo) em direção à valva pulmonar."
+            ],
+            "en": [
+              "As the most anterior chamber, it is the most frequently injured in penetrating precordial trauma.",
+              "Tapers superiorly into the conus arteriosus (infundibulum) toward the pulmonary valve."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Qual câmara cardíaca fica mais vulnerável em um trauma penetrante na região paraesternal anterior?",
+            "en": "Which cardiac chamber is most vulnerable in penetrating trauma to the anterior parasternal region?"
+          }
+        },
+        {
+          "id": "sec:heart_ext:left_ventricle",
+          "system": "muscular",
+          "number": 12,
+          "pin2d": [
+            0.3,
+            0.68
+          ],
+          "names": {
+            "pt": "Ventrículo Esquerdo",
+            "en": "Left Ventricle",
+            "la": "Ventriculus sinister"
+          },
+          "summary": {
+            "pt": "Câmara robusta que forma a margem esquerda (face pulmonar) e a porção lateral esquerda da face esternocostal.",
+            "en": "Thick-walled chamber forming the left (pulmonary) border and left lateral portion of the sternocostal surface."
+          },
+          "function": {
+            "pt": "Impulsiona sangue oxigenado para a aorta ascendente contra alta resistência sistêmica (~120 mmHg sistólica).",
+            "en": "Propels oxygenated blood into the ascending aorta against high systemic resistance (~120 mmHg systolic)."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Forma a maior parte da borda esquerda do coração na radiografia PA de tórax.",
+              "A parede anterior/lateral do VE é irrigada pela ADA e pela artéria circunflexa (ACx)."
+            ],
+            "en": [
+              "Forms most of the left cardiac border on PA chest X-ray.",
+              "Its anterior/lateral walls are supplied by the LAD and left circumflex (LCx) arteries."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Observe a face anterior do coração: qual sulco superficial separa externamente o ventrículo direito do ventrículo esquerdo?",
+            "en": "Observe the anterior surface of the heart: which surface groove externally separates the right and left ventricles?"
+          }
+        },
+        {
+          "id": "sec:heart_ext:apex",
+          "system": "muscular",
+          "number": 13,
+          "pin2d": [
+            0.27,
+            0.48
+          ],
+          "names": {
+            "pt": "Ápice Cardíaco",
+            "en": "Cardiac Apex",
+            "la": "Apex cordis"
+          },
+          "summary": {
+            "pt": "Ponta inferolateral esquerda do coração formada exclusivamente pelo ventrículo esquerdo, voltada para frente, baixo e esquerda.",
+            "en": "Inferolateral left tip of the heart formed exclusively by the left ventricle, directed anteriorly, inferiorly, and to the left."
+          },
+          "function": {
+            "pt": "Representa a extremidade distal do eixo longo ventricular esquerdo.",
+            "en": "Represents the distal end of the left ventricular long axis."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Corresponde ao ictus cordis palpável no 5º espaço intercostal esquerdo, linha hemiclavicular.",
+              "Ponto de referência do foco mitral na ausculta cardíaca."
+            ],
+            "en": [
+              "Corresponds to the palpable point of maximal impulse at the 5th left intercostal space, midclavicular line.",
+              "Reference landmark for the mitral auscultation area."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Qual valva cardíaca tem seu foco auscultatório localizado exatamente sobre o ápice cardíaco?",
+            "en": "Which heart valve has its auscultatory area located directly over the cardiac apex?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "coronary_vessels",
+      "title": {
+        "pt": "Irrigação Coronariana",
+        "en": "Coronary Vessels",
+        "la": "Vasa Coronaria"
+      },
+      "items": [
+        {
+          "id": "sec:heart_ext:lad",
+          "system": "vascular",
+          "number": 14,
+          "pin2d": [
+            0.255,
+            0.66
+          ],
+          "names": {
+            "pt": "Artéria Descendente Anterior (ADA)",
+            "en": "Left Anterior Descending Artery (LAD)",
+            "la": "Ramus interventricularis anterior"
+          },
+          "summary": {
+            "pt": "Principal ramo terminal da artéria coronária esquerda, descendo no sulco interventricular anterior em direção ao ápice.",
+            "en": "Main terminal branch of the left coronary artery descending in the anterior interventricular groove toward the apex."
+          },
+          "function": {
+            "pt": "Irriga a parede anterior do VE, o ápice cardíaco e os 2/3 anteriores do septo interventricular (via ramos septais e diagonais).",
+            "en": "Supplies the anterior LV wall, cardiac apex, and anterior two-thirds of the interventricular septum (via septal and diagonal branches)."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "É a artéria coronária mais frequentemente ocluída no infarto agudo do miocárdio (supradesnível de ST em V1–V4).",
+              "Oclusão proximal compromete grande massa miocárdica e o feixe de His/ramos."
+            ],
+            "en": [
+              "Most frequently occluded coronary artery in acute myocardial infarction (ST elevation in V1–V4).",
+              "Proximal occlusion jeopardizes a large myocardial territory and the bundle branches."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Quais derivações do eletrocardiograma mostram tipicamente supradesnível de ST na oclusão da artéria descendente anterior?",
+            "en": "Which ECG leads classically show ST-segment elevation in left anterior descending artery occlusion?"
+          }
+        },
+        {
+          "id": "sec:heart_ext:rca",
+          "system": "vascular",
+          "number": 15,
+          "pin2d": [
+            -0.106,
+            0.811
+          ],
+          "names": {
+            "pt": "Artéria Coronária Direita (ACD)",
+            "en": "Right Coronary Artery (RCA)",
+            "la": "Arteria coronaria dextra"
+          },
+          "summary": {
+            "pt": "Artéria coronária originada no seio aórtico direito que percorre o sulco coronário (atrioventricular) direito entre AD e VD.",
+            "en": "Coronary artery arising from the right aortic sinus coursing along the right coronary (atrioventricular) groove between the RA and RV."
+          },
+          "function": {
+            "pt": "Irriga o átrio direito, ventrículo direito, nó sinoatrial (~60%), nó atrioventricular (~80–90%) e parede inferior do VE (na dominância direita).",
+            "en": "Supplies the right atrium, right ventricle, SA node (~60%), AV node (~80–90%), and inferior LV wall (in right-dominant hearts)."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Oclusão causa infarto de parede inferior (supradesnível de ST em DII, DIII e aVF), frequentemente cursando com bradicardia ou bloqueio AV.",
+              "Na maioria da população (~85%), origina a artéria descendente posterior (dominância direita)."
+            ],
+            "en": [
+              "Occlusion causes inferior wall MI (ST elevation in II, III, aVF), often accompanied by bradycardia or AV block.",
+              "In ~85% of the population, it gives rise to the posterior descending artery (right dominance)."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Por que o infarto de parede inferior por oclusão da artéria coronária direita frequentemente cursa com bloqueio atrioventricular?",
+            "en": "Why does inferior myocardial infarction from right coronary artery occlusion frequently present with atrioventricular block?"
+          }
+        },
+        {
+          "id": "sec:heart_ext:great_cardiac_vein",
+          "system": "vascular",
+          "number": 16,
+          "pin2d": [
+            0.24,
+            0.76
+          ],
+          "names": {
+            "pt": "Veia Cardíaca Magna",
+            "en": "Great Cardiac Vein",
+            "la": "Vena cardiaca magna"
+          },
+          "summary": {
+            "pt": "Principal veia do sulco interventricular anterior, ascendendo ao lado da artéria descendente anterior (ADA).",
+            "en": "Main vein of the anterior interventricular groove ascending alongside the left anterior descending (LAD) artery."
+          },
+          "function": {
+            "pt": "Coleta sangue venoso da parede anterior dos ventrículos e continua-se no sulco coronário posterior como seio coronário.",
+            "en": "Collects venous blood from the anterior ventricular walls and continues into the posterior coronary groove as the coronary sinus."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Forma a principal tributária do seio coronário, drenando ao átrio direito.",
+              "Acompanha inicialmente a ADA e depois a artéria circunflexa (ACx) ao contornar a margem esquerda."
+            ],
+            "en": [
+              "Forms the primary tributary of the coronary sinus draining into the right atrium.",
+              "Initially accompanies the LAD and then the left circumflex artery around the left border."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Em qual grande estrutura venosa posterior a veia cardíaca magna continua para drenar no átrio direito?",
+            "en": "Into which large posterior venous structure does the great cardiac vein continue to drain into the right atrium?"
+          }
+        }
+      ]
+    }
+  ]
+}
