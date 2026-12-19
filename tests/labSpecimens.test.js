@@ -123,8 +123,19 @@ test('busca inteligente encontra peças por estruturas de todos os grupos (com e
   assert.ok(epiglottisResults[0].matchedPins.some((pin) => pin.id === 'cartilagem-epiglote-valecula'));
 
   const hyoidResults = searchLabSpecimens(LAB_SPECIMENS, { query: 'osso hioide' });
-  assert.equal(hyoidResults.length, 1);
-  assert.ok(hyoidResults[0].matchedPins.some((pin) => pin.id === 'osso-hioide'));
+  assert.equal(hyoidResults.length, 2);
+  assert.ok(
+    hyoidResults.some(
+      (r) => r.specimen.id === 'head_sagittal' && r.matchedPins.some((pin) => pin.id === 'osso-hioide'),
+    ),
+  );
+  assert.ok(
+    hyoidResults.some(
+      (r) =>
+        r.specimen.id === 'airways_lungs' &&
+        r.matchedPins.some((pin) => pin.id === 'sec:airways:hyoid-membrane'),
+    ),
+  );
 
   const vocalResults = searchLabSpecimens(LAB_SPECIMENS, { query: 'vocal folds' });
   assert.equal(vocalResults.length, 1);
@@ -134,6 +145,35 @@ test('busca inteligente encontra peças por estruturas de todos os grupos (com e
   assert.equal(calcarineResults.length, 1);
   assert.equal(calcarineResults[0].specimen.id, 'brain_midsagittal');
   assert.ok(calcarineResults[0].matchedPins.some((pin) => pin.id === 'sec:brain:calcarine'));
+
+  const pyramidResults = searchLabSpecimens(LAB_SPECIMENS, { query: 'piramide renal' });
+  assert.equal(pyramidResults.length, 1);
+  assert.equal(pyramidResults[0].specimen.id, 'kidney_coronal');
+  assert.ok(pyramidResults[0].matchedPins.some((pin) => pin.id === 'sec:kidney:pyramid'));
+
+  const pelvisResults = searchLabSpecimens(LAB_SPECIMENS, { query: 'pelve renal' });
+  assert.equal(pelvisResults.length, 1);
+  assert.equal(pelvisResults[0].specimen.id, 'kidney_coronal');
+  assert.ok(pelvisResults[0].matchedPins.some((pin) => pin.id === 'sec:kidney:pelvis'));
+
+  const carinaResults = searchLabSpecimens(LAB_SPECIMENS, { query: 'carina' });
+  assert.equal(carinaResults.length, 1);
+  assert.equal(carinaResults[0].specimen.id, 'airways_lungs');
+  assert.ok(carinaResults[0].matchedPins.some((pin) => pin.id === 'sec:airways:carina'));
+
+  const lingulaResults = searchLabSpecimens(LAB_SPECIMENS, { query: 'lingula' });
+  assert.equal(lingulaResults.length, 1);
+  assert.equal(lingulaResults[0].specimen.id, 'airways_lungs');
+  assert.ok(lingulaResults[0].matchedPins.some((pin) => pin.id === 'sec:airways:lingula'));
+
+  const rightBronchusResults = searchLabSpecimens(LAB_SPECIMENS, {
+    query: 'bronquio principal direito',
+  });
+  assert.equal(rightBronchusResults.length, 1);
+  assert.equal(rightBronchusResults[0].specimen.id, 'airways_lungs');
+  assert.ok(
+    rightBronchusResults[0].matchedPins.some((pin) => pin.id === 'sec:airways:right-main-bronchus'),
+  );
 });
 
 test('busca inteligente ignora acentos e filtra por região', () => {
@@ -145,11 +185,15 @@ test('busca inteligente ignora acentos e filtra por região', () => {
   assert.equal(neuroOnly[0].specimen.id, 'brain_midsagittal');
 
   const thoraxOnly = searchLabSpecimens(LAB_SPECIMENS, { region: 'thorax_heart' });
-  assert.equal(thoraxOnly.length, 2);
+  assert.equal(thoraxOnly.length, 3);
   assert.deepEqual(
     thoraxOnly.map((r) => r.specimen.id),
-    ['heart_4chamber', 'heart_external'],
+    ['heart_4chamber', 'heart_external', 'airways_lungs'],
   );
+
+  const abdomenOnly = searchLabSpecimens(LAB_SPECIMENS, { region: 'abdomen_pelvis' });
+  assert.equal(abdomenOnly.length, 1);
+  assert.equal(abdomenOnly[0].specimen.id, 'kidney_coronal');
 });
 
 test('classificação de system por estrutura individual e conversão para Tutor IA', async () => {

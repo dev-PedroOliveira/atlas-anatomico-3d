@@ -77,6 +77,11 @@ function OrthoCoordGrid() {
   );
 }
 
+function isTransparentMesh(obj) {
+  const mats = Array.isArray(obj?.material) ? obj.material : [obj?.material];
+  return mats.some((m) => m?.transparent || (typeof m?.opacity === 'number' && m.opacity < 0.95));
+}
+
 function projectPinsOnSurface(structures, rootGroup) {
   const raycaster = new THREE.Raycaster();
   const origin = new THREE.Vector3();
@@ -92,7 +97,9 @@ function projectPinsOnSurface(structures, rootGroup) {
         raycaster.set(origin, dir);
         const hits = raycaster.intersectObject(rootGroup, true);
         if (hits.length > 0) {
-          const hit = hits[0];
+          const hit = item.raycastIgnoreTransparent
+            ? (hits.find((h) => !isTransparentMesh(h.object)) ?? hits[0])
+            : hits[0];
           if (hit.face) {
             normalMatrix.getNormalMatrix(hit.object.matrixWorld);
             worldNormal.copy(hit.face.normal).applyMatrix3(normalMatrix).normalize();
@@ -161,7 +168,7 @@ function SectionPieceInner({
     };
   }, [gltf.scene, modelUrl]);
 
-  const { normalizedGroup, projectedPins } = useMemo(() => {
+  const { normalizedGroup, projectedPins, clonedGeometries, clonedMaterials } = useMemo(() => {
     const clone = gltf.scene.clone(true);
     clone.updateMatrixWorld(true);
 
@@ -183,24 +190,90 @@ function SectionPieceInner({
       -center.z * scale,
     );
     rotGroup.position.set(0, 0.9, 0);
-    rotGroup.rotation.y = piece.rotationY ?? 0;
+    rotGroup.rotation.set(
+      piece.rotationX ?? 0,
+      piece.rotationY ?? 0,
+      piece.rotationZ ?? 0,
+    );
     rotGroup.add(clone);
+
+    const tuning = piece.materialTuning;
+    const minRoughness = tuning?.minRoughness ?? 0.55;
+    const envMapIntensity = tuning?.envMapIntensity ?? 0.78;
+    const vertexColorGamma = tuning?.vertexColorGamma ?? null;
+    const vertexColorSaturation = tuning?.vertexColorSaturation ?? null;
+    const hasVertexColorTuning =
+      (typeof vertexColorGamma === 'number' && vertexColorGamma !== 1) ||
+      (typeof vertexColorSaturation === 'number' && vertexColorSaturation !== 1);
+
+    const nextClonedGeometries = [];
+    const nextClonedMaterials = [];
+    const tmpColor = new THREE.Color();
+    const hsl = { h: 0, s: 0, l: 0 };
 
     clone.traverse((obj) => {
       obj.matrixAutoUpdate = false;
       obj.updateMatrix();
-      if (obj instanceof THREE.Mesh && obj.material) {
-        const mats = Array.isArray(obj.material) ? obj.material : [obj.material];
+      if (!(obj instanceof THREE.Mesh)) return;
+
+      if (hasVertexColorTuning && obj.geometry?.attributes?.color) {
+        const geo = obj.geometry.clone();
+        const colorAttr = geo.attributes.color;
+        for (let i = 0; i < colorAttr.count; i += 1) {
+          tmpColor.fromBufferAttribute(colorAttr, i);
+          if (typeof vertexColorGamma === 'number' && vertexColorGamma !== 1) {
+            tmpColor.r = Math.pow(Math.max(0, tmpColor.r), vertexColorGamma);
+            tmpColor.g = Math.pow(Math.max(0, tmpColor.g), vertexColorGamma);
+            tmpColor.b = Math.pow(Math.max(0, tmpColor.b), vertexColorGamma);
+          }
+          if (typeof vertexColorSaturation === 'number' && vertexColorSaturation !== 1) {
+            tmpColor.getHSL(hsl);
+            tmpColor.setHSL(
+              hsl.h,
+              THREE.MathUtils.clamp(hsl.s * vertexColorSaturation, 0, 1),
+              hsl.l,
+            );
+          }
+          if (colorAttr.normalized) {
+            const scaleMax = colorAttr.array instanceof Uint16Array ? 65535 : 255;
+            colorAttr.setXYZ(
+              i,
+              Math.round(THREE.MathUtils.clamp(tmpColor.r, 0, 1) * scaleMax),
+              Math.round(THREE.MathUtils.clamp(tmpColor.g, 0, 1) * scaleMax),
+              Math.round(THREE.MathUtils.clamp(tmpColor.b, 0, 1) * scaleMax),
+            );
+          } else {
+            colorAttr.setXYZ(i, tmpColor.r, tmpColor.g, tmpColor.b);
+          }
+        }
+        colorAttr.needsUpdate = true;
+        obj.geometry = geo;
+        nextClonedGeometries.push(geo);
+      }
+
+      if (obj.material) {
+        const isArrayMat = Array.isArray(obj.material);
+        const srcMats = isArrayMat ? obj.material : [obj.material];
+        const mats = tuning
+          ? srcMats.map((m) => {
+              const clonedMat = m.clone();
+              nextClonedMaterials.push(clonedMat);
+              return clonedMat;
+            })
+          : srcMats;
+        if (tuning) {
+          obj.material = isArrayMat ? mats : mats[0];
+        }
         for (const mat of mats) {
           mat.side = THREE.DoubleSide;
           if ('roughness' in mat && typeof mat.roughness === 'number') {
-            mat.roughness = Math.max(mat.roughness, 0.55);
+            mat.roughness = Math.max(mat.roughness, minRoughness);
           }
           if ('metalness' in mat && typeof mat.metalness === 'number') {
             mat.metalness = Math.min(mat.metalness, 0.05);
           }
           if ('envMapIntensity' in mat) {
-            mat.envMapIntensity = 0.78;
+            mat.envMapIntensity = envMapIntensity;
           }
         }
       }
@@ -210,8 +283,32 @@ function SectionPieceInner({
     wrapper.updateMatrixWorld(true);
 
     const pins = projectPinsOnSurface(piecePins, wrapper);
-    return { normalizedGroup: wrapper, projectedPins: pins };
-  }, [gltf.scene, piece.rotationY, piece.targetHeight, piecePins]);
+    return {
+      normalizedGroup: wrapper,
+      projectedPins: pins,
+      clonedGeometries: nextClonedGeometries,
+      clonedMaterials: nextClonedMaterials,
+    };
+  }, [
+    gltf.scene,
+    piece.materialTuning,
+    piece.rotationX,
+    piece.rotationY,
+    piece.rotationZ,
+    piece.targetHeight,
+    piecePins,
+  ]);
+
+  useEffect(() => {
+    return () => {
+      for (const geo of clonedGeometries) {
+        geo.dispose();
+      }
+      for (const mat of clonedMaterials) {
+        mat.dispose();
+      }
+    };
+  }, [clonedGeometries, clonedMaterials]);
 
   // Oclusão dos pins: oculta quando a câmera gira para o lado externo/posterior da peça
   useFrame(({ camera }) => {
@@ -362,25 +459,10 @@ class SectionErrorBoundary extends Component {
   }
 }
 
-function SectionLoadingIndicator({ uiLanguage = 'pt' }) {
-  return (
-    <Html position={[0, 0.9, 0]} center>
-      <div className="flex items-center gap-2 whitespace-nowrap rounded-full border border-white/10 bg-zinc-900 px-4 py-2 text-xs font-medium text-zinc-200 shadow-2xl">
-        <span className="h-2 w-2 animate-ping rounded-full bg-amber-400" />
-        <span>
-          {uiLanguage === 'en'
-            ? 'Loading 3D laboratory specimen...'
-            : 'Carregando peça 3D de laboratório...'}
-        </span>
-      </div>
-    </Html>
-  );
-}
-
 export function SectionPieceScene(props) {
   return (
     <SectionErrorBoundary key={props.piece?.id} uiLanguage={props.uiLanguage}>
-      <Suspense fallback={<SectionLoadingIndicator uiLanguage={props.uiLanguage} />}>
+      <Suspense fallback={null}>
         <SectionPieceInner {...props} />
       </Suspense>
     </SectionErrorBoundary>

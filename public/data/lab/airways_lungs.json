@@ -1,0 +1,920 @@
+{
+  "specimenId": "airways_lungs",
+  "version": 2,
+  "groups": [
+    {
+      "id": "larynx_thyroid",
+      "title": {
+        "pt": "Laringe (Vista Anterior) e Tireoide",
+        "en": "Larynx (Anterior View) & Thyroid",
+        "la": "Larynx et Glandula Thyroidea"
+      },
+      "items": [
+        {
+          "id": "sec:airways:hyoid-membrane",
+          "system": "skeletal",
+          "number": 1,
+          "pin2d": [
+            -0.02,
+            1.34
+          ],
+          "names": {
+            "pt": "Osso hioide e Membrana tireo-hioidea",
+            "en": "Hyoid bone & Thyrohyoid membrane",
+            "la": "Os hyoideum et Membrana thyrohyoidea"
+          },
+          "summary": {
+            "pt": "Osso em formato de U suspenso no pescoço (~C3) sem articulação direta com outros ossos, unido à borda superior da cartilagem tireoide pela membrana fibroelástica tireo-hioidea.",
+            "en": "U-shaped bone suspended in the neck (~C3) without direct osseous articulation, linked to the superior border of the thyroid cartilage by the fibroelastic thyrohyoid membrane."
+          },
+          "function": {
+            "pt": "Ancora os músculos supra-hioideos, infra-hioideos e da língua, suspendendo a laringe e elevando-a durante a deglutição para proteger as vias aéreas.",
+            "en": "Anchors the suprahyoid, infrahyoid, and tongue muscles, suspending the larynx and elevating it during swallowing to protect the airway."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "A membrana tireo-hioidea é perfurada lateralmente pelo ramo interno do nervo laríngeo superior e pelos vasos laríngeos superiores — marco clássico para bloqueio sensitivo supraglótico.",
+              "Fratura do osso hioide é achado forense clássico associado a estrangulamento manual ou trauma cervical anterior fechado."
+            ],
+            "en": [
+              "The thyrohyoid membrane is pierced laterally by the internal branch of the superior laryngeal nerve and superior laryngeal vessels—a key landmark for supraglottic nerve blocks.",
+              "Hyoid bone fracture is a classic forensic finding associated with manual strangulation or blunt anterior neck trauma."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Qual nervo sensitivo e quais vasos perfuram lateralmente a membrana tireo-hioidea para alcançar a mucosa supraglótica?",
+            "en": "Which sensory nerve and vessels pierce the thyrohyoid membrane laterally to reach the supraglottic mucosa?"
+          }
+        },
+        {
+          "id": "sec:airways:thyroid-cartilage",
+          "system": "skeletal",
+          "number": 2,
+          "pin2d": [
+            -0.03,
+            1.285
+          ],
+          "names": {
+            "pt": "Cartilagem tireoide (Proeminência laríngea)",
+            "en": "Thyroid cartilage (Laryngeal prominence)",
+            "la": "Cartilago thyroidea"
+          },
+          "summary": {
+            "pt": "Maior cartilagem hialina da laringe (~C4–C5), formada por duas lâminas quadrangulares fundidas na linha média formando a incisura tireóidea superior e a proeminência laríngea.",
+            "en": "Largest hyaline cartilage of the larynx (~C4–C5), formed by two quadrilateral laminae fused anteriorly at the superior thyroid notch and laryngeal prominence."
+          },
+          "function": {
+            "pt": "Protege anteriormente as pregas vocais (inseridas em sua face interna na comissura anterior) e serve de ponto de inserção aos músculos laríngeos extrínsecos e cricotireóideos.",
+            "en": "Shields the vocal folds anteriorly (anchored on its inner surface at the anterior commissure) and provides attachment for extrinsic laryngeal and cricothyroid muscles."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "O ângulo de fusão das lâminas é mais agudo no homem (~90°, destacando o \"pomo de Adão\") e mais aberto na mulher (~120°), refletindo pregas vocais mais longas e voz mais grave.",
+              "O nível da borda superior da cartilagem tireoide (C4) marca classicamente a bifurcação da artéria carótida comum."
+            ],
+            "en": [
+              "The anterior angle between laminae is sharper in males (~90°, creating a prominent Adam's apple) than in females (~120°), reflecting longer vocal folds and lower vocal pitch.",
+              "The superior border of the thyroid cartilage (~C4) classically marks the level of the common carotid artery bifurcation."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Qual estrutura fonatória insere-se diretamente na face interna anterior da cartilagem tireoide, e qual grande bifurcação arterial ocorre no nível de sua borda superior?",
+            "en": "Which phonatory structure attaches directly to the inner anterior surface of the thyroid cartilage, and which major arterial bifurcation lies at its superior border?"
+          }
+        },
+        {
+          "id": "sec:airways:cricoid-cartilage",
+          "system": "skeletal",
+          "number": 3,
+          "pin2d": [
+            -0.02,
+            1.23
+          ],
+          "names": {
+            "pt": "Cartilagem cricoide e Membrana cricotireóidea",
+            "en": "Cricoid cartilage & Cricothyroid membrane",
+            "la": "Cartilago cricoidea et Ligamentum cricothyroideum"
+          },
+          "summary": {
+            "pt": "Único anel cartilagíneo completo (360°) de toda a via aérea (~C6), em forma de anel de sinete com arco anterior estreito e lâmina posterior larga, unido à cartilagem tireoide pela membrana cricotireóidea.",
+            "en": "Only complete 360° cartilaginous ring in the entire airway (~C6), shaped like a signet ring with a narrow anterior arch and broad posterior lamina, linked above by the cricothyroid membrane."
+          },
+          "function": {
+            "pt": "Mantém a patência circunferencial da transição laringotraqueal e suporta posteriormente as cartilagens aritenoides, essenciais à abdução e adução das pregas vocais.",
+            "en": "Maintains circumferential patency at the laryngotracheal junction and supports the arytenoid cartilages posteriorly for vocal fold abduction and adduction."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "A membrana/ligamento cricotireóideo (entre a borda inferior da tireoide e o arco cricoide) é o sítio de eleição para cricotireoidostomia de emergência em obstrução aguda \"não intubo, não ventilo\".",
+              "Em lactentes e crianças pequenas, o anel cricoide constitui a porção mais estreita da via aérea, aumentando o risco de edema subglótico (crupe/laringotraqueobronquite)."
+            ],
+            "en": [
+              "The cricothyroid membrane (between the inferior thyroid border and cricoid arch) is the access site of choice for emergency cricothyroidotomy in \"cannot intubate, cannot oxygenate\" airway obstruction.",
+              "In infants and young children, the cricoid ring represents the narrowest point of the airway, predisposing to subglottic swelling (croup)."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Por que a membrana cricotireóidea é o ponto anatômico escolhido para acesso cirúrgico de emergência da via aérea?",
+            "en": "Why is the cricothyroid membrane chosen as the emergency surgical airway access site?"
+          }
+        },
+        {
+          "id": "sec:airways:thyroid-gland",
+          "system": "organs",
+          "number": 4,
+          "pin2d": [
+            0.02,
+            1.215
+          ],
+          "names": {
+            "pt": "Glândula tireoide",
+            "en": "Thyroid gland",
+            "la": "Glandula thyroidea"
+          },
+          "summary": {
+            "pt": "Glândula endócrina bilobada abraçando a porção superior da traqueia, com dois lobos laterais unidos anteriormente por um istmo sobre o 2º ao 4º anéis traqueais.",
+            "en": "Bilobed endocrine gland wrapping around the upper trachea, with two lateral lobes joined anteriorly by an isthmus overlying the 2nd to 4th tracheal rings."
+          },
+          "function": {
+            "pt": "Produz e secreta os hormônios tireoidianos T3 e T4 (regulação do metabolismo basal e crescimento) e calcitonina pelas células parafoliculares (C).",
+            "en": "Produces and secretes thyroid hormones T3 and T4 (regulating basal metabolism and growth) as well as calcitonin from parafollicular (C) cells."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Mantém relação posterior íntima com as quatro glândulas paratireoides e com os nervos laríngeos recorrentes no sulco traqueoesofágico — cuja lesão em tireoidectomia causa rouquidão ou estridor.",
+              "Por envolver firmemente a traqueia, bócios volumosos ou neoplasias podem causar desvio ou compressão traqueal (dispneia e estridor)."
+            ],
+            "en": [
+              "Lies in intimate posterior contact with the four parathyroid glands and the recurrent laryngeal nerves in the tracheoesophageal groove—injury during thyroidectomy causes hoarseness or stridor.",
+              "Because it tightly hugs the trachea, large goiters or thyroid neoplasms can deviate or compress the tracheal lumen."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Quais estruturas nobres situam-se posteriormente aos lobos tireoidianos e correm maior risco durante uma tireoidectomia?",
+            "en": "Which critical structures lie posterior to the thyroid lobes and are at greatest risk during thyroidectomy?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "trachea_bronchi",
+      "title": {
+        "pt": "Traqueia e Árvore Brônquica",
+        "en": "Trachea & Bronchial Tree",
+        "la": "Trachea et Arbor Bronchialis"
+      },
+      "items": [
+        {
+          "id": "sec:airways:trachea",
+          "system": "organs",
+          "number": 5,
+          "pin2d": [
+            -0.02,
+            1.09
+          ],
+          "names": {
+            "pt": "Traqueia (Cartilagens e Músculo traqueal)",
+            "en": "Trachea (Cartilages & Trachealis muscle)",
+            "la": "Trachea (Cartilagines et Musculus trachealis)"
+          },
+          "summary": {
+            "pt": "Conduto fibrocartilagíneo mediano de ~10 a 12 cm (de C6 a T4–T5), sustentado por 16 a 20 anéis incompletos de cartilagem hialina em formato de C unidos por ligamentos anulares.",
+            "en": "Midline fibrocartilaginous conduit ~10–12 cm long (C6 to T4–T5), reinforced by 16–20 incomplete C-shaped hyaline cartilage rings connected by annular ligaments."
+          },
+          "function": {
+            "pt": "Conduz, aquece, umidifica e depura o ar inspirado por transporte mucociliar; sua parede posterior membranácea (músculo traqueal liso, visível ao girar o modelo) permite expansão do esôfago e estreitamento do lúmen na tosse.",
+            "en": "Conducts, warms, humidifies, and clears inspired air via mucociliary transport; its posterior membranous wall (trachealis smooth muscle, visible posteriorly) accommodates esophageal expansion and narrows the lumen during coughing."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Desvio traqueal contralateral no exame físico ou radiografia é sinal clássico de pneumotórax hipertensivo ou derrame pleural volumoso; desvio ipsilateral sugere atelectasia maciça.",
+              "A traqueostomia eletiva é geralmente realizada entre o 2º e o 4º anéis traqueais, abaixo do arco cricoide."
+            ],
+            "en": [
+              "Contralateral tracheal deviation on examination or chest radiograph suggests tension pneumothorax or massive pleural effusion; ipsilateral shift points toward lobar/lung collapse.",
+              "Elective tracheostomy is typically performed between the 2nd and 4th tracheal rings, below the cricoid arch."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Qual é a vantagem funcional de os anéis traqueais serem abertos posteriormente e fechados pelo músculo traqueal?",
+            "en": "What is the functional advantage of tracheal rings being open posteriorly and bridged by the trachealis muscle?"
+          }
+        },
+        {
+          "id": "sec:airways:carina",
+          "system": "organs",
+          "number": 6,
+          "pin2d": [
+            -0.02,
+            0.96
+          ],
+          "raycastIgnoreTransparent": true,
+          "names": {
+            "pt": "Carina da traqueia",
+            "en": "Carina of trachea",
+            "la": "Carina tracheae"
+          },
+          "summary": {
+            "pt": "Crista cartilagínea interna orientada no plano sagital na bifurcação da traqueia nos brônquios principais, projetada no nível do ângulo esternal de Louis (T4–T5).",
+            "en": "Internal sagittally oriented cartilaginous ridge at the tracheal bifurcation into the main bronchi, aligned with the sternal angle of Louis (T4–T5)."
+          },
+          "function": {
+            "pt": "Divide o fluxo aéreo entre os pulmões direito e esquerdo e atua como zona reflexógena de altíssima sensibilidade mucosa, disparando o reflexo de tosse contra corpos estranhos.",
+            "en": "Divides airflow between the right and left lungs and acts as a highly sensitive mucosal trigger zone initiating a vigorous cough reflex against aspirated foreign bodies."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Alargamento do ângulo subcarinal (> 75–90°) ou distorção da carina à broncoscopia/radiografia sugere aumento do átrio esquerdo ou linfonodomegalia subcarinal neoplásica/infecciosa.",
+              "Na intubação orotraqueal, a ponta do tubo deve ficar idealmente 3 a 5 cm acima da carina para evitar intubação seletiva."
+            ],
+            "en": [
+              "Widening of the subcarinal angle (> 75–90°) or carinal blunting on bronchoscopy or imaging suggests left atrial enlargement or subcarinal lymphadenopathy.",
+              "During endotracheal intubation, the tube tip should ideally sit 3–5 cm above the carina to avoid mainstem intubation."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Qual marco ósseo torácico anterior corresponde ao nível vertebral da carina (T4–T5), e o que pode causar o alargamento do ângulo carinal?",
+            "en": "Which anterior thoracic bony landmark corresponds to the vertebral level of the carina (T4–T5), and what can widen the carinal angle?"
+          }
+        },
+        {
+          "id": "sec:airways:right-main-bronchus",
+          "system": "organs",
+          "number": 7,
+          "pin2d": [
+            -0.08,
+            0.91
+          ],
+          "raycastIgnoreTransparent": true,
+          "names": {
+            "pt": "Brônquio principal direito",
+            "en": "Right main bronchus",
+            "la": "Bronchus principalis dexter"
+          },
+          "summary": {
+            "pt": "Brônquio primário mais curto (~2,5 cm), mais largo e mais vertical que o esquerdo, seguindo quase diretamente o eixo longitudinal da traqueia até o hilo direito.",
+            "en": "Shorter (~2.5 cm), wider, and more vertical primary bronchus than the left, continuing almost directly along the longitudinal axis of the trachea into the right hilum."
+          },
+          "function": {
+            "pt": "Conduz o fluxo aéreo ao pulmão direito, passando inferiormente ao arco da veia ázigos e emitindo o brônquio lobar superior antes mesmo de aprofundar-se no hilo.",
+            "en": "Conducts airflow into the right lung, passing beneath the arch of the azygos vein and giving off the superior lobar bronchus early at the hilum."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Por ser mais largo e vertical, é o destino preferencial de corpos estranhos aspirados e de intubação seletiva inadvertida (causando atelectasia do pulmão esquerdo).",
+              "No hilo direito, a artéria pulmonar posiciona-se anteriormente ao brônquio principal (mnemônico RALS: Right Anterior)."
+            ],
+            "en": [
+              "Because it is wider and steeper, aspirated foreign bodies and overly advanced endotracheal tubes preferentially enter the right main bronchus (risking left lung collapse).",
+              "At the right hilum, the pulmonary artery lies anterior to the main bronchus (mnemonic RALS: Right Anterior)."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Por que objetos aspirados e tubos orotraqueais avançados em excesso entram com muito mais frequência no brônquio principal direito?",
+            "en": "Why do aspirated objects and excessively advanced endotracheal tubes enter the right main bronchus far more often?"
+          }
+        },
+        {
+          "id": "sec:airways:left-main-bronchus",
+          "system": "organs",
+          "number": 8,
+          "pin2d": [
+            0.06,
+            0.9
+          ],
+          "raycastIgnoreTransparent": true,
+          "names": {
+            "pt": "Brônquio principal esquerdo",
+            "en": "Left main bronchus",
+            "la": "Bronchus principalis sinister"
+          },
+          "summary": {
+            "pt": "Brônquio primário mais longo (~5 cm), mais estreito e mais horizontalizado que o direito, atravessando o mediastino em direção ao hilo pulmonar esquerdo.",
+            "en": "Longer (~5 cm), narrower, and more horizontal primary bronchus than the right, traversing the mediastinum toward the left pulmonary hilum."
+          },
+          "function": {
+            "pt": "Conduz o ar inspirado ao pulmão esquerdo, dividindo-se no interior do hilo nos brônquios lobares superior e inferior esquerdos.",
+            "en": "Conducts inspired air into the left lung, dividing within the hilum into the left superior and inferior lobar bronchi."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Cruza inferiormente ao arco da aorta e anteriormente ao esôfago e à aorta torácica descendente — podendo sofrer compressão por aneurismas do arco aórtico ou átrio esquerdo dilatado.",
+              "No hilo esquerdo, a artéria pulmonar esquerda curva-se superiormente sobre o brônquio principal (mnemônico RALS: Left Superior)."
+            ],
+            "en": [
+              "Passes beneath the aortic arch and anterior to the esophagus and descending thoracic aorta—making it susceptible to compression by aortic arch aneurysms or an enlarged left atrium.",
+              "At the left hilum, the left pulmonary artery arches superior to the main bronchus (mnemonic RALS: Left Superior)."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Com quais grandes estruturas vasculares e digestórias o brônquio principal esquerdo se relaciona em seu trajeto mais longo e horizontal?",
+            "en": "Which major vascular and digestive structures relate closely to the longer, more horizontal left main bronchus?"
+          }
+        },
+        {
+          "id": "sec:airways:right-upper-lobar",
+          "system": "organs",
+          "number": 9,
+          "pin2d": [
+            -0.13,
+            0.97
+          ],
+          "raycastIgnoreTransparent": true,
+          "names": {
+            "pt": "Brônquio lobar superior direito",
+            "en": "Right superior lobar bronchus",
+            "la": "Bronchus lobaris superior dexter"
+          },
+          "summary": {
+            "pt": "Primeiro ramo do brônquio principal direito, único brônquio lobar eparterial (originado superiormente à artéria pulmonar direita).",
+            "en": "First branch of the right main bronchus, uniquely positioned as the eparterial bronchus (arising superior to the right pulmonary artery)."
+          },
+          "function": {
+            "pt": "Trifurca-se nos três brônquios segmentares do lobo superior direito — apical (B1), posterior (B2) e anterior (B3).",
+            "en": "Trifurcates into the three segmental bronchi of the right superior lobe—apical (B1), posterior (B2), and anterior (B3)."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Como nasce muito próximo à carina, um tubo orotraqueal introduzido no brônquio principal direito facilmente oclui o óstio do brônquio lobar superior direito, causando atelectasia apical direita.",
+              "O segmento posterior do lobo superior direito é um dos sítios preferenciais de pneumonia aspirativa em pacientes deitados em decúbito dorsal ou lateral direito."
+            ],
+            "en": [
+              "Because it arises very close to the carina, an endotracheal tube advanced into the right mainstem easily occludes its orifice, causing right upper lobe collapse.",
+              "The posterior segment of the right upper lobe is a classic site for aspiration pneumonia in supine or right-lateral recumbent patients."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Por que o brônquio lobar superior direito é chamado de brônquio eparterial e qual risco ele corre na intubação seletiva à direita?",
+            "en": "Why is the right superior lobar bronchus termed eparterial, and what risk does it face during right mainstem intubation?"
+          }
+        },
+        {
+          "id": "sec:airways:right-middle-lobar",
+          "system": "organs",
+          "number": 10,
+          "pin2d": [
+            -0.15,
+            0.825
+          ],
+          "raycastIgnoreTransparent": true,
+          "names": {
+            "pt": "Brônquio lobar médio direito",
+            "en": "Right middle lobar bronchus",
+            "la": "Bronchus lobaris medius dexter"
+          },
+          "summary": {
+            "pt": "Ramo secundário originado da face anterior do brônquio intermédio direito, com calibre relativamente estreito e trajeto alongado.",
+            "en": "Secondary branch arising anteriorly from the right bronchus intermedius, featuring a relatively narrow lumen and elongated course."
+          },
+          "function": {
+            "pt": "Divide-se nos brônquios segmentares lateral (B4) e medial (B5) que ventilam o lobo médio do pulmão direito.",
+            "en": "Divides into the lateral (B4) and medial (B5) segmental bronchi ventilating the right middle lobe."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Seu calibre estreito, ângulo agudo de emergência e o colar de linfonodos peribrônquicos predispõem à obstrução e atelectasia crônica recorrente (síndrome do lobo médio).",
+              "A pouca ventilação colateral por fissuras completas agrava o colapso do lobo médio frente a secreções espessas ou compressão extrínseca."
+            ],
+            "en": [
+              "Its narrow caliber, sharp takeoff angle, and surrounding collar of lymph nodes predispose to recurrent collapse and chronic atelectasis (middle lobe syndrome).",
+              "Limited collateral ventilation across complete fissures worsens middle lobe collapse during mucus plugging or extrinsic compression."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Quais características anatômicas do brônquio lobar médio direito explicam a chamada síndrome do lobo médio?",
+            "en": "Which anatomical features of the right middle lobar bronchus explain middle lobe syndrome?"
+          }
+        },
+        {
+          "id": "sec:airways:right-lower-lobar",
+          "system": "organs",
+          "number": 11,
+          "pin2d": [
+            -0.135,
+            0.74
+          ],
+          "raycastIgnoreTransparent": true,
+          "names": {
+            "pt": "Brônquio lobar inferior direito",
+            "en": "Right inferior lobar bronchus",
+            "la": "Bronchus lobaris inferior dexter"
+          },
+          "summary": {
+            "pt": "Continuação caudal direta do brônquio intermédio direito no interior do lobo inferior do pulmão direito.",
+            "en": "Direct caudal continuation of the right bronchus intermedius within the right inferior lobe."
+          },
+          "function": {
+            "pt": "Emite posteriormente o brônquio segmentar superior (B6) e, inferiormente, os quatro brônquios segmentares basais: medial (B7), anterior (B8), lateral (B9) e posterior (B10).",
+            "en": "Gives off the superior segmental bronchus (B6) posteriorly, followed inferiorly by the four basal segmental bronchi: medial (B7), anterior (B8), lateral (B9), and posterior (B10)."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "O segmento superior do lobo inferior direito (B6) é o local mais clássico de pneumonia aspirativa em pacientes acamados em decúbito dorsal.",
+              "Em pacientes em ortostase ou sentados, o material aspirado tende a descer pela gravidade diretamente aos segmentos basais do lobo inferior direito."
+            ],
+            "en": [
+              "The superior segment of the right lower lobe (B6) is the most classic site of aspiration pneumonia in supine bedridden patients.",
+              "In upright or seated individuals, gravity directs aspirated material straight into the basal segments of the right lower lobe."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Como a posição do paciente (em pé versus decúbito dorsal) altera qual segmento do lobo inferior direito recebe material aspirado?",
+            "en": "How does patient posture (upright versus supine) change which segment of the right lower lobe receives aspirated material?"
+          }
+        },
+        {
+          "id": "sec:airways:left-upper-lobar",
+          "system": "organs",
+          "number": 12,
+          "pin2d": [
+            0.13,
+            0.94
+          ],
+          "raycastIgnoreTransparent": true,
+          "names": {
+            "pt": "Brônquio lobar superior esquerdo",
+            "en": "Left superior lobar bronchus",
+            "la": "Bronchus lobaris superior sinister"
+          },
+          "summary": {
+            "pt": "Brônquio secundário hiparterial originado do brônquio principal esquerdo, logo abaixo do arco da artéria pulmonar esquerda.",
+            "en": "Hyparterial secondary bronchus arising from the left main bronchus just beneath the arch of the left pulmonary artery."
+          },
+          "function": {
+            "pt": "Bifurca-se em divisão superior (segmentos apicoposterior B1+2 e anterior B3) e divisão lingular (segmentos lingulares superior B4 e inferior B5).",
+            "en": "Bifurcates into a superior division (apicoposterior B1+2 and anterior B3 segments) and a lingular division (superior B4 and inferior B5 lingular segments)."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "A divisão lingular do brônquio lobar superior esquerdo é o análogo anatômico esquerdo do brônquio lobar médio direito.",
+              "Infecções ou bronquiectasias na língula e no lobo médio direito ocorrem frequentemente em conjunto na síndrome de Lady Windermere (micobacteriose não tuberculosa)."
+            ],
+            "en": [
+              "The lingular division of the left superior lobar bronchus is the left-sided anatomical counterpart of the right middle lobar bronchus.",
+              "Bronchiectasis affecting both the lingula and right middle lobe is classic in Lady Windermere syndrome (non-tuberculous mycobacterial infection)."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Em quais duas divisões principais se bifurca o brônquio lobar superior esquerdo, e qual delas corresponde ao lobo médio direito?",
+            "en": "Into which two main divisions does the left superior lobar bronchus split, and which one corresponds to the right middle lobe?"
+          }
+        },
+        {
+          "id": "sec:airways:left-lower-lobar",
+          "system": "organs",
+          "number": 13,
+          "pin2d": [
+            0.175,
+            0.805
+          ],
+          "raycastIgnoreTransparent": true,
+          "names": {
+            "pt": "Brônquio lobar inferior esquerdo",
+            "en": "Left inferior lobar bronchus",
+            "la": "Bronchus lobaris inferior sinister"
+          },
+          "summary": {
+            "pt": "Continuação inferior do brônquio principal esquerdo no interior do lobo inferior do pulmão esquerdo.",
+            "en": "Inferior continuation of the left main bronchus entering the left inferior lobe."
+          },
+          "function": {
+            "pt": "Origina o brônquio segmentar superior (B6) e os ramos segmentares basais — tipicamente anteromedial (B7+8), lateral (B9) e posterior (B10) — ventilando toda a base esquerda.",
+            "en": "Gives off the superior segmental bronchus (B6) and basal segmental branches—typically anteromedial (B7+8), lateral (B9), and posterior (B10)—ventilating the left lung base."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "A consolidação ou atelectasia do lobo inferior esquerdo situa-se atrás da silhueta cardíaca na radiografia PA, podendo passar despercebida sem avaliar a retrocardíaca ou a incidência em perfil.",
+              "Em vez de apagar a borda cardíaca (como faz a língula), a consolidação do lobo inferior esquerdo apaga a hemicúpula diafragmática esquerda."
+            ],
+            "en": [
+              "Consolidation or collapse of the left lower lobe projects behind the cardiac shadow on PA radiographs and can be missed unless the retrocardiac space or lateral view is inspected.",
+              "Rather than obscuring the left heart border (as lingular disease does), left lower lobe consolidation silhouettes out the left hemidiaphragm."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Na radiografia de tórax, qual contorno anatômico é apagado pela consolidação do lobo inferior esquerdo em comparação à da língula?",
+            "en": "On a chest radiograph, which anatomical silhouette is obscured by left lower lobe consolidation compared with lingular consolidation?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "distal_airways",
+      "title": {
+        "pt": "Brônquios Segmentares e Zona Respiratória",
+        "en": "Segmental Bronchi & Respiratory Zone",
+        "la": "Bronchi Segmentales et Alveoli"
+      },
+      "items": [
+        {
+          "id": "sec:airways:segmental-bronchi",
+          "system": "organs",
+          "number": 14,
+          "pin2d": [
+            -0.24,
+            0.765
+          ],
+          "raycastIgnoreTransparent": true,
+          "names": {
+            "pt": "Brônquios segmentares (Terciários)",
+            "en": "Segmental (tertiary) bronchi",
+            "la": "Bronchi segmentales"
+          },
+          "summary": {
+            "pt": "Ramos brônquicos de terceira ordem que definem os segmentos broncopulmonares (10 no pulmão direito e 8 a 10 no esquerdo), cada qual com forma piramidal e ápice voltado ao hilo.",
+            "en": "Third-order bronchial branches defining the bronchopulmonary segments (10 in the right lung and 8–10 in the left), each pyramidal with its apex toward the hilum."
+          },
+          "function": {
+            "pt": "Ventilam unidades anatômicas, funcionais e cirúrgicas independentes, acompanhadas por um ramo próprio da artéria pulmonar no eixo central do segmento.",
+            "en": "Ventilate independent anatomical, functional, and surgical units accompanied centrally by a dedicated branch of the pulmonary artery."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Como cada segmento possui brônquio e ramo arterial próprios e as veias pulmonares correm nos septos intersegmentares, o cirurgião torácico pode realizar segmentectomias preservando o restante do lobo.",
+              "A fisioterapia respiratória utiliza o mapeamento exato dos brônquios segmentares para drenagem postural seletiva de secreções."
+            ],
+            "en": [
+              "Because each segment has its own bronchus and arterial branch while pulmonary veins travel in intersegmental septa, thoracic surgeons can perform segmentectomies preserving the rest of the lobe.",
+              "Respiratory physiotherapy relies on exact segmental bronchial orientation for targeted postural drainage of secretions."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Qual disposição vascular (artérias versus veias pulmonares) permite que um segmento broncopulmonar seja ressecado cirurgicamente sem comprometer os segmentos vizinhos?",
+            "en": "Which vascular arrangement (pulmonary arteries versus veins) allows surgical resection of a bronchopulmonary segment without compromising adjacent segments?"
+          }
+        },
+        {
+          "id": "sec:airways:alveolar-sacs",
+          "system": "organs",
+          "number": 15,
+          "pin2d": [
+            0.2,
+            1.065
+          ],
+          "raycastIgnoreTransparent": true,
+          "names": {
+            "pt": "Sacos alveolares (Ácino pulmonar)",
+            "en": "Alveolar sacs (Pulmonary acinus)",
+            "la": "Sacculi alveolares"
+          },
+          "summary": {
+            "pt": "Aglomerados terminais em cacho na zona respiratória (destacados em lilás no ápice esquerdo do modelo), situados distalmente aos bronquíolos respiratórios e ductos alveolares.",
+            "en": "Terminal grape-like clusters in the respiratory zone (highlighted in lilac at the left apex of this model), located distal to respiratory bronchioles and alveolar ducts."
+          },
+          "function": {
+            "pt": "Promovem a hematose (troca de O2 e CO2) através da barreira alvéolo-capilar revestida por pneumócitos tipo I, enquanto pneumócitos tipo II secretam surfactante pulmonar.",
+            "en": "Perform gas exchange (O2 and CO2 diffusion) across the alveolar-capillary barrier lined by type I pneumocytes, while type II pneumocytes secrete pulmonary surfactant."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "A deficiência de surfactante em recém-nascidos prematuros aumenta a tensão superficial alveolar e causa atelectasia difusa (síndrome do desconforto respiratório neonatal).",
+              "No enfisema pulmonar, a destruição enzimática das paredes alveolares reduz a área de troca gasosa e a retração elástica, levando a aprisionamento aéreo."
+            ],
+            "en": [
+              "Surfactant deficiency in premature newborns increases alveolar surface tension and causes widespread collapse (neonatal respiratory distress syndrome).",
+              "In pulmonary emphysema, enzymatic destruction of alveolar septa reduces gas-exchange surface area and elastic recoil, causing air trapping."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Quais são os papéis distintos dos pneumócitos tipo I e tipo II no revestimento dos sacos alveolares?",
+            "en": "What are the distinct roles of type I and type II pneumocytes lining the alveolar sacs?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "lungs_lobes",
+      "title": {
+        "pt": "Pulmões, Lobos, Fissuras e Pleura",
+        "en": "Lungs, Lobes, Fissures & Pleura",
+        "la": "Pulmones, Lobi, Fissurae et Pleura"
+      },
+      "items": [
+        {
+          "id": "sec:airways:lung-apex",
+          "system": "organs",
+          "number": 16,
+          "pin2d": [
+            -0.12,
+            1.18
+          ],
+          "names": {
+            "pt": "Ápice pulmonar e Cúpula pleural",
+            "en": "Apex of lung & Cervical pleura",
+            "la": "Apex pulmonis et Cupula pleurae"
+          },
+          "summary": {
+            "pt": "Extremidade superior arredondada do pulmão que se projeta cerca de 2 a 3 cm acima do terço medial da clavícula e da 1ª costela na raiz do pescoço, revestida pela cúpula pleural.",
+            "en": "Rounded superior tip of the lung projecting roughly 2–3 cm above the medial clavicle and 1st rib into the root of the neck, covered by the cervical pleura."
+          },
+          "function": {
+            "pt": "Ventila a porção apical do pulmão e está protegida superiormente pela membrana suprapleural (fáscia de Sibson), mantendo íntima relação com vasos subclávios e estruturas neurais cervicais.",
+            "en": "Ventilates the apical lung region and is reinforced superiorly by the suprapleural membrane (Sibson's fascia), closely bordering the subclavian vessels and cervical neural structures."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Tumores do sulco superior (tumor de Pancoast) invadem o plexo braquial inferior (dor/atrofia em C8–T1) e o gânglio estrelado simpático (síndrome de Horner: ptose, miose e anidrose).",
+              "A projeção cervical da cúpula pleural explica o risco de pneumotórax iatrogênico durante punção venosa central subclávia ou jugular interna baixa."
+            ],
+            "en": [
+              "Superior sulcus tumors (Pancoast tumors) invade the lower brachial plexus (C8–T1 pain/wasting) and stellate sympathetic ganglion (Horner syndrome: ptosis, miosis, anhidrosis).",
+              "The cervical ascent of the pleural dome explains the risk of iatrogenic pneumothorax during subclavian or low internal jugular central venous catheterization."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Quais estruturas neurais vizinhas ao ápice pulmonar são acometidas em um tumor de Pancoast gerando a síndrome de Horner?",
+            "en": "Which neural structures adjacent to the lung apex are invaded by a Pancoast tumor to produce Horner syndrome?"
+          }
+        },
+        {
+          "id": "sec:airways:right-upper-lobe",
+          "system": "organs",
+          "number": 17,
+          "pin2d": [
+            -0.26,
+            1.04
+          ],
+          "names": {
+            "pt": "Lobo superior do pulmão direito",
+            "en": "Right superior lobe",
+            "la": "Lobus superior pulmonis dextri"
+          },
+          "summary": {
+            "pt": "Um dos três lobos do pulmão direito, limitado inferiormente pela fissura horizontal anteriormente e pela fissura oblíqua posteriormente.",
+            "en": "One of the three lobes of the right lung, bounded inferiorly by the horizontal fissure anteriorly and the oblique fissure posteriorly."
+          },
+          "function": {
+            "pt": "Compreende os segmentos broncopulmonares apical, posterior e anterior do pulmão direito, operando em ortostase com maior relação ventilação/perfusão (V/Q) relativa.",
+            "en": "Comprises the apical, posterior, and anterior bronchopulmonary segments of the right lung, operating in the upright posture with a higher relative ventilation-to-perfusion (V/Q) ratio."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "A maior pressão alveolar de oxigênio (alta relação V/Q) e a drenagem linfática mais lenta tornam os ápices dos lobos superiores sítios clássicos de reativação da tuberculose pulmonar.",
+              "A atelectasia do lobo superior direito eleva a fissura horizontal para cima e para o mediastino (sinal do S invertido de Golden quando há massa hilar associada)."
+            ],
+            "en": [
+              "Higher alveolar oxygen tension (high V/Q ratio) and slower lymphatic clearance make the upper lobe apices classic sites for reactivation pulmonary tuberculosis.",
+              "Right upper lobe collapse pulls the horizontal fissure superiorly and medially (Golden S sign when an obstructing hilar mass is present)."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Por que a tuberculose pulmonar pós-primária (reativação) tem forte predileção pelos ápices dos lobos superiores?",
+            "en": "Why does post-primary (reactivation) pulmonary tuberculosis strongly favor the apices of the upper lobes?"
+          }
+        },
+        {
+          "id": "sec:airways:horizontal-fissure",
+          "system": "organs",
+          "number": 18,
+          "pin2d": [
+            -0.32,
+            0.86
+          ],
+          "names": {
+            "pt": "Fissura horizontal (Pulmão direito)",
+            "en": "Horizontal fissure (Right lung)",
+            "la": "Fissura horizontalis pulmonis dextri"
+          },
+          "summary": {
+            "pt": "Fenda profunda revestida por pleura visceral exclusiva do pulmão direito, separando o lobo superior do lobo médio.",
+            "en": "Deep cleft lined by visceral pleura unique to the right lung, separating the superior lobe from the middle lobe."
+          },
+          "function": {
+            "pt": "Permite o deslizamento independente entre os lobos superior e médio durante a expansão inspiratória e projeta-se superficialmente ao longo da 4ª costela anteriormente até a linha axilar média.",
+            "en": "Permits independent gliding between the superior and middle lobes during inspiration, projecting anteriorly along the 4th rib to meet the oblique fissure at the midaxillary line."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Na radiografia PA e perfil, a fissura horizontal é frequentemente visível como uma fina linha horizontal; seu deslocamento é um dos sinais mais confiáveis de perda de volume lobar.",
+              "O acúmulo de líquido pleural encistado na fissura horizontal na insuficiência cardíaca pode simular um nódulo pulmonar (\"pseudotumor\" ou tumor fantasma)."
+            ],
+            "en": [
+              "On PA and lateral chest radiographs, the horizontal fissure often appears as a crisp hairline; its displacement is one of the most reliable signs of lobar volume loss.",
+              "Loculated pleural fluid within the horizontal fissure during heart failure can mimic a lung mass (vanishing tumor or pseudotumor)."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Em qual costela anterior se projeta a fissura horizontal direita e por que ela existe apenas no pulmão direito?",
+            "en": "Along which anterior rib does the right horizontal fissure project, and why is it present only in the right lung?"
+          }
+        },
+        {
+          "id": "sec:airways:right-middle-lobe",
+          "system": "organs",
+          "number": 19,
+          "pin2d": [
+            -0.33,
+            0.72
+          ],
+          "names": {
+            "pt": "Lobo médio do pulmão direito",
+            "en": "Right middle lobe",
+            "la": "Lobus medius pulmonis dextri"
+          },
+          "summary": {
+            "pt": "Lobo em formato de cunha situado exclusivamente na porção anterior do pulmão direito, limitado acima pela fissura horizontal e abaixo pela fissura oblíqua.",
+            "en": "Wedge-shaped lobe situated exclusively in the anterior right lung, bounded above by the horizontal fissure and below by the oblique fissure."
+          },
+          "function": {
+            "pt": "Corresponde aos segmentos broncopulmonares lateral e medial, ocupando a face anterolateral inferior direita do tórax (onde deve ser auscultado, não no dorso).",
+            "en": "Contains the lateral and medial bronchopulmonary segments, occupying the lower anterolateral right chest (where it must be auscultated anteriorly rather than posteriorly)."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Por encostar diretamente no átrio direito, a consolidação do lobo médio apaga a borda cardíaca direita na radiografia PA (sinal da silhueta clássico).",
+              "Na incidência em perfil, a atelectasia do lobo médio aparece como uma opacidade triangular densa sobreposta à sombra cardíaca."
+            ],
+            "en": [
+              "Because it directly abuts the right atrium, right middle lobe consolidation obscures the right heart border on PA chest radiographs (classic silhouette sign).",
+              "On a lateral radiograph, right middle lobe collapse produces a dense triangular wedge overlying the cardiac shadow."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Por que uma pneumonia no lobo médio direito apaga a borda cardíaca direita na radiografia PA e onde devemos posicionar o estetoscópio para auscultá-lo?",
+            "en": "Why does right middle lobe pneumonia obscure the right heart border on a PA radiograph, and where should you place a stethoscope to auscultate it?"
+          }
+        },
+        {
+          "id": "sec:airways:right-lower-lobe",
+          "system": "organs",
+          "number": 20,
+          "pin2d": [
+            -0.3,
+            0.57
+          ],
+          "names": {
+            "pt": "Lobo inferior e Fissura oblíqua direita",
+            "en": "Right inferior lobe & Oblique fissure",
+            "la": "Lobus inferior et Fissura obliqua dextra"
+          },
+          "summary": {
+            "pt": "Maior lobo do pulmão direito, predominantemente posterior e basal, separado dos lobos superior e médio pela fissura oblíqua direita.",
+            "en": "Largest lobe of the right lung, predominantly posterior and basal, separated from the superior and middle lobes by the right oblique fissure."
+          },
+          "function": {
+            "pt": "Abriga cinco segmentos broncopulmonares (superior e quatro basais) e domina a face posterior do tórax, acompanhando o trajeto da fissura oblíqua de T3–T4 até a 6ª cartilagem costal.",
+            "en": "Contains five bronchopulmonary segments (superior and four basal) and dominates the posterior thorax, bordered by the oblique fissure running from T3–T4 to the 6th costal cartilage."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Como o lobo inferior é majoritariamente posterior, sua ausculta clínica deve ser feita preferencialmente no dorso (abaixo da espinha da escápula).",
+              "A consolidação do lobo inferior direito preserva a borda cardíaca direita (anterior) e apaga a hemicúpula diafragmática direita (posterior/inferior)."
+            ],
+            "en": [
+              "Because the lower lobe lies largely posteriorly, clinical auscultation is best performed over the back (below the scapular spine).",
+              "Right lower lobe consolidation preserves the right heart border (anterior) while silhouetting out the right hemidiaphragm (inferior/posterior)."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Qual é o trajeto superficial aproximado da fissura oblíqua no tórax e por que o lobo inferior é melhor auscultado no dorso?",
+            "en": "What is the approximate surface course of the oblique fissure on the chest, and why is the lower lobe best auscultated posteriorly?"
+          }
+        },
+        {
+          "id": "sec:airways:lung-base",
+          "system": "organs",
+          "number": 21,
+          "pin2d": [
+            -0.15,
+            0.48
+          ],
+          "names": {
+            "pt": "Base pulmonar (Face diafragmática) e Recesso costodiafragmático",
+            "en": "Base of lung & Costodiaphragmatic recess",
+            "la": "Basis pulmonis et Recessus costodiaphragmaticus"
+          },
+          "summary": {
+            "pt": "Face inferior côncava do pulmão moldada sobre a cúpula diafragmática (mais elevada à direita pela presença do fígado), acima do recesso costodiafragmático pleural.",
+            "en": "Concave inferior surface of the lung molded over the diaphragmatic dome (higher on the right due to the liver), resting above the pleural costodiaphragmatic recess."
+          },
+          "function": {
+            "pt": "Recebe o movimento pistônico do diafragma na inspiração, expandindo a margem inferior pulmonar em direção ao recesso costodiafragmático da pleura parietal.",
+            "en": "Couples with diaphragmatic descent during inspiration, expanding the inferior lung border down into the parietal pleural costodiaphragmatic recess."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "O recesso costodiafragmático é o ponto mais declive da cavidade pleural em ortostase — onde inicialmente se acumulam derrames pleurais (velamento do seio costofrênico).",
+              "Na toracocentese, a agulha deve ser inserida sempre rente à borda superior da costela inferior (geralmente 7º–9º espaço intercostal) para evitar o feixe vasculonervoso intercostal no sulco costal."
+            ],
+            "en": [
+              "The costodiaphragmatic recess is the most dependent part of the upright pleural cavity, where pleural effusions collect first (blunting of the costophrenic angle).",
+              "During thoracentesis, the needle is always advanced along the superior border of the lower rib (typically 7th–9th intercostal space) to avoid the intercostal neurovascular bundle."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Por que a punção na toracocentese deve ser feita rente à borda superior da costela inferior no recesso costodiafragmático?",
+            "en": "Why must a thoracentesis needle enter just above the superior border of the lower rib at the costodiaphragmatic recess?"
+          }
+        },
+        {
+          "id": "sec:airways:cardiac-notch",
+          "system": "organs",
+          "number": 22,
+          "pin2d": [
+            0.08,
+            0.76
+          ],
+          "names": {
+            "pt": "Incisura cardíaca (Pulmão esquerdo)",
+            "en": "Cardiac notch (Left lung)",
+            "la": "Incisura cardiaca pulmonis sinistri"
+          },
+          "summary": {
+            "pt": "Concavidade pronunciada na margem anterior do lobo superior do pulmão esquerdo, moldada pelo desvio assimétrico do coração e do pericárdio para o hemitórax esquerdo.",
+            "en": "Pronounced indentation along the anterior border of the left superior lobe, sculpted by the leftward asymmetric projection of the heart and pericardium."
+          },
+          "function": {
+            "pt": "Acomoda o ventrículo esquerdo e o saco pericárdico, deixando uma pequena área nua pericárdica próxima à parede torácica anterior (4º–6º espaços intercostais esquerdos).",
+            "en": "Accommodates the left ventricle and pericardial sac, leaving a small bare pericardial window directly behind the anterior chest wall (left 4th–6th intercostal spaces)."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Cria uma janela acústica direta para ecocardiografia transtorácica e um corredor para pericardiocentese com menor risco de transfixar o parênquima pulmonar (atenção ainda ao recesso costomediastinal).",
+              "A presença da incisura cardíaca reduz o volume do pulmão esquerdo em cerca de 10% em comparação ao pulmão direito."
+            ],
+            "en": [
+              "Provides an acoustic window for transthoracic echocardiography and a lower-risk corridor for pericardiocentesis without traversing lung parenchyma (while respecting the costomediastinal recess).",
+              "Because of the cardiac notch, the left lung is roughly 10% smaller in volume than the right lung."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Qual utilidade clínica e diagnóstica decorre da área cardíaca exposta pela incisura cardíaca do pulmão esquerdo?",
+            "en": "What clinical and diagnostic utility arises from the cardiac area exposed by the cardiac notch of the left lung?"
+          }
+        },
+        {
+          "id": "sec:airways:lingula",
+          "system": "organs",
+          "number": 23,
+          "pin2d": [
+            0.1,
+            0.65
+          ],
+          "names": {
+            "pt": "Língula pulmonar",
+            "en": "Lingula of left lung",
+            "la": "Lingula pulmonis sinistri"
+          },
+          "summary": {
+            "pt": "Projeção em formato de língua localizada na porção anteroinferior do lobo superior esquerdo, imediatamente abaixo da incisura cardíaca.",
+            "en": "Tongue-like projection located at the anteroinferior aspect of the left superior lobe, immediately below the cardiac notch."
+          },
+          "function": {
+            "pt": "Constitui o homólogo anatômico e embriológico esquerdo do lobo médio do pulmão direito, sendo ventilada pelos segmentos lingulares superior e inferior.",
+            "en": "Serves as the left-sided anatomical and embryological homolog of the right middle lobe, ventilated by the superior and inferior lingular segments."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Por situar-se em contato direto com a borda ventricular esquerda, a consolidação da língula apaga o contorno cardíaco esquerdo na radiografia PA (sinal da silhueta).",
+              "Permite distinguir radiologicamente uma pneumonia anterior (língula) de uma pneumonia posterior (lobo inferior esquerdo) sem precisar inicialmente de TC."
+            ],
+            "en": [
+              "Because it directly borders the left ventricle, lingular consolidation obscures the left heart border on PA chest radiographs (silhouette sign).",
+              "Enables radiographic localization of an anterior (lingular) pneumonia versus a posterior (left lower lobe) pneumonia even without initial CT."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "A qual lobo pertence a língula pulmonar e qual estrutura anatômica tem seu contorno apagado na radiografia quando a língula se consolida?",
+            "en": "To which lobe does the pulmonary lingula belong, and which anatomical silhouette is obscured on radiograph when the lingula consolidates?"
+          }
+        },
+        {
+          "id": "sec:airways:left-lower-lobe",
+          "system": "organs",
+          "number": 24,
+          "pin2d": [
+            0.3,
+            0.65
+          ],
+          "names": {
+            "pt": "Lobo inferior e Fissura oblíqua esquerda",
+            "en": "Left inferior lobe & Oblique fissure",
+            "la": "Lobus inferior et Fissura obliqua sinistra"
+          },
+          "summary": {
+            "pt": "Um dos dois únicos lobos do pulmão esquerdo, separado do lobo superior pela fissura oblíqua esquerda (sem fissura horizontal).",
+            "en": "One of only two lobes in the left lung, separated from the superior lobe by the left oblique fissure (no horizontal fissure)."
+          },
+          "function": {
+            "pt": "Compõe a maior parte das faces posterior e diafragmática do pulmão esquerdo, articulando-se com o hilo esquerdo onde a artéria pulmonar entra superiormente ao brônquio principal.",
+            "en": "Forms most of the posterior and diaphragmatic surfaces of the left lung, connecting to the left hilum where the pulmonary artery enters superior to the main bronchus."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "A regra mnemônica RALS resume a posição da artéria pulmonar em relação ao brônquio principal nos hilos: Right Anterior (à direita, anterior), Left Superior (à esquerda, superior); as veias pulmonares ficam anteriores e inferiores em ambos os lados.",
+              "O pulmão esquerdo tem apenas 2 lobos e 1 fissura (oblíqua), enquanto o direito tem 3 lobos e 2 fissuras (oblíqua e horizontal)."
+            ],
+            "en": [
+              "The mnemonic RALS summarizes pulmonary artery position relative to the main bronchus at each hilum: Right Anterior, Left Superior; pulmonary veins lie anteriorly and inferiorly on both sides.",
+              "The left lung has 2 lobes and 1 fissure (oblique), whereas the right lung has 3 lobes and 2 fissures (oblique and horizontal)."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Como o mnemônico RALS descreve a diferença na posição da artéria pulmonar em relação ao brônquio principal entre o hilo direito e o esquerdo?",
+            "en": "How does the mnemonic RALS describe the difference in pulmonary artery position relative to the main bronchus between the right and left hila?"
+          }
+        }
+      ]
+    }
+  ]
+}

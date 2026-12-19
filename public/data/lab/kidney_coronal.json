@@ -1,0 +1,694 @@
+{
+  "specimenId": "kidney_coronal",
+  "version": 2,
+  "groups": [
+    {
+      "id": "external_morphology",
+      "title": {
+        "pt": "Morfologia Externa e Envoltórios",
+        "en": "External Morphology & Coverings",
+        "la": "Morphologia Externa et Tunicae"
+      },
+      "items": [
+        {
+          "id": "sec:kidney:superior-pole",
+          "system": "organs",
+          "number": 1,
+          "pin2d": [
+            -0.08,
+            1.3
+          ],
+          "names": {
+            "pt": "Polo superior",
+            "en": "Superior pole",
+            "la": "Polus superior"
+          },
+          "summary": {
+            "pt": "Extremidade superior arredondada do rim, mais próxima da linha média que o polo inferior e projetada entre T11 e T12.",
+            "en": "Rounded upper extremity of the kidney, positioned closer to the midline than the inferior pole at approximately the T11–T12 vertebral level."
+          },
+          "function": {
+            "pt": "Abriga os lobos renais superiores e estabelece íntima relação topográfica com a glândula suprarrenal, o diafragma e a 12ª costela.",
+            "en": "Houses the superior renal lobes and forms close topographic relations with the adrenal gland, diaphragm, and 12th rib."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "A proximidade com o recesso costodiafragmático da pleura impõe risco de pneumotórax em punções ou acessos cirúrgicos renais altos.",
+              "Apresenta relações anteriores distintas conforme o lado: fígado à direita; estômago e baço à esquerda."
+            ],
+            "en": [
+              "Close proximity to the costodiaphragmatic pleural recess creates a pneumothorax risk during high percutaneous renal punctures or surgical approaches.",
+              "Anterior relations differ by side: liver on the right; stomach and spleen on the left."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Por que acessos percutâneos ao polo superior renal exigem cuidado redobrado em relação à cavidade torácica?",
+            "en": "Why do percutaneous approaches to the superior renal pole require particular caution regarding the thoracic cavity?"
+          }
+        },
+        {
+          "id": "sec:kidney:inferior-pole",
+          "system": "organs",
+          "number": 2,
+          "pin2d": [
+            -0.06,
+            0.7
+          ],
+          "names": {
+            "pt": "Polo inferior",
+            "en": "Inferior pole",
+            "la": "Polus inferior"
+          },
+          "summary": {
+            "pt": "Extremidade inferior do rim (~L3), situada cerca de 2 a 3 cm acima da crista ilíaca; o rim direito posiciona-se ligeiramente mais baixo devido ao lobo direito do fígado.",
+            "en": "Lower extremity of the kidney (~L3), located roughly 2–3 cm above the iliac crest; the right kidney sits slightly lower due to the right hepatic lobe."
+          },
+          "function": {
+            "pt": "Compõe a porção caudal do parênquima renal e apoia-se posteriormente sobre os músculos psoas maior e quadrado lombar.",
+            "en": "Forms the caudal portion of the renal parenchyma and rests posteriorly on the psoas major and quadratus lumborum muscles."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "É o alvo preferencial para biópsia renal percutânea guiada por ultrassom por ficar distante da pleura e dos grandes vasos hilares.",
+              "Na anomalia de rim em ferradura, os polos inferiores fundem-se na linha média, ficando retidos sob a artéria mesentérica inferior."
+            ],
+            "en": [
+              "Preferred target for ultrasound-guided percutaneous renal biopsy because it lies away from the pleura and major hilar vessels.",
+              "In a horseshoe kidney, the inferior poles fuse across the midline and become arrested beneath the inferior mesenteric artery during ascent."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Por que o polo inferior é escolhido como sítio padrão na biópsia renal percutânea?",
+            "en": "Why is the inferior pole chosen as the standard target site for percutaneous renal biopsy?"
+          }
+        },
+        {
+          "id": "sec:kidney:fibrous-capsule",
+          "system": "organs",
+          "number": 3,
+          "pin2d": [
+            -0.28,
+            1.04
+          ],
+          "names": {
+            "pt": "Cápsula fibrosa e Margem lateral",
+            "en": "Fibrous capsule & Lateral border",
+            "la": "Capsula fibrosa et Margo lateralis"
+          },
+          "summary": {
+            "pt": "Envoltório fibroso delgado, resistente e pouco elástico aderido à superfície externa convexa (margem lateral) do parênquima renal.",
+            "en": "Thin, tough, minimally distensible fibrous coat closely investing the convex outer surface (lateral border) of the renal parenchyma."
+          },
+          "function": {
+            "pt": "Protege o parênquima e constitui a camada mais interna dos quatro envoltórios renais (cápsula fibrosa → gordura perirrenal → fáscia renal de Gerota → gordura pararrenal).",
+            "en": "Protects the parenchyma and forms the innermost of the four renal coverings (fibrous capsule → perirenal fat → Gerota's renal fascia → pararenal fat)."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "A distensão aguda da cápsula por edema inflamatório (pielonefrite aguda) ou obstrução urinária ativa nociceptores capsulares, gerando dor lombar intensa e sinal de Giordano positivo.",
+              "Hematomas subcapsulares podem comprimir o parênquima e precipitar hipertensão secundária por isquemia renal (fenômeno de rim de Page)."
+            ],
+            "en": [
+              "Acute capsular stretching from inflammatory edema (acute pyelonephritis) or urinary obstruction activates capsular nociceptors, causing flank pain and costovertebral angle tenderness.",
+              "Subcapsular hematomas can compress the parenchyma and trigger secondary renin-mediated hypertension (Page kidney)."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Qual é a sequência correta, de dentro para fora, dos quatro envoltórios que protegem e fixam o rim no retroperitônio?",
+            "en": "What is the correct order, from inside out, of the four coverings that protect and anchor the kidney in the retroperitoneum?"
+          }
+        },
+        {
+          "id": "sec:kidney:hilum",
+          "system": "organs",
+          "number": 4,
+          "pin2d": [
+            0.1,
+            1.07
+          ],
+          "names": {
+            "pt": "Hilo renal e Margem medial",
+            "en": "Renal hilum & Medial border",
+            "la": "Hilum renale et Margo medialis"
+          },
+          "summary": {
+            "pt": "Fenda vertical na margem medial côncava, delimitada pelos lábios anterior e posterior, que dá acesso direto ao seio renal.",
+            "en": "Vertical cleft along the concave medial border, bounded by anterior and posterior lips, providing direct entry into the renal sinus."
+          },
+          "function": {
+            "pt": "Permite a passagem organizada do pedículo renal (veia renal, artéria renal, pelve renal, vasos linfáticos e plexo nervoso renal).",
+            "en": "Transmits the organized renal pedicle (renal vein, renal artery, renal pelvis, lymphatics, and renal nerve plexus)."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "No sentido anterior para posterior, as estruturas do hilo dispõem-se classicamente na ordem V-A-P: Veia renal, Artéria renal e Pelve renal.",
+              "O reconhecimento preciso dessa relação anatômica é fundamental durante nefrectomias e transplantes renais para controle vascular seguro."
+            ],
+            "en": [
+              "From anterior to posterior, the hilar structures classically follow the V-A-P order: renal Vein, renal Artery, and renal Pelvis.",
+              "Recognizing this spatial arrangement is critical during nephrectomy and renal transplantation for safe vascular control."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Qual é a ordem clássica das estruturas principais no hilo renal no sentido anterior para posterior?",
+            "en": "What is the classic anterior-to-posterior order of the major structures at the renal hilum?"
+          }
+        },
+        {
+          "id": "sec:kidney:adrenal-gland",
+          "system": "organs",
+          "number": 5,
+          "pin2d": [
+            0.21,
+            1.27
+          ],
+          "names": {
+            "pt": "Glândula suprarrenal (Adrenal)",
+            "en": "Adrenal (suprarenal) gland",
+            "la": "Glandula suprarenalis"
+          },
+          "summary": {
+            "pt": "Glândula endócrina retroperitoneal apoiada sobre o polo superomedial do rim, organizada em córtex periférico e medula central.",
+            "en": "Retroperitoneal endocrine gland capping the superomedial pole of the kidney, organized into an outer cortex and inner medulla."
+          },
+          "function": {
+            "pt": "Secreta mineralocorticoides (aldosterona), glicocorticoides (cortisol) e androgênios pelo córtex, além de catecolaminas (adrenalina e noradrenalina) pela medula.",
+            "en": "Secretes mineralocorticoids (aldosterone), glucocorticoids (cortisol), and androgens from the cortex, and catecholamines (epinephrine and norepinephrine) from the medulla."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Apesar de compartilharem a fáscia renal, um fino septo fibroso separa a suprarrenal do rim — por isso ela não acompanha o rim na nefroptose nem é removida em nefrectomias simples.",
+              "Tumores funcionantes causam síndromes clássicas: feocromocitoma (medula), síndrome de Cushing e hiperaldosteronismo primário/síndrome de Conn (córtex)."
+            ],
+            "en": [
+              "Although enclosed within Gerota's fascia, a thin fibrous septum separates the adrenal gland from the kidney—thus it stays fixed during nephroptosis and is spared in simple nephrectomy.",
+              "Functioning tumors produce classic syndromes: pheochromocytoma (medulla), Cushing syndrome, and primary hyperaldosteronism/Conn syndrome (cortex)."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Por que a glândula suprarrenal permanece em sua posição anatômica mesmo quando ocorre queda do rim (nefroptose)?",
+            "en": "Why does the adrenal gland remain in its anatomical position even when the kidney descends (nephroptosis)?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "parenchyma",
+      "title": {
+        "pt": "Parênquima Renal (Córtex e Medula)",
+        "en": "Renal Parenchyma (Cortex & Medulla)",
+        "la": "Parenchyma Renis"
+      },
+      "items": [
+        {
+          "id": "sec:kidney:cortex",
+          "system": "organs",
+          "number": 6,
+          "pin2d": [
+            -0.19,
+            0.76
+          ],
+          "names": {
+            "pt": "Córtex renal",
+            "en": "Renal cortex",
+            "la": "Cortex renalis"
+          },
+          "summary": {
+            "pt": "Faixa periférica contínua sob a cápsula fibrosa, ricamente vascularizada e de aspecto granular no parênquima fresco.",
+            "en": "Continuous peripheral band beneath the fibrous capsule, richly vascularized and granular in appearance on fresh gross section."
+          },
+          "function": {
+            "pt": "Abriga todos os corpúsculos renais (glomérulos e cápsulas de Bowman) e os túbulos contorcidos proximais e distais, sendo o sítio exclusivo da filtração glomerular.",
+            "en": "Houses all renal corpuscles (glomeruli and Bowman's capsules) and proximal/distal convoluted tubules, serving as the exclusive site of glomerular filtration."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "O afinamento cortical e a perda da diferenciação córtico-medular ao ultrassom são marcadores clássicos de doença renal crônica avançada.",
+              "Recebe cerca de 90% do fluxo sanguíneo renal total, tornando-se especialmente sensível a necrose cortical em estados de choque séptico ou hipovolêmico grave."
+            ],
+            "en": [
+              "Cortical thinning and loss of corticomedullary differentiation on ultrasound are hallmark findings of advanced chronic kidney disease.",
+              "Receives roughly 90% of total renal blood flow, making it vulnerable to cortical necrosis during severe septic or hypovolemic shock."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Quais segmentos do néfron localizam-se obrigatoriamente no córtex renal e qual processo fisiológico ocorre ali?",
+            "en": "Which nephron segments reside obligatorily in the renal cortex, and which physiological process takes place there?"
+          }
+        },
+        {
+          "id": "sec:kidney:pyramid",
+          "system": "organs",
+          "number": 7,
+          "pin2d": [
+            -0.04,
+            0.79
+          ],
+          "names": {
+            "pt": "Pirâmide renal (Medula)",
+            "en": "Renal pyramid (Medulla)",
+            "la": "Pyramis renalis (Medulla renalis)"
+          },
+          "summary": {
+            "pt": "Unidade cônica estriada que compõe a medula renal (geralmente 8 a 18 por rim), com base voltada para o córtex e ápice dirigido ao seio renal.",
+            "en": "Striated cone-shaped unit forming the renal medulla (typically 8–18 per kidney), with its base facing the cortex and apex pointing toward the renal sinus."
+          },
+          "function": {
+            "pt": "Contém as alças de Henle, ductos coletores e vasa recta, responsáveis pelo mecanismo de contracorrente que gera o gradiente osmótico medular para concentrar a urina.",
+            "en": "Contains loops of Henle, collecting ducts, and vasa recta, driving the countercurrent multiplier system that establishes the medullary osmotic gradient for urine concentration."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "As estrias paralelas visíveis no corte correspondem ao trajeto retilíneo dos túbulos coletores e ramos das alças de Henle convergindo para a papila.",
+              "Por operar sob baixa tensão fisiológica de oxigênio, a medula externa é altamente suscetível à necrose tubular aguda isquêmica e nefropatia por contraste."
+            ],
+            "en": [
+              "The parallel striations visible on section reflect straight collecting ducts and limbs of the loops of Henle converging toward the papilla.",
+              "Operating under low physiological oxygen tension, the outer medulla is highly vulnerable to ischemic acute tubular necrosis and contrast-associated injury."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Qual mecanismo fisiológico essencial para a economia de água depende diretamente da arquitetura das pirâmides renais?",
+            "en": "Which essential water-conserving physiological mechanism depends directly on the architecture of the renal pyramids?"
+          }
+        },
+        {
+          "id": "sec:kidney:column",
+          "system": "organs",
+          "number": 8,
+          "pin2d": [
+            -0.17,
+            1.07
+          ],
+          "names": {
+            "pt": "Coluna renal (de Bertin)",
+            "en": "Renal column (of Bertin)",
+            "la": "Columna renalis"
+          },
+          "summary": {
+            "pt": "Projeções de tecido cortical que se aprofundam medialmente entre pirâmides renais adjacentes até a margem do seio renal.",
+            "en": "Extensions of cortical tissue projecting medially between adjacent renal pyramids all the way to the margin of the renal sinus."
+          },
+          "function": {
+            "pt": "Sustenta a arquitetura lobar do rim e fornece o corredor estrutural por onde trafegam as artérias e veias interlobares.",
+            "en": "Supports the lobar architecture of the kidney and provides the structural corridor through which interlobar arteries and veins travel."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "A hipertrofia da coluna de Bertin é uma variante anatômica benigna frequente que pode simular massa ou pseudotumor renal na ultrassonografia.",
+              "Sua diferenciação de carcinoma de células renais baseia-se na continuidade com o córtex normal e padrão vascular preservado no Doppler/TC."
+            ],
+            "en": [
+              "Hypertrophied column of Bertin is a common benign anatomical variant that can mimic a renal mass or pseudotumor on ultrasound.",
+              "Differentiating it from renal cell carcinoma relies on continuity with normal cortex and preserved parenchymal enhancement on Doppler/CT."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Quais vasos atravessam as colunas renais de Bertin e qual armadilha diagnóstica sua hipertrofia pode causar na imagem?",
+            "en": "Which vessels travel through the renal columns of Bertin, and what imaging pitfall can their hypertrophy cause?"
+          }
+        },
+        {
+          "id": "sec:kidney:papilla",
+          "system": "organs",
+          "number": 9,
+          "pin2d": [
+            -0.13,
+            0.98
+          ],
+          "names": {
+            "pt": "Papila renal",
+            "en": "Renal papilla",
+            "la": "Papilla renalis"
+          },
+          "summary": {
+            "pt": "Ápice arredondado da pirâmide renal encaixado no cálice menor e perfurado pelos óstios dos ductos papilares (de Bellini) na área crivosa.",
+            "en": "Rounded apex of the renal pyramid nestled within a minor calyx and perforated by the openings of papillary ducts (of Bellini) at the area cribrosa."
+          },
+          "function": {
+            "pt": "Marca a transição definitiva entre o parênquima produtor e o sistema coletor, gotejando a urina já concentrada diretamente no cálice menor.",
+            "en": "Marks the definitive boundary between urine-producing parenchyma and the collecting system, dripping concentrated urine directly into the minor calyx."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "A necrose papilar renal ocorre por isquemia da ponta medular, classicamente associada ao mnemônico POSTCARDS (diabetes mellitus, anemia falciforme, uso crônico de AINEs, pielonefrite, obstrução).",
+              "Fragmentos necróticos desprendidos podem obstruir o ureter e desencadear hematúria macroscópica e cólica nefrética."
+            ],
+            "en": [
+              "Renal papillary necrosis results from ischemia of the medullary tip, classically associated with diabetes mellitus, sickle cell disease, chronic NSAID use, pyelonephritis, and obstruction.",
+              "Sloughed necrotic papillae can obstruct the ureter, causing gross hematuria and acute renal colic."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Quais condições clínicas clássicas predispõem à necrose da papila renal e por que essa região é tão vulnerável à isquemia?",
+            "en": "Which classic clinical conditions predispose to renal papillary necrosis, and why is this region uniquely vulnerable to ischemia?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "collecting_system",
+      "title": {
+        "pt": "Sistema Coletor (Pielocalicial) e Ureter",
+        "en": "Collecting System & Ureter",
+        "la": "Systema Collectorium et Ureter"
+      },
+      "items": [
+        {
+          "id": "sec:kidney:minor-calyx",
+          "system": "organs",
+          "number": 10,
+          "pin2d": [
+            0.01,
+            1.19
+          ],
+          "names": {
+            "pt": "Cálice renal menor",
+            "en": "Minor renal calyx",
+            "la": "Calix renalis minor"
+          },
+          "summary": {
+            "pt": "Estrutura em forma de taça revestida por urotélio (7 a 14 por rim) que abraça uma a três papilas renais.",
+            "en": "Cup-shaped urothelium-lined conduit (7–14 per kidney) embracing one to three renal papillae."
+          },
+          "function": {
+            "pt": "Constitui a primeira porção do sistema pielocalicial, coletando a urina recém-drenada da área crivosa e impulsionando-a aos cálices maiores.",
+            "en": "Forms the first segment of the pelvicalyceal system, collecting urine from the area cribrosa and propelling it into the major calyces."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "A perda da concavidade fisiológica do cálice menor (abaulamento ou \"clubbing\" calicial) é sinal radiológico precoce de hidronefrose e nefropatia de refluxo.",
+              "Os fórnices caliciais podem sofrer ruptura sob pressão retrógrada intensa na obstrução ureteral aguda, originando urinoma perirrenal."
+            ],
+            "en": [
+              "Loss of the normal sharp calyceal concavity (calyceal blunting or clubbing) is an early radiologic sign of hydronephrosis and reflux nephropathy.",
+              "Calyceal fornices can rupture under high retrograde pressure during acute ureteral obstruction, producing a perirenal urinoma."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "O que significa o abaulamento (\"clubbing\") dos cálices menores em uma urografia ou tomografia?",
+            "en": "What does blunting or clubbing of the minor calyces signify on urography or CT imaging?"
+          }
+        },
+        {
+          "id": "sec:kidney:major-calyx",
+          "system": "organs",
+          "number": 11,
+          "pin2d": [
+            -0.06,
+            1.08
+          ],
+          "names": {
+            "pt": "Cálice renal maior",
+            "en": "Major renal calyx",
+            "la": "Calix renalis major"
+          },
+          "summary": {
+            "pt": "Canal coletor formado pela confluência de dois a três cálices menores, usualmente dividido em grupos superior, médio e inferior.",
+            "en": "Collecting channel formed by the convergence of two to three minor calyces, typically organized into superior, middle, and inferior groups."
+          },
+          "function": {
+            "pt": "Conduz a urina dos cálices menores em direção à pelve renal por meio de contrações peristálticas coordenadas da musculatura lisa urotelial.",
+            "en": "Channels urine from the minor calyces toward the renal pelvis via coordinated peristaltic contractions of urothelial smooth muscle."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Cálculos coraliformes (frequentemente de estruvita associados a bactérias produtoras de urease, como Proteus) moldam a pelve e estendem-se pelos cálices maiores e menores.",
+              "Estenoses infundibulares de um cálice maior podem causar hidrocalicose segmentar isolada."
+            ],
+            "en": [
+              "Staghorn calculi (often struvite stones linked to urease-producing bacteria such as Proteus) cast the pelvis and branch into the major and minor calyces.",
+              "Infundibular stenosis of a major calyx can produce isolated segmental hydrocalycosis."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Como se formam os cálices maiores e que tipo clássico de cálculo urinário tende a preencher toda a árvore pielocalicial?",
+            "en": "How are major calyces formed, and what classic type of urinary stone tends to fill the entire pelvicalyceal tree?"
+          }
+        },
+        {
+          "id": "sec:kidney:renal-sinus",
+          "system": "organs",
+          "number": 12,
+          "pin2d": [
+            0,
+            0.98
+          ],
+          "names": {
+            "pt": "Seio renal",
+            "en": "Renal sinus",
+            "la": "Sinus renalis"
+          },
+          "summary": {
+            "pt": "Cavidade central interna do rim contínua com o hilo medial, apresentada sem o tecido adiposo neste corte para expor os cálices e vasos.",
+            "en": "Central internal cavity of the kidney continuous with the medial hilum, shown cleared of fat in this section to expose the calyces and vessels."
+          },
+          "function": {
+            "pt": "In vivo, abriga e acolchoa os cálices menores e maiores, a pelve renal, os ramos segmentares e interlobares dos vasos renais, linfáticos e nervos em meio à gordura do seio.",
+            "en": "In vivo, houses and cushions the minor and major calyces, renal pelvis, segmental and interlobar renal vessels, lymphatics, and nerves within sinus fat."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Cistos parapiélicos (linfáticos do seio renal) podem mimetizar hidronefrose na ultrassonografia sem contraste, exigindo TC excretora ou RM para distinção.",
+              "A lipomatose do seio renal ocorre em obesidade, envelhecimento ou atrofia parenquimatosa crônica, substituindo o volume perdido por gordura."
+            ],
+            "en": [
+              "Parapelvic cysts (renal sinus lymphatic cysts) can mimic hydronephrosis on non-contrast ultrasound, requiring excretory CT or MRI to distinguish.",
+              "Renal sinus lipomatosis occurs with obesity, aging, or chronic parenchymal atrophy as fat expands to fill lost parenchymal volume."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Quais estruturas ocupam o seio renal in vivo e que lesão benigna dessa cavidade pode simular hidronefrose no ultrassom?",
+            "en": "Which structures occupy the renal sinus in vivo, and what benign lesion in this cavity can mimic hydronephrosis on ultrasound?"
+          }
+        },
+        {
+          "id": "sec:kidney:pelvis",
+          "system": "organs",
+          "number": 13,
+          "pin2d": [
+            0.12,
+            0.97
+          ],
+          "names": {
+            "pt": "Pelve renal (Bacinete)",
+            "en": "Renal pelvis",
+            "la": "Pelvis renalis"
+          },
+          "summary": {
+            "pt": "Expansão proximal afunilada do sistema coletor formada pela união dos cálices maiores no seio e no hilo renal.",
+            "en": "Funnel-shaped proximal expansion of the collecting system formed by the confluence of the major calyces within the renal sinus and hilum."
+          },
+          "function": {
+            "pt": "Recebe toda a urina drenada pela árvore calicial e direciona-a ao ureter através da junção ureteropélvica (JUP).",
+            "en": "Receives all urine drained by the calyceal tree and funnels it into the ureter across the ureteropelvic junction (UPJ)."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Ocupa a posição mais posterior do pedículo renal no hilo (ordem V-A-P).",
+              "A estenose congênita da junção ureteropélvica (JUP) é a principal causa de hidronefrose antenatal e pediátrica, podendo também decorrer de vaso polar anômalo cruzando a JUP."
+            ],
+            "en": [
+              "Occupies the most posterior position within the renal pedicle at the hilum (V-A-P order).",
+              "Congenital ureteropelvic junction (UPJ) obstruction is the leading cause of antenatal and pediatric hydronephrosis, and can also arise from a crossing lower-pole vessel."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Qual posição a pelve renal ocupa no hilo em relação aos vasos renais, e qual patologia congênita acomete sua saída inferior?",
+            "en": "What position does the renal pelvis occupy at the hilum relative to the renal vessels, and what congenital condition affects its inferior outlet?"
+          }
+        },
+        {
+          "id": "sec:kidney:ureter",
+          "system": "organs",
+          "number": 14,
+          "pin2d": [
+            0.22,
+            0.78
+          ],
+          "names": {
+            "pt": "Ureter (porção proximal)",
+            "en": "Ureter (proximal segment)",
+            "la": "Ureter"
+          },
+          "summary": {
+            "pt": "Ducto muscular retroperitoneal (25 a 30 cm de comprimento total) que continua a pelve renal inferiormente ao longo da face anterior do músculo psoas maior.",
+            "en": "Retroperitoneal muscular conduit (25–30 cm total length) continuing inferiorly from the renal pelvis along the anterior surface of the psoas major muscle."
+          },
+          "function": {
+            "pt": "Propulsiona a urina da pelve renal até a bexiga urinária por ondas peristálticas rítmicas independentes da gravidade.",
+            "en": "Propels urine from the renal pelvis to the urinary bladder via rhythmic peristaltic waves independent of gravity."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Possui 3 estreitamentos fisiológicos clássicos onde cálculos costumam impactar (cólica nefrética): junção ureteropélvica (JUP), cruzamento dos vasos ilíacos e junção ureterovesical (JUV).",
+              "A dor ureteral irradia tipicamente do flanco para a fossa ilíaca, virilha e genitália externa (dermátomos T11–L2)."
+            ],
+            "en": [
+              "Features 3 classic physiological narrowings where kidney stones commonly impact (renal colic): the ureteropelvic junction (UPJ), the crossing of the iliac vessels, and the ureterovesical junction (UVJ).",
+              "Ureteral pain classically radiates from the flank to the iliac fossa, groin, and external genitalia (T11–L2 dermatomes)."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Quais são os três estreitamentos fisiológicos do ureter mais suscetíveis à impactação de cálculos renais?",
+            "en": "What are the three physiological narrowings of the ureter most susceptible to kidney stone impaction?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "renal_vasculature",
+      "title": {
+        "pt": "Vascularização Renal (Árvore Arterial)",
+        "en": "Renal Vasculature (Arterial Tree)",
+        "la": "Vasa Renalia"
+      },
+      "items": [
+        {
+          "id": "sec:kidney:renal-artery",
+          "system": "vascular",
+          "number": 15,
+          "pin2d": [
+            0.16,
+            1.02
+          ],
+          "names": {
+            "pt": "Artéria renal e Ramos segmentares",
+            "en": "Renal artery & Segmental branches",
+            "la": "Arteria renalis et Rami segmentales"
+          },
+          "summary": {
+            "pt": "Ramo lateral calibroso da aorta abdominal (~L1–L2) que entra no hilo entre a veia renal (anterior) e a pelve renal (posterior), dividindo-se em ramos segmentares.",
+            "en": "Large lateral branch of the abdominal aorta (~L1–L2) entering the hilum between the renal vein (anterior) and renal pelvis (posterior), dividing into segmental branches."
+          },
+          "function": {
+            "pt": "Fornece ~20–25% do débito cardíaco aos rins por meio de uma divisão anterior (4 artérias segmentares: superior, anterossuperior, anteroinferior e inferior) e uma divisão posterior (1 artéria segmentar posterior).",
+            "en": "Delivers ~20–25% of cardiac output to the kidneys via an anterior division (4 segmental arteries: superior, anterosuperior, anteroinferior, inferior) and a posterior division (1 posterior segmental artery)."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "As artérias segmentares são artérias terminais sem anastomoses colaterais funcionais: sua oclusão produz infarto renal em cunha perfeitamente delimitado.",
+              "O plano avascular entre os territórios das divisões anterior e posterior (linha de Brödel, logo atrás da borda lateral) é usado como via de menor sangramento em nefrotomias."
+            ],
+            "en": [
+              "Segmental arteries are end arteries lacking functional collateral anastomoses; their occlusion causes a sharply demarcated wedge-shaped renal infarct.",
+              "The relatively avascular plane between the anterior and posterior arterial divisions (Brödel's bloodless line, just posterior to the lateral border) guides low-bleeding nephrotomy incisions."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Por que a oclusão de uma artéria segmentar renal inevitavelmente causa infarto em cunha, e qual é a importância cirúrgica da linha de Brödel?",
+            "en": "Why does occlusion of a renal segmental artery inevitably cause a wedge-shaped infarct, and what is the surgical importance of Brödel's line?"
+          }
+        },
+        {
+          "id": "sec:kidney:interlobar-artery",
+          "system": "vascular",
+          "number": 16,
+          "pin2d": [
+            -0.07,
+            0.93
+          ],
+          "names": {
+            "pt": "Artéria interlobar",
+            "en": "Interlobar artery",
+            "la": "Arteria interlobaris"
+          },
+          "summary": {
+            "pt": "Ramos arteriais originados das artérias segmentares que atravessam o seio renal e sobem pelas colunas renais (de Bertin) entre as pirâmides.",
+            "en": "Arterial branches arising from the segmental arteries that traverse the renal sinus and ascend through the renal columns (of Bertin) between the pyramids."
+          },
+          "function": {
+            "pt": "Conduz sangue arterial para os lobos renais adjacentes até a junção córtico-medular, onde se bifurca nas artérias arqueadas.",
+            "en": "Carries arterial blood to adjacent renal lobes up to the corticomedullary junction, where it bifurcates into arcuate arteries."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Diferentemente da árvore arterial (terminais sem colaterais), as veias intrarrenais correspondentes formam amplas arcadas anastomóticas.",
+              "Lesões iatrogênicas de artérias interlobares após biópsia renal podem formar fístulas arteriovenosas ou pseudoaneurismas intrarrenais tratados por embolização seletiva."
+            ],
+            "en": [
+              "Unlike the arterial tree (end arteries without collaterals), the accompanying intrarenal veins form abundant anastomotic arcades.",
+              "Iatrogenic injury to interlobar arteries during renal biopsy can cause intrarenal arteriovenous fistulas or pseudoaneurysms treated with selective embolization."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Por qual estrutura do parênquima trafegam as artérias interlobares e como o padrão anastomótico das artérias difere do das veias intrarrenais?",
+            "en": "Through which parenchymal structure do interlobar arteries travel, and how does the anastomotic pattern of intrarenal arteries differ from that of veins?"
+          }
+        },
+        {
+          "id": "sec:kidney:arcuate-artery",
+          "system": "vascular",
+          "number": 17,
+          "pin2d": [
+            -0.14,
+            1.22
+          ],
+          "names": {
+            "pt": "Artéria arqueada",
+            "en": "Arcuate artery",
+            "la": "Arteria arcuata"
+          },
+          "summary": {
+            "pt": "Ramo arterial curvo que percorre a junção córtico-medular acompanhando o contorno da base das pirâmides renais.",
+            "en": "Curved arterial branch coursing along the corticomedullary junction over the base of each renal pyramid."
+          },
+          "function": {
+            "pt": "Distribui o sangue ao longo da base cortical, emitindo em ângulo reto as artérias interlobulares (radiadas corticais) em direção à cápsula fibrosa.",
+            "en": "Distributes blood along the cortical base, giving off interlobular (cortical radiate) arteries at right angles toward the fibrous capsule."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Constitui o marco anatômico clássico na ultrassonografia Doppler renal para mensuração do índice de resistividade (IR; normal < 0,70), útil na avaliação de estenose arterial, rejeição de enxerto e obstrução.",
+              "Apesar do formato em arco, as artérias arqueadas também são terminais e não se anastomosam funcionalmente entre si."
+            ],
+            "en": [
+              "Serves as a classic landmark on renal Doppler ultrasound for measuring the resistive index (RI; normal < 0.70), used to evaluate artery stenosis, transplant rejection, and obstruction.",
+              "Despite their arched course, arcuate arteries remain end arteries and do not form functional anastomoses with one another."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Onde exatamente se localizam as artérias arqueadas e qual parâmetro importante do Doppler renal é obtido nesses vasos?",
+            "en": "Where exactly are the arcuate arteries located, and what key renal Doppler parameter is sampled from them?"
+          }
+        },
+        {
+          "id": "sec:kidney:interlobular-artery",
+          "system": "vascular",
+          "number": 18,
+          "pin2d": [
+            -0.24,
+            1.16
+          ],
+          "names": {
+            "pt": "Artérias interlobulares (Radiadas corticais)",
+            "en": "Interlobular (cortical radiate) arteries",
+            "la": "Arteriae interlobulares (radiatae corticales)"
+          },
+          "summary": {
+            "pt": "Finas artérias que emergem perpendicularmente das artérias arqueadas e irradiam-se pelo córtex renal em direção à cápsula fibrosa.",
+            "en": "Fine arteries arising perpendicularly from the arcuate arteries and radiating outward through the renal cortex toward the fibrous capsule."
+          },
+          "function": {
+            "pt": "Originam as arteríolas aferentes dos glomérulos renais (e pequenos ramos capsulares), controlando diretamente a perfusão cortical e a taxa de filtração glomerular.",
+            "en": "Give rise to the afferent arterioles supplying renal glomeruli (and fine capsular branches), directly regulating cortical perfusion and glomerular filtration rate."
+          },
+          "clinicalBullets": {
+            "pt": [
+              "Na hipertensão arterial sistêmica maligna e na crise renal esclerodérmica, a proliferação miointimal concêntrica (\"casca de cebola\") dessas artérias provoca isquemia glomerular aguda.",
+              "A sequência arterial intrarrenal completa até o glomérulo é: renal → segmentar → interlobar → arqueada → interlobular → arteríola aferente."
+            ],
+            "en": [
+              "In malignant hypertension and scleroderma renal crisis, concentric myointimal proliferation (\"onion-skinning\") of interlobular arteries triggers acute glomerular ischemia.",
+              "The complete intrarenal arterial sequence to the glomerulus is: renal → segmental → interlobar → arcuate → interlobular → afferent arteriole."
+            ]
+          },
+          "guidingQuestion": {
+            "pt": "Qual é a sequência completa dos vasos arteriais desde a artéria renal até a arteríola aferente do glomérulo?",
+            "en": "What is the complete arterial sequence from the renal artery down to the glomerular afferent arteriole?"
+          }
+        }
+      ]
+    }
+  ]
+}
