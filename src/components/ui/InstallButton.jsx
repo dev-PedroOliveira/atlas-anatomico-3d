@@ -39,7 +39,7 @@ export function InstallButton({ language = 'pt' }) {
   if (installed || isStandalone()) return null;
 
   return (
-    <div ref={rootRef} className="relative">
+    <div ref={rootRef} className="relative hidden sm:block">
       <button
         type="button"
         onClick={canPrompt ? promptInstall : () => setHelpOpen((open) => !open)}

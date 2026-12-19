@@ -182,14 +182,14 @@ export function TopBar({
     <div
       role="tablist"
       aria-label={t.appModeAria}
-      className="pointer-events-auto inline-flex h-9 shrink-0 items-center gap-0.5 rounded-full border border-white/12 bg-zinc-900/95 p-0.5 shadow-lg"
+      className="pointer-events-auto inline-flex h-8 shrink-0 items-center gap-0.5 rounded-full border border-white/12 bg-zinc-900/95 p-0.5 shadow-lg sm:h-9"
     >
       <button
         type="button"
         role="tab"
         aria-selected={isWholeBody}
         onClick={() => onChangeAppMode('whole_body')}
-        className={`flex h-full items-center gap-1.5 rounded-full border px-2.5 text-xs font-medium transition sm:px-3 ${
+        className={`flex h-full items-center gap-1.5 whitespace-nowrap rounded-full border px-2.5 text-[11px] font-medium transition sm:px-3 sm:text-xs ${
           isWholeBody
             ? 'border-white/15 bg-white/12 text-white'
             : 'border-transparent text-zinc-400 hover:bg-white/6 hover:text-zinc-200'
@@ -203,7 +203,7 @@ export function TopBar({
         role="tab"
         aria-selected={!isWholeBody}
         onClick={() => onChangeAppMode('lab')}
-        className={`flex h-full items-center gap-1.5 rounded-full border px-2.5 text-xs font-medium transition sm:px-3 ${
+        className={`flex h-full items-center gap-1.5 whitespace-nowrap rounded-full border px-2.5 text-[11px] font-medium transition sm:px-3 sm:text-xs ${
           !isWholeBody
             ? 'border-white/15 bg-white/12 text-white'
             : 'border-transparent text-zinc-400 hover:bg-white/6 hover:text-zinc-200'
@@ -329,8 +329,8 @@ export function TopBar({
   return (
     <header className="pointer-events-none fixed inset-x-0 top-0 z-30 flex flex-col gap-1.5 px-3 pb-1 pt-[max(0.5rem,env(safe-area-inset-top))] sm:px-4 sm:pt-2.5">
       {/* Linha 1: Alternância Corpo Inteiro / Laboratório + Busca (desktop) + Idioma + Info */}
-      <div className="flex flex-wrap items-center justify-between gap-2 md:grid md:grid-cols-[1fr_minmax(0,26rem)_1fr] md:items-center">
-        <div className="flex items-center justify-start">{modeSwitcher}</div>
+      <div className="flex flex-nowrap items-center justify-between gap-1.5 md:grid md:grid-cols-[1fr_minmax(0,26rem)_1fr] md:items-center md:gap-2">
+        <div className="flex min-w-0 items-center justify-start">{modeSwitcher}</div>
 
         {/* Busca no desktop (no centro) */}
         <div className="hidden md:block">{searchBox}</div>
@@ -353,13 +353,13 @@ export function TopBar({
               aria-expanded={mobileSearchOpen}
               aria-label={t.searchPlaceholder}
               title={t.searchPlaceholder}
-              className={`flex h-9 w-9 items-center justify-center rounded-full border shadow-lg transition md:hidden ${
+              className={`flex h-8 w-8 items-center justify-center rounded-full border shadow-lg transition sm:h-9 sm:w-9 md:hidden ${
                 mobileSearchOpen
                   ? 'border-white/25 bg-white/15 text-white'
                   : 'border-white/12 bg-zinc-900/95 text-zinc-300 hover:border-white/25 hover:text-white'
               }`}
             >
-              {mobileSearchOpen ? <X className="h-4 w-4" /> : <Search className="h-4 w-4" />}
+              {mobileSearchOpen ? <X className="h-3.5 w-3.5 sm:h-4 sm:w-4" /> : <Search className="h-3.5 w-3.5 sm:h-4 sm:w-4" />}
             </button>
           )}
           <div ref={langMenuRef} className="relative">
@@ -369,7 +369,7 @@ export function TopBar({
               aria-expanded={langMenuOpen}
               aria-haspopup="menu"
               aria-label={t.languageMenuAria}
-              className={`flex h-9 items-center gap-1 rounded-full border px-2.5 sm:px-3 text-xs font-semibold uppercase tracking-wide shadow-lg transition ${
+              className={`flex h-8 items-center gap-1 rounded-full border px-2 text-[11px] font-semibold uppercase tracking-wide shadow-lg transition sm:h-9 sm:px-3 sm:text-xs ${
                 langMenuOpen
                   ? 'border-white/20 bg-white/12 text-white'
                   : 'border-white/12 bg-zinc-900/95 text-zinc-200 hover:border-white/25 hover:text-white'
@@ -502,9 +502,9 @@ export function TopBar({
             onClick={onOpenInfo}
             title={t.infoModalTitle}
             aria-label={t.infoModalTitle}
-            className="flex h-9 w-9 items-center justify-center rounded-full border border-white/12 bg-zinc-900/95 text-zinc-300 shadow-lg transition hover:border-white/25 hover:text-white"
+            className="flex h-8 w-8 items-center justify-center rounded-full border border-white/12 bg-zinc-900/95 text-zinc-300 shadow-lg transition hover:border-white/25 hover:text-white sm:h-9 sm:w-9"
           >
-            <Info className="h-4 w-4" />
+            <Info className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
           </button>
         </div>
       </div>

@@ -251,7 +251,7 @@ export function StudyDock({
         <div
           className={`${
             isPeek && !sheetState.isDragging ? 'hidden xl:flex' : 'flex'
-          } shrink-0 items-center justify-between gap-2 border-b border-white/10 px-3.5 py-2`}
+          } shrink-0 items-center justify-between gap-2 border-b border-white/8 px-3.5 py-1.5`}
         >
           <div className="flex min-w-0 items-center gap-2">
             <BookOpen className="h-3.5 w-3.5 shrink-0 text-zinc-300" />

@@ -100,8 +100,12 @@ export function LabViewer({
     isDragging: false,
   });
   const [prevSelectedId, setPrevSelectedId] = useState(selectedId);
+  const [openCardSections, setOpenCardSections] = useState(() => new Set());
   if (prevSelectedId !== selectedId) {
     setPrevSelectedId(selectedId);
+    if (openCardSections.size > 0) {
+      setOpenCardSections(new Set());
+    }
     if (selectedId) {
       setCardSheet((prev) =>
         prev.mode === 'peek' && !prev.isDragging
@@ -373,6 +377,34 @@ export function LabViewer({
     uiLanguage,
   );
   const selectedInnervation = getLocalizedText(selectedItem?.innervation, uiLanguage);
+
+  const showLabFunctionInHighlight =
+    Boolean(selectedFunction) &&
+    normalizeFilter(selectedFunction) !== normalizeFilter(selectedSummary);
+
+  const availableCardSectionIds = [];
+  if (selectedRelations) availableCardSectionIds.push('relations');
+  if (selectedVascularization || selectedInnervation) {
+    availableCardSectionIds.push('vascular_innervation');
+  }
+  if (clinicalBullets.length > 0) availableCardSectionIds.push('clinical');
+
+  const allCardSectionsOpen =
+    availableCardSectionIds.length > 0 &&
+    availableCardSectionIds.every((id) => openCardSections.has(id));
+
+  const toggleCardSection = (sectionId) => {
+    setOpenCardSections((prev) => {
+      const next = new Set(prev);
+      if (next.has(sectionId)) next.delete(sectionId);
+      else next.add(sectionId);
+      return next;
+    });
+  };
+
+  const toggleAllCardSections = () => {
+    setOpenCardSections(allCardSectionsOpen ? new Set() : new Set(availableCardSectionIds));
+  };
 
   // Quando o Tutor IA está aberto no desktop, recolhemos visualmente o roteiro à esquerda
   // para evitar sobreposição e manter o centro da peça 3D completamente livre.
@@ -889,69 +921,142 @@ export function LabViewer({
               </p>
             )}
 
-            {(selectedSummary || selectedFunction) && (
-              <div>
-                <p className="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">
+            {/* Camada 1: Bloco-destaque único ("Onde está / O que faz") */}
+            {(selectedSummary || showLabFunctionInHighlight) && (
+              <div className="rounded-xl border border-white/10 bg-white/[0.04] p-3">
+                <p className="text-[10px] font-semibold uppercase tracking-wider text-zinc-400">
                   {t.labWhereWhatHeader}
                 </p>
-                <ul className="mt-1.5 space-y-1.5 text-zinc-200">
-                  {selectedSummary && (
-                    <li className="flex gap-2">
-                      <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-amber-300/80" />
-                      <span>{selectedSummary}</span>
-                    </li>
-                  )}
-                  {selectedFunction && (
-                    <li className="flex gap-2">
-                      <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-zinc-400" />
-                      <span className="text-zinc-300">{selectedFunction}</span>
-                    </li>
-                  )}
-                </ul>
+                {selectedSummary && (
+                  <p className="mt-1.5 text-xs font-medium leading-snug text-zinc-100">
+                    {selectedSummary}
+                  </p>
+                )}
+                {showLabFunctionInHighlight && (
+                  <p
+                    className={`text-xs leading-relaxed text-zinc-300 ${
+                      selectedSummary ? 'mt-1.5' : 'mt-1'
+                    }`}
+                  >
+                    {selectedFunction}
+                  </p>
+                )}
               </div>
             )}
 
-            {selectedRelations && (
-              <div>
-                <p className="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">
-                  {t.detailRelations}
-                </p>
-                <p className="mt-1 text-zinc-300">{selectedRelations}</p>
-              </div>
-            )}
+            {/* Camada 2: Aprofundamento em accordions recolhidos por padrão */}
+            {availableCardSectionIds.length > 0 && (
+              <div className="space-y-1.5">
+                <div className="flex items-center justify-between gap-2 px-0.5">
+                  <span className="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">
+                    {t.detailDeepDiveHeader}
+                  </span>
+                  <button
+                    type="button"
+                    onClick={toggleAllCardSections}
+                    className="text-[10px] font-medium text-zinc-400 transition hover:text-zinc-100"
+                  >
+                    {allCardSectionsOpen ? t.labCollapseAllGroups : t.labExpandAllGroups}
+                  </button>
+                </div>
 
-            {selectedVascularization && (
-              <div>
-                <p className="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">
-                  {t.detailBloodSupply}
-                </p>
-                <p className="mt-1 text-zinc-200">{selectedVascularization}</p>
-              </div>
-            )}
+                {selectedRelations && (
+                  <div className="overflow-hidden rounded-xl border border-white/8 bg-white/[0.02]">
+                    <button
+                      type="button"
+                      onClick={() => toggleCardSection('relations')}
+                      aria-expanded={openCardSections.has('relations')}
+                      className="flex w-full items-center justify-between gap-2 px-3 py-2 text-left text-xs font-medium text-zinc-200 transition hover:bg-white/[0.04] hover:text-white"
+                    >
+                      <span className="flex min-w-0 items-center gap-1.5">
+                        {openCardSections.has('relations') ? (
+                          <ChevronDown className="h-3.5 w-3.5 shrink-0 text-zinc-400" />
+                        ) : (
+                          <ChevronRight className="h-3.5 w-3.5 shrink-0 text-zinc-500" />
+                        )}
+                        <span className="truncate">{t.detailRelations}</span>
+                      </span>
+                    </button>
+                    {openCardSections.has('relations') && (
+                      <div className="border-t border-white/6 px-3 py-2.5 text-xs leading-relaxed text-zinc-300">
+                        {selectedRelations}
+                      </div>
+                    )}
+                  </div>
+                )}
 
-            {selectedInnervation && (
-              <div>
-                <p className="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">
-                  {t.detailInnervation}
-                </p>
-                <p className="mt-1 text-zinc-200">{selectedInnervation}</p>
-              </div>
-            )}
+                {(selectedVascularization || selectedInnervation) && (
+                  <div className="overflow-hidden rounded-xl border border-white/8 bg-white/[0.02]">
+                    <button
+                      type="button"
+                      onClick={() => toggleCardSection('vascular_innervation')}
+                      aria-expanded={openCardSections.has('vascular_innervation')}
+                      className="flex w-full items-center justify-between gap-2 px-3 py-2 text-left text-xs font-medium text-zinc-200 transition hover:bg-white/[0.04] hover:text-white"
+                    >
+                      <span className="flex min-w-0 items-center gap-1.5">
+                        {openCardSections.has('vascular_innervation') ? (
+                          <ChevronDown className="h-3.5 w-3.5 shrink-0 text-zinc-400" />
+                        ) : (
+                          <ChevronRight className="h-3.5 w-3.5 shrink-0 text-zinc-500" />
+                        )}
+                        <span className="truncate">{t.detailVascularInnervation}</span>
+                      </span>
+                    </button>
+                    {openCardSections.has('vascular_innervation') && (
+                      <div className="space-y-2 border-t border-white/6 px-3 py-2.5 text-xs leading-relaxed">
+                        {selectedVascularization && (
+                          <div>
+                            <p className="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">
+                              {t.detailBloodSupply}
+                            </p>
+                            <p className="mt-0.5 text-zinc-200">{selectedVascularization}</p>
+                          </div>
+                        )}
+                        {selectedInnervation && (
+                          <div>
+                            <p className="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">
+                              {t.detailInnervation}
+                            </p>
+                            <p className="mt-0.5 text-zinc-200">{selectedInnervation}</p>
+                          </div>
+                        )}
+                      </div>
+                    )}
+                  </div>
+                )}
 
-            {clinicalBullets.length > 0 && (
-              <div className="rounded-xl border border-white/8 bg-white/[0.03] p-2.5">
-                <p className="flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-wider text-zinc-400">
-                  <Stethoscope className="h-3 w-3 text-amber-300" />
-                  <span>{t.labClinicalHeader}</span>
-                </p>
-                <ul className="mt-1.5 space-y-1.5 text-[11px] leading-relaxed text-zinc-300">
-                  {clinicalBullets.map((bullet) => (
-                    <li key={bullet} className="flex gap-2">
-                      <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-zinc-500" />
-                      <span>{bullet}</span>
-                    </li>
-                  ))}
-                </ul>
+                {clinicalBullets.length > 0 && (
+                  <div className="overflow-hidden rounded-xl border border-white/8 bg-white/[0.02]">
+                    <button
+                      type="button"
+                      onClick={() => toggleCardSection('clinical')}
+                      aria-expanded={openCardSections.has('clinical')}
+                      className="flex w-full items-center justify-between gap-2 px-3 py-2 text-left text-xs font-medium text-zinc-200 transition hover:bg-white/[0.04] hover:text-white"
+                    >
+                      <span className="flex min-w-0 items-center gap-1.5">
+                        {openCardSections.has('clinical') ? (
+                          <ChevronDown className="h-3.5 w-3.5 shrink-0 text-zinc-400" />
+                        ) : (
+                          <ChevronRight className="h-3.5 w-3.5 shrink-0 text-zinc-500" />
+                        )}
+                        <Stethoscope className="h-3.5 w-3.5 shrink-0 text-amber-300/90" />
+                        <span className="truncate">{t.labClinicalHeader}</span>
+                      </span>
+                    </button>
+                    {openCardSections.has('clinical') && (
+                      <div className="border-t border-white/6 px-3 py-2.5">
+                        <ul className="space-y-1.5 text-[11px] leading-relaxed text-zinc-300">
+                          {clinicalBullets.map((bullet) => (
+                            <li key={bullet} className="flex gap-2">
+                              <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-zinc-500" />
+                              <span>{bullet}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    )}
+                  </div>
+                )}
               </div>
             )}
           </div>
