@@ -187,41 +187,6 @@ function FloatingLabel({ structure, activeLandmark, anatomyLanguage, showLatinSu
 
 const NOOP_RAYCAST = () => {};
 
-function MobileViewportOffset({ coverage = 0 }) {
-  const camera = useThree((state) => state.camera);
-  const size = useThree((state) => state.size);
-  const invalidate = useThree((state) => state.invalidate);
-
-  useEffect(() => {
-    if (!camera || !size.width || !size.height) return;
-    const clamped = THREE.MathUtils.clamp(coverage, 0, 0.75);
-    if (size.width < 768 && clamped > 0.14) {
-      camera.setViewOffset(
-        size.width,
-        size.height,
-        0,
-        Math.round(size.height * clamped * 0.45),
-        size.width,
-        size.height,
-      );
-    } else {
-      camera.clearViewOffset();
-    }
-    camera.updateProjectionMatrix();
-    invalidate();
-  }, [camera, coverage, invalidate, size.height, size.width]);
-
-  useEffect(() => {
-    return () => {
-      camera.clearViewOffset();
-      camera.updateProjectionMatrix();
-      invalidate();
-    };
-  }, [camera, invalidate]);
-
-  return null;
-}
-
 function CutPlaneSync({ clipPlane, cutState, focusBounds = null }) {
   const invalidate = useThree((state) => state.invalidate);
 
@@ -363,7 +328,6 @@ export function AnatomyCanvas({
   clipSelectedOnly = false,
   clipTargetIds = null,
   cutFocusBounds = null,
-  mobileSheetCoverage = 0,
   activeSectionPiece,
   sectionGuideItems = null,
   sectionActiveGroupId = null,
@@ -597,8 +561,6 @@ export function AnatomyCanvas({
             <CutPlaneSync clipPlane={clipPlane} cutState={cutState} focusBounds={cutFocusBounds} />
           </>
         )}
-
-        <MobileViewportOffset coverage={mobileSheetCoverage} />
 
         <WebGLContextMonitor
           isAtlasMode={isAtlasMode}

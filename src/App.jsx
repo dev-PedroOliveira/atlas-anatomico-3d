@@ -218,7 +218,6 @@ export function App() {
   const [isolatedIds, setIsolatedId] = useReducer(isolatedReducer, []);
   const [infoOpen, setInfoOpen] = useState(false);
   const [studyDockOpen, setStudyDockOpen] = useState(false);
-  const [mobileSheetCoverage, setMobileSheetCoverage] = useState(0);
   const [tutorOpen, setTutorOpen] = useState(false);
   const [selectionMeta, setSelectionMeta] = useState({ source: 'user', seq: 0 });
 
@@ -2200,7 +2199,6 @@ export function App() {
         clipSelectedOnly={clipSelectedOnly}
         clipTargetIds={cutFocusIds}
         cutFocusBounds={cutFocusBounds}
-        mobileSheetCoverage={appMode === 'whole_body' ? mobileSheetCoverage : 0}
         activeSectionPiece={activeLabSpecimen}
         sectionGuideItems={sectionPreviewGuideItems}
         sectionActiveGroupId={effectiveLabActiveGroupId}
@@ -2382,7 +2380,6 @@ export function App() {
           onToggleIsolate={handleToggleIsolate}
           onDetach={handleExplodeSelected}
           onRestoreDetached={handleReturnDetachedSelected}
-          onMobileCoverageChange={setMobileSheetCoverage}
           cameraBar={
             appMode === 'whole_body' ? (
               <CameraBar

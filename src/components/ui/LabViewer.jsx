@@ -3,6 +3,7 @@ import {
   Bot,
   ChevronDown,
   ChevronRight,
+  ChevronUp,
   ExternalLink,
   FileText,
   ListTree,
@@ -15,7 +16,7 @@ import {
   Stethoscope,
   X,
 } from 'lucide-react';
-import { useMemo, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import { getLabRegionLabel, getSpecimenTitle, getSpecimenType } from '../../data/labSpecimens';
 import { getAnatomyName, getLocalizedList, getLocalizedText } from '../../i18n/localeHelpers';
 import { translations } from '../../i18n/translations';
@@ -29,6 +30,15 @@ function normalizeFilter(value) {
 }
 
 const PIN_VISIBILITY_IDS = ['group', 'all', 'hidden'];
+const LAB_CARD_DEFAULT_VH = 46;
+const LAB_CARD_MIN_VH = 12;
+const LAB_CARD_MAX_VH = 76;
+const LAB_CARD_PEEK_SNAP_VH = 16;
+const LAB_GUIDE_DEFAULT_VH = 56;
+const LAB_GUIDE_EXPANDED_VH = 74;
+const LAB_GUIDE_MIN_VH = 12;
+const LAB_GUIDE_MAX_VH = 78;
+const LAB_GUIDE_COLLAPSE_VH = 16;
 
 function extractClinicalBullets(item, uiLanguage) {
   const bullets = getLocalizedList(item?.clinicalBullets, uiLanguage);
@@ -83,6 +93,168 @@ export function LabViewer({
   const [drawerCollapsed, setDrawerCollapsed] = useState(
     () => typeof window !== 'undefined' && window.innerWidth < 1024,
   );
+  // Estado do bottom-sheet da ficha (< lg): inicia sempre em 'peek' de 1 linha ao selecionar uma estrutura
+  const [cardSheet, setCardSheet] = useState({
+    mode: 'peek',
+    heightVh: LAB_CARD_DEFAULT_VH,
+    isDragging: false,
+  });
+  const [prevSelectedId, setPrevSelectedId] = useState(selectedId);
+  if (prevSelectedId !== selectedId) {
+    setPrevSelectedId(selectedId);
+    if (selectedId) {
+      setCardSheet((prev) =>
+        prev.mode === 'peek' && !prev.isDragging
+          ? prev
+          : { mode: 'peek', heightVh: LAB_CARD_DEFAULT_VH, isDragging: false },
+      );
+    }
+  }
+  const cardDragRef = useRef({
+    active: false,
+    pointerId: null,
+    startY: 0,
+    moved: false,
+    lastVh: LAB_CARD_DEFAULT_VH,
+  });
+
+  // Estado do bottom-sheet do roteiro (< lg): arraste livre com snap para fechar abaixo de 16dvh
+  const [guideSheet, setGuideSheet] = useState({
+    heightVh: LAB_GUIDE_DEFAULT_VH,
+    isDragging: false,
+  });
+  const guideDragRef = useRef({
+    active: false,
+    pointerId: null,
+    startY: 0,
+    moved: false,
+    lastVh: LAB_GUIDE_DEFAULT_VH,
+  });
+
+  const isCardPeek = cardSheet.mode === 'peek';
+  const cardActiveVh = cardSheet.heightVh;
+
+  const handleCardDragPointerDown = (e) => {
+    e.stopPropagation();
+    if (typeof window !== 'undefined' && window.innerWidth >= 1024) return;
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
+    cardDragRef.current = {
+      active: true,
+      pointerId: e.pointerId,
+      startY: e.clientY,
+      moved: false,
+      lastVh: isCardPeek ? LAB_CARD_MIN_VH : cardActiveVh,
+    };
+    e.currentTarget.setPointerCapture?.(e.pointerId);
+  };
+
+  const handleCardDragPointerMove = (e) => {
+    e.stopPropagation();
+    const drag = cardDragRef.current;
+    if (!drag.active || drag.pointerId !== e.pointerId) return;
+    const deltaY = e.clientY - drag.startY;
+    if (!drag.moved && Math.abs(deltaY) < 6) return;
+    drag.moved = true;
+    const viewportH = Math.max(window.innerHeight || 1, 1);
+    const nextVh = Math.min(
+      LAB_CARD_MAX_VH,
+      Math.max(LAB_CARD_MIN_VH, ((viewportH - e.clientY) / viewportH) * 100),
+    );
+    drag.lastVh = nextVh;
+    setCardSheet({ mode: 'custom', heightVh: nextVh, isDragging: true });
+  };
+
+  const handleCardDragEnd = (e) => {
+    e.stopPropagation();
+    const drag = cardDragRef.current;
+    if (!drag.active || drag.pointerId !== e.pointerId) return;
+    drag.active = false;
+    try {
+      if (e.currentTarget.hasPointerCapture?.(e.pointerId)) {
+        e.currentTarget.releasePointerCapture(e.pointerId);
+      }
+    } catch {
+      // ignora se o ponteiro já foi liberado
+    }
+
+    if (!drag.moved) {
+      setCardSheet((prev) =>
+        prev.mode === 'peek'
+          ? { mode: 'custom', heightVh: LAB_CARD_DEFAULT_VH, isDragging: false }
+          : { mode: 'peek', heightVh: LAB_CARD_DEFAULT_VH, isDragging: false },
+      );
+      return;
+    }
+
+    if (drag.lastVh < LAB_CARD_PEEK_SNAP_VH) {
+      setCardSheet({ mode: 'peek', heightVh: LAB_CARD_DEFAULT_VH, isDragging: false });
+    } else {
+      setCardSheet({
+        mode: 'custom',
+        heightVh: Math.round(drag.lastVh * 10) / 10,
+        isDragging: false,
+      });
+    }
+  };
+
+  const handleGuideDragPointerDown = (e) => {
+    e.stopPropagation();
+    if (typeof window !== 'undefined' && window.innerWidth >= 1024) return;
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
+    guideDragRef.current = {
+      active: true,
+      pointerId: e.pointerId,
+      startY: e.clientY,
+      moved: false,
+      lastVh: guideSheet.heightVh,
+    };
+    e.currentTarget.setPointerCapture?.(e.pointerId);
+  };
+
+  const handleGuideDragPointerMove = (e) => {
+    e.stopPropagation();
+    const drag = guideDragRef.current;
+    if (!drag.active || drag.pointerId !== e.pointerId) return;
+    const deltaY = e.clientY - drag.startY;
+    if (!drag.moved && Math.abs(deltaY) < 6) return;
+    drag.moved = true;
+    const viewportH = Math.max(window.innerHeight || 1, 1);
+    const nextVh = Math.min(
+      LAB_GUIDE_MAX_VH,
+      Math.max(LAB_GUIDE_MIN_VH, ((viewportH - e.clientY) / viewportH) * 100),
+    );
+    drag.lastVh = nextVh;
+    setGuideSheet({ heightVh: nextVh, isDragging: true });
+  };
+
+  const handleGuideDragEnd = (e) => {
+    e.stopPropagation();
+    const drag = guideDragRef.current;
+    if (!drag.active || drag.pointerId !== e.pointerId) return;
+    drag.active = false;
+    try {
+      if (e.currentTarget.hasPointerCapture?.(e.pointerId)) {
+        e.currentTarget.releasePointerCapture(e.pointerId);
+      }
+    } catch {
+      // ignora se o ponteiro já foi liberado
+    }
+
+    if (!drag.moved) {
+      setGuideSheet((prev) => ({
+        heightVh: prev.heightVh >= 68 ? LAB_GUIDE_DEFAULT_VH : LAB_GUIDE_EXPANDED_VH,
+        isDragging: false,
+      }));
+      return;
+    }
+
+    if (drag.lastVh < LAB_GUIDE_COLLAPSE_VH) {
+      setGuideSheet({ heightVh: LAB_GUIDE_DEFAULT_VH, isDragging: false });
+      setDrawerCollapsed(true);
+    } else {
+      setGuideSheet({ heightVh: Math.round(drag.lastVh * 10) / 10, isDragging: false });
+    }
+  };
 
   const groups = useMemo(() => {
     if (guide?.groups?.length > 0) return guide.groups;
@@ -266,8 +438,37 @@ export function LabViewer({
       ) : (
         <section
           aria-label={title}
-          className="pointer-events-auto fixed inset-x-3 bottom-[max(0.75rem,env(safe-area-inset-bottom))] z-40 flex max-h-[60dvh] flex-col rounded-2xl border border-white/12 bg-zinc-900/96 p-3 text-zinc-100 shadow-2xl lg:inset-x-auto lg:bottom-auto lg:left-4 lg:top-[4.5rem] lg:z-20 lg:max-h-[calc(100dvh-5.75rem)] lg:w-[264px] lg:bg-zinc-900/92"
+          style={{ '--lab-guide-h': `${guideSheet.heightVh}dvh` }}
+          className={`pointer-events-auto fixed inset-x-3 bottom-[max(0.75rem,env(safe-area-inset-bottom))] z-40 flex h-[var(--lab-guide-h)] max-h-[78dvh] flex-col rounded-2xl border border-white/12 bg-zinc-900/96 p-3 pt-1.5 text-zinc-100 shadow-2xl lg:inset-x-auto lg:bottom-auto lg:left-4 lg:top-[4.5rem] lg:z-20 lg:h-auto lg:max-h-[calc(100dvh-5.75rem)] lg:w-[264px] lg:bg-zinc-900/92 lg:pt-3 ${
+            guideSheet.isDragging ? 'transition-none' : 'transition-[height,max-height] duration-200 ease-out'
+          }`}
         >
+          {/* Alça superior arrastável do roteiro (< lg) */}
+          <div
+            role="slider"
+            tabIndex={0}
+            aria-label={t.studyResizeAria}
+            aria-orientation="vertical"
+            aria-valuemin={LAB_GUIDE_MIN_VH}
+            aria-valuemax={LAB_GUIDE_MAX_VH}
+            aria-valuenow={Math.round(guideSheet.heightVh)}
+            onPointerDown={handleGuideDragPointerDown}
+            onPointerMove={handleGuideDragPointerMove}
+            onPointerUp={handleGuideDragEnd}
+            onPointerCancel={handleGuideDragEnd}
+            onKeyDown={(e) => {
+              if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                setGuideSheet((prev) => ({
+                  heightVh: prev.heightVh >= 68 ? LAB_GUIDE_DEFAULT_VH : LAB_GUIDE_EXPANDED_VH,
+                  isDragging: false,
+                }));
+              }
+            }}
+            className="mb-1 flex w-full shrink-0 cursor-ns-resize touch-none select-none items-center justify-center py-1 lg:hidden"
+          >
+            <span className="h-1 w-10 rounded-full bg-white/25" />
+          </div>
           {/* Barra superior compacta */}
           <div className="mb-2.5 flex items-center justify-between gap-1.5">
             <button
@@ -509,14 +710,114 @@ export function LabViewer({
         </section>
       )}
 
-      {/* Card flutuante compacto à direita (Desktop) / Card flutuante inferior (Mobile): Ficha da estrutura selecionada */}
+      {/* Card flutuante compacto à direita (Desktop) / Sheet peek + arraste livre (Mobile): Ficha da estrutura selecionada */}
       {selectedItem && (
         <aside
           aria-label={selectedLabel}
-          className="pointer-events-auto fixed inset-x-3 bottom-[max(0.75rem,env(safe-area-inset-bottom))] z-40 flex max-h-[54dvh] flex-col overflow-hidden rounded-2xl border border-white/12 bg-zinc-900/96 text-zinc-100 shadow-2xl lg:inset-x-auto lg:bottom-auto lg:right-4 lg:top-[4.5rem] lg:z-20 lg:max-h-[calc(100dvh-6rem)] lg:w-[320px] lg:bg-zinc-900/94"
+          style={{ '--lab-card-h': `${cardActiveVh}dvh` }}
+          className={`pointer-events-auto fixed inset-x-3 bottom-[max(0.75rem,env(safe-area-inset-bottom))] z-40 flex flex-col overflow-hidden rounded-2xl border border-white/12 bg-zinc-900/96 text-zinc-100 shadow-2xl lg:inset-x-auto lg:bottom-auto lg:right-4 lg:top-[4.5rem] lg:z-20 lg:h-auto lg:max-h-[calc(100dvh-6rem)] lg:w-[320px] lg:bg-zinc-900/94 ${
+            cardSheet.isDragging
+              ? 'transition-none'
+              : 'transition-[height,max-height] duration-200 ease-out'
+          } ${
+            isCardPeek && !cardSheet.isDragging
+              ? 'max-h-[4.5rem]'
+              : 'h-[var(--lab-card-h)] max-h-[76dvh]'
+          }`}
         >
-          {/* Cabeçalho da ficha */}
-          <div className="flex items-start justify-between gap-2 border-b border-white/10 px-4 py-3">
+          {/* Alça superior arrastável com arraste livre real (< lg) */}
+          <div
+            role="slider"
+            tabIndex={0}
+            aria-label={t.studyResizeAria}
+            aria-orientation="vertical"
+            aria-valuemin={LAB_CARD_MIN_VH}
+            aria-valuemax={LAB_CARD_MAX_VH}
+            aria-valuenow={isCardPeek ? LAB_CARD_MIN_VH : Math.round(cardActiveVh)}
+            onPointerDown={handleCardDragPointerDown}
+            onPointerMove={handleCardDragPointerMove}
+            onPointerUp={handleCardDragEnd}
+            onPointerCancel={handleCardDragEnd}
+            onKeyDown={(e) => {
+              if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                setCardSheet((prev) =>
+                  prev.mode === 'peek'
+                    ? { mode: 'custom', heightVh: LAB_CARD_DEFAULT_VH, isDragging: false }
+                    : { mode: 'peek', heightVh: LAB_CARD_DEFAULT_VH, isDragging: false },
+                );
+              }
+            }}
+            className="flex w-full shrink-0 cursor-ns-resize touch-none select-none items-center justify-center pt-2 pb-1 lg:hidden"
+          >
+            <span className="h-1 w-10 rounded-full bg-white/25" />
+          </div>
+
+          {/* Linha compacta no modo peek (< lg) */}
+          {isCardPeek && !cardSheet.isDragging && (
+            <div className="flex items-center justify-between gap-1.5 px-3 pb-2.5 pt-0.5 lg:hidden">
+              <button
+                type="button"
+                onClick={() =>
+                  setCardSheet({ mode: 'custom', heightVh: LAB_CARD_DEFAULT_VH, isDragging: false })
+                }
+                className="flex min-w-0 flex-1 items-center gap-1.5 text-left"
+              >
+                {selectedItem.hasPin && selectedItem.number != null ? (
+                  <span className="inline-flex h-5 min-w-5 shrink-0 items-center justify-center rounded-full bg-amber-300 px-1.5 text-[10px] font-bold tabular-nums text-zinc-950">
+                    #{selectedItem.number}
+                  </span>
+                ) : (
+                  <span className="inline-flex shrink-0 items-center gap-1 rounded-full border border-amber-400/30 bg-amber-400/10 px-1.5 py-0.5 text-[9px] font-semibold uppercase tracking-wide text-amber-200">
+                    <FileText className="h-2.5 w-2.5 shrink-0 text-amber-300" />
+                    <span>{t.labNoPinBadge}</span>
+                  </span>
+                )}
+                <span className="min-w-0 flex-1 truncate text-xs font-semibold text-white">
+                  {selectedLabel}
+                </span>
+              </button>
+
+              <div className="flex shrink-0 items-center gap-1">
+                <button
+                  type="button"
+                  onClick={onOpenTutor}
+                  aria-label={t.aiTutorButton}
+                  title={t.labAskTutorPoint}
+                  className="flex h-7 w-7 items-center justify-center rounded-lg border border-white/10 bg-white/[0.04] text-amber-300 transition hover:bg-white/10 hover:text-amber-200"
+                >
+                  <Bot className="h-3.5 w-3.5" />
+                </button>
+                <button
+                  type="button"
+                  onClick={() =>
+                    setCardSheet({ mode: 'custom', heightVh: LAB_CARD_DEFAULT_VH, isDragging: false })
+                  }
+                  aria-label={t.studyExpandAria}
+                  title={t.studyExpandAria}
+                  className="flex h-7 w-7 items-center justify-center rounded-lg text-zinc-300 transition hover:bg-white/10 hover:text-white"
+                >
+                  <ChevronUp className="h-4 w-4" />
+                </button>
+                <button
+                  type="button"
+                  onClick={onCloseSelection}
+                  aria-label={t.labCloseCardAria}
+                  title={t.labCloseCardAria}
+                  className="flex h-7 w-7 items-center justify-center rounded-lg text-zinc-400 transition hover:bg-white/10 hover:text-white"
+                >
+                  <X className="h-4 w-4" />
+                </button>
+              </div>
+            </div>
+          )}
+
+          {/* Cabeçalho completo da ficha (sempre no Desktop lg:, e quando expandido/arrastando no < lg) */}
+          <div
+            className={`${
+              isCardPeek && !cardSheet.isDragging ? 'hidden lg:flex' : 'flex'
+            } shrink-0 items-start justify-between gap-2 border-b border-white/10 px-4 py-2.5 lg:py-3`}
+          >
             <div className="min-w-0 flex-1">
               <div className="flex items-center gap-1.5">
                 {selectedItem.hasPin && selectedItem.number != null ? (
@@ -552,19 +853,36 @@ export function LabViewer({
               )}
             </div>
 
-            <button
-              type="button"
-              onClick={onCloseSelection}
-              aria-label={t.labCloseCardAria}
-              title={t.labCloseCardAria}
-              className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-zinc-400 transition hover:bg-white/10 hover:text-white"
-            >
-              <X className="h-4 w-4" />
-            </button>
+            <div className="flex shrink-0 items-center gap-1">
+              <button
+                type="button"
+                onClick={() =>
+                  setCardSheet({ mode: 'peek', heightVh: LAB_CARD_DEFAULT_VH, isDragging: false })
+                }
+                aria-label={t.studyMinimizeAria}
+                title={t.studyMinimizeTooltip}
+                className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-zinc-400 transition hover:bg-white/10 hover:text-white lg:hidden"
+              >
+                <ChevronDown className="h-4 w-4" />
+              </button>
+              <button
+                type="button"
+                onClick={onCloseSelection}
+                aria-label={t.labCloseCardAria}
+                title={t.labCloseCardAria}
+                className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-zinc-400 transition hover:bg-white/10 hover:text-white"
+              >
+                <X className="h-4 w-4" />
+              </button>
+            </div>
           </div>
 
           {/* Corpo enxuto com rolagem limpa */}
-          <div className="custom-scrollbar min-h-0 flex-1 space-y-3 overflow-y-auto px-4 py-3 text-xs leading-relaxed">
+          <div
+            className={`custom-scrollbar min-h-0 flex-1 space-y-3 overflow-y-auto px-4 py-3 text-xs leading-relaxed ${
+              isCardPeek && !cardSheet.isDragging ? 'hidden lg:block' : 'block'
+            }`}
+          >
             {!selectedItem.hasPin && (
               <p className="rounded-xl border border-amber-400/25 bg-amber-400/10 px-2.5 py-2 text-[11px] leading-snug text-amber-100">
                 {t.labNoPinNotice}
@@ -639,7 +957,11 @@ export function LabViewer({
           </div>
 
           {/* Rodapé: ação direta para o Tutor IA */}
-          <div className="border-t border-white/10 p-2.5">
+          <div
+            className={`shrink-0 border-t border-white/10 p-2.5 ${
+              isCardPeek && !cardSheet.isDragging ? 'hidden lg:block' : 'block'
+            }`}
+          >
             <button
               type="button"
               onClick={onOpenTutor}

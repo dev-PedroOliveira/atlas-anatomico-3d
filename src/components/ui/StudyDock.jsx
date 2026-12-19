@@ -1,5 +1,5 @@
 import { BookOpen, ChevronDown, ChevronUp, Focus, Layers, RotateCcw, X } from 'lucide-react';
-import { useEffect, useRef, useState } from 'react';
+import { useRef, useState } from 'react';
 import { translations } from '../../i18n/translations';
 
 const DEFAULT_EXPANDED_VH = 44;
@@ -18,7 +18,6 @@ export function StudyDock({
   onToggleIsolate,
   onDetach,
   onRestoreDetached,
-  onMobileCoverageChange,
   cameraBar,
   onClose,
   structureContent,
@@ -54,22 +53,9 @@ export function StudyDock({
 
   const isPeek = sheetState.mode === 'peek';
   const activeVh = sheetState.heightVh;
-  const reportedCoverage =
-    !open || (isPeek && !sheetState.isDragging)
-      ? 0
-      : Math.min(0.75, Math.max(0, activeVh / 100));
-
-  useEffect(() => {
-    onMobileCoverageChange?.(reportedCoverage);
-  }, [onMobileCoverageChange, reportedCoverage]);
-
-  useEffect(() => {
-    return () => {
-      onMobileCoverageChange?.(0);
-    };
-  }, [onMobileCoverageChange]);
 
   const handleDragPointerDown = (e) => {
+    e.stopPropagation();
     if (typeof window !== 'undefined' && window.innerWidth >= 1280) return;
     if (e.pointerType === 'mouse' && e.button !== 0) return;
     dragRef.current = {
@@ -83,6 +69,7 @@ export function StudyDock({
   };
 
   const handleDragPointerMove = (e) => {
+    e.stopPropagation();
     const drag = dragRef.current;
     if (!drag.active || drag.pointerId !== e.pointerId) return;
     const deltaY = e.clientY - drag.startY;
@@ -98,6 +85,7 @@ export function StudyDock({
   };
 
   const handleDragEnd = (e) => {
+    e.stopPropagation();
     const drag = dragRef.current;
     if (!drag.active || drag.pointerId !== e.pointerId) return;
     drag.active = false;
