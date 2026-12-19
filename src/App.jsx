@@ -799,15 +799,18 @@ export function App() {
 
   const handleQuizCorrect = useCallback(() => {
     if (!quizTarget || quizAnswered) return;
+    const hadWrongAttempt = quizReview.some((item) => item.id === quizTarget.id);
     setQuizFeedback('correct');
     setQuizAnswered(true);
     setQuizWrongId(null);
     setQuizScore((prev) => prev + quizQuestionPoints);
-    setQuizCorrectCount((prev) => prev + 1);
+    if (!hadWrongAttempt) {
+      setQuizCorrectCount((prev) => prev + 1);
+    }
     setQuizHasProgress(true);
     setQuizHighlightId(quizTarget.id);
     setQuizHighlightTone('correct');
-  }, [quizAnswered, quizQuestionPoints, quizTarget]);
+  }, [quizAnswered, quizQuestionPoints, quizReview, quizTarget]);
 
   const handleQuizWrong = useCallback(
     (id) => {
@@ -815,6 +818,7 @@ export function App() {
       setQuizFeedback('wrong');
       setQuizWrongId(id);
       setQuizHasProgress(true);
+      setQuizQuestionPoints((prev) => Math.max(20, prev - 30));
       setQuizReview((prev) =>
         prev.some((item) => item.id === quizTarget.id)
           ? prev

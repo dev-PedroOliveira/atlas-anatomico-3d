@@ -9,15 +9,19 @@ function readJsonBody(req) {
     let body = '';
     req.on('data', (chunk) => {
       body += chunk;
-      if (body.length > 1_000_000) {
-        reject(new Error('Corpo da requisição muito grande.'));
+      if (body.length > 32_768) {
+        const err = new Error('Corpo da requisição muito grande.');
+        err.statusCode = 413;
+        reject(err);
       }
     });
     req.on('end', () => {
       try {
         resolve(body ? JSON.parse(body) : {});
       } catch {
-        reject(new Error('JSON inválido.'));
+        const err = new Error('JSON inválido.');
+        err.statusCode = 400;
+        reject(err);
       }
     });
     req.on('error', reject);
@@ -31,10 +35,17 @@ function localApiPlugin() {
       server.middlewares.use('/api/chat', async (req, res) => {
         try {
           req.body = await readJsonBody(req);
-        } catch {
-          res.statusCode = 400;
+        } catch (err) {
+          res.statusCode = err?.statusCode === 413 ? 413 : 400;
           res.setHeader('Content-Type', 'application/json');
-          res.end(JSON.stringify({ error: 'Requisição inválida.' }));
+          res.end(
+            JSON.stringify({
+              error:
+                res.statusCode === 413
+                  ? 'Mensagem muito grande. Reduza o texto e tente novamente.'
+                  : 'Requisição inválida.',
+            }),
+          );
           return;
         }
 
@@ -64,8 +75,8 @@ export default defineConfig(({ mode }) => {
       tailwindcss(),
       localApiPlugin(),
       VitePWA({
-        // Sem aviso nem recarga: a versão nova assume quando o app é fechado e reaberto.
-        registerType: 'prompt',
+        // Atualiza automaticamente novos deploys no celular sem prender em cache antigo.
+        registerType: 'autoUpdate',
         injectRegister: 'script-defer',
         manifest: {
           name: 'Morfos 3D — Atlas Anatômico',
@@ -92,7 +103,9 @@ export default defineConfig(({ mode }) => {
           // A casca do app e o decodificador Draco vão no precache; os modelos, não.
           globPatterns: ['**/*.{js,css,html,wasm,svg,webp}', 'icons/*.png', 'favicon.png'],
           globIgnores: ['og-preview.*'],
+          skipWaiting: true,
           clientsClaim: true,
+          cleanupOutdatedCaches: true,
           navigateFallbackDenylist: [/^\/api\//],
           runtimeCaching: [
             {

@@ -927,6 +927,7 @@ export function AiTutorPanel({
                 <textarea
                   ref={textareaRef}
                   rows={1}
+                  maxLength={500}
                   value={input}
                   disabled={!canInteract || loading}
                   onChange={(event) => setInput(event.target.value)}
