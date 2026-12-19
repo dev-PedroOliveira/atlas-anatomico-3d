@@ -1407,6 +1407,12 @@ export const NERVOUS_ENTRIES = {
     region: 'head',
     group: 'brain',
   },
+  'Nucleus of solitary tract': {
+    pt: 'Núcleo do Trato Solitário',
+    la: 'Nucleus tractus solitarii',
+    region: 'head',
+    group: 'brain',
+  },
   'Nucleus of trochlear nerve': {
     pt: 'Núcleo do Nervo Troclear (NC IV)',
     la: 'Nucleus nervi trochlearis',

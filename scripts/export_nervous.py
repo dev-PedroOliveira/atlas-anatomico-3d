@@ -28,6 +28,9 @@ def enable_lc_tree(lc, target_names):
 
 
 def show_popup(message, title="Atlas Anatomico 3D", icon="INFO"):
+    if getattr(bpy.app, "background", False):
+        return
+
     def draw(self, _context):
         for line in message.split("\n"):
             self.layout.label(text=line)
@@ -76,6 +79,7 @@ def main():
             if o is not None:
                 o.select_set(False)
 
+        selected_objs = []
         selected_count = 0
         mesh_count = 0
         curve_count = 0
@@ -120,6 +124,7 @@ def main():
                 obj.hide_set(False)
                 obj.select_set(True)
                 if obj.select_get():
+                    selected_objs.append(obj)
                     selected_count += 1
                     if obj_type == "MESH":
                         mesh_count += 1
@@ -151,13 +156,51 @@ def main():
         if selected_count == 0:
             raise RuntimeError("Nenhuma estrutura do sistema nervoso foi selecionada.")
 
-        bpy.ops.export_scene.gltf(
-            filepath=NERVOUS_RAW_GLB,
-            export_format="GLB",
-            use_selection=True,
-        )
+        # Converte curvas com modificador MIRROR (ex.: Cauda equina) para MESH em memória
+        # para garantir que o bevel + espelhamento sejam aplicados integralmente no glTF.
+        converted_mirror_curves = []
+        curve_mirror_targets = [
+            o
+            for o in selected_objs
+            if o.type == "CURVE" and any(m.type == "MIRROR" and m.show_viewport for m in o.modifiers)
+        ]
+        if curve_mirror_targets:
+            for o in list(bpy.context.selected_objects):
+                o.select_set(False)
+            for target_curve in curve_mirror_targets:
+                target_curve.select_set(True)
+                view_layer.objects.active = target_curve
+                bpy.ops.object.convert(target="MESH")
+                target_curve.select_set(False)
+                converted_mirror_curves.append(target_curve.name)
+            for o in selected_objs:
+                o.select_set(True)
+            if first_obj is not None:
+                view_layer.objects.active = first_obj
+
+        # Opcional via env: DISABLE_SUBSURF=1 desabilita apenas SUBSURF mantendo MIRROR/SOLIDIFY
+        disabled_subsurf = []
+        if os.environ.get("DISABLE_SUBSURF") == "1":
+            for o in selected_objs:
+                for mod in o.modifiers:
+                    if mod.type == "SUBSURF" and mod.show_viewport:
+                        mod.show_viewport = False
+                        disabled_subsurf.append((o, mod))
+
+        try:
+            bpy.ops.export_scene.gltf(
+                filepath=NERVOUS_RAW_GLB,
+                export_format="GLB",
+                use_selection=True,
+                export_apply=True,
+            )
+        finally:
+            for _o, mod in disabled_subsurf:
+                mod.show_viewport = True
 
         status["ok"] = True
+        status["converted_mirror_curves"] = converted_mirror_curves
+        status["disabled_subsurf_count"] = len(disabled_subsurf)
         status["nervous_objects_selected"] = selected_count
         status["mesh_count"] = mesh_count
         status["curve_count"] = curve_count
