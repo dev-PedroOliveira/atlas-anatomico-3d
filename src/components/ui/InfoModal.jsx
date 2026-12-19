@@ -1,6 +1,8 @@
-import { ExternalLink, Monitor, Scale, Smartphone, X } from 'lucide-react';
+import { ExternalLink, MessageSquare, Monitor, Scale, Smartphone, X } from 'lucide-react';
 import { LAB_SPECIMENS } from '../../data/labSpecimens';
 import { translations } from '../../i18n/translations';
+
+const FEEDBACK_URL = import.meta.env.VITE_FEEDBACK_URL || 'https://tally.so/r/Ge1VXL';
 
 const LICENSE_LINKS = {
   'CC BY 4.0': 'https://creativecommons.org/licenses/by/4.0/',
@@ -43,6 +45,30 @@ export function InfoModal({ open, uiLanguage = 'pt', onClose }) {
         </div>
 
         <div className="custom-scrollbar space-y-4 overflow-y-auto px-5 py-4 text-xs text-zinc-300">
+          {/* Bloco de Feedback */}
+          {FEEDBACK_URL && (
+            <div>
+              <h3 className="text-[11px] font-semibold uppercase tracking-wider text-zinc-400">
+                {t.infoFeedbackSection}
+              </h3>
+              <div className="mt-2 flex items-center justify-between gap-3 rounded-xl border border-white/10 bg-white/[0.04] p-3">
+                <div className="flex min-w-0 items-start gap-2.5">
+                  <MessageSquare className="mt-0.5 h-4 w-4 shrink-0 text-amber-300" />
+                  <p className="leading-relaxed text-zinc-300">{t.infoFeedbackDesc}</p>
+                </div>
+                <a
+                  href={FEEDBACK_URL}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex shrink-0 items-center gap-1.5 rounded-xl bg-white px-3 py-1.5 text-[11px] font-semibold text-zinc-950 transition hover:bg-zinc-200"
+                >
+                  <span>{t.infoFeedbackButton}</span>
+                  <ExternalLink className="h-3 w-3 shrink-0" />
+                </a>
+              </div>
+            </div>
+          )}
+
           {/* Projeto e Licença do Código */}
           <div>
             <h3 className="text-[11px] font-semibold uppercase tracking-wider text-zinc-400">
@@ -51,7 +77,7 @@ export function InfoModal({ open, uiLanguage = 'pt', onClose }) {
             <div className="mt-2 space-y-2 rounded-xl border border-white/8 bg-zinc-950/60 p-3 leading-relaxed text-zinc-400">
               <p>
                 <strong className="text-zinc-100">{t.appTitle}</strong> — Copyright © 2026{' '}
-                <span className="text-zinc-200">[PEDRO OLIVEIRA]</span>.
+                <span className="text-zinc-200">Pedro Oliveira</span>.
               </p>
               <p>
                 {t.infoOpenSourcePrefix}{' '}
@@ -66,7 +92,7 @@ export function InfoModal({ open, uiLanguage = 'pt', onClose }) {
                 {t.infoOpenSourceSuffix}
               </p>
               <a
-                href="https://github.com/dev-PedroOliveira/atlas-anatomico-3d"
+                href="https://github.com/dev-PedroOliveira/morfos-3d"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-1 text-[11px] font-medium text-zinc-300 underline decoration-white/25 transition hover:text-white"
@@ -110,13 +136,24 @@ export function InfoModal({ open, uiLanguage = 'pt', onClose }) {
                 .
               </p>
               {LAB_SPECIMENS.map((specimen) => {
-                const credit = specimen.credit;
+                const credit = specimen.credits;
                 if (!credit) return null;
                 const licenseUrl = LICENSE_LINKS[credit.license];
                 return (
                   <p key={specimen.id}>
-                    <strong className="text-zinc-200">{credit.title}</strong> ({credit.author} ·{' '}
-                    {credit.source}) —{' '}
+                    {credit.url ? (
+                      <a
+                        href={credit.url}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="font-semibold text-zinc-200 underline decoration-white/25 hover:text-white"
+                      >
+                        {credit.title}
+                      </a>
+                    ) : (
+                      <strong className="text-zinc-200">{credit.title}</strong>
+                    )}{' '}
+                    ({credit.author} · {credit.source}) —{' '}
                     {licenseUrl ? (
                       <a
                         href={licenseUrl}
