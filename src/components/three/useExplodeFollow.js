@@ -11,15 +11,30 @@ const FOLLOW_FRAME_PRIORITY = -1;
 /** Mantém um grupo deslocado junto com o osso enquanto ele ou sua camada está separada. */
 export function useExplodeFollow(partId) {
   const ref = useRef(null);
+  const wrapperRef = useRef(null);
   const scene = useThree((state) => state.scene);
   const invalidate = useThree((state) => state.invalidate);
+  const targetName = partId ? explodeWrapperName(partId) : null;
 
-  // O canvas renderiza sob demanda: pede um quadro quando o osso seguido muda.
-  useEffect(() => invalidate(), [invalidate, partId]);
+  // Limpa cache O(1) e pede novo quadro quando o osso seguido muda.
+  useEffect(() => {
+    wrapperRef.current = null;
+    invalidate();
+  }, [invalidate, partId]);
 
   useFrame(() => {
     if (!ref.current) return;
-    const wrapper = partId ? scene.getObjectByName(explodeWrapperName(partId)) : undefined;
+    let wrapper = wrapperRef.current;
+    if (targetName) {
+      if (!wrapper || !wrapper.parent || wrapper.name !== targetName) {
+        wrapper = scene.getObjectByName(targetName) ?? null;
+        wrapperRef.current = wrapper;
+      }
+    } else {
+      wrapper = null;
+      wrapperRef.current = null;
+    }
+
     if (wrapper) {
       ref.current.position.copy(wrapper.position);
       const layerOffsetX = wrapper.userData.layerOffsetXRef?.current ?? 0;
