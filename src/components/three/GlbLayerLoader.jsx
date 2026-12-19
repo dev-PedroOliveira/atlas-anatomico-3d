@@ -103,11 +103,14 @@ function GlbScene({
   layerOffsetX = 0,
   detachedOffsetsById = null,
   clipPlane,
+  clipSelectedOnly = false,
+  clipTargetIds = null,
   onSelect,
   onCatalogDiscovered,
 }) {
   const gltf = useGLTF(url, '/draco/');
   const invalidate = useThree((state) => state.invalidate);
+  const clipTargetIdSet = useMemo(() => new Set(clipTargetIds ?? []), [clipTargetIds]);
 
   const systemGroupRef = useRef(null);
   const explodeActiveRef = useRef(false);
@@ -532,33 +535,37 @@ function GlbScene({
     system,
   ]);
 
-  // Aplica/remove plano de corte anatômico no pool de materiais (e na peça destacada)
+  // Aplica/remove plano de corte anatômico no pool de materiais (ou apenas nas peças focadas)
   useEffect(() => {
-    const planes = clipPlane ? [clipPlane] : EMPTY_CLIPPING_PLANES;
-    const hasClipPlane = Boolean(clipPlane);
+    const clipWholePool = Boolean(clipPlane) && !clipSelectedOnly;
+    const poolPlanes = clipWholePool ? [clipPlane] : EMPTY_CLIPPING_PLANES;
 
     for (const mat of materialPool.values()) {
-      applyMaterialClip(mat, planes, hasClipPlane);
+      applyMaterialClip(mat, poolPlanes, clipWholePool);
     }
 
     for (const mesh of prevSelectedMeshesRef.current) {
+      const partId = mesh.userData.highlightPartId;
+      const clipThisMesh = Boolean(clipPlane) && (!clipSelectedOnly || clipTargetIdSet.has(partId));
+      const meshPlanes = clipThisMesh ? [clipPlane] : EMPTY_CLIPPING_PLANES;
       const currentMat = mesh.material;
       if (Array.isArray(currentMat)) {
-        currentMat.forEach((m) => applyMaterialClip(m, planes, hasClipPlane));
+        currentMat.forEach((m) => applyMaterialClip(m, meshPlanes, clipThisMesh));
       } else if (currentMat) {
-        applyMaterialClip(currentMat, planes, hasClipPlane);
+        applyMaterialClip(currentMat, meshPlanes, clipThisMesh);
       }
     }
 
     invalidate();
-  }, [clipPlane, invalidate, materialPool]);
+  }, [clipPlane, clipSelectedOnly, clipTargetIdSet, invalidate, materialPool]);
 
-  // Destaca todas as estruturas selecionadas (e mantém opacidade 1 nas isoladas) com clones temporários
+  // Destaca todas as estruturas selecionadas (e cria clones dedicados para peças isoladas/focadas em corte)
   useEffect(() => {
     const restorePrevious = () => {
       for (const mesh of prevSelectedMeshesRef.current) {
         const currentMat = mesh.material;
         const pooledMat = mesh.userData.pooledMaterial;
+        delete mesh.userData.highlightPartId;
         if (pooledMat && currentMat !== pooledMat) {
           mesh.material = pooledMat;
           if (Array.isArray(currentMat)) {
@@ -582,6 +589,13 @@ function GlbScene({
       for (const id of isolatedIds) {
         toneByPartId.set(id, 'isolated');
       }
+      if (clipPlane && clipSelectedOnly) {
+        for (const id of clipTargetIdSet) {
+          if (!toneByPartId.has(id)) {
+            toneByPartId.set(id, 'isolated');
+          }
+        }
+      }
       for (const id of effectiveSelected) {
         toneByPartId.set(id, 'selected');
       }
@@ -593,18 +607,29 @@ function GlbScene({
       for (const [partId, tone] of toneByPartId.entries()) {
         const targetMeshes = meshesByPartId.get(partId);
         if (!targetMeshes) continue;
+        const clipThisMesh = Boolean(clipPlane) && (!clipSelectedOnly || clipTargetIdSet.has(partId));
+        const meshPlanes = clipThisMesh ? [clipPlane] : EMPTY_CLIPPING_PLANES;
+
         for (const mesh of targetMeshes) {
           const base = mesh.userData.pooledMaterial;
           if (!base) continue;
           const cloned = Array.isArray(base)
-            ? base.map((m) => createHighlightedAnatomyClone(m, tone))
-            : createHighlightedAnatomyClone(base, tone);
-          if (Array.isArray(cloned)) {
-            cloned.forEach((m) => applyMaterialOpacity(m, highlightOpacity));
-          } else {
-            applyMaterialOpacity(cloned, highlightOpacity);
-          }
+            ? base.map((m) => {
+                const c = createHighlightedAnatomyClone(m, tone);
+                c.userData.baseSide = m.userData?.baseSide ?? THREE.FrontSide;
+                applyMaterialOpacity(c, highlightOpacity);
+                applyMaterialClip(c, meshPlanes, clipThisMesh);
+                return c;
+              })
+            : (() => {
+                const c = createHighlightedAnatomyClone(base, tone);
+                c.userData.baseSide = base.userData?.baseSide ?? THREE.FrontSide;
+                applyMaterialOpacity(c, highlightOpacity);
+                applyMaterialClip(c, meshPlanes, clipThisMesh);
+                return c;
+              })();
           mesh.material = cloned;
+          mesh.userData.highlightPartId = partId;
           prevSelectedMeshesRef.current.push(mesh);
         }
       }
@@ -613,6 +638,9 @@ function GlbScene({
     invalidate();
     return restorePrevious;
   }, [
+    clipPlane,
+    clipSelectedOnly,
+    clipTargetIdSet,
     invalidate,
     isolatedIds,
     meshesByPartId,
@@ -629,9 +657,11 @@ function GlbScene({
         onClick={(e) => {
           if (!active || !layer.visible || fadeRef.current.target === 0) return;
           if (e.delta > 6) return;
-          if (clipPlane && isPointClipped(e.point, clipPlane)) return;
-          e.stopPropagation();
           const id = resolvePartId(e.object, clonedScene);
+          const isTargetClipped =
+            Boolean(clipPlane) && (!clipSelectedOnly || (id && clipTargetIdSet.has(id)));
+          if (isTargetClipped && isPointClipped(e.point, clipPlane)) return;
+          e.stopPropagation();
           if (id) {
             onSelect(id, {
               multi: Boolean(e.shiftKey || e.metaKey || e.ctrlKey),

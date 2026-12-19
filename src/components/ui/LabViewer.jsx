@@ -266,7 +266,7 @@ export function LabViewer({
       ) : (
         <section
           aria-label={title}
-          className="pointer-events-auto fixed inset-x-0 bottom-0 z-40 flex max-h-[60dvh] w-full flex-col rounded-t-3xl border border-b-0 border-white/12 bg-zinc-900/96 p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] text-zinc-100 shadow-2xl lg:inset-x-auto lg:bottom-auto lg:left-4 lg:top-[4.5rem] lg:z-20 lg:max-h-[calc(100dvh-5.75rem)] lg:w-[264px] lg:rounded-2xl lg:border-b lg:bg-zinc-900/92 lg:pb-3"
+          className="pointer-events-auto fixed inset-x-3 bottom-[max(0.75rem,env(safe-area-inset-bottom))] z-40 flex max-h-[60dvh] flex-col rounded-2xl border border-white/12 bg-zinc-900/96 p-3 text-zinc-100 shadow-2xl lg:inset-x-auto lg:bottom-auto lg:left-4 lg:top-[4.5rem] lg:z-20 lg:max-h-[calc(100dvh-5.75rem)] lg:w-[264px] lg:bg-zinc-900/92"
         >
           {/* Barra superior compacta */}
           <div className="mb-2.5 flex items-center justify-between gap-1.5">
@@ -509,11 +509,11 @@ export function LabViewer({
         </section>
       )}
 
-      {/* Card flutuante compacto à direita (Desktop) / Bottom Sheet (Mobile): Ficha da estrutura selecionada */}
+      {/* Card flutuante compacto à direita (Desktop) / Card flutuante inferior (Mobile): Ficha da estrutura selecionada */}
       {selectedItem && (
         <aside
           aria-label={selectedLabel}
-          className="pointer-events-auto fixed inset-x-0 bottom-0 z-40 flex max-h-[54dvh] w-full flex-col overflow-hidden rounded-t-3xl border border-b-0 border-white/12 bg-zinc-900/96 pb-[max(0.75rem,env(safe-area-inset-bottom))] text-zinc-100 shadow-2xl lg:inset-x-auto lg:bottom-auto lg:right-4 lg:top-[4.5rem] lg:z-20 lg:max-h-[calc(100dvh-6rem)] lg:w-[320px] lg:rounded-2xl lg:border-b lg:bg-zinc-900/94 lg:pb-0"
+          className="pointer-events-auto fixed inset-x-3 bottom-[max(0.75rem,env(safe-area-inset-bottom))] z-40 flex max-h-[54dvh] flex-col overflow-hidden rounded-2xl border border-white/12 bg-zinc-900/96 text-zinc-100 shadow-2xl lg:inset-x-auto lg:bottom-auto lg:right-4 lg:top-[4.5rem] lg:z-20 lg:max-h-[calc(100dvh-6rem)] lg:w-[320px] lg:bg-zinc-900/94"
         >
           {/* Cabeçalho da ficha */}
           <div className="flex items-start justify-between gap-2 border-b border-white/10 px-4 py-3">

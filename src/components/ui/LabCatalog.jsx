@@ -17,18 +17,18 @@ function SpecimenPreview({ specimen, uiLanguage }) {
   const title = getSpecimenTitle(specimen, uiLanguage);
 
   return (
-    <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-white/8 bg-[#111317]">
+    <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-xl border border-white/8 bg-[#111317] sm:aspect-[16/10] sm:h-auto sm:w-full sm:rounded-none sm:border-0 sm:border-b sm:border-white/8">
       {specimen.thumbnail && !imgFailed ? (
         <img
           src={specimen.thumbnail}
           alt={title}
           loading="lazy"
           onError={() => setImgFailed(true)}
-          className="h-full w-full object-contain p-2 transition duration-300 group-hover:scale-[1.03]"
+          className="h-full w-full object-cover transition duration-300 group-hover:scale-[1.03] sm:object-contain sm:p-2"
         />
       ) : (
-        <div className="flex h-full w-full items-center justify-center px-6 text-center">
-          <span className="text-[11px] font-medium uppercase tracking-widest text-zinc-600">
+        <div className="flex h-full w-full items-center justify-center px-2 text-center sm:px-6">
+          <span className="text-[10px] font-medium uppercase tracking-widest text-zinc-600 sm:text-[11px]">
             {getLabRegionLabel(specimen.region, uiLanguage)}
           </span>
         </div>
@@ -164,7 +164,7 @@ export function LabCatalog({
             )}
           </div>
         ) : (
-          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
             {filteredResults.map(({ specimen, matchedPins }) => {
               const title = getSpecimenTitle(specimen, uiLanguage);
               const subtitle = getSpecimenSubtitle(specimen, uiLanguage);
@@ -185,29 +185,29 @@ export function LabCatalog({
                   }}
                   role="button"
                   tabIndex={0}
-                  className="group flex cursor-pointer flex-col overflow-hidden rounded-2xl border border-white/10 bg-[#13161b] text-left transition hover:border-white/25 focus:outline-none focus:ring-1 focus:ring-white/30"
+                  className="group flex cursor-pointer flex-row items-center gap-3 overflow-hidden rounded-2xl border border-white/10 bg-[#13161b] p-2.5 text-left transition hover:border-white/25 focus:outline-none focus:ring-1 focus:ring-white/30 sm:flex-col sm:items-stretch sm:gap-0 sm:p-0"
                 >
                   <SpecimenPreview specimen={specimen} uiLanguage={uiLanguage} />
 
-                  <div className="flex flex-1 flex-col p-4">
+                  <div className="flex min-w-0 flex-1 flex-col sm:p-4">
                     {metaLine && (
-                      <p className="mb-1.5 truncate text-[10px] font-medium uppercase tracking-wider text-zinc-500">
+                      <p className="mb-0.5 truncate text-[10px] font-medium uppercase tracking-wider text-zinc-500 sm:mb-1.5">
                         {metaLine}
                       </p>
                     )}
 
-                    <h2 className="text-[15px] font-medium leading-snug text-zinc-100 transition group-hover:text-white">
+                    <h2 className="text-sm font-medium leading-snug text-zinc-100 transition group-hover:text-white sm:text-[15px]">
                       {title}
                     </h2>
 
                     {subtitle && (
-                      <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-zinc-400">
+                      <p className="hidden sm:mt-1.5 sm:line-clamp-2 sm:block sm:text-xs sm:leading-relaxed sm:text-zinc-400">
                         {subtitle}
                       </p>
                     )}
 
                     {matchedPins.length > 0 && (
-                      <div className="mt-3 rounded-xl border border-white/8 bg-white/[0.03] p-2">
+                      <div className="mt-2 rounded-xl border border-white/8 bg-white/[0.03] p-2 sm:mt-3">
                         <p className="mb-1 text-[10px] font-medium uppercase tracking-wider text-zinc-400">
                           {t.labMatchedStructures}
                         </p>
@@ -231,12 +231,14 @@ export function LabCatalog({
                     )}
 
                     {/* Rodapé discreto */}
-                    <div className="mt-auto pt-4">
-                      <div className="flex items-center justify-between border-t border-white/5 pt-3 text-[11px] text-zinc-400">
+                    <div className="mt-1.5 sm:mt-auto sm:pt-4">
+                      <div className="flex items-center justify-between text-[11px] text-zinc-400 sm:border-t sm:border-white/5 sm:pt-3">
                         <span>{t.labStructuresCount(pinCount)}</span>
                         <div className="flex items-center gap-2 text-zinc-500">
                           {specimen.credits?.license && (
-                            <span className="text-[10px]">{specimen.credits.license}</span>
+                            <span className="hidden text-[10px] sm:inline">
+                              {specimen.credits.license}
+                            </span>
                           )}
                           <ArrowRight className="h-3.5 w-3.5 text-zinc-500 transition group-hover:translate-x-0.5 group-hover:text-zinc-200" />
                         </div>

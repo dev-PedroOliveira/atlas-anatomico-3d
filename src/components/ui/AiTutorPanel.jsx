@@ -72,48 +72,6 @@ function loadSavedSessions(storageKey) {
   }
 }
 
-function getGeneralSuggestions(isEn) {
-  if (isEn) {
-    return [
-      {
-        label: 'Which muscles form the rotator cuff?',
-        prompt: 'Which muscles form the rotator cuff, and what are their main actions and innervation?',
-      },
-      {
-        label: 'Which bones form the knee joint?',
-        prompt: 'Which bones form the knee joint and what are their main articular surfaces?',
-      },
-      {
-        label: 'What is the course of the sciatic nerve?',
-        prompt: 'Summarize the origin, course, and main terminal branches of the sciatic nerve.',
-      },
-      {
-        label: 'Main branches of the aortic arch',
-        prompt: 'What are the main branches of the aortic arch and what regions do they supply?',
-      },
-    ];
-  }
-
-  return [
-    {
-      label: 'Quais músculos do manguito rotador?',
-      prompt: 'Quais músculos formam o manguito rotador, suas ações principais e inervação?',
-    },
-    {
-      label: 'Quais ossos formam o joelho?',
-      prompt: 'Quais ossos formam a articulação do joelho e suas principais relações?',
-    },
-    {
-      label: 'Qual o trajeto do nervo ciático?',
-      prompt: 'Resuma a origem, o trajeto e os ramos terminais do nervo ciático.',
-    },
-    {
-      label: 'Principais ramos do arco da aorta',
-      prompt: 'Quais são os principais ramos do arco da aorta e o que cada um irriga?',
-    },
-  ];
-}
-
 function getLabGuidingQuestion(labSpecimen, structure, uiLanguage, anatomyLanguage) {
   if (!labSpecimen) return null;
   const localizedGuiding = getLocalizedText(structure?.guidingQuestion, uiLanguage);
@@ -133,155 +91,6 @@ function getLabGuidingQuestion(labSpecimen, structure, uiLanguage, anatomyLangua
   return isEn
     ? `Looking at ${specimenTitle}: which central landmark in this section would you use first to orient yourself before exploring the rest?`
     : `Observando ${specimenTitle}: qual marco central deste corte você usaria primeiro para se orientar antes de explorar as demais estruturas?`;
-}
-
-function getLabSuggestions(guidingQuestion, isEn) {
-  if (isEn) {
-    return [
-      {
-        label: 'Walk me through this question',
-        prompt: guidingQuestion
-          ? `Help me reason step-by-step about this question on the specimen (give me a hint first before the full answer): "${guidingQuestion}"`
-          : 'Give me a short guided walkthrough of what to observe first in this specimen.',
-      },
-      {
-        label: 'What to notice around it in this cut?',
-        prompt: 'What neighboring landmarks should I look for right around this point in the section?',
-      },
-      {
-        label: 'Key clinical correlation',
-        prompt: 'What is the single most important clinical correlation to remember about this point?',
-      },
-    ];
-  }
-
-  return [
-    {
-      label: 'Me dê uma pista para responder',
-      prompt: guidingQuestion
-        ? `Me ajude a raciocinar passo a passo sobre esta pergunta observando a peça (comece com uma pista curta antes de dar a resposta completa): "${guidingQuestion}"`
-        : 'Me guie passo a passo sobre o que observar primeiro neste corte.',
-    },
-    {
-      label: 'O que observar ao redor no corte?',
-      prompt: 'Quais estruturas vizinhas devo procurar imediatamente ao redor deste ponto no corte?',
-    },
-    {
-      label: 'Correlação clínica essencial',
-      prompt: 'Qual é a correlação clínica mais importante para fixar sobre este ponto da peça?',
-    },
-  ];
-}
-
-function getContextualSuggestions(structure, landmarks, isEn) {
-  if (!structure) return getGeneralSuggestions(isEn);
-
-  const system = structure.system ?? '';
-  const hasLandmarks = Array.isArray(landmarks) && landmarks.length > 0;
-
-  if (isEn) {
-    const first = hasLandmarks
-      ? {
-          label: 'High-yield landmarks',
-          prompt: 'Which anatomical landmarks on this bone are most frequently tested in exams, and what attaches to them?',
-        }
-      : {
-          label: 'Relations & course',
-          prompt: 'Summarize the key anatomical relations and course of this structure.',
-        };
-
-    const secondBySystem = {
-      skeletal: {
-        label: 'Attachments & joints',
-        prompt: 'List the main muscular/ligamentous attachments and articulations of this bone.',
-      },
-      muscular: {
-        label: 'Origin, insertion & innervation',
-        prompt: 'Give me the origin, insertion, innervation (with nerve roots), blood supply, and primary action.',
-      },
-      vascular: {
-        label: 'Course, branches & territory',
-        prompt: 'Summarize its origin, anatomical course, main branches/tributaries, and territory.',
-      },
-      nervous: {
-        label: 'Origin, course & distribution',
-        prompt: 'Summarize its nerve roots/origin, anatomical course, motor/sensory territory, and key lesions.',
-      },
-      organs: {
-        label: 'Innervation & blood supply',
-        prompt: 'Summarize the arterial supply, venous/lymphatic drainage, and autonomic innervation.',
-      },
-    };
-
-    const second = secondBySystem[system] ?? {
-      label: 'Innervation & blood supply',
-      prompt: 'Summarize the innervation and blood supply of this structure.',
-    };
-
-    return [
-      first,
-      second,
-      {
-        label: 'Clinical correlation',
-        prompt: 'What are the most high-yield clinical correlations and physical exam findings involving this structure?',
-      },
-      {
-        label: 'Ask me 1 exam question',
-        prompt: 'Ask me 1 challenging medical-school level question about this structure (wait for my answer before revealing the explanation).',
-      },
-    ];
-  }
-
-  const first = hasLandmarks
-    ? {
-        label: 'Acidentes mais cobrados',
-        prompt: 'Quais são os acidentes anatômicos mais cobrados em prova neste osso e o que se insere ou passa em cada um?',
-      }
-    : {
-        label: 'Relações e trajeto',
-        prompt: 'Resuma as principais relações anatômicas e o trajeto desta estrutura.',
-      };
-
-  const secondBySystem = {
-    skeletal: {
-      label: 'Inserções e articulações',
-      prompt: 'Liste as principais inserções musculares/ligamentares e as articulações deste osso.',
-    },
-    muscular: {
-      label: 'Origem, inserção e inervação',
-      prompt: 'Informe origem, inserção, inervação (com raízes nervosas), irrigação e ação principal.',
-    },
-    vascular: {
-      label: 'Trajeto, ramos e território',
-      prompt: 'Resuma origem, trajeto anatômico, principais ramos/tributárias e território de irrigação ou drenagem.',
-    },
-    nervous: {
-      label: 'Origem, trajeto e território',
-      prompt: 'Resuma raízes/origem, trajeto anatômico, território motor/sensitivo e principais lesões.',
-    },
-    organs: {
-      label: 'Inervação e irrigação',
-      prompt: 'Resuma a irrigação arterial, drenagem venosa/linfática e inervação autonômica.',
-    },
-  };
-
-  const second = secondBySystem[system] ?? {
-    label: 'Inervação e irrigação',
-    prompt: 'Resuma a inervação e a irrigação desta estrutura.',
-  };
-
-  return [
-    first,
-    second,
-    {
-      label: 'Correlação clínica',
-      prompt: 'Quais são as correlações clínicas e semiológicas mais importantes envolvendo esta estrutura?',
-    },
-    {
-      label: 'Me faça 1 pergunta de prova',
-      prompt: 'Me faça 1 pergunta de nível prova prática/residência sobre esta estrutura e aguarde minha resposta antes de revelar o gabarito.',
-    },
-  ];
 }
 
 export function AiTutorPanel({
@@ -415,14 +224,6 @@ export function AiTutorPanel({
   const labGuidingQuestion = useMemo(
     () => getLabGuidingQuestion(labSpecimen, chatStructure, uiLanguage, anatomyLanguage),
     [anatomyLanguage, chatStructure, labSpecimen, uiLanguage],
-  );
-
-  const suggestions = useMemo(
-    () =>
-      labSpecimen
-        ? getLabSuggestions(labGuidingQuestion, isEn)
-        : getContextualSuggestions(chatStructure, chatLandmarks, isEn),
-    [chatLandmarks, chatStructure, isEn, labGuidingQuestion, labSpecimen],
   );
 
   const linkIndexBySourceId = useMemo(() => {
@@ -830,14 +631,14 @@ export function AiTutorPanel({
   return (
     <aside
       aria-hidden={!open}
-      className={`pointer-events-none fixed inset-x-0 bottom-0 z-50 flex flex-col transition-all duration-200 ease-out md:inset-x-auto md:bottom-3 md:left-1/2 md:w-[min(680px,calc(100vw-2rem))] md:-translate-x-1/2 xl:bottom-16 xl:left-4 xl:right-auto xl:top-28 xl:w-[344px] xl:translate-x-0 2xl:w-[356px] ${
+      className={`pointer-events-none fixed inset-x-3 bottom-[max(0.75rem,env(safe-area-inset-bottom))] z-50 flex flex-col transition-all duration-200 ease-out md:inset-x-auto md:bottom-3 md:left-1/2 md:w-[min(680px,calc(100vw-2rem))] md:-translate-x-1/2 xl:bottom-16 xl:left-4 xl:right-auto xl:top-28 xl:w-[344px] xl:translate-x-0 2xl:w-[356px] ${
         open
           ? 'translate-y-0 opacity-100 xl:translate-x-0'
           : 'translate-y-4 opacity-0 xl:translate-y-0 xl:-translate-x-4'
       }`}
     >
       <section
-        className={`flex max-h-[76dvh] flex-col overflow-hidden rounded-t-3xl border border-b-0 border-white/12 bg-zinc-900/98 pb-[max(0.75rem,env(safe-area-inset-bottom))] shadow-2xl shadow-black/70 md:rounded-2xl md:border-b md:pb-0 xl:h-full xl:max-h-none ${
+        className={`flex max-h-[70dvh] flex-col overflow-hidden rounded-2xl border border-white/12 bg-zinc-900/98 shadow-2xl shadow-black/70 md:max-h-[76dvh] xl:h-full xl:max-h-none ${
           open ? 'pointer-events-auto' : 'pointer-events-none'
         }`}
       >
@@ -980,8 +781,8 @@ export function AiTutorPanel({
                         </p>
                         <p className="mt-2 text-[11px] text-zinc-400">
                           {isEn
-                            ? 'Type your answer below or pick a prompt to explore.'
-                            : 'Responda abaixo observando o corte 3D ou escolha uma opção:'}
+                            ? 'Type your answer below while observing the 3D section.'
+                            : 'Responda abaixo observando o corte 3D.'}
                         </p>
                       </div>
                     ) : (
@@ -991,19 +792,6 @@ export function AiTutorPanel({
                           : t.aiTutorGeneralWelcome}
                       </p>
                     )}
-                    <div className="mt-3 grid grid-cols-1 gap-1.5">
-                      {suggestions.map((item) => (
-                        <button
-                          key={item.label}
-                          type="button"
-                          disabled={loading}
-                          onClick={() => sendMessage(item.prompt)}
-                          className="rounded-xl border border-white/10 bg-white/[0.03] px-3 py-2 text-left text-xs text-zinc-200 transition hover:border-white/25 hover:bg-white/[0.07] hover:text-white disabled:cursor-not-allowed disabled:opacity-50"
-                        >
-                          {item.label}
-                        </button>
-                      ))}
-                    </div>
                   </div>
                 )}
 

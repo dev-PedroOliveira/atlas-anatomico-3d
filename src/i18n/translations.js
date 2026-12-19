@@ -7,6 +7,8 @@ export const translations = {
     searchPlaceholder: 'Buscar osso, músculo, vaso, nervo ou órgão...',
     noResults: 'Nenhuma estrutura encontrada.',
     layersTitle: 'Camadas',
+    toolsLabel: 'Ferramentas',
+    mobileNavAria: 'Navegação principal',
     opacityLabel: 'Opacidade',
     opacityAndLayersTitle: 'Opacidade e camadas',
     showAllLayers: 'Restaurar',
@@ -226,7 +228,7 @@ export const translations = {
     aiTutorBlockedLabExam:
       'No Modo Prova, revele o pin selecionado ou desative o Modo Prova para consultar o Tutor IA.',
     aiTutorWelcome: (name) =>
-      `Preceptor focado em ${name}. Escolha um atalho abaixo ou faça sua pergunta.`,
+      `Preceptor focado em ${name}. Faça sua pergunta abaixo.`,
     aiTutorPlaceholder: 'Pergunte sobre inervação, trajeto, clínica...',
     aiTutorCustomQuestionLabel: 'Sua pergunta',
     aiTutorSend: 'Enviar pergunta',
@@ -284,6 +286,7 @@ export const translations = {
       lungs_coronal: { title: 'Pulmões', subtitle: 'Coronal · Árvore brônquica' },
     },
     cutFocusedHint: (name) => `Ajustado para: ${name}`,
+    cutFocusedMultipleHint: (count) => `Ajustado para ${count} estruturas`,
     cutClickInsideHint: 'Clique em qualquer estrutura interna revelada para inspecionar.',
     cutInternalListLabel: 'Estruturas internas neste corte',
     labCatalogAria: 'Catálogo do Laboratório Anatômico',
@@ -331,6 +334,8 @@ export const translations = {
     searchPlaceholder: 'Search bone, muscle, vessel, nerve, or organ...',
     noResults: 'No anatomical structure found.',
     layersTitle: 'Layers',
+    toolsLabel: 'Tools',
+    mobileNavAria: 'Main navigation',
     opacityLabel: 'Opacity',
     opacityAndLayersTitle: 'Opacity and layers',
     showAllLayers: 'Reset',
@@ -547,7 +552,7 @@ export const translations = {
     aiTutorBlockedLabExam:
       'In Exam Mode, reveal the selected pin or exit Exam Mode to consult the AI Tutor.',
     aiTutorWelcome: (name) =>
-      `Preceptor focused on ${name}. Pick a quick prompt below or type your question.`,
+      `Preceptor focused on ${name}. Type your question below.`,
     aiTutorPlaceholder: 'Ask about innervation, course, clinical pearls...',
     aiTutorCustomQuestionLabel: 'Your question',
     aiTutorSend: 'Send question',
@@ -605,6 +610,7 @@ export const translations = {
       lungs_coronal: { title: 'Lungs', subtitle: 'Coronal · Bronchial tree' },
     },
     cutFocusedHint: (name) => `Aligned to: ${name}`,
+    cutFocusedMultipleHint: (count) => `Aligned to ${count} structures`,
     cutClickInsideHint: 'Click any revealed internal structure to inspect.',
     cutInternalListLabel: 'Internal structures in this cut',
     labCatalogAria: 'Anatomical Laboratory Catalog',

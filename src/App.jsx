@@ -7,6 +7,7 @@ import { InfoModal } from './components/ui/InfoModal';
 import { LabCatalog } from './components/ui/LabCatalog';
 import { LabCalibrationBar } from './components/ui/LabCalibrationBar';
 import { LabViewer } from './components/ui/LabViewer';
+import { MobileBottomDock } from './components/ui/MobileBottomDock';
 import { QuizPanel } from './components/ui/QuizPanel';
 import { StudyDock } from './components/ui/StudyDock';
 import { StructureDetailsPanel } from './components/ui/StructureDetailsPanel';
@@ -42,6 +43,7 @@ import {
   isPosteriorStructure,
 } from './utils/camera';
 import {
+  computeShiftedCutBounds,
   getCutPresetById,
   getDefaultCutPosition,
   INITIAL_CUT_STATE,
@@ -216,6 +218,7 @@ export function App() {
   const [isolatedIds, setIsolatedId] = useReducer(isolatedReducer, []);
   const [infoOpen, setInfoOpen] = useState(false);
   const [studyDockOpen, setStudyDockOpen] = useState(false);
+  const [mobileSheetCoverage, setMobileSheetCoverage] = useState(0);
   const [tutorOpen, setTutorOpen] = useState(false);
   const [selectionMeta, setSelectionMeta] = useState({ source: 'user', seq: 0 });
 
@@ -502,13 +505,42 @@ export function App() {
     if (selectedIds.length > 0) return selectedIds;
     return selectedId ? [selectedId] : [];
   }, [selectedId, selectedIds]);
-  const detachedCount = Object.keys(detachedOffsetsById).length;
+  const detachedIds = useMemo(
+    () => Object.keys(detachedOffsetsById),
+    [detachedOffsetsById],
+  );
+  const detachedCount = detachedIds.length;
   const isSelectionDetached =
     activeTargetIds.length > 0 && activeTargetIds.every((id) => Boolean(detachedOffsetsById[id]));
   const isSelectionIsolated =
     isolatedIds.length > 0 &&
     activeTargetIds.length > 0 &&
     activeTargetIds.every((id) => isolatedIds.includes(id));
+  const cutFocusIds = useMemo(() => {
+    if (cutState.presetId) return [];
+    if (selectedIds.length >= 2) return selectedIds;
+    if (detachedIds.length > 0) return detachedIds;
+    if (isolatedIds.length > 0) return isolatedIds;
+    return [];
+  }, [cutState.presetId, detachedIds, isolatedIds, selectedIds]);
+  const clipSelectedOnly = cutFocusIds.length > 0;
+  const cutTargetStructures = useMemo(() => {
+    if (cutFocusIds.length > 0) {
+      return cutFocusIds.map((id) => catalogById[id]).filter(Boolean);
+    }
+    return selectedStructure ? [selectedStructure] : [];
+  }, [catalogById, cutFocusIds, selectedStructure]);
+  const activeCutLayerOffsets = explodeMode === 'layers' ? layerExplodeOffsets : null;
+  const cutFocusBounds = useMemo(() => {
+    if (!clipSelectedOnly || cutTargetStructures.length === 0) return null;
+    return (
+      computeShiftedCutBounds(
+        cutTargetStructures,
+        detachedOffsetsById,
+        activeCutLayerOffsets,
+      )?.bounds ?? null
+    );
+  }, [activeCutLayerOffsets, clipSelectedOnly, cutTargetStructures, detachedOffsetsById]);
   const tutorStructure = useMemo(() => {
     if (selectedStructure) return selectedStructure;
     if (activeLabSpecimen) {
@@ -1695,42 +1727,64 @@ export function App() {
       setCutPanelOpen(true);
       return;
     }
-    setCutPanelOpen((wasOpen) => {
-      const nextOpen = !wasOpen;
-      if (nextOpen) {
-        setLayersPanelOpen(false);
-        setTutorOpen(false);
-        if (quizStatus === 'config' || quizStatus === 'finished') {
-          setQuizStatus('idle');
-        } else if (quizStatus === 'active') {
-          setQuizMinimized(true);
-        }
-        setCutState((prev) =>
-          prev.enabled
-            ? prev
-            : {
-                ...prev,
-                enabled: true,
-                position: getDefaultCutPosition(prev.axis, selectedStructure),
-                presetId: null,
-              },
-        );
-      }
-      return nextOpen;
-    });
-  }, [activeLabSpecimenId, quizStatus, selectedStructure]);
+
+    if (cutState.enabled) {
+      setCutState(INITIAL_CUT_STATE);
+      setHiddenIds([]);
+      setCutPanelOpen(false);
+      return;
+    }
+
+    setLayersPanelOpen(false);
+    setTutorOpen(false);
+    if (window.innerWidth < 1280) {
+      setStudyDockOpen(false);
+    }
+    if (quizStatus === 'config' || quizStatus === 'finished') {
+      setQuizStatus('idle');
+    } else if (quizStatus === 'active') {
+      setQuizMinimized(true);
+    }
+    const defaultPosition = getDefaultCutPosition(
+      cutState.axis,
+      cutTargetStructures,
+      detachedOffsetsById,
+      activeCutLayerOffsets,
+    );
+    setCutState((prev) => ({
+      ...prev,
+      enabled: true,
+      position: defaultPosition,
+      presetId: null,
+    }));
+    setCutPanelOpen(true);
+  }, [
+    activeCutLayerOffsets,
+    activeLabSpecimenId,
+    cutState.axis,
+    cutState.enabled,
+    cutTargetStructures,
+    detachedOffsetsById,
+    quizStatus,
+  ]);
 
   const handleChangeCutAxis = useCallback(
     (axis) => {
+      const defaultPosition = getDefaultCutPosition(
+        axis,
+        cutTargetStructures,
+        detachedOffsetsById,
+        activeCutLayerOffsets,
+      );
       setCutState((prev) => ({
         ...prev,
         enabled: true,
         axis,
-        position: getDefaultCutPosition(axis, selectedStructure),
+        position: defaultPosition,
         presetId: null,
       }));
     },
-    [selectedStructure],
+    [activeCutLayerOffsets, cutTargetStructures, detachedOffsetsById],
   );
 
   const handleChangeCutPosition = useCallback((position) => {
@@ -2143,6 +2197,10 @@ export function App() {
         layerExplodeOffsets={layerExplodeOffsets}
         detachedOffsetsById={detachedOffsetsById}
         cutState={cutState}
+        clipSelectedOnly={clipSelectedOnly}
+        clipTargetIds={cutFocusIds}
+        cutFocusBounds={cutFocusBounds}
+        mobileSheetCoverage={appMode === 'whole_body' ? mobileSheetCoverage : 0}
         activeSectionPiece={activeLabSpecimen}
         sectionGuideItems={sectionPreviewGuideItems}
         sectionActiveGroupId={effectiveLabActiveGroupId}
@@ -2189,6 +2247,9 @@ export function App() {
           catalogById={catalogById}
           selectedId={selectedId}
           selectedStructure={selectedStructure}
+          cutTargetStructures={cutTargetStructures}
+          detachedOffsetsById={detachedOffsetsById}
+          layerExplodeOffsets={activeCutLayerOffsets}
           studyDockOpen={studyDockOpen}
           onChangeAxis={handleChangeCutAxis}
           onChangePosition={handleChangeCutPosition}
@@ -2248,6 +2309,45 @@ export function App() {
         />
       )}
 
+      {!cleanCaptureMode &&
+        appMode === 'whole_body' &&
+        !studyDockOpen &&
+        !tutorOpen &&
+        !cutPanelOpen &&
+        !(quizStatus !== 'idle' && quizStatus !== 'review' && !quizMinimized) && (
+          <MobileBottomDock
+            uiLanguage={uiLanguage}
+            layers={layers}
+            activeOrganSubsystem={activeOrganSubsystem}
+            visibleSystemsCount={visibleSystemsCount}
+            showFascia={showFascia}
+            availableGlbs={availableGlbs}
+            currentSystem={currentSystem}
+            explodeMode={explodeMode}
+            explodeIntensity={explodeIntensity}
+            cutActive={cutState.enabled}
+            multiSelectMode={multiSelectMode}
+            selectedCount={selectedStructures.length}
+            detachedCount={detachedCount}
+            tutorOpen={tutorOpen}
+            quizActive={quizStatus !== 'idle'}
+            onToggleSystem={handleToggleLayer}
+            onChangeLayerOpacity={handleChangeLayerOpacity}
+            onResetLayers={handleResetLayers}
+            onToggleFascia={() => setShowFascia((prev) => !prev)}
+            onSelectOrganSubsystem={handleSelectOrganSubsystem}
+            onExplodeSystem={handleExplodeSystem}
+            onRestoreExploded={handleRestoreExploded}
+            onChangeExplodeIntensity={handleChangeExplodeIntensity}
+            onToggleMultiSelect={() => setMultiSelectMode((prev) => !prev)}
+            onReturnAllDetached={handleReturnAllDetached}
+            onToggleCutPanel={handleToggleCutPanel}
+            onPreset={handleCameraPreset}
+            onToggleTutor={handleToggleTutor}
+            onToggleQuiz={handleToggleQuiz}
+          />
+        )}
+
       {!isLabCatalogView && !cleanCaptureMode && (
         <AiTutorPanel
           key={activeLabSpecimen ? `lab:${activeLabSpecimen.id}` : 'atlas'}
@@ -2274,7 +2374,15 @@ export function App() {
         <StudyDock
           open={studyDockOpen}
           uiLanguage={uiLanguage}
+          selectedKey={selectedStructure?.id ?? null}
           selectedTitle={getAnatomyName(selectedStructure, anatomyLanguage)}
+          hasSelection={Boolean(selectedStructure)}
+          isIsolated={isSelectionIsolated}
+          isDetached={isSelectionDetached}
+          onToggleIsolate={handleToggleIsolate}
+          onDetach={handleExplodeSelected}
+          onRestoreDetached={handleReturnDetachedSelected}
+          onMobileCoverageChange={setMobileSheetCoverage}
           cameraBar={
             appMode === 'whole_body' ? (
               <CameraBar

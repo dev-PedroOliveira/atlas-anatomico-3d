@@ -124,17 +124,75 @@ export function getCutPresetById(presetId) {
   return CUT_PRESETS.find((preset) => preset.id === presetId) ?? null;
 }
 
-export function getCutRange(axis, selectedStructure, presetId) {
+export function computeShiftedCutBounds(
+  structures,
+  detachedOffsetsById = null,
+  layerExplodeOffsets = null,
+) {
+  const list = (Array.isArray(structures) ? structures : structures ? [structures] : []).filter(
+    Boolean,
+  );
+  if (list.length === 0) return null;
+
+  let minX = Infinity;
+  let minY = Infinity;
+  let minZ = Infinity;
+  let maxX = -Infinity;
+  let maxY = -Infinity;
+  let maxZ = -Infinity;
+
+  for (const entry of list) {
+    const bMin = entry.bounds?.min ?? entry.focusTarget;
+    const bMax = entry.bounds?.max ?? entry.focusTarget;
+    if (!Array.isArray(bMin) || !Array.isArray(bMax)) continue;
+
+    const detached = entry.id ? detachedOffsetsById?.[entry.id] : null;
+    const ox = (Array.isArray(detached) ? (detached[0] || 0) : 0) +
+      (entry.system && layerExplodeOffsets ? (layerExplodeOffsets[entry.system] || 0) : 0);
+    const oy = Array.isArray(detached) ? (detached[1] || 0) : 0;
+    const oz = Array.isArray(detached) ? (detached[2] || 0) : 0;
+
+    if (bMin[0] + ox < minX) minX = bMin[0] + ox;
+    if (bMin[1] + oy < minY) minY = bMin[1] + oy;
+    if (bMin[2] + oz < minZ) minZ = bMin[2] + oz;
+    if (bMax[0] + ox > maxX) maxX = bMax[0] + ox;
+    if (bMax[1] + oy > maxY) maxY = bMax[1] + oy;
+    if (bMax[2] + oz > maxZ) maxZ = bMax[2] + oz;
+  }
+
+  if (!Number.isFinite(minX)) return null;
+
+  return {
+    bounds: {
+      min: [minX, minY, minZ],
+      max: [maxX, maxY, maxZ],
+    },
+    focusTarget: [(minX + maxX) * 0.5, (minY + maxY) * 0.5, (minZ + maxZ) * 0.5],
+  };
+}
+
+export function getCutRange(
+  axis,
+  selectedStructure,
+  presetId,
+  detachedOffsetsById = null,
+  layerExplodeOffsets = null,
+) {
   const preset = getCutPresetById(presetId);
   if (preset && preset.axis === axis && preset.range) {
     return preset.range;
   }
 
-  if (selectedStructure?.bounds?.min && selectedStructure?.bounds?.max) {
+  const shifted = computeShiftedCutBounds(
+    selectedStructure,
+    detachedOffsetsById,
+    layerExplodeOffsets,
+  );
+  if (shifted?.bounds?.min && shifted?.bounds?.max) {
     const idx = axis === 'x' ? 0 : axis === 'y' ? 1 : 2;
     const pad = 0.025;
-    const min = selectedStructure.bounds.min[idx] - pad;
-    const max = selectedStructure.bounds.max[idx] + pad;
+    const min = shifted.bounds.min[idx] - pad;
+    const max = shifted.bounds.max[idx] + pad;
     if (Number.isFinite(min) && Number.isFinite(max) && max > min) {
       return [min, max];
     }
@@ -143,10 +201,20 @@ export function getCutRange(axis, selectedStructure, presetId) {
   return DEFAULT_CUT_BOUNDS[axis] ?? DEFAULT_CUT_BOUNDS.x;
 }
 
-export function getDefaultCutPosition(axis, selectedStructure) {
-  if (selectedStructure?.focusTarget) {
+export function getDefaultCutPosition(
+  axis,
+  selectedStructure,
+  detachedOffsetsById = null,
+  layerExplodeOffsets = null,
+) {
+  const shifted = computeShiftedCutBounds(
+    selectedStructure,
+    detachedOffsetsById,
+    layerExplodeOffsets,
+  );
+  if (shifted?.focusTarget) {
     const idx = axis === 'x' ? 0 : axis === 'y' ? 1 : 2;
-    const value = selectedStructure.focusTarget[idx];
+    const value = shifted.focusTarget[idx];
     if (Number.isFinite(value)) return value;
   }
   if (axis === 'y') return 1.25;

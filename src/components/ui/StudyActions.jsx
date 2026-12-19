@@ -17,7 +17,7 @@ export function StudyActions({
   return (
     <div
       className={`pointer-events-none fixed inset-x-3 bottom-[max(0.75rem,env(safe-area-inset-bottom))] z-20 items-center justify-between gap-2 sm:inset-x-4 lg:bottom-4 ${
-        hideOnMobile ? 'hidden xl:flex' : 'flex'
+        hideOnMobile ? 'hidden xl:flex' : 'hidden md:flex'
       }`}
     >
       {/* Canto inferior esquerdo: Quiz + Tutor IA */}

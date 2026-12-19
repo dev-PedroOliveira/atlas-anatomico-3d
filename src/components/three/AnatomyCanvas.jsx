@@ -187,7 +187,42 @@ function FloatingLabel({ structure, activeLandmark, anatomyLanguage, showLatinSu
 
 const NOOP_RAYCAST = () => {};
 
-function CutPlaneSync({ clipPlane, cutState }) {
+function MobileViewportOffset({ coverage = 0 }) {
+  const camera = useThree((state) => state.camera);
+  const size = useThree((state) => state.size);
+  const invalidate = useThree((state) => state.invalidate);
+
+  useEffect(() => {
+    if (!camera || !size.width || !size.height) return;
+    const clamped = THREE.MathUtils.clamp(coverage, 0, 0.75);
+    if (size.width < 768 && clamped > 0.14) {
+      camera.setViewOffset(
+        size.width,
+        size.height,
+        0,
+        Math.round(size.height * clamped * 0.45),
+        size.width,
+        size.height,
+      );
+    } else {
+      camera.clearViewOffset();
+    }
+    camera.updateProjectionMatrix();
+    invalidate();
+  }, [camera, coverage, invalidate, size.height, size.width]);
+
+  useEffect(() => {
+    return () => {
+      camera.clearViewOffset();
+      camera.updateProjectionMatrix();
+      invalidate();
+    };
+  }, [camera, invalidate]);
+
+  return null;
+}
+
+function CutPlaneSync({ clipPlane, cutState, focusBounds = null }) {
   const invalidate = useThree((state) => state.invalidate);
 
   useEffect(() => {
@@ -212,7 +247,28 @@ function CutPlaneSync({ clipPlane, cutState }) {
   let rotation = [0, 0, 0];
   let args = [0.65, 1.85];
 
-  if (cutState.axis === 'x') {
+  if (focusBounds?.min && focusBounds?.max) {
+    const cx = (focusBounds.min[0] + focusBounds.max[0]) * 0.5;
+    const cy = (focusBounds.min[1] + focusBounds.max[1]) * 0.5;
+    const cz = (focusBounds.min[2] + focusBounds.max[2]) * 0.5;
+    const spanX = Math.max(focusBounds.max[0] - focusBounds.min[0] + 0.08, 0.18);
+    const spanY = Math.max(focusBounds.max[1] - focusBounds.min[1] + 0.08, 0.18);
+    const spanZ = Math.max(focusBounds.max[2] - focusBounds.min[2] + 0.08, 0.18);
+
+    if (cutState.axis === 'x') {
+      position = [pos, cy, cz];
+      rotation = [0, Math.PI / 2, 0];
+      args = [spanZ, spanY];
+    } else if (cutState.axis === 'y') {
+      position = [cx, pos, cz];
+      rotation = [-Math.PI / 2, 0, 0];
+      args = [spanX, spanZ];
+    } else {
+      position = [cx, cy, pos];
+      rotation = [0, 0, 0];
+      args = [spanX, spanY];
+    }
+  } else if (cutState.axis === 'x') {
     position = [pos, 0.9, 0];
     rotation = [0, Math.PI / 2, 0];
     args = [0.55, 1.85];
@@ -304,6 +360,10 @@ export function AnatomyCanvas({
   layerExplodeOffsets,
   detachedOffsetsById = null,
   cutState,
+  clipSelectedOnly = false,
+  clipTargetIds = null,
+  cutFocusBounds = null,
+  mobileSheetCoverage = 0,
   activeSectionPiece,
   sectionGuideItems = null,
   sectionActiveGroupId = null,
@@ -503,6 +563,8 @@ export function AnatomyCanvas({
                   layerOffsetX={layerExplodeOffsets?.[system] ?? 0}
                   detachedOffsetsById={detachedOffsetsById}
                   clipPlane={cutState?.enabled ? clipPlane : null}
+                  clipSelectedOnly={clipSelectedOnly}
+                  clipTargetIds={clipTargetIds}
                   onSelect={(id, options) => onSelect(id, options)}
                   onCatalogDiscovered={onCatalogDiscovered}
                 />
@@ -532,9 +594,11 @@ export function AnatomyCanvas({
               />
             )}
 
-            <CutPlaneSync clipPlane={clipPlane} cutState={cutState} />
+            <CutPlaneSync clipPlane={clipPlane} cutState={cutState} focusBounds={cutFocusBounds} />
           </>
         )}
+
+        <MobileViewportOffset coverage={mobileSheetCoverage} />
 
         <WebGLContextMonitor
           isAtlasMode={isAtlasMode}

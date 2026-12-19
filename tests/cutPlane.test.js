@@ -6,10 +6,12 @@ import {
   sectionStructureToCatalogEntry,
 } from '../src/data/sectionPieces.js';
 import {
+  computeShiftedCutBounds,
   createClipPlane,
   CUT_PRESETS,
   getCutPresetById,
   getCutRange,
+  getDefaultCutPosition,
   isPointClipped,
   updateThreeClipPlane,
 } from '../src/utils/cutPlane.js';
@@ -69,5 +71,41 @@ test('sectionStructureToCatalogEntry matches StructureDetailsPanel contract', ()
       assert.equal(typeof entry.names.la, 'string');
     }
   }
+});
+
+test('computeShiftedCutBounds, getCutRange e getDefaultCutPosition somam detachedOffsetsById em múltiplas peças', () => {
+  const femur = {
+    id: 'Femur.l',
+    system: 'skeletal',
+    focusTarget: [0.1, 0.7, 0.0],
+    bounds: { min: [0.06, 0.5, -0.04], max: [0.14, 0.9, 0.04] },
+  };
+  const patella = {
+    id: 'Patella.l',
+    system: 'skeletal',
+    focusTarget: [0.12, 0.52, 0.05],
+    bounds: { min: [0.1, 0.48, 0.03], max: [0.14, 0.56, 0.07] },
+  };
+  const detachedOffsetsById = {
+    'Femur.l': [0.42, 0, 0.04],
+    'Patella.l': [0.42, 0, 0.04],
+  };
+
+  const shifted = computeShiftedCutBounds([femur, patella], detachedOffsetsById);
+  assert.ok(shifted);
+  assert.ok(Math.abs(shifted.bounds.min[0] - 0.48) < 1e-6);
+  assert.ok(Math.abs(shifted.bounds.max[0] - 0.56) < 1e-6);
+  assert.ok(Math.abs(shifted.bounds.min[2] - 0.0) < 1e-6);
+  assert.ok(Math.abs(shifted.bounds.max[2] - 0.11) < 1e-6);
+
+  const defaultX = getDefaultCutPosition('x', [femur, patella], detachedOffsetsById);
+  assert.ok(
+    Math.abs(defaultX - 0.52) < 1e-6,
+    `Corte sagital deve nascer no centro X deslocado (0.52), recebeu ${defaultX}`,
+  );
+
+  const rangeX = getCutRange('x', [femur, patella], null, detachedOffsetsById);
+  assert.ok(Math.abs(rangeX[0] - (0.48 - 0.025)) < 1e-6);
+  assert.ok(Math.abs(rangeX[1] - (0.56 + 0.025)) < 1e-6);
 });
 

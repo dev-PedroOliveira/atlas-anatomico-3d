@@ -512,9 +512,9 @@ export function TopBar({
       {/* Busca sob demanda no celular/tablet (apenas Corpo Inteiro fora do quiz ativo) */}
       {showWholeBodyControls && mobileSearchOpen && <div className="md:hidden">{searchBox}</div>}
 
-      {/* Linha 2: Multi-seleção direta de sistemas + popover compacto de Opacidade */}
+      {/* Linha 2: Multi-seleção direta de sistemas + popover compacto de Opacidade (md+ apenas; no celular fica no MobileBottomDock) */}
       {showWholeBodyControls && (
-        <div className="flex justify-center">
+        <div className="hidden justify-center md:flex">
           <div ref={opacityMenuRef} className="pointer-events-auto relative max-w-full">
             <div className="no-scrollbar flex max-w-full items-center gap-0.5 overflow-x-auto rounded-full border border-white/12 bg-zinc-900/95 p-0.5 shadow-lg">
               {SECTION_ITEMS.map(({ id, dot, requiredGlb }) => {
@@ -715,9 +715,9 @@ export function TopBar({
         </div>
       )}
 
-      {/* Sub-barra de sub-sistemas de Órgãos (apenas quando Órgãos está ativo no Corpo Inteiro) */}
+      {/* Sub-barra de sub-sistemas de Órgãos (apenas md+; no celular fica dentro de Camadas) */}
       {showWholeBodyControls && layers?.organs?.visible && onSelectOrganSubsystem && (
-        <div className="flex justify-center">
+        <div className="hidden justify-center md:flex">
           <div
             role="group"
             aria-label={t.organSubsystemsAria}

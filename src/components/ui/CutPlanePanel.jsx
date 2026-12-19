@@ -11,6 +11,9 @@ export function CutPlanePanel({
   catalogById,
   selectedId,
   selectedStructure,
+  cutTargetStructures = null,
+  detachedOffsetsById = null,
+  layerExplodeOffsets = null,
   studyDockOpen,
   onChangeAxis,
   onChangePosition,
@@ -22,7 +25,17 @@ export function CutPlanePanel({
   onClose,
 }) {
   const t = translations[uiLanguage] ?? translations.pt;
-  const [min, max] = getCutRange(cutState.axis, selectedStructure, cutState.presetId);
+  const effectiveCutTarget =
+    Array.isArray(cutTargetStructures) && cutTargetStructures.length > 0
+      ? cutTargetStructures
+      : selectedStructure;
+  const [min, max] = getCutRange(
+    cutState.axis,
+    effectiveCutTarget,
+    cutState.presetId,
+    detachedOffsetsById,
+    layerExplodeOffsets,
+  );
   const clampedPos = Math.min(Math.max(cutState.position, min), max);
   const cmLabel = `${(clampedPos * 100).toFixed(1)} cm`;
   const activePreset = getCutPresetById(cutState.presetId);
@@ -34,7 +47,7 @@ export function CutPlanePanel({
     <section
       aria-label={t.cutPanelTitle}
       aria-hidden={!open}
-      className={`custom-scrollbar fixed inset-x-2 bottom-2 z-40 max-h-[46dvh] overflow-y-auto rounded-2xl border border-white/12 bg-zinc-900/96 p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] text-zinc-100 shadow-2xl transition-all duration-200 ease-out md:inset-x-auto md:z-20 md:max-h-none md:w-[272px] md:max-w-[272px] md:overflow-visible md:bg-zinc-900/95 md:pb-3 ${
+      className={`custom-scrollbar fixed inset-x-3 bottom-[max(0.75rem,env(safe-area-inset-bottom))] z-40 max-h-[48dvh] overflow-y-auto rounded-2xl border border-white/12 bg-zinc-900/96 p-3 text-zinc-100 shadow-2xl transition-all duration-200 ease-out md:inset-x-auto md:z-20 md:max-h-none md:w-[272px] md:max-w-[272px] md:overflow-visible md:bg-zinc-900/95 ${
         open
           ? 'pointer-events-auto translate-y-0 scale-100 opacity-100'
           : 'pointer-events-none translate-y-2 scale-[0.98] opacity-0'
@@ -115,11 +128,18 @@ export function CutPlanePanel({
           aria-label={t.cutDepthLabel}
           className="h-1 w-full cursor-pointer appearance-none rounded-full bg-zinc-700 accent-white"
         />
-        {selectedStructure && !cutState.presetId && (
-          <p className="mt-1 truncate text-[10px] text-zinc-500">
-            {t.cutFocusedHint(getAnatomyName(selectedStructure, anatomyLanguage))}
-          </p>
-        )}
+        {!cutState.presetId &&
+          ((cutTargetStructures?.length ?? 0) >= 2 ? (
+            <p className="mt-1 truncate text-[10px] text-zinc-500">
+              {t.cutFocusedMultipleHint(cutTargetStructures.length)}
+            </p>
+          ) : (cutTargetStructures?.[0] ?? selectedStructure) ? (
+            <p className="mt-1 truncate text-[10px] text-zinc-500">
+              {t.cutFocusedHint(
+                getAnatomyName(cutTargetStructures?.[0] ?? selectedStructure, anatomyLanguage),
+              )}
+            </p>
+          ) : null)}
 
         <div className="mt-2 flex items-center gap-1.5">
           <button

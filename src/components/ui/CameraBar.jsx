@@ -254,7 +254,7 @@ export function CameraBar({
       className={`pointer-events-none fixed inset-x-0 z-10 flex-col items-center px-3 transition-all duration-200 ease-out ${
         studyDockOpen
           ? 'hidden xl:bottom-4 xl:flex'
-          : 'bottom-[calc(4.5rem+env(safe-area-inset-bottom))] flex lg:bottom-4'
+          : 'hidden md:bottom-[calc(4.5rem+env(safe-area-inset-bottom))] md:flex lg:bottom-4'
       }`}
     >
       {explodeSlider}
