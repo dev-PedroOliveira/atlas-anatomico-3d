@@ -70,6 +70,7 @@ export function TopBar({
   const [query, setQuery] = useState('');
   const [focused, setFocused] = useState(false);
   const [langMenuOpen, setLangMenuOpen] = useState(false);
+  const [mobileSearchOpen, setMobileSearchOpen] = useState(false);
   const [activeIndex, setActiveIndex] = useState(0);
   const inputRef = useRef(null);
   const activeOptionRef = useRef(null);
@@ -144,7 +145,10 @@ export function TopBar({
 
     if (event.key === 'Escape') {
       if (query) setQuery('');
-      else inputRef.current?.blur();
+      else {
+        inputRef.current?.blur();
+        setMobileSearchOpen(false);
+      }
       setActiveIndex(0);
       return;
     }
@@ -166,6 +170,7 @@ export function TopBar({
   const handlePick = (item) => {
     onSelectStructure(item);
     setQuery('');
+    setMobileSearchOpen(false);
     setFocused(false);
     inputRef.current?.blur();
   };
@@ -276,7 +281,7 @@ export function TopBar({
                 item.names.la !== primaryName;
               return (
                 <button
-                  key={item.id}
+                  key={`${item.system}:${item.id}`}
                   id={`search-option-${index}`}
                   ref={index === highlightedIndex ? activeOptionRef : null}
                   type="button"
@@ -330,8 +335,33 @@ export function TopBar({
         {/* Busca no desktop (no centro) */}
         <div className="hidden md:block">{searchBox}</div>
 
-        {/* Direita: seletor minimalista de idioma (somente texto) + info */}
+        {/* Direita: lupa mobile + seletor minimalista de idioma (somente texto) + info */}
         <div className="pointer-events-auto relative flex shrink-0 items-center justify-end gap-1 sm:gap-1.5">
+          {showWholeBodyControls && (
+            <button
+              type="button"
+              onClick={() => {
+                setLangMenuOpen(false);
+                setMobileSearchOpen((prev) => {
+                  const next = !prev;
+                  if (next) {
+                    requestAnimationFrame(() => inputRef.current?.focus());
+                  }
+                  return next;
+                });
+              }}
+              aria-expanded={mobileSearchOpen}
+              aria-label={t.searchPlaceholder}
+              title={t.searchPlaceholder}
+              className={`flex h-9 w-9 items-center justify-center rounded-full border shadow-lg transition md:hidden ${
+                mobileSearchOpen
+                  ? 'border-white/25 bg-white/15 text-white'
+                  : 'border-white/12 bg-zinc-900/95 text-zinc-300 hover:border-white/25 hover:text-white'
+              }`}
+            >
+              {mobileSearchOpen ? <X className="h-4 w-4" /> : <Search className="h-4 w-4" />}
+            </button>
+          )}
           <div ref={langMenuRef} className="relative">
             <button
               type="button"
@@ -479,8 +509,8 @@ export function TopBar({
         </div>
       </div>
 
-      {/* Busca no celular/tablet (apenas Corpo Inteiro fora do quiz ativo) */}
-      {showWholeBodyControls && <div className="md:hidden">{searchBox}</div>}
+      {/* Busca sob demanda no celular/tablet (apenas Corpo Inteiro fora do quiz ativo) */}
+      {showWholeBodyControls && mobileSearchOpen && <div className="md:hidden">{searchBox}</div>}
 
       {/* Linha 2: Multi-seleção direta de sistemas + popover compacto de Opacidade */}
       {showWholeBodyControls && (

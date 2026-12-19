@@ -309,7 +309,7 @@ function SectionPieceInner({
               key={item.id}
               position={item.position}
               center
-              zIndexRange={isSelected ? [30, 20] : [10, 0]}
+              zIndexRange={isSelected ? [15, 11] : [10, 0]}
             >
               <button
                 type="button"

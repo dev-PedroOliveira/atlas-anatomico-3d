@@ -830,19 +830,19 @@ export function AiTutorPanel({
   return (
     <aside
       aria-hidden={!open}
-      className={`pointer-events-none fixed inset-x-0 bottom-0 z-30 flex flex-col transition-all duration-200 ease-out md:inset-x-auto md:bottom-3 md:left-1/2 md:w-[min(680px,calc(100vw-2rem))] md:-translate-x-1/2 xl:bottom-16 xl:left-4 xl:right-auto xl:top-28 xl:w-[344px] xl:translate-x-0 2xl:w-[356px] ${
+      className={`pointer-events-none fixed inset-x-0 bottom-0 z-50 flex flex-col transition-all duration-200 ease-out md:inset-x-auto md:bottom-3 md:left-1/2 md:w-[min(680px,calc(100vw-2rem))] md:-translate-x-1/2 xl:bottom-16 xl:left-4 xl:right-auto xl:top-28 xl:w-[344px] xl:translate-x-0 2xl:w-[356px] ${
         open
           ? 'translate-y-0 opacity-100 xl:translate-x-0'
           : 'translate-y-4 opacity-0 xl:translate-y-0 xl:-translate-x-4'
       }`}
     >
       <section
-        className={`flex max-h-[78dvh] flex-col overflow-hidden rounded-t-3xl border border-b-0 border-white/12 bg-zinc-900/98 pb-[env(safe-area-inset-bottom)] shadow-2xl shadow-black/70 md:rounded-2xl md:border-b md:pb-0 xl:h-full xl:max-h-none ${
+        className={`flex max-h-[76dvh] flex-col overflow-hidden rounded-t-3xl border border-b-0 border-white/12 bg-zinc-900/98 pb-[max(0.75rem,env(safe-area-inset-bottom))] shadow-2xl shadow-black/70 md:rounded-2xl md:border-b md:pb-0 xl:h-full xl:max-h-none ${
           open ? 'pointer-events-auto' : 'pointer-events-none'
         }`}
       >
         {/* Único cabeçalho enxuto com ícones discretos: Histórico, Nova conversa e Fechar */}
-        <div className="flex items-center justify-between gap-2 border-b border-white/10 px-3.5 py-2.5">
+        <div className="flex shrink-0 items-center justify-between gap-2 border-b border-white/10 px-3.5 py-2.5">
           <div className="flex min-w-0 items-center gap-2">
             {historyOpen ? (
               <button
@@ -1077,7 +1077,7 @@ export function AiTutorPanel({
 
         {/* Rodapé com moldura unificada (oculto na tela de histórico para manter foco na lista) */}
         {!historyOpen && (
-          <div className="border-t border-white/10 p-3">
+          <div className="shrink-0 border-t border-white/10 p-3">
           <form onSubmit={handleSubmit}>
             <div className="rounded-xl border border-white/10 bg-zinc-950/70 transition focus-within:border-white/30">
               {!blocked && (chatStructure || showAttachShortcut) && (

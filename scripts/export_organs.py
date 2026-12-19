@@ -12,19 +12,32 @@ ORGANS_RAW_GLB = os.path.join(PROJECT_DIR, "public", "models", "organs_raw.glb")
 STATUS_JSON = os.path.join(PROJECT_DIR, "scripts", "export_organs_status.json")
 
 LABEL_SUFFIX_RE = re.compile(r"\.(j|t|g|i|s|e)(\.\d+)?$", re.IGNORECASE)
+LARYNGEAL_CARTILAGES = {
+    "Thyroid cartilage",
+    "Cricoid cartilage",
+    "Arytenoid cartilage.l",
+    "Arytenoid cartilage.r",
+    "Corniculate cartilage.l",
+    "Corniculate cartilage.r",
+}
 
 
 def enable_lc_tree(lc, target_names):
     if lc is None or getattr(lc, "collection", None) is None:
-        return
-    if lc.collection.name in target_names:
+        return False
+    matched_child = False
+    for child in lc.children:
+        if enable_lc_tree(child, target_names):
+            matched_child = True
+    is_target = lc.collection.name in target_names
+    if is_target or matched_child:
         if lc.exclude:
             lc.exclude = False
         lc.hide_viewport = False
         lc.collection.hide_viewport = False
         lc.collection.hide_select = False
-    for child in lc.children:
-        enable_lc_tree(child, target_names)
+        return True
+    return False
 
 
 def find_collection(prefix, keyword):
@@ -38,6 +51,9 @@ def find_collection(prefix, keyword):
 
 
 def show_popup(message, title="Atlas Anatomico 3D", icon="INFO"):
+    if getattr(bpy.app, "background", False):
+        return
+
     def draw(self, _context):
         for line in message.split("\n"):
             self.layout.label(text=line)
@@ -81,9 +97,62 @@ def main():
                 if sub is not None:
                     target_names.add(sub.name)
 
+        oesoph_col = bpy.data.collections.get("Oesophagus")
+        if oesoph_col is not None:
+            target_names.add(oesoph_col.name)
+
+        extra_laryngeal_objs = []
+        for cart_name in sorted(LARYNGEAL_CARTILAGES):
+            cart_obj = bpy.data.objects.get(cart_name)
+            if cart_obj is not None:
+                extra_laryngeal_objs.append(cart_obj)
+                for c in getattr(cart_obj, "users_collection", []):
+                    if c is not None:
+                        target_names.add(c.name)
+
         view_layer = bpy.context.view_layer
         enable_lc_tree(view_layer.layer_collection, target_names)
         view_layer.update()
+
+        # Converter Oesophagus (CURVE com bevel_object + Solidify) para MESH em memoria
+        oesoph_obj = bpy.data.objects.get("Oesophagus")
+        if oesoph_obj is not None and oesoph_obj.type == "CURVE":
+            prof = getattr(oesoph_obj.data, "bevel_object", None)
+            if prof is not None:
+                prof.hide_viewport = False
+                prof.hide_set(False)
+                if prof.parent == oesoph_obj:
+                    prof_mw = prof.matrix_world.copy()
+                    prof.parent = None
+                    prof.matrix_world = prof_mw
+            view_layer.update()
+
+            depsgraph = bpy.context.evaluated_depsgraph_get()
+            eval_obj = oesoph_obj.evaluated_get(depsgraph)
+            test_mesh = eval_obj.to_mesh()
+            has_polys = test_mesh is not None and len(test_mesh.polygons) > 0
+            eval_obj.to_mesh_clear()
+
+            if not has_polys:
+                oesoph_obj.data.bevel_mode = "ROUND"
+                if getattr(oesoph_obj.data, "bevel_depth", 0) <= 0:
+                    oesoph_obj.data.bevel_depth = 0.008
+                oesoph_obj.data.bevel_object = None
+                view_layer.update()
+
+            for o in list(bpy.context.selected_objects):
+                if o is not None:
+                    o.select_set(False)
+            oesoph_obj.hide_viewport = False
+            oesoph_obj.hide_select = False
+            oesoph_obj.hide_set(False)
+            oesoph_obj.select_set(True)
+            view_layer.objects.active = oesoph_obj
+            bpy.ops.object.convert(target="MESH")
+            view_layer.update()
+            print(
+                f"OESOPHAGUS_CONVERTED: type={oesoph_obj.type} polys={len(oesoph_obj.data.polygons)}"
+            )
 
         for o in list(bpy.context.selected_objects):
             if o is not None:
@@ -94,11 +163,16 @@ def main():
         seen_names = set()
         exported_items = []
         subcollection_counts = {}
+        disable_subsurf = os.environ.get("DISABLE_SUBSURF") == "1"
 
-        for source_tag, root_col in (("visceral", visceral_col), ("lymphoid", lymphoid_col)):
-            if root_col is None:
-                continue
-            for obj in list(root_col.all_objects):
+        candidate_sources = [
+            ("visceral", list(visceral_col.all_objects) if visceral_col else []),
+            ("lymphoid", list(lymphoid_col.all_objects) if lymphoid_col else []),
+            ("larynx_cartilage", extra_laryngeal_objs),
+        ]
+
+        for source_tag, candidates in candidate_sources:
+            for obj in candidates:
                 if obj is None:
                     continue
                 obj_type = getattr(obj, "type", None)
@@ -123,8 +197,15 @@ def main():
 
                 cols = [c.name for c in getattr(obj, "users_collection", []) if c is not None]
                 cols_low = [c.lower() for c in cols]
-                if any("label" in c or "line" in c for c in cols_low):
+                if source_tag != "larynx_cartilage" and any(
+                    "label" in c or "line" in c for c in cols_low
+                ):
                     continue
+
+                if disable_subsurf:
+                    for mod in getattr(obj, "modifiers", []):
+                        if mod.type == "SUBSURF":
+                            mod.show_viewport = False
 
                 seen_names.add(obj_name)
 
@@ -165,6 +246,7 @@ def main():
             filepath=ORGANS_RAW_GLB,
             export_format="GLB",
             use_selection=True,
+            export_apply=True,
         )
 
         status["ok"] = True

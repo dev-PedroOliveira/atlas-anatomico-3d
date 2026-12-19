@@ -52,6 +52,36 @@ export const ORGAN_ENTRIES = {
     region: 'trunk',
     group: 'organ_digestive',
   },
+  Oesophagus: {
+    pt: 'Esôfago',
+    la: 'Oesophagus',
+    region: 'trunk',
+    group: 'organ_digestive',
+  },
+  'Thyroid cartilage': {
+    pt: 'Cartilagem Tireóidea',
+    la: 'Cartilago thyroidea',
+    region: 'head',
+    group: 'organ_respiratory',
+  },
+  'Cricoid cartilage': {
+    pt: 'Cartilagem Cricóidea',
+    la: 'Cartilago cricoidea',
+    region: 'head',
+    group: 'organ_respiratory',
+  },
+  'Arytenoid cartilage': {
+    pt: 'Cartilagem Aritenóidea',
+    la: 'Cartilago arytenoidea',
+    region: 'head',
+    group: 'organ_respiratory',
+  },
+  'Corniculate cartilage': {
+    pt: 'Cartilagem Corniculada',
+    la: 'Cartilago corniculata',
+    region: 'head',
+    group: 'organ_respiratory',
+  },
   'Free taenia': {
     pt: 'Tênia Livre',
     la: 'Taenia libera',
@@ -980,6 +1010,12 @@ export const ORGAN_ENTRIES = {
     region: 'trunk',
     group: 'organ_lymphoid',
   },
+  'Median sacral nodes': {
+    pt: 'Linfonodos Sacrais Medianos',
+    la: 'Nodi sacrales mediani',
+    region: 'trunk',
+    group: 'organ_lymphoid',
+  },
   'Lateral vesical nodes': {
     pt: 'Linfonodos Vesicais Laterais',
     la: 'Nodi vesicales laterales',
@@ -1231,6 +1267,18 @@ export const ORGAN_ENTRIES = {
   'Lateral lacunar node': {
     pt: 'Linfonodo Lacunar Lateral',
     la: 'Nodus lacunaris lateralis',
+    region: 'lower_limb',
+    group: 'organ_lymphoid',
+  },
+  'Intermediate lacunar node': {
+    pt: 'Linfonodo Lacunar Intermédio',
+    la: 'Nodus lacunaris intermedius',
+    region: 'lower_limb',
+    group: 'organ_lymphoid',
+  },
+  'Medial lacunar node': {
+    pt: 'Linfonodo Lacunar Medial',
+    la: 'Nodus lacunaris medialis',
     region: 'lower_limb',
     group: 'organ_lymphoid',
   },

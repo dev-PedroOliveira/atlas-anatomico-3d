@@ -34,14 +34,14 @@ export function CutPlanePanel({
     <section
       aria-label={t.cutPanelTitle}
       aria-hidden={!open}
-      className={`fixed z-20 w-[calc(100vw-1.5rem)] max-w-[272px] rounded-2xl border border-white/12 bg-zinc-900/95 p-3 text-zinc-100 shadow-2xl transition-all duration-200 ease-out sm:w-[272px] ${
+      className={`custom-scrollbar fixed inset-x-2 bottom-2 z-40 max-h-[46dvh] overflow-y-auto rounded-2xl border border-white/12 bg-zinc-900/96 p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] text-zinc-100 shadow-2xl transition-all duration-200 ease-out md:inset-x-auto md:z-20 md:max-h-none md:w-[272px] md:max-w-[272px] md:overflow-visible md:bg-zinc-900/95 md:pb-3 ${
         open
           ? 'pointer-events-auto translate-y-0 scale-100 opacity-100'
           : 'pointer-events-none translate-y-2 scale-[0.98] opacity-0'
       } ${
         studyDockOpen
-          ? 'bottom-[calc(4.75rem+env(safe-area-inset-bottom))] left-3 hidden xl:block'
-          : 'bottom-[calc(8.25rem+env(safe-area-inset-bottom))] left-3 lg:bottom-[4.5rem] lg:left-4'
+          ? 'hidden xl:bottom-[calc(4.75rem+env(safe-area-inset-bottom))] xl:left-3 xl:block'
+          : 'md:bottom-[calc(8.25rem+env(safe-area-inset-bottom))] md:left-3 lg:bottom-[4.5rem] lg:left-4'
       }`}
     >
       {/* Topo: cabeçalho + Desativar discreto + fechar */}

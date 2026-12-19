@@ -80,7 +80,9 @@ export function LabViewer({
 }) {
   const t = translations[uiLanguage] ?? translations.pt;
   const [filterQuery, setFilterQuery] = useState('');
-  const [drawerCollapsed, setDrawerCollapsed] = useState(false);
+  const [drawerCollapsed, setDrawerCollapsed] = useState(
+    () => typeof window !== 'undefined' && window.innerWidth < 1024,
+  );
 
   const groups = useMemo(() => {
     if (guide?.groups?.length > 0) return guide.groups;
@@ -208,7 +210,7 @@ export function LabViewer({
     <>
       {/* Painel esquerdo retrátil: Roteiro da peça */}
       {isCollapsed ? (
-        <div className="pointer-events-auto fixed left-3 top-[4.5rem] z-20 flex flex-wrap items-center gap-1.5 sm:left-4">
+        <div className="pointer-events-auto fixed left-3 top-[4.5rem] z-30 flex flex-wrap items-center gap-1.5 sm:left-4">
           <button
             type="button"
             onClick={onBackToCatalog}
@@ -222,7 +224,12 @@ export function LabViewer({
           {!tutorOpen && (
             <button
               type="button"
-              onClick={() => setDrawerCollapsed(false)}
+              onClick={() => {
+                if (typeof window !== 'undefined' && window.innerWidth < 1024 && selectedItem) {
+                  onCloseSelection?.();
+                }
+                setDrawerCollapsed(false);
+              }}
               className="flex h-9 items-center gap-1.5 rounded-full border border-white/15 bg-zinc-900/92 px-3 text-xs font-semibold text-zinc-100 shadow-lg transition hover:border-white/30 hover:text-white"
             >
               <ListTree className="h-3.5 w-3.5 shrink-0 text-amber-300" />
@@ -259,7 +266,7 @@ export function LabViewer({
       ) : (
         <section
           aria-label={title}
-          className="pointer-events-auto fixed left-3 top-[4.5rem] z-20 flex max-h-[calc(100dvh-5.75rem)] w-[min(264px,calc(100vw-1.5rem))] flex-col rounded-2xl border border-white/10 bg-zinc-900/92 p-3 text-zinc-100 shadow-2xl sm:left-4"
+          className="pointer-events-auto fixed inset-x-0 bottom-0 z-40 flex max-h-[60dvh] w-full flex-col rounded-t-3xl border border-b-0 border-white/12 bg-zinc-900/96 p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] text-zinc-100 shadow-2xl lg:inset-x-auto lg:bottom-auto lg:left-4 lg:top-[4.5rem] lg:z-20 lg:max-h-[calc(100dvh-5.75rem)] lg:w-[264px] lg:rounded-2xl lg:border-b lg:bg-zinc-900/92 lg:pb-3"
         >
           {/* Barra superior compacta */}
           <div className="mb-2.5 flex items-center justify-between gap-1.5">
@@ -435,6 +442,9 @@ export function LabViewer({
                               type="button"
                               onClick={() => {
                                 if (group.id) onChangeActiveGroup?.(group.id);
+                                if (typeof window !== 'undefined' && window.innerWidth < 1024) {
+                                  setDrawerCollapsed(true);
+                                }
                                 onSelectPin(item);
                               }}
                               className={`flex w-full items-center gap-2 rounded-lg px-2 py-1.5 text-left text-[11px] transition ${
@@ -499,11 +509,11 @@ export function LabViewer({
         </section>
       )}
 
-      {/* Card flutuante compacto à direita: Ficha da estrutura selecionada */}
+      {/* Card flutuante compacto à direita (Desktop) / Bottom Sheet (Mobile): Ficha da estrutura selecionada */}
       {selectedItem && (
         <aside
           aria-label={selectedLabel}
-          className="pointer-events-auto fixed bottom-3 right-3 z-20 flex max-h-[min(64dvh,500px)] w-[min(320px,calc(100vw-1.5rem))] flex-col overflow-hidden rounded-2xl border border-white/12 bg-zinc-900/94 text-zinc-100 shadow-2xl sm:right-4 lg:bottom-auto lg:top-[4.5rem] lg:max-h-[calc(100dvh-6rem)]"
+          className="pointer-events-auto fixed inset-x-0 bottom-0 z-40 flex max-h-[54dvh] w-full flex-col overflow-hidden rounded-t-3xl border border-b-0 border-white/12 bg-zinc-900/96 pb-[max(0.75rem,env(safe-area-inset-bottom))] text-zinc-100 shadow-2xl lg:inset-x-auto lg:bottom-auto lg:right-4 lg:top-[4.5rem] lg:z-20 lg:max-h-[calc(100dvh-6rem)] lg:w-[320px] lg:rounded-2xl lg:border-b lg:bg-zinc-900/94 lg:pb-0"
         >
           {/* Cabeçalho da ficha */}
           <div className="flex items-start justify-between gap-2 border-b border-white/10 px-4 py-3">

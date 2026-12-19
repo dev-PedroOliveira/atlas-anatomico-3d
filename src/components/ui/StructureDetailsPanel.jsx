@@ -65,7 +65,13 @@ export function StructureDetailsPanel({
   const showLatin =
     showLatinSubtitle && anatomyLanguage !== 'la' && structure.names.la !== primaryName;
   const hasMultipleSelected = selectedStructures.length >= 2;
-  const groupText = getLocalizedText(structure.group, uiLanguage);
+  const rawGroupText = getLocalizedText(structure.group, uiLanguage);
+  const groupText =
+    typeof structure.group === 'string' && t.organSubsystems?.[structure.group]
+      ? t.organSubsystems[structure.group]
+      : typeof rawGroupText === 'string' && /^[a-z0-9]+_[a-z0-9_]+$/i.test(rawGroupText.trim())
+        ? ''
+        : rawGroupText;
   const summaryText = getLocalizedText(structure.summary, uiLanguage);
   const functionDescText = getLocalizedText(structure.functionText, uiLanguage);
   const proximalInsertionText = getLocalizedText(structure.proximalInsertion, uiLanguage);

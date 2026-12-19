@@ -47,7 +47,7 @@ function LandmarkPin({ landmark, isActive, anatomyLanguage, onSelectLandmark }) 
         }}
       />
 
-      <Html center zIndexRange={[20, 0]}>
+      <Html center zIndexRange={[10, 0]}>
         <button
           ref={buttonRef}
           type="button"

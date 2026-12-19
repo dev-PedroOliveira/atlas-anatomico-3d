@@ -173,6 +173,7 @@ function FloatingLabel({ structure, activeLandmark, anatomyLanguage, showLatinSu
       <Html
         position={[x, y + (activeLandmark ? 0.045 : 0.05), z]}
         center
+        zIndexRange={[10, 0]}
         style={{ pointerEvents: 'none', transform: 'translate3d(0, -10px, 0)' }}
       >
         <div className="whitespace-nowrap rounded-lg border border-white/15 bg-zinc-950/95 px-2.5 py-1.5 text-center shadow-xl">
